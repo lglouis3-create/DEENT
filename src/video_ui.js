@@ -30,7 +30,7 @@
   }
   function guideBox(g) {
     const all = g.clips.map(k => `<details class="vidclip"><summary><b>${esc(D.clips[k].title)}</b> <small>slides ${esc(D.clips[k].slides)} · about ${Math.round(D.clips[k].sec / 60)} min</small></summary>${clipHTML(k)}</details>`).join('');
-    return `<div class="vidbox" id="${esc(g.id)}"><h3>${esc(g.title)}</h3><p class="vid-sub">${esc(g.sub)}</p>${all}</div>`;
+    return `<div class="vidbox" id="${esc(g.id)}"><div class="vid-ttl" role="heading" aria-level="3">${esc(g.title)}</div><p class="vid-sub">${esc(g.sub)}</p>${all}</div>`;
   }
 
   const css = document.createElement('style'); css.id = 'videouicss';
@@ -40,7 +40,7 @@
 .vid-t{text-align:left;font:inherit;font-size:13px;padding:6px 10px}.vid-t small{display:block;font-size:11.5px}
 .vid-s{min-width:48px}.vid-s.on{background:var(--accent,#245aa8);border-color:var(--accent,#245aa8);color:#fff}
 .vidbox{margin:10px 0 18px;padding:12px 14px;border:1px solid var(--line,#d5d9e0);border-radius:10px;background:var(--card,#fff)}
-.vidbox h3{margin:0 0 4px}.vidbox .vid-sub{margin:0 0 8px;font-size:14px}
+.vid-ttl{margin:0 0 4px;font-size:1.17em;font-weight:700}.vidbox .vid-sub{margin:0 0 8px;font-size:14px}
 .vidclip{border-top:1px solid var(--line,#d5d9e0);padding:6px 0}.vidclip>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}`;
   document.head.appendChild(css);
 
