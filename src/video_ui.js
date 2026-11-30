@@ -1,11 +1,10 @@
 /* video_ui.js: Dr. Sikazwe's recorded portions of his Exam 3 slides (video_data.js; files in video/).
-   Two places: (1) the topic hub of each of his Exam 3 topics gets a "Watch" piece with the recording and a button for each slide of
-   that topic; (2) Guides, under the heading of his Exam 3 deck, gets "Watch Dr. Sikazwe on the assigned slides" with all four
-   recordings. A slide button jumps the recording to that slide and plays it; speed buttons set 0.75x to 1.5x. The recording is
+   Two places: (1) the topic hub of each of his Exam 1 and Exam 3 topics gets a "Watch" piece with the recording and a button for each slide of
+   that topic; (2) Guides, under the heading of each of his decks (Exam 1 and Exam 3), gets "Watch Dr. Sikazwe on the assigned slides" with its recordings. A slide button jumps the recording to that slide and plays it; speed buttons set 0.75x to 1.5x. The recording is
    not downloaded until it is played (preload none). Nothing is stored. */
 (function videoUi() {
   'use strict';
-  if (typeof document === 'undefined' || !document.createElement || typeof window === 'undefined' || !window.VIDEO_DATA) return;
+  if (typeof document === 'undefined' || !document.createElement || !document.head || typeof document.addEventListener !== 'function' || typeof window === 'undefined' || !window.VIDEO_DATA) return;
   const D = window.VIDEO_DATA;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const base = () => { try { return BUILD.preview ? '../' : ''; } catch (e) { return ''; } };
@@ -27,12 +26,11 @@
   // the hub piece of a topic (an empty string when no recording covers it)
   function forTopic(id) {
     const t = D.topics[id]; if (!t) return '';
-    return clipHTML(t[0], t[1], t[2]);
+    return t.map(x => clipHTML(x[0], x[1], x[2])).join('');
   }
-  function guideBox() {
-    const all = Object.keys(D.clips).map(k => `<details class="vidclip"><summary><b>${esc(D.clips[k].title)}</b> <small>slides ${esc(D.clips[k].slides)} · about ${Math.round(D.clips[k].sec / 60)} min</small></summary>${clipHTML(k)}</details>`).join('');
-    return `<div class="vidbox" id="vidbox-sk3"><h3>Watch Dr. Sikazwe on the assigned slides</h3>
-      <p class="vid-sub">His recorded explanation of the Exam 3 slides: otic, oral, ophthalmic and glaucoma. Each recording has buttons that jump to a slide.</p>${all}</div>`;
+  function guideBox(g) {
+    const all = g.clips.map(k => `<details class="vidclip"><summary><b>${esc(D.clips[k].title)}</b> <small>slides ${esc(D.clips[k].slides)} · about ${Math.round(D.clips[k].sec / 60)} min</small></summary>${clipHTML(k)}</details>`).join('');
+    return `<div class="vidbox" id="${esc(g.id)}"><h3>${esc(g.title)}</h3><p class="vid-sub">${esc(g.sub)}</p>${all}</div>`;
   }
 
   const css = document.createElement('style'); css.id = 'videouicss';
@@ -65,11 +63,13 @@
 
   // Guides: under the deck heading of his Exam 3 deck, added once
   function placeGuide() {
-    const h = document.getElementById('gdeck-ooo'); if (!h || document.getElementById('vidbox-sk3')) return;
-    h.insertAdjacentHTML('afterend', guideBox());
+    Object.keys(D.guides).forEach(hid => {
+      const g = D.guides[hid], h = document.getElementById(hid);
+      if (h && !document.getElementById(g.id)) h.insertAdjacentHTML('afterend', guideBox(g));
+    });
   }
   const vg = document.getElementById('v-guide');
-  if (vg && typeof MutationObserver === 'function') new MutationObserver(() => { if (!document.getElementById('vidbox-sk3')) placeGuide(); }).observe(vg, {childList: true, subtree: true});
+  if (vg && typeof MutationObserver === 'function') new MutationObserver(() => placeGuide()).observe(vg, {childList: true, subtree: true});
   placeGuide();
   if (typeof show === 'function') { const os = show; show = function () { const r = os.apply(this, arguments); try { placeGuide(); } catch (e) {} return r; }; }
   window.VIDEO_UI = {forTopic, clipHTML, placeGuide};
