@@ -472,7 +472,7 @@ bl('SBB-001','mech','sb-cough','mech','b-cc2-codeine-mu','SB1-030',
 
 bl('SBB-002','mech','sb-cough','mech','b-cc2-dxm-delta','SB1-031',
  'Dextromethorphan is an agonist at ___ opioid receptors.',
- ['delta', 'delta opioid', 'delta receptor', 'delta receptors', 'delta opioid receptor', 'delta opioid receptors', 'δ'],
+ ['delta', 'delta opioid', 'delta receptor', 'delta receptors', 'delta opioid receptor', 'delta opioid receptors'],
  'Slide 41: dextromethorphan is an agonist at delta opioid receptors (T@65446 11/24: "it may be working on the delta opioid receptors").',
  'slide 41; T@65446 11/24'),
 

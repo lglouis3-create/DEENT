@@ -293,6 +293,9 @@ details.hub-piece>summary small{flex:1 1 100%;margin-left:23px;font-weight:400;c
 .hub-drugs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
 .hub-drug{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:48px;padding:8px 10px;font:inherit;text-align:left;color:var(--text);background:var(--surface,#fff);border:1px solid var(--line);border-radius:8px;cursor:pointer}
 .hub-drug small{color:var(--text-dim);font-size:12.5px}
+/* the summary of a topic is one flex row in the core; "Study this topic" must wrap to a line of its own, or it squeezes the name to nothing */
+#v-topics details.topic>summary{flex-wrap:wrap}
+#v-topics details.topic>summary .tname{flex:1 1 180px;min-width:min(180px,100%)}
 .hub-go{flex:1 1 100%;order:9;display:flex;margin:6px 0 0 23px}
 .hub-go button{min-height:44px;padding:6px 16px;font:inherit;font-size:14.5px;font-weight:600;color:#fff;background:var(--accent);border:0;border-radius:8px;cursor:pointer}
 .hub-card{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
