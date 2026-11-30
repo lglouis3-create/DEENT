@@ -232,6 +232,7 @@ const HUB_UI = (() => {
     if (VIEW !== 'topics') RET.push({view: VIEW, y: window.scrollY});
     TARGET = {id, focus: focus || null}; PARKED = null;
     show('topics');
+    if (!focus) { try { window.scrollTo(0, 0); } catch (e) {} }     // the topic's page starts at its top, not where the list was scrolled
     if (typeof backBtn === 'function') backBtn();
     return true;
   }
