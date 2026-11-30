@@ -65,7 +65,7 @@ mk('LC1-011','lc-collect','pres','epi','fact','cough-share',
  'About 30% of patients with a cold develop a cough by day 4 to 5.', 'slide 3'),
 
 mk('LC1-016','lc-collect','flags','epi','fact','chronic-causes',
- 'Which is listed as a most common cause of chronic cough?', [
+ 'Which is one of the most common causes of chronic cough?', [
  ['Post-nasal drip','Slide 4: smoking, post-nasal drip, asthma and GERD.'],
  ['Pertussis','Slide 4 lists pertussis as an acute cough cause.'],
  ['Pneumonia','Slide 4 lists pneumonia as an acute cough cause.'],
@@ -285,7 +285,7 @@ mk('LC1-050','lc-decon','intra','class','fact','oxy-preferred',
  'Intranasal decongestants are safe in pregnancy within normal doses; oxymetazoline is preferred.', 'slide 10'),
 
 mk('LC1-053','lc-decon','anti','dose','fact','dph-max',
- 'What is the maximum adult daily dose of diphenhydramine on the slide?', [
+ 'What is the maximum adult daily dose of diphenhydramine?', [
  ['300 mg','Slide 10: 25-50 mg every 4-6 hours, max 300 mg/day.'],
  ['100 mg','Slide 10 gives 300 mg/day.'],
  ['150 mg','Slide 10 gives 300 mg/day.'],
@@ -424,7 +424,7 @@ mk('LC1-075','lc-counsel','follow','epi','fact','cold-selflimit',
 
 // ---------- fever: patho and assessment (slides 18-21) ----------
 mk('LC1-076','lc-fever','patho','patho','fact','setpoint',
- 'What is the core body temperature set point range on the slide?', [
+ 'What is the core body temperature set point range?', [
  ['97.5 to 98.9 F','Slide 18: core body temperature maintained at 97.5-98.9 F.'],
  ['95.9 to 99.5 F','That is the normal oral range (slide 20).'],
  ['98.9 to 100.4 F','Slide 18 gives 97.5-98.9 F.'],
@@ -448,7 +448,7 @@ mk('LC1-078','lc-fever','patho','patho','fact','temp-raising',
  'Raising responses: vasoconstriction, shivering, piloerection, increased metabolism. Reducing responses: vasodilation, sweating, increased ventilation.', 'slide 18'),
 
 mk('LC1-079','lc-fever','etio','patho','fact','fever-cause',
- 'Which is listed as a possible cause of fever?', [
+ 'Which is a possible cause of fever?', [
  ['Hyperthyroidism','Slide 19: hyperthyroidism, with infection, malignancy, tissue damage, vigorous activity, dehydration, heat stroke and drug fever.'],
  ['Hypothyroidism','Slide 19 lists hyperthyroidism.'],
  ['Hypoglycemia','Not a cause listed on slide 19.'],

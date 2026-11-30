@@ -149,7 +149,7 @@ mk('SB1-012','sb-dc-drugs','pse','class','fact','cc2-found-pse-btc','both',
  'slide 35; T@56407 11/24'),
 
 mk('SB1-013','sb-dc-drugs','a1se','adverse','adverse','cc2-found-a1-cns','both',
- 'Which CNS effects are listed for the alpha-1 agonist decongestants?', 3, [
+ 'Which CNS effects can the alpha-1 agonist decongestants cause?', 3, [
  ['Nervousness, irritability, insomnia','Slide 36 lists nervousness, irritability and insomnia, as does T@57340 11/24.'],
  ['Drowsiness, dizziness, headache','Slide 43 lists these for benzonatate, not for the alpha-1 agonist decongestants.'],
  ['Sedation, anticholinergic effects','Slide 43 lists these for diphenhydramine and promethazine.'],
@@ -158,7 +158,7 @@ mk('SB1-013','sb-dc-drugs','a1se','adverse','adverse','cc2-found-a1-cns','both',
  'slide 36; T@57340 11/24'),
 
 mk('SB1-014','sb-dc-drugs','a1se','adverse','adverse','cc2-found-a1-gi','both',
- 'Which GI effect is listed for the alpha-1 agonist decongestants?', 0, [
+ 'Which GI effect can the alpha-1 agonist decongestants cause?', 0, [
  ['Decreased appetite','Slide 36 lists a decrease in appetite under GI effects.'],
  ['Increased appetite','Slide 36 lists a decrease in appetite, not an increase.'],
  ['Constipation','Slide 43 lists constipation for the opioid antitussives and dextromethorphan.'],
@@ -185,7 +185,7 @@ mk('SB1-016','sb-dc-drugs','a2','tell','fact','cc2-found-oxy-a1a','both',
  'slide 37; T@58495 11/24'),
 
 mk('SB1-017','sb-dc-drugs','a2','adverse','adverse','cc2-found-a2-cns-dep','both',
- 'Which CNS effect is listed for the topical alpha-2 agonist decongestants?', 0, [
+ 'Which CNS effect can the topical alpha-2 agonist decongestants cause?', 0, [
  ['CNS depression','Slide 37 lists CNS depression, possibly through alpha-2 receptors; T@59532 11/24.'],
  ['Insomnia','Slide 36 lists insomnia for the alpha-1 agonists.'],
  ['Seizures','Slide 45 lists seizures for camphor above 10%.'],
@@ -321,7 +321,7 @@ mk('SB1-031','sb-cough','mech','mech','mechanism','cc2-found-benzonatate-stretch
  'slide 42; T@67197 11/24'),
 
 mk('SB1-032','sb-cough','se','adverse','adverse','cc2-found-opioid-const','slide',
- 'Which side effect is listed for codeine, hydrocodone and dextromethorphan?', 0, [
+ 'Which side effect can codeine, hydrocodone and dextromethorphan all cause?', 0, [
  ['Constipation','Slide 43 lists nausea, drowsiness, dizziness and constipation for all three.'],
  ['Insomnia','Slide 36 lists insomnia for the alpha-1 agonist decongestants.'],
  ['Nasal congestion','Slide 43 lists nasal congestion for benzonatate.'],
@@ -339,7 +339,7 @@ mk('SB1-033','sb-cough','se','adverse','adverse','cc2-found-dxm-halluc','both',
  'slide 43; T@69441 11/24'),
 
 mk('SB1-034','sb-cough','se','adverse','adverse','cc2-found-benzonatate-chilly','both',
- 'Which unusual sensation is listed as a side effect of benzonatate?', 2, [
+ 'Which unusual sensation can benzonatate cause?', 2, [
  ['A vague chilly feeling','Slide 43 lists a vague "chilly" feeling; T@70168 11/24.'],
  ['A burning in the throat','Slide 43 does not list burning for benzonatate.'],
  ['A metallic taste','Slide 43 does not list a metallic taste.'],
@@ -367,7 +367,7 @@ mk('SB1-036','sb-topical','local','mech','mechanism','cc2-found-topical-class','
  'slides 44, 45; T@71423 11/24'),
 
 mk('SB1-037','sb-topical','local','adverse','adverse','cc2-found-topical-skin','slide',
- 'Which skin effects are listed for the topical local anesthetic antitussives?', 1, [
+ 'Which skin effects can the topical local anesthetic antitussives cause?', 1, [
  ['Irritation, redness or blistering','Slide 45: irritation, redness or blistering of skin.'],
  ['Photosensitivity and hives','Slide 45 lists irritation, redness or blistering.'],
  ['Pigment loss and thinning','Slide 45 lists irritation, redness or blistering.'],
@@ -439,7 +439,7 @@ mk('SB1-044','sb-topical','exp','mech','mechanism','cc2-found-guaifenesin-mech',
  'slide 47; T@74350 11/24'),
 
 mk('SB1-045','sb-topical','exp','adverse','adverse','cc2-found-guaifenesin-se','slide',
- 'Which side effects are listed for guaifenesin?', 1, [
+ 'Which side effects can guaifenesin cause?', 1, [
  ['Nausea, vomiting, dizziness, headache, rash','Slide 47: N/V, dizziness, headache, rash.'],
  ['Drowsiness, dizziness, chilly feeling','Slide 43 lists a chilly feeling for benzonatate.'],
  ['Nervousness, insomnia, tachycardia','Slide 36 lists these for the alpha-1 agonist decongestants.'],
@@ -503,7 +503,7 @@ mk('SB1-051','sb-nsaid','mech','mech','mechanism','cc2-found-ibuprofen-rev','bot
  'slide 51; T@85899 11/24'),
 
 mk('SB1-052','sb-nsaid','ae','adverse','adverse','cc2-found-nsaid-renal-k','slide',
- 'Which electrolyte abnormality is listed under the renal adverse effects of NSAIDs?', 0, [
+ 'Which electrolyte abnormality can NSAIDs cause as a renal adverse effect?', 0, [
  ['Hyperkalemia','Slide 52: renal insufficiency, renal failure, hyperkalemia and proteinuria.'],
  ['Hypokalemia','Slide 52 lists hyperkalemia, not hypokalemia.'],
  ['Hypernatremia','Slide 52 lists hyperkalemia.'],

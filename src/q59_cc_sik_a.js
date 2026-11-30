@@ -42,7 +42,7 @@ mk('KA1-001','ka-hist','type1','patho','fact','ka-f-ige',
  'Slide 4: type 1 allergy is IgE mediated, and histamine is the mediator the lecture follows.', 'slide 4'),
 
 mk('KA1-002','ka-hist','type1','patho','fact','ka-f-hist-gastric',
- 'Which body function is listed as one that histamine takes part in?', [
+ 'Which body function does histamine take part in?', [
  ['Gastric secretions','Slide 4 lists gastric secretions among histamine roles.'],
  ['Bile production','Not on slide 4; the roles are allergy, cardiovascular, inflammation, gastric secretions, CNS nerve function and wakefulness.'],
  ['Insulin release','Not on slide 4.'],
@@ -50,7 +50,7 @@ mk('KA1-002','ka-hist','type1','patho','fact','ka-f-hist-gastric',
  'Slide 4 lists the roles of histamine: allergy (immune and hypersensitivity), cardiovascular, inflammation, gastric secretions, CNS nerve function and wakefulness.', 'slide 4'),
 
 mk('KA1-003','ka-hist','type1','patho','fact','ka-f-hist-wake',
- 'Histamine in the CNS is listed as promoting which state?', [
+ 'Histamine in the CNS promotes which state?', [
  ['Wakefulness','Slide 4 lists wakefulness among the roles of histamine.'],
  ['Sedation','The opposite: blocking histamine is why first-generation antihistamines sedate (slide 8).'],
  ['Pain relief','Not a histamine role on slide 4.'],
@@ -82,7 +82,7 @@ mk('KA1-006','ka-hist','bios','chem','chem','ka-f-hdc-group',
  'Slide 5: the red CO2H of L-histidine is the part lost by HDC; the imidazole ring and the amine remain in histamine.', 'slide 5'),
 
 mk('KA1-007','ka-hist','bios','patho','fact','ka-f-mastcells',
- 'Which cell type is listed as storing histamine?', [
+ 'Which cell type stores histamine?', [
  ['Mast cells','Slide 5 lists mast cells, basophils and neurons.'],
  ['Neutrophils','Not listed on slide 5.'],
  ['Erythrocytes','Not listed on slide 5.'],
@@ -90,7 +90,7 @@ mk('KA1-007','ka-hist','bios','patho','fact','ka-f-mastcells',
  'Slide 5: histamine is made and stored in mast cells, basophils and neurons, and released from them.', 'slide 5'),
 
 mk('KA1-008','ka-hist','bios','patho','mechanism','ka-f-degran',
- 'In the slide 5 scheme, which step comes right before degranulation?', [
+ 'In the IgE sensitization scheme, which step comes right before degranulation?', [
  ['Cross-linking of bound IgE','Slide 5 scheme: step 5, cross-linking of bound IgE, precedes step 6, degranulation.'],
  ['Class-switching to IgE','That is step 3, before IgE binds to the mast cell.'],
  ['Antigen presentation','That is step 1, the start of sensitization.'],
@@ -106,7 +106,7 @@ mk('KA1-009','ka-hist','bios','patho','fact','ka-f-release',
  'Degranulation releases histamine, lipid mediators, chemokines and cytokines (slide 5).', 'slide 5'),
 
 mk('KA1-010','ka-hist','pharm','mech','mechanism','ka-f-h1inv',
- 'What is the mechanism of action of antihistamines on the slide?', [
+ 'What is the mechanism of action of antihistamines?', [
  ['H1 inverse agonists','Slide 6: antihistamines, MoA H1 inverse agonists.'],
  ['H1 full agonists','Agonists would mimic histamine; slide 6 gives inverse agonists.'],
  ['H2 inverse agonists','Slide 6 names the H1 receptor.'],
@@ -147,7 +147,7 @@ mk('KA1-014','ka-h1','gens','class','fact','ka-f-nonsed',
  'Slide 7: 1st generation = classical; 2nd generation = non-sedating.', 'slide 7'),
 
 mk('KA1-015','ka-h1','g1act','adverse','adverse','ka-f-g1sed',
- 'First-generation antihistamines are described as antihistamine and what other effect?', [
+ 'Besides blocking histamine, what other effect do first-generation antihistamines have?', [
  ['Sedating','Slide 8: anti-histamine and sedating.'],
  ['Stimulating','The opposite of slide 8; first-generation agents sedate.'],
  ['Non-sedating','Slide 7 gives non-sedating as the second generation; slide 8 says sedating.'],
@@ -383,7 +383,7 @@ mk('KA1-043','ka-cough','class','mech','class','ka-f-demulcent',
  'Slide 25: demulcents coat the throat and relieve the irritation.', 'slide 25'),
 
 mk('KA1-044','ka-cough','opi','class','class','ka-f-opioid-antitus',
- 'Which drug is an opioid antitussive on the slide?', [
+ 'Which drug is an opioid antitussive?', [
  ['Dextromethorphan','Slide 26: codeine, hydrocodone and dextromethorphan are the opioid antitussives.'],
  ['Benzonatate','Slide 28: benzonatate is a non-opioid antitussive.'],
  ['Chlophedianol','Slide 29: chlophedianol is a non-opioid antitussive.'],

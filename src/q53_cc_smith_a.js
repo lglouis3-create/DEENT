@@ -439,7 +439,7 @@ mk('SA1-045','sa-lt','mont','dose','fact','sa-f-mont-dosing',
  'slide 28'),
 
 mk('SA1-046','sa-lt','mont','adverse','adverse','sa-f-mont-egpa',
- 'Which serious adverse effect is listed for montelukast?', 3, [
+ 'Which serious adverse effect can montelukast cause?', 3, [
  ['Eosinophilic granulomatosis with polyangiitis','Slide 28 lists it first among the serious adverse effects.'],
  ['Aplastic anemia with marrow failure','Slide 28 does not list aplastic anemia.'],
  ['Stevens-Johnson syndrome with blistering','Slide 28 does not list Stevens-Johnson syndrome.'],
@@ -448,7 +448,7 @@ mk('SA1-046','sa-lt','mont','adverse','adverse','sa-f-mont-egpa',
  'slide 28', 'slide'),
 
 mk('SA1-047','sa-lt','mont','adverse','adverse','sa-f-mont-nightmares',
- 'Which CNS adverse effect is listed as serious for montelukast?', 1, [
+ 'Which serious CNS adverse effect can montelukast cause?', 1, [
  ['Nightmares and aggression','Slide 28 lists nightmares among the serious adverse effects; she described a child who had screaming nightmares (T@48104 11/24).'],
  ['Gingival overgrowth of the gums','Slide 28 does not list gingival hyperplasia.'],
  ['Peripheral neuropathy','Slide 28 does not list peripheral neuropathy.'],
@@ -557,7 +557,7 @@ mk('SA1-058','sa-dec','a1','adverse','adverse','sa-f-pseudo-gi',
  'slide 36; T@57592 11/24'),
 
 mk('SA1-059','sa-dec','a1','adverse','adverse','sa-f-pseudo-piloerection',
- 'Which skin effect is listed for alpha-1 agonist decongestants?', 1, [
+ 'Which skin effect can alpha-1 agonist decongestants cause?', 1, [
  ['Piloerection','Slide 36 lists piloerection; she said it can make the hair stand on end (T@57655 11/24).'],
  ['Hair loss','Slide 36 lists piloerection, not hair loss.'],
  ['Photosensitivity','Slide 36 lists piloerection, not photosensitivity.'],

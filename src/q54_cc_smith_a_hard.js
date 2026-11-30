@@ -97,7 +97,7 @@ mk('SA2-007','sa-ah','inv','mech',['hard','two-facts'],'sa-h-inverse-def',
  'slides 12-13; T@22013 11/24'),
 
 mk('SA2-008','sa-ah','msc','mech',['hard'],'sa-h-msc-antiinflam',
- 'Which anti-inflammatory property is listed for mast cell stabilization?', 3, [
+ 'Which anti-inflammatory property does mast cell stabilization have?', 3, [
  ['Inhibition of eosinophil infiltration','Slide 13 lists reduced cytokine secretion, decreased adhesion molecule expression and inhibition of eosinophil infiltration.'],
  ['Increased adhesion molecule expression','Slide 13 lists decreased, not increased, adhesion molecule expression.'],
  ['Increased cytokine secretion','Slide 13 lists reduced cytokine secretion.'],
@@ -106,7 +106,7 @@ mk('SA2-008','sa-ah','msc','mech',['hard'],'sa-h-msc-antiinflam',
  'slide 13'),
 
 mk('SA2-009','sa-ah','uses','class',['hard','reverse'],'sa-h-uses-reverse',
- 'A patient has a cough caused by postnasal drip from a runny nose. Which drug class is listed for this?', 1, [
+ 'A patient has a cough caused by postnasal drip from a runny nose. Which drug class treats this?', 1, [
  ['First generation H1 inverse agonists','Slide 6: cough from rhinorrhea postnasal drip is treated with first generation antihistamines; she tied it to their antimuscarinic drying effect (T@8192 and T@30223 11/24).'],
  ['Second generation H1 inverse agonists','Slide 6 uses second generation drugs for allergies.'],
  ['Leukotriene receptor antagonists','Slide 28 uses montelukast for allergic rhinitis, not for this cough.'],
@@ -298,7 +298,7 @@ mk('SA2-029','sa-lt','mont','dose',['hard','case'],'sa-h-mont-ages',
  'slide 28; T@47425 11/24'),
 
 mk('SA2-030','sa-lt','mont','adverse',['hard','reasoning'],'sa-h-mont-serious',
- 'A child on montelukast has which finding that is listed as serious rather than common?', 0, [
+ 'A child on montelukast has which finding that is a serious rather than a common adverse effect?', 0, [
  ['Sleep walking','Slide 28 lists sleep walking disorder among the serious adverse effects.'],
  ['Headache','Slide 28 lists headache among the common adverse effects.'],
  ['Abdominal pain','Slide 28 lists abdominal pain among the common adverse effects.'],
@@ -307,7 +307,7 @@ mk('SA2-030','sa-lt','mont','adverse',['hard','reasoning'],'sa-h-mont-serious',
  'slide 28; T@48004 11/24'),
 
 mk('SA2-031','sa-lt','mont','adverse',['hard','reasoning'],'sa-h-mont-common',
- 'Which finding is listed as a common, not serious, adverse effect of montelukast?', 3, [
+ 'Which finding is a common, not serious, adverse effect of montelukast?', 3, [
  ['Otitis media','Slide 28 lists otitis media among the common adverse effects.'],
  ['Aggressive behavior','Slide 28 lists aggressive behavior among the serious adverse effects.'],
  ['Suicidal thoughts','Slide 28 lists suicidal thoughts among the serious adverse effects.'],
@@ -398,7 +398,7 @@ mk('SA2-040','sa-dec','a2','mech',['hard','reasoning'],'sa-h-rm-mech',
  'slide 37; T@60086 11/24'),
 
 mk('SA2-041','sa-dec','a2','tell',['hard','two-facts'],'sa-h-a2-vs-a1-effects',
- 'Which adverse effect is listed for topical alpha-2 agonists but not for oral pseudoephedrine?', 3, [
+ 'Which adverse effect can topical alpha-2 agonists cause but oral pseudoephedrine does not?', 3, [
  ['CNS depression','Slide 37 lists CNS depression, possibly through alpha-2 receptors; slide 36 lists CNS stimulation for pseudoephedrine (T@59539 11/24).'],
  ['Trouble sleeping','Slide 36 lists insomnia for the alpha-1 agonists.'],
  ['Fast heart rate','Slide 36 lists tachycardia for the alpha-1 agonists.'],
@@ -418,7 +418,7 @@ mk('SA2-042','sa-dec','a2','adverse',['hard','reasoning'],'sa-h-a2-local',
 // ---------- fill in the blank: mechanism and target (Dr. Smith uses three per exam) ----------
 mb('SAB-001','mech','sa-lt','mont','b-sa-mont-target','SA1-041',
  'Montelukast inhibits the ___ leukotriene receptor.',
- ['cysteinyl', 'cysteinyl leukotriene', 'cys', 'cyslt', 'cys-lt', 'cysteinyl-leukotriene'],
+ ['cysteinyl', 'cysteinyl leukotriene', 'cys', 'cyslt'],
  'Slide 28: montelukast "inhibits the cysteinyl leukotriene receptor (CysLT)"; the cysteinyl leukotrienes are released from mast cells and eosinophils (T@46970 11/24).',
  'slide 28; T@46970 11/24'),
 
@@ -430,19 +430,19 @@ mb('SAB-002','mech','sa-ah','inv','b-sa-inverse-state','SA1-015',
 
 mb('SAB-003','mech','sa-mc','crom','b-sa-cromolyn-type',null,
  'Cromolyn sodium works as a ___ stabilizer.',
- ['mast cell', 'mast-cell', 'mast cells', 'mastcell'],
+ ['mast cell', 'mast cells'],
  'Slides 22-23: cromolyn sodium is the nasal mast cell stabilizer; it prevents release of histamine, leukotrienes, cytokines and degradative enzymes from activated mast cells.',
  'slides 22-23; T@42767 11/24'),
 
 mb('SAB-004','mech','sa-dec','a2','b-sa-oxy-receptor','SA1-060',
  'Oxymetazoline is an agonist at ___ adrenoceptors.',
- ['alpha 2', 'alpha-2', 'alpha2', 'α2', 'a2', 'alpha 2 adrenergic', 'alpha-2 adrenergic', 'alpha 2a', 'alpha-2a'],
+ ['alpha 2', 'α2', 'a2', 'alpha 2 adrenergic', 'alpha 2a'],
  'Slide 37: oxymetazoline, xylometazoline and tetrahydrozoline are topical alpha-2 agonists; oxymetazoline may also agonize alpha-1A (T@58495 11/24).',
  'slide 37; T@58495 11/24'),
 
 mb('SAB-005','mech','sa-dec','a1','b-sa-pseudo-receptor',null,
  'Pseudoephedrine is an agonist at ___ adrenoceptors.',
- ['alpha 1', 'alpha-1', 'alpha1', 'α1', 'a1', 'alpha 1 adrenergic', 'alpha-1 adrenergic'],
+ ['alpha 1', 'α1', 'a1', 'alpha 1 adrenergic'],
  'Slide 35 lists pseudoephedrine under the alpha-1 agonists; she said it is an alpha-1 agonist that shrinks the vasculature (T@57116 11/24).',
  'slide 35; T@57116 11/24'),
 
@@ -454,7 +454,7 @@ mb('SAB-006','pk','sa-gen','gen2','b-sa-fexo-oatp','SA1-032',
 
 mb('SAB-007','mech','sa-gen','pd','b-sa-gen1-sodium','SA1-021',
  'First generation antihistamines act as local anesthetics by blocking ___ channels.',
- ['sodium', 'na', 'na+', 'sodium channel', 'voltage gated sodium', 'voltage-gated sodium'],
+ ['sodium', 'na', 'sodium channel', 'voltage gated sodium'],
  'Slide 17 lists peripheral sodium channel blockade; she said it stops sodium influx into skin nerves and gives a local anesthetic effect (T@31875 11/24).',
  'slide 17; T@31875 11/24'),
 
@@ -466,7 +466,7 @@ mb('SAB-008','mech','sa-hist','release','b-sa-ige','SA1-004',
 
 mb('SAB-009','tell','sa-gen','ae1','b-sa-ethylenediamine','SA1-028',
  'The ___ derivatives are the antihistamines most likely to cause sensitivity reactions.',
- ['ethylenediamine', 'ethylene diamine', 'ethylene-diamine'],
+ ['ethylenediamine'],
  'Slide 18: "The ethylenediamine derivatives are the most common chemical type to cause the reaction" (T@35479 11/24).',
  'slide 18; T@35479 11/24')
 );

@@ -31,7 +31,7 @@ mk('KA2-001','ka-hist','bios','mech',['hard','two-facts'],'ka-h-histidine-hdc',
  'Slide 5: L-histidine → histamine by L-histidine decarboxylase (HDC); histamine is stored in mast cells, basophils and neurons.', 'slide 5'),
 
 mk('KA2-002','ka-hist','bios','mech',['hard','reasoning'],'ka-h-cromolyn-step',
- 'Cromolyn prevents mast cell degranulation. Which step of the slide 5 scheme does it block?', [
+ 'Cromolyn prevents mast cell degranulation. Which step of IgE-mediated mast cell activation does it block?', [
  ['Release of histamine and other mediators','Slide 5 step 6 is degranulation; slide 22: cromolyn is a mast cell degranulation inhibitor.'],
  ['Class-switching to IgE','Step 3, before IgE is on the mast cell; the chromones act later (slides 5, 22).'],
  ['Antigen presentation by APCs','Step 1; the chromones act later (slides 5, 22).'],
@@ -120,7 +120,7 @@ mk('KA2-012','ka-g1','pip','class',['hard','two-facts'],'ka-h-pip-g1g2',
  'Piperazines: cyclizine, chlorcyclizine, meclizine and hydroxyzine in the first generation (slide 12); cetirizine and levocetirizine in the second (slide 19).', 'slides 10-19'),
 
 mk('KA2-013','ka-g1','pip','class',['hard','reverse'],'ka-h-slow-onset-drug',
- 'A first-generation antihistamine is described as slow in onset with a long duration of action. Which drug fits?', [
+ 'A first-generation antihistamine has a slow onset and a long duration of action. Which drug fits?', [
  ['Meclizine','Slide 12: the piperazines are slow-onset with a long DoA, and meclizine is one.'],
  ['Diphenhydramine','Slide 10: an ethanolamine, with no onset note on the slide.'],
  ['Tripelennamine','Slide 11: an ethylenediamine, described as less potent with fewer side effects.'],
@@ -128,7 +128,7 @@ mk('KA2-013','ka-g1','pip','class',['hard','reverse'],'ka-h-slow-onset-drug',
  'Slide 12: piperazines are slow-onset with a long duration of action.', 'slides 10-13'),
 
 mk('KA2-014','ka-g1','edi','class',['hard','reverse'],'ka-h-less-potent-class',
- 'A first-generation antihistamine class is described as less potent with fewer side effects. Which class is it?', [
+ 'A first-generation antihistamine class is less potent with fewer side effects. Which class is it?', [
  ['Ethylenediamines','Slide 11.'],
  ['Ethanolamines','Slide 10 gives no potency note.'],
  ['Piperazines','Slide 12: slow-onset, long DoA.'],
@@ -153,7 +153,7 @@ mk('KA2-016','ka-g2','sar','chem',['hard','reasoning'],'ka-h-sar-fused',
 
 // ---------- mast cell stabilizers and dual agents ----------
 mk('KA2-017','ka-mast','chro','pk',['hard','reasoning'],'ka-h-chromone-local',
- 'Cromolyn is a bis-chromone with two sodium carboxylate groups. What does the slide say follows from its ionization?', [
+ 'Cromolyn is a bis-chromone with two sodium carboxylate groups. What follows from its ionization?', [
  ['Poor absorption, so it acts locally','Slide 22: poorly absorbed (ionization); locally acting.'],
  ['Good absorption, so it acts systemically','Slide 22 gives poor absorption.'],
  ['Fast CYP metabolism, so it has a short effect','Not stated on slide 22.'],
@@ -163,7 +163,7 @@ mk('KA2-017','ka-mast','chro','pk',['hard','reasoning'],'ka-h-chromone-local',
 mk('KA2-018','ka-mast','chro','chem',['hard','numbers'],'ka-h-chromone-clogp',
  'Which CLogP values does slide 22 give for cromolyn sodium and nedocromil sodium?', [
  ['-7 and -6','Slide 22: cromolyn CLogP = -7, nedocromil CLogP = -6.'],
- ['7 and 6','The slide gives negative values for these ionized salts.'],
+ ['7 and 6','Ionized salts are very hydrophilic, so their CLogP is negative.'],
  ['-6 and -7','Reversed: cromolyn is -7 and nedocromil is -6.'],
  ['-1.9 and -2.0','Not the slide 22 values.']],
  'Slide 22: cromolyn Na CLogP = -7; nedocromil Na CLogP = -6; both are ionized and poorly absorbed.', 'slide 22'),
@@ -364,7 +364,7 @@ mk('KA2-042','ka-decon','sar','chem',['hard','reasoning'],'ka-h-r-isomer',
  'Slide 36: the OH increases activity, and the R-isomers are more potent.', 'slide 36'),
 
 mk('KA2-043','ka-decon','sar','chem',['hard','reasoning'],'ka-h-spacer-three',
- 'A phenethylamine analog has three carbons between the aromatic ring and the nitrogen. What does the slide 36 SAR say about it?', [
+ 'A phenethylamine analog has three carbons between the aromatic ring and the nitrogen. How does it fit the decongestant SAR?', [
  ['Two carbons is optimal, so three is not the best spacer','Slide 36: 2C spacer between Ar and N (optimal).'],
  ['Three carbons raises alpha-receptor activity','Slide 36 gives two carbons as optimal.'],
  ['The spacer length does not matter','Slide 36 gives two carbons as optimal.'],

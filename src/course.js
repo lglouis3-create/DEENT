@@ -191,6 +191,22 @@ const COURSE = {
     {id:'L13c', deck:'Lam_OticDisorders_slides.pdf',
      label:'Lecture 13: Ear conditions (Lam, 11/20)',
      prof:'Lam', exam:3, module:'Exam 3: Lectures 9–13'},
+    // Exam 4 material (added 2026-11-30): cough, cold, allergy, fever, pain. Dr. Smith taught hers on 11/24; the other dates are not known.
+    {id:'L14a', deck:'CoughColdAllergyFever2026Students.pdf',
+     label:'Cough, cold, allergy and fever drugs (Smith, 11/24)',
+     prof:'Smith', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14b', deck:'AllergicRhinitis.pdf',
+     label:'Allergic rhinitis (Lam)',
+     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14c', deck:'Lam_AllergicReactions_MotionSickness.pdf',
+     label:'Allergic reactions and motion sickness (Lam)',
+     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14d', deck:'Cough_Cold_Fever.pdf',
+     label:'Cough, cold and fever (Lam)',
+     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14e', deck:'f26DEENTACCFlu-FPImc.pdf',
+     label:'Allergy, cough, cold, flu, fever, pain and inflammation chemistry (Sikazwe)',
+     prof:'Sikazwe', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
   ],
 
   exams: [

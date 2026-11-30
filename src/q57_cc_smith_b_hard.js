@@ -154,7 +154,7 @@ mk('SB2-012','sb-cough','se','adverse',['case'],'cc2-hard-dxm-abuse','transcript
  'slide 43; T@69441 11/24; T@69580 11/24'),
 
 mk('SB2-013','sb-cough','se','counsel',['case','two-facts'],'cc2-hard-benzonatate-case','both',
- 'A patient who cannot sleep because of coughing is prescribed benzonatate. Which counseling point is supported by the lecture?', 0, [
+ 'A patient who cannot sleep because of coughing is prescribed benzonatate. Which counseling point is correct?', 0, [
  ['Headache can be extreme enough to limit use, and a chilly feeling may occur','Slide 43 lists headache and a vague chilly feeling; T@70277 11/24: the headache is sometimes extreme and may limit use.'],
  ['Constipation and nausea are the main concern, as with codeine','Slide 43 lists constipation and nausea for the opioids and dextromethorphan, not benzonatate.'],
  ['Sedation and a dry mouth are expected, as with diphenhydramine','Slide 43 lists sedation and anticholinergic effects for diphenhydramine and promethazine.'],
@@ -172,7 +172,7 @@ mk('SB2-014','sb-cough','mech','mech',['reverse'],'cc2-hard-peripheral','both',
  'slides 41, 42; T@66932 11/24'),
 
 mk('SB2-015','sb-topical','local','counsel',['case'],'cc2-hard-menthol-storage','both',
- 'A parent keeps a menthol and camphor throat spray and lozenges in a low drawer, calling them harmless because they are OTC. Which counseling point does the lecture support?', 3, [
+ 'A parent keeps a menthol and camphor throat spray and lozenges in a low drawer, calling them harmless because they are OTC. Which counseling point is correct?', 3, [
  ['Keep them away from children, because menthol and camphor can be toxic or lethal','Slide 45 and T@72316 11/24: menthol 2 g can be fatal and camphor can be lethal in children; she asks that they be kept out of reach.'],
  ['Risk is limited to skin irritation, so storage does not matter','Slide 45 lists irritation, redness or blistering and also fatal and seizure doses.'],
  ['They are safe in children when sprayed rather than swallowed','T@72705 11/24: when sprayed in the throat the person ingests it, which is why it is toxic.'],
@@ -327,7 +327,7 @@ mk('SB2-031','sb-apap','pk','pk',['case','reasoning'],'cc2-hard-apap-halflife','
  'slide 54; T@93199 11/24'),
 
 mk('SB2-032','sb-apap','se','counsel',['case'],'cc2-hard-apap-alcohol','slide',
- 'A man with a history of alcoholism asks for OTC acetaminophen for a headache. Which statement matches the slide?', 0, [
+ 'A man with a history of alcoholism asks for OTC acetaminophen for a headache. Which statement is correct?', 0, [
  ['Acetaminophen is contraindicated with a history of alcoholism','Slide 55: contraindicated with history of alcoholism; caution in any liver disease.'],
  ['Acetaminophen is allowed if he stays under 4 g a day','Slide 55 gives 4 g as the maximum daily dose and also the contraindication.'],
  ['Acetaminophen is allowed if he takes it rectally','Slide 54 gives rectal use as a route, with no exception to the contraindication.'],
@@ -382,7 +382,7 @@ mk('SB2-037','sb-apod','phase','patho',['case'],'cc2-hard-phase4-case','both',
  'slide 56; T@97007 11/24'),
 
 mk('SB2-038','sb-apod','phase','patho',['reasoning'],'cc2-hard-hepatorenal','transcript',
- 'According to Dr. Smith, why can kidney function decline during phase II of acetaminophen poisoning?', 1, [
+ 'Why can kidney function decline during phase II of acetaminophen poisoning?', 1, [
  ['Damaged liver cells release contents and the liver no longer clears the blood, which burdens the kidneys','T@96493 11/24: released components and the failure to clear the blood reach the kidneys, which cannot handle them; she called it hepatorenal syndrome.'],
  ['Peroxides build up in the kidney and block COX there','Slide 53 ties peroxide to acetaminophen\'s COX effect, not to kidney injury.'],
  ['Acetaminophen is cleared by the kidney, so a failing liver sends more to it','Slide 54: the half-life is relatively unaffected by renal function.'],
@@ -478,13 +478,13 @@ bl('SBB-002','mech','sb-cough','mech','b-cc2-dxm-delta','SB1-031',
 
 bl('SBB-003','mech','sb-cough','mech','b-cc2-dxm-nmda','SB1-032',
  'Dextromethorphan is probably also an antagonist at the ___ receptor.',
- ['NMDA', 'NMDA receptor', 'NMDA receptors', 'N-methyl-D-aspartate', 'N-methyl-D-aspartate receptor', 'nmda'],
+ ['NMDA', 'NMDA receptor', 'NMDA receptors', 'N-methyl-D-aspartate', 'N-methyl-D-aspartate receptor'],
  'Slide 41: probably also NMDA receptor antagonist; T@65561 11/24: NMDA receptors are excitatory receptors in the cough center.',
  'slide 41; T@65561 11/24'),
 
 bl('SBB-004','mech','sb-cough','mech','b-cc2-benzonatate-na','SB1-034',
  'Benzonatate is a local anesthetic that blocks ___ channels.',
- ['sodium', 'Na', 'Na+', 'sodium channel', 'sodium channels', 'voltage-gated sodium', 'voltage gated sodium', 'sodium ion'],
+ ['sodium', 'Na', 'sodium channel', 'sodium channels', 'voltage-gated sodium', 'sodium ion'],
  'Slide 42: local anesthetic and Na+ channel blocker; it decreases sodium ion permeability and inhibits depolarization (T@66932 11/24).',
  'slide 42; T@66932 11/24'),
 
@@ -496,7 +496,7 @@ bl('SBB-005','class','sb-topical','vs','b-cc2-guaifenesin-expectorant','SB1-048'
 
 bl('SBB-006','mech','sb-topical','muco','b-cc2-dornase-dna','SB1-053',
  'Dornase alfa is an enzyme that cleaves ___ in purulent mucus.',
- ['DNA', 'dna', 'the DNA', 'polymerized DNA', 'DNA chains'],
+ ['DNA', 'the DNA', 'polymerized DNA', 'DNA chains'],
  'Slide 48: dornase alfa is a DNAase, a DNA cleaving enzyme; purulent mucus is composed of highly polymerized DNA (T@78035 11/24).',
  'slide 48; T@78035 11/24'),
 
@@ -508,19 +508,19 @@ bl('SBB-007','mech','sb-topical','muco','b-cc2-acetylcysteine-disulfide','SB1-05
 
 bl('SBB-008','mech','sb-apap','mech','b-cc2-apap-peroxide-site','SB1-062',
  'Acetaminophen inhibits COX by binding to the ___-binding site of the enzyme.',
- ['peroxide', 'peroxide binding', 'peroxide-binding', 'peroxides'],
+ ['peroxide', 'peroxide binding', 'peroxides'],
  'Slide 53: it inhibits COX by binding to the peroxide-binding site; T@91355 11/24: it binds a different place from the NSAIDs.',
  'slide 53; T@91355 11/24'),
 
 bl('SBB-009','mech','sb-dc-nose','recep','b-cc2-a1-venous','SB1-001',
  'Agonism of ___ receptors constricts the venous vessels with erectile characteristics in the nasal mucosa.',
- ['alpha 1', 'alpha-1', 'alpha1', 'a1', 'α1', 'alpha 1 adrenergic', 'alpha-1 adrenergic', 'alpha 1 adrenoreceptor', 'alpha 1 receptor', 'alpha-1 receptor', 'alpha 1 receptors', 'alpha-1 receptors'],
+ ['alpha 1', 'a1', 'α1', 'alpha 1 adrenergic', 'alpha 1 adrenoreceptor', 'alpha 1 receptor', 'alpha 1 receptors'],
  'Slide 31: agonism of alpha-1 receptors constricts venous vessels that have erectile characteristics; alpha-2 agonism constricts the arterioles (T@52154 11/24).',
  'slide 31; T@52154 11/24'),
 
 bl('SBB-010','mech','sb-apod','nomo','b-cc2-nac',null,
  'Serum acetaminophen concentrations above the treatment line on the Rumack-Matthew nomogram indicate the need for ___ therapy.',
- ['N-acetylcysteine', 'NAC', 'N acetylcysteine', 'acetylcysteine', 'N-acetyl cysteine', 'n-acetylcysteine'],
+ ['N-acetylcysteine', 'NAC', 'acetylcysteine'],
  'Slide 57: serum concentrations above the treatment line indicate the need for N-acetylcysteine therapy (T@100433 11/24).',
  'slide 57; T@100433 11/24')
 );

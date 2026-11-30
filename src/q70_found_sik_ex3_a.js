@@ -360,7 +360,7 @@ QUESTIONS.push(
 
 {id:"FKB-033", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"gl", concept:"fkb-gl-adrenergic",
  tags:["foundation", "recall", "class"], source:"slide",
- stem:"Which pair of adrenergic drug classes is listed for glaucoma?",
+ stem:"Which pair of adrenergic drug classes is used to treat glaucoma?",
  options:[
   {t:"Alpha 1 agonists and beta agonists", correct:false, why:"Slide 28 lists alpha 2 agonists and beta antagonists."},
   {t:"Alpha 2 agonists and beta antagonists", correct:true, why:"Slide 28: adrenergic agents for glaucoma are alpha 2 agonists and beta antagonists."},
@@ -371,7 +371,7 @@ QUESTIONS.push(
 
 {id:"FKB-034", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"gl", concept:"fkb-gl-rock",
  tags:["foundation", "recall", "class"], source:"slide",
- stem:"Which drug class is listed among the glaucoma treatments?",
+ stem:"Which drug class is used to treat glaucoma?",
  options:[
   {t:"H1 antihistamines", correct:false, why:"H1 antihistamines treat allergic conjunctivitis, not glaucoma (slide 28 list)."},
   {t:"Mast cell stabilizers", correct:false, why:"Mast cell stabilizers are allergy drugs, not in the slide 28 glaucoma list."},

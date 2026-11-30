@@ -123,7 +123,7 @@ mk('LC2-010','lc-fever','measure','tell',['case','numbers','exam-style'],'poll-t
 
 // ---------- non-drug care (slides 6-7) ----------
 mk('LC2-011','lc-nondrug','rhin','counsel',['reverse','hard'],'rhinorrhea-only',
- 'Which non-drug measure is listed for a runny nose but not for nasal congestion?', [
+ 'Which non-drug measure suits a runny nose but is not used for nasal congestion?', [
  ['Hard candy or lozenges','Slide 7 lists them under rhinorrhea, cough and sore throat; the congestion list does not include them (slides 6-7).'],
  ['Steam showers','Slide 6 lists steam showers for congestion only.'],
  ['Nasal strips','Slide 6 lists nasal strips for congestion only.'],
@@ -180,7 +180,7 @@ mk('LC2-017','lc-decon','intra','adverse',['case','hard'],'rm-case',
  'Rhinitis medicamentosa (rebound congestion) comes with long use of decongestants; the mechanism is unknown.', 'slide 10'),
 
 mk('LC2-018','lc-decon','intra','adverse',['hard','reasoning'],'insomnia-decon',
- 'Ms. Pratt has congestion that keeps her awake at night. Oral pseudoephedrine would add insomnia. Which option does the slide list when sleeplessness is a complaint?', [
+ 'Ms. Pratt has congestion that keeps her awake at night. Oral pseudoephedrine would add insomnia. Which option suits a patient whose complaint is sleeplessness?', [
  ['An intranasal decongestant','For sleeplessness the slide lists an intranasal decongestant, or a nighttime antihistamine (slide 8).'],
  ['Oral pseudoephedrine at bedtime','Pseudoephedrine causes insomnia, so it is taken in the morning (slide 9).'],
  ['Dextromethorphan at bedtime','Not a measure listed for sleeplessness (slide 8).'],
@@ -220,7 +220,7 @@ mk('LC2-022','lc-decon','anti','counsel',['case','hard'],'peds-5-ah',
  'Pediatrics: 6 and older, weight-based dose; 2 to under 6, caution (paradoxical excitation); under 2, avoid.', 'slide 11'),
 
 mk('LC2-023','lc-collect','pres','tell',['reverse','hard'],'fgah-role',
- 'A patient has an acute cough that comes from rhinorrhea and post-nasal drip. Which class does the slide list for this cough?', [
+ 'A patient has an acute cough that comes from rhinorrhea and post-nasal drip. Which class is used for this cough?', [
  ['A first-generation (sedating) antihistamine','Slide 10: role is acute cough due to rhinorrhea and post-nasal drip.'],
  ['An oral antitussive such as benzonatate','Oral antitussives are not recommended for acute cough of a cold (slide 12).'],
  ['An expectorant such as guaifenesin','Guaifenesin lacks evidence for acute cough due to a cold (slide 14).'],
@@ -441,7 +441,7 @@ mk('LC2-049','lc-fever-rx','follow','epi',['case','numbers'],'toddler-recheck',
 
 // ---------- fever treatment (slides 21-23) ----------
 mk('LC2-050','lc-fever-rx','nondrug','counsel',['case','hard'],'nondrug-advice',
- 'Which advice for a febrile adult follows the slide?', [
+ 'Which advice is correct for a febrile adult?', [
  ['Dress lightly, remove blankets, keep the room at 68 F','Slide 21 lists lightweight clothing, no blankets, a 68 F room and adequate fluids.'],
  ['Sponge with a cold hydroalcoholic solution','Slide 21: not recommended; there is a risk of cutaneous absorption.'],
  ['Take a long ice bath at once','Slide 21: not recommended; it induces shivering and could raise body temperature.'],
