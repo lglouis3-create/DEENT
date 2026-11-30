@@ -349,7 +349,7 @@ QUESTIONS.push(
 
 {id:"FKB-032", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-steroid",
  tags:["foundation", "recall", "chem"], source:"slide",
- stem:"Which skeleton is the steroid drawn among the ophthalmic drug groups?",
+ stem:"Which skeleton does the steroid class of ophthalmic drugs have?",
  options:[
   {t:"A single five-membered ring with two long chains", correct:false, why:"That is the prostanoic acid skeleton of the prostaglandin analogs (slide 27)."},
   {t:"Two six-membered rings joined through an oxygen atom", correct:false, why:"Slide 27 shows no such skeleton."},

@@ -521,7 +521,7 @@ mk('LC1-089','lc-fever-rx','nondrug','counsel','fact','pedialyte',
  'Fever non-drug measures: adequate fluids, lightweight clothing, no blankets, room temperature of 68 F.', 'slide 21'),
 
 mk('LC1-091','lc-fever-rx','nondrug','counsel','fact','sponging',
- 'Why is sponging or a bath not recommended for a fever below 104 F?', [
+ 'Why is sponging or a bath not recommended for a fever under 104 F?', [
  ['It causes shivering that can raise temperature','Slide 21: limited utility below 104 F; it induces shivering and could raise body temperature.'],
  ['It lowers the thermostatic set point too quickly','Slide 21 gives shivering as the reason.'],
  ['It dries out the skin and mouth','Slide 21 gives shivering as the reason.'],

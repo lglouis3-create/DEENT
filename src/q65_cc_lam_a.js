@@ -124,7 +124,7 @@ QUESTIONS.push(
 
 {id:"LA1-010", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-assess", sub:"excl", concept:"la1-010-child-age",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Below which age should a child with allergic rhinitis symptoms be referred instead of self-treated, unless already diagnosed and approved by a provider?",
+ stem:"Under which age should a child with allergic rhinitis symptoms be referred instead of self-treated, unless already diagnosed and approved by a provider?",
  options:[
   {t:"12 years", correct:true, why:"Slide 3 lists children under 12 years as an exclusion to self-treatment."},
   {t:"2 years", correct:false, why:"Slide 6 gives 2 years as a minimum age for some nasal steroids, not the self-treatment exclusion."},
@@ -592,7 +592,7 @@ QUESTIONS.push(
 
 {id:"LA1-049", skill:"mech", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"epi", concept:"la1-049-epi-only",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which benefit has been shown with epinephrine and no other drug in anaphylaxis?",
+ stem:"Which benefit is established for epinephrine and no other drug in anaphylaxis?",
  options:[
   {t:"Faster relief of itching", correct:false, why:"Slide 3 says antihistamines are especially useful for cutaneous symptoms."},
   {t:"Fewer biphasic reactions", correct:false, why:"Slide 4 gives corticosteroids the role of reducing biphasic reactions after epinephrine."},

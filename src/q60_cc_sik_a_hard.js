@@ -177,7 +177,7 @@ mk('KA2-019','ka-mast','dual','mech',['hard','two-facts'],'ka-h-azel-vs-croml',
  'Slide 23: dual acting agents are antihistamine plus mast cell stabilizer, in eye drop formulations; slide 22: the chromones only inhibit mast cell degranulation.', 'slides 22, 23'),
 
 mk('KA2-020','ka-mast','dual','chem',['hard','reasoning'],'ka-h-alcaft-aldehyde',
- 'Which dual acting agent on slide 23 is drawn with an aldehyde on its ring system?', [
+ 'Which dual acting agent has an aldehyde on its ring system?', [
  ['Alcaftadine','Slide 23: alcaftadine is drawn with a CHO group on the imidazole ring.'],
  ['Azelastine','Slide 23: azelastine is drawn with a chlorobenzyl group and no aldehyde.'],
  ['Ketotifen','Slide 23: ketotifen is drawn with a ketone and a thiophene, with no aldehyde.'],
@@ -185,7 +185,7 @@ mk('KA2-020','ka-mast','dual','chem',['hard','reasoning'],'ka-h-alcaft-aldehyde'
  'Slide 23: alcaftadine carries an aldehyde (CHO); olopatadine and bepotastine carry carboxylic acids.', 'slide 23'),
 
 mk('KA2-021','ka-mast','dual','chem',['hard','reasoning'],'ka-h-epinast-nh2',
- 'Which dual acting agent on slide 23 is drawn with an NH2 group on its ring system?', [
+ 'Which dual acting agent has an NH2 group on its ring system?', [
  ['Epinastine','Slide 23: epinastine is drawn with NH2 on the ring.'],
  ['Alcaftadine','Slide 23: alcaftadine is drawn with CHO, not NH2.'],
  ['Azelastine','Slide 23: azelastine is drawn with a ring N-methyl and no NH2.'],
@@ -283,7 +283,7 @@ mk('KA2-032','ka-la','sar','chem',['hard','numbers'],'ka-h-la-clogp-low',
  'Slide 30 CLogP: phenol 1.4 is lowest; dyclonine 4.8 is highest.', 'slide 30'),
 
 mk('KA2-033','ka-la','met','chem',['hard','two-facts'],'ka-h-benzocaine-ester',
- 'Esterase action on benzocaine, drawn on slide 31, forms which product?', [
+ 'Esterase action on benzocaine forms which product?', [
  ['4-Aminobenzoic acid','Slide 31: esterase converts benzocaine to 4-aminobenzoic acid.'],
  ['Acetylbenzocaine','Slide 31: N-acetyltransferase forms acetylbenzocaine.'],
  ['Benzocaine hydroxylamine','Slide 31: P450 forms the hydroxylamine.'],
@@ -291,7 +291,7 @@ mk('KA2-033','ka-la','met','chem',['hard','two-facts'],'ka-h-benzocaine-ester',
  'Slide 31, benzocaine: esterase gives 4-aminobenzoic acid; N-acetyltransferase gives acetylbenzocaine; P450 gives benzocaine hydroxylamine.', 'slide 31'),
 
 mk('KA2-034','ka-la','met','chem',['hard','two-facts'],'ka-h-lidocaine-hydrolysis',
- 'Hydrolysis of lidocaine, drawn on slide 31, forms which product?', [
+ 'Hydrolysis of lidocaine forms which product?', [
  ['Xylidine, with a free NH2','Slide 31: lidocaine hydrolysis gives xylidine (amide hydrolysis).'],
  ['Monoethylglycinexylidide','Slide 31: P450 N-dealkylation, not hydrolysis, gives this product.'],
  ['4-Hydroxyxylidine','Slide 31: P450 acts on xylidine to give this; it is not the hydrolysis product.'],
@@ -332,7 +332,7 @@ mk('KA2-038','ka-decon','scope','class',['hard','two-facts'],'ka-h-cf-groups',
  'Slide 25: cough/sore throat: antitussives, mucolytics, expectorants, demulcents, local anesthetics. Colds/flu: decongestants and antivirals.', 'slides 25, 33'),
 
 mk('KA2-039','ka-decon','route','class',['hard','two-facts'],'ka-h-nasal-nonaromatic',
- 'Which decongestant is given by inhalation and is drawn with a saturated six-membered ring?', [
+ 'Which decongestant is given by inhalation and has a saturated six-membered ring?', [
  ['Propylhexedrine','Slide 34: an inhaled (nasal) agent with a cyclohexane ring.'],
  ['Levmetamfetamine','Slide 34: inhaled, but drawn with a benzene ring.'],
  ['Phenylephrine','Slide 34: a benzene ring, and an oral agent.'],
@@ -340,7 +340,7 @@ mk('KA2-039','ka-decon','route','class',['hard','two-facts'],'ka-h-nasal-nonarom
  'Slide 34: propylhexedrine is the cyclohexane analog among the decongestants and is an inhaled agent.', 'slide 34'),
 
 mk('KA2-040','ka-decon','route','chem',['hard','reasoning'],'ka-h-pse-vs-phe',
- 'Which structural difference separates pseudoephedrine from phenylephrine as drawn on slide 34?', [
+ 'Which structural difference separates pseudoephedrine from phenylephrine?', [
  ['Pseudoephedrine has a CH3 next to the nitrogen and no ring OH','Slide 34: pseudoephedrine has the CH3 and no ring OH; phenylephrine has a ring OH and no CH3.'],
  ['Pseudoephedrine has a ring OH and no CH3','Slide 34: this describes phenylephrine.'],
  ['Pseudoephedrine has a saturated ring','Slide 34: only propylhexedrine has a saturated ring.'],

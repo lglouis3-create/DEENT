@@ -399,7 +399,7 @@ mk('KA1-045','ka-cough','opi','chem','chem','ka-f-codeine-ether',
  'Slide 26: codeine, hydrocodone and dextromethorphan each show a red H3C-O group on the aromatic ring; morphine has HO there.', 'slides 26, 27'),
 
 mk('KA1-046','ka-cough','opi','chem','chem','ka-f-hydrocodone-ketone',
- 'Which opioid antitussive is drawn with a ketone (marked in pink)?', [
+ 'Which opioid antitussive contains a ketone group?', [
  ['Hydrocodone','Slide 26: hydrocodone shows the pink C=O.'],
  ['Codeine','Slide 26: codeine carries an OH where hydrocodone has the ketone.'],
  ['Chlophedianol','Slide 29: chlophedianol is a non-opioid antitussive drawn with a tertiary alcohol and no ketone.'],
@@ -480,7 +480,7 @@ mk('KA1-055','ka-la','sar','chem','chem','ka-f-la-hydrophilic',
  'Slide 30 SAR: basic amine (hydrophilic group); esters, amides or phenols; aromatic functional group (hydrophobic group).', 'slide 30'),
 
 mk('KA1-056','ka-la','sar','chem','chem','ka-f-benzocaine-ester',
- 'Which functional group class is drawn in benzocaine on slide 30?', [
+ 'Which functional group class does benzocaine contain?', [
  ['An ester','Slide 30: benzocaine shows the ester (red) between the ring and the ethyl group.'],
  ['An amide','Slide 30: the amide (red) is the one drawn in lidocaine.'],
  ['A ketone','Not the linking group drawn in benzocaine.'],
@@ -488,7 +488,7 @@ mk('KA1-056','ka-la','sar','chem','chem','ka-f-benzocaine-ester',
  'Slide 30: benzocaine is an ester; lidocaine is an amide; phenol (Cepastat) is a phenol.', 'slide 30'),
 
 mk('KA1-057','ka-la','sar','chem','chem','ka-f-lidocaine-amide',
- 'Which functional group class is drawn in lidocaine on slide 30?', [
+ 'Which functional group class does lidocaine contain?', [
  ['An amide','Slide 30: lidocaine shows the amide (red) next to the dimethylphenyl ring.'],
  ['An ester','Slide 30: the ester (red) is the one drawn in benzocaine.'],
  ['A phenol','Slide 30: phenol is the structure of Cepastat.'],
@@ -545,7 +545,7 @@ mk('KA1-063','ka-decon','route','class','class','ka-f-oral-decon',
  'Slide 34: oral (systemic) decongestants are phenylephrine and pseudoephedrine.', 'slides 28, 34'),
 
 mk('KA1-064','ka-decon','route','chem','chem','ka-f-propylhex-ring',
- 'Which drawn decongestant has a saturated six-membered ring instead of a benzene ring?', [
+ 'Which decongestant has a saturated six-membered ring instead of a benzene ring?', [
  ['Propylhexedrine','Slide 34: propylhexedrine is drawn with a cyclohexane ring.'],
  ['Levmetamfetamine','Slide 34: levmetamfetamine is drawn with a benzene ring.'],
  ['Phenylephrine','Slide 34: phenylephrine is drawn with a benzene ring carrying an OH.'],
@@ -553,7 +553,7 @@ mk('KA1-064','ka-decon','route','chem','chem','ka-f-propylhex-ring',
  'Slide 34 shows propylhexedrine with a cyclohexane ring; the other three decongestants carry a benzene ring.', 'slide 34'),
 
 mk('KA1-065','ka-decon','route','chem','chem','ka-f-phenyleph-oh',
- 'Which drawn oral decongestant carries an OH on its aromatic ring?', [
+ 'Which oral decongestant carries an OH on its aromatic ring?', [
  ['Phenylephrine','Slide 34: phenylephrine HCl has the ring OH (phenol).'],
  ['Pseudoephedrine','Slide 34: pseudoephedrine has a ring with no OH; its OH is on the side chain.'],
  ['Levmetamfetamine','Slide 34: levmetamfetamine is an inhaled agent with no OH.'],
