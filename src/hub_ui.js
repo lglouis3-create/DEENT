@@ -114,6 +114,7 @@ const HUB_UI = (() => {
       }).join('')}</div></div>`;
       first = false;
     }
+    try { const vh = window.VIDEO_UI && window.VIDEO_UI.forTopic(id); if (vh) { h += piece('video', 'Watch Dr. Sikazwe explain these slides', 'his recording of the Exam 3 slides', vh, take()); } } catch (e) { /* no recording shown */ }
     (d.fig || []).forEach(k => {
       if (typeof DIA === 'undefined' || !DIA[k]) return;
       const nm = (typeof DIA_NAMES !== 'undefined' && DIA_NAMES[k]) || (DIA[k].match(/<text class="title"[^>]*>([^<]*)</) || [])[1] || k;

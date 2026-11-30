@@ -18,7 +18,7 @@ TOPICS.push(
    {id:'uses', name:'What each generation is used for', cite:'slide 6'},
    {id:'inv',  name:'Inverse agonism at the H1 receptor', cite:'slide 12'},
    {id:'msc',  name:'Mast cell stabilization', cite:'slide 13'}]},
- {id:'sa-gen', name:'First vs second generation antihistamines', prof:'Smith',
+ {id:'sa-gen', name:'First vs second gen. antihistamines', prof:'Smith',
   cite:'slides 14–20 · taught 11/24', subs:[
    {id:'diff',  name:'How the generations differ', cite:'slide 14'},
    {id:'pd',    name:'Extra receptor actions of the first generation', cite:'slides 15–16'},

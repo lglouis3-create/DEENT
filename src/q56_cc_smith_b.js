@@ -20,11 +20,11 @@
    (8) Slides 50 and 51: the extra NSAID mechanisms (chemotaxis, IL-1 down-regulation, free radicals, superoxide, calcium-mediated events)
        are a list to read; no item asks it.
    (9) Slide 55: "hemolytic anemia and methemoglobinemia, but very rare" and "mild, reversible increased liver function tests": not asked.
-   (10) Slide 57 source line and the nomogram axes are not asked as foundation items; SB2 and SBB items use the 4 and 24 hour limits.
+   (10) Slide 57 source line and citation are not asked; the 4 and 24 hour window is asked once here and built on in the SB2 file.
    (13) Dropped as trivia or duplicates after the audit: phenylephrine's least beta activity (slide 34), Eustachian tube as a second site (slide 33),
         where cough drugs act (slide 39, folded into the reflex items), benzonatate's sodium permeability effect (slide 42), NSAID pulmonary asthma
         (slide 52), acetaminophen plasma protein binding (slide 54), piloerection (slide 36).
-   (11) Ibuprofen's own side-effect and caution slides are missing from the lecture deck (the lecture says so, around T@88300 and T@89700); every
+   (11) Ibuprofen's own side-effect and caution slides are missing from the lecture deck (the lecture says so at T@88120 to T@89799); every
         ibuprofen fact is from the transcript only and is asked in the SB2 file.
    (12) Slide 51 "Ibuprofen reversibly inhibits COX" is asked; the lecture adds COX-1 and COX-2 inhibition (T@86374), asked in SB2. */
 (() => {
@@ -85,7 +85,7 @@ mk('SB1-005','sb-dc-nose','effect','mech','mechanism','cc2-found-mucus-glands','
  'Constricting the vessels lowers blood flow to the mucus glands, so less mucus is secreted (slide 32).',
  'slide 32'),
 
-mk('SB1-006','sb-dc-nose','use','fact','fact','cc2-found-fda-cough','both',
+mk('SB1-006','sb-dc-nose','use','class','fact','cc2-found-fda-cough','both',
  'Which cough is an approved use of the alpha agonist decongestants?', 2, [
  ['Cough with postnasal drip','Slide 33 and T@54424 11/24: the approved uses are nasal and Eustachian tube congestion and cough associated with postnasal drip.'],
  ['Cough with cystic fibrosis','Slide 48: cystic fibrosis congestion is the use of acetylcysteine and dornase alfa.'],
@@ -106,13 +106,13 @@ mk('SB1-007','sb-dc-drugs','hist','adverse','fact','cc2-found-ephedrine-ban','sl
 mk('SB1-008','sb-dc-drugs','hist','adverse','fact','cc2-found-ppa-stroke','slide',
  'Which historical decongestant left the market because of hemorrhagic stroke?', 2, [
  ['Phenylpropanolamine','Slide 34: phenylpropanolamine is off the market because of hemorrhagic stroke; it was used as a diet aid and appetite suppressant.'],
- ['Ephedrine','Slide 34: ephedrine was banned in 2004 as a weight loss aid that caused cardiac problems.'],
+ ['Oral ephedrine','Slide 34: ephedrine was banned in 2004 as a weight loss aid that caused cardiac problems.'],
  ['Epinephrine','Slide 34: epinephrine was used in surgical procedures to decrease blood flow and in asthma.'],
- ['Phenylephrine','Slide 34: phenylephrine has the least beta activity of the phenylethylamines and replaced pseudoephedrine in many products.']],
+ ['Oral phenylephrine','Slide 34: phenylephrine has the least beta activity of the phenylethylamines and replaced pseudoephedrine in many products.']],
  'Phenylpropanolamine is off the market because of hemorrhagic stroke (slide 34).',
  'slide 34'),
 
-mk('SB1-009','sb-dc-drugs','hist','fact','fact','cc2-found-epi-asthma','slide',
+mk('SB1-009','sb-dc-drugs','hist','class','fact','cc2-found-epi-asthma','slide',
  'Which historical agent was used in asthma as Primatene mist and Bronkaid Mist?', 0, [
  ['Epinephrine','Slide 34: epinephrine was used in asthma as Primatene mist and Bronkaid Mist, and in surgery to decrease blood flow.'],
  ['Ephedrine','Slide 34: ephedrine is the oral agent banned in 2004.'],
@@ -121,12 +121,12 @@ mk('SB1-009','sb-dc-drugs','hist','fact','fact','cc2-found-epi-asthma','slide',
  'Epinephrine was used in surgery to decrease blood flow and in asthma as Primatene mist and Bronkaid Mist (slide 34).',
  'slide 34'),
 
-mk('SB1-010','sb-dc-drugs','hist','fact','fact','cc2-found-pe-replaced-pse','both',
+mk('SB1-010','sb-dc-drugs','hist','class','fact','cc2-found-pe-replaced-pse','both',
  'Which oral decongestant replaced pseudoephedrine in many products to maintain OTC status?', 1, [
  ['Phenylephrine','Slide 34: phenylephrine replaced pseudoephedrine in many products to maintain OTC status; T@55421 11/24: it was the most prevalent OTC decongestant.'],
  ['Phenylpropanolamine','Slide 34: phenylpropanolamine is off the market because of hemorrhagic stroke.'],
  ['Oxymetazoline','Slide 37: oxymetazoline is a topical alpha-2 agonist, not an oral agent.'],
- ['Ephedrine','Slide 34: ephedrine was banned in 2004.']],
+ ['Oral ephedrine','Slide 34: ephedrine was banned in 2004.']],
  'Phenylephrine replaced pseudoephedrine in many products to keep them OTC (slide 34). It has since come off the market as an oral decongestant (T@55421 11/24).',
  'slide 34; T@55421 11/24'),
 
@@ -139,10 +139,10 @@ mk('SB1-011','sb-dc-drugs','pse','pk','fact','cc2-found-pse-cv-quarter','slide',
  'Pseudoephedrine is one quarter as potent as ephedrine on the cardiovascular system and one half as potent as a bronchodilator (slide 35).',
  'slide 35; T@55999 11/24'),
 
-mk('SB1-012','sb-dc-drugs','pse','fact','fact','cc2-found-pse-btc','both',
+mk('SB1-012','sb-dc-drugs','pse','class','fact','cc2-found-pse-btc','both',
  'What is the dispensing status of oral pseudoephedrine?', 2, [
  ['Behind the counter','Slide 35: behind the counter status; T@56407 11/24: buyers show a driver\'s license.'],
- ['Prescription only','Slide 35 gives behind the counter status, not prescription only.'],
+ ['By prescription','Slide 35 gives behind the counter status, not prescription only.'],
  ['On the open shelf','Slide 35 gives behind the counter status.'],
  ['Controlled as Schedule II','Slide 35 gives behind the counter status, not a schedule.']],
  'Pseudoephedrine has behind-the-counter status (slide 35). In class: it is an ingredient in making methamphetamine, so the amount a person can buy is controlled (T@56665 11/24).',
@@ -277,10 +277,10 @@ mk('SB1-026','sb-cough','mech','mech','mechanism','cc2-found-codeine-mu','both',
 
 mk('SB1-027','sb-cough','mech','mech','mechanism','cc2-found-dxm-delta','slide',
  'At which opioid receptor is dextromethorphan an agonist?', 2, [
- ['Delta','Slide 41: dextromethorphan is an agonist at delta opioid receptors.'],
- ['Mu','Slide 41 gives mu receptors for codeine and hydrocodone.'],
- ['Kappa','Slide 41 gives delta for dextromethorphan.'],
- ['Sigma','Slide 41 gives delta for dextromethorphan.']],
+ ['Delta receptor','Slide 41: dextromethorphan is an agonist at delta opioid receptors.'],
+ ['Mu receptor','Slide 41 gives mu receptors for codeine and hydrocodone.'],
+ ['Kappa receptor','Slide 41 gives delta for dextromethorphan.'],
+ ['Sigma receptor','Slide 41 gives delta for dextromethorphan.']],
  'Dextromethorphan is an agonist at delta opioid receptors and probably also an NMDA receptor antagonist (slide 41).',
  'slide 41; T@65446 11/24'),
 
@@ -304,7 +304,7 @@ mk('SB1-029','sb-cough','mech','mech','mechanism','cc2-found-fg-ah-cough','both'
 
 mk('SB1-030','sb-cough','mech','mech','mechanism','cc2-found-benzonatate-class','slide',
  'Benzonatate acts as which type of drug?', 1, [
- ['A local anesthetic and sodium channel blocker','Slide 42: benzonatate is a local anesthetic and Na+ channel blocker.'],
+ ['A sodium channel blocker','Slide 42: benzonatate is a local anesthetic and Na+ channel blocker.'],
  ['A mu opioid agonist','Slide 41 gives mu opioid action for codeine and hydrocodone.'],
  ['An NMDA receptor antagonist','Slide 41 gives NMDA antagonism for dextromethorphan.'],
  ['A muscarinic antagonist','Slide 41 gives muscarinic antagonism for the first generation antihistamines.']],
@@ -325,7 +325,7 @@ mk('SB1-032','sb-cough','se','adverse','adverse','cc2-found-opioid-const','slide
  ['Constipation','Slide 43 lists nausea, drowsiness, dizziness and constipation for all three.'],
  ['Insomnia','Slide 36 lists insomnia for the alpha-1 agonist decongestants.'],
  ['Nasal congestion','Slide 43 lists nasal congestion for benzonatate.'],
- ['Rash','Slide 47 lists rash for guaifenesin.']],
+ ['Skin rash','Slide 47 lists rash for guaifenesin.']],
  'Codeine, hydrocodone and dextromethorphan share nausea, drowsiness, dizziness and constipation (slide 43).',
  'slide 43'),
 
@@ -359,7 +359,7 @@ mk('SB1-035','sb-cough','se','adverse','adverse','cc2-found-dph-promethazine','s
 // ---------- topical antitussives, expectorants, mucolytics (slides 44-48) ----------
 mk('SB1-036','sb-topical','local','mech','mechanism','cc2-found-topical-class','slide',
  'Topical antitussives such as menthol and camphor act as which type of drug?', 0, [
- ['Local anesthetics and sodium channel blockers','Slide 44: local anesthetic and Na+ channel blockers; they decrease sodium ion permeability and block nerve impulses.'],
+ ['Sodium channel blockers','Slide 44: local anesthetic and Na+ channel blockers; they decrease sodium ion permeability and block nerve impulses.'],
  ['Mu opioid agonists','Slide 41 gives mu opioid action for codeine and hydrocodone.'],
  ['H1 inverse agonists','Slide 41 gives H1 inverse agonism for the first generation antihistamines.'],
  ['NMDA antagonists','Slide 41 gives NMDA antagonism for dextromethorphan.']],
@@ -375,7 +375,7 @@ mk('SB1-037','sb-topical','local','adverse','adverse','cc2-found-topical-skin','
  'Side effects of the topical local anesthetics: irritation, redness or blistering of skin (slide 45; T@72047 11/24).',
  'slide 45; T@72047 11/24'),
 
-mk('SB1-038','sb-topical','local','adverse','numbers','cc2-found-menthol-2g','both',
+mk('SB1-038','sb-topical','local','adverse','fact','cc2-found-menthol-2g','both',
  'What dose of menthol can be fatal?', 2, [
  ['2 g','Slide 45: a 2 g dose of menthol can be fatal; T@72672 11/24.'],
  ['20 g','Slide 45 gives 2 g, not 20 g.'],
@@ -384,7 +384,7 @@ mk('SB1-038','sb-topical','local','adverse','numbers','cc2-found-menthol-2g','bo
  'A 2 g dose of menthol can be fatal (slide 45).',
  'slide 45; T@72672 11/24'),
 
-mk('SB1-039','sb-topical','local','adverse','numbers','cc2-found-camphor-10','slide',
+mk('SB1-039','sb-topical','local','adverse','fact','cc2-found-camphor-10','slide',
  'Camphor concentrations greater than what percent can produce seizures?', 3, [
  ['10%','Slide 45: concentrations greater than 10% of camphor can produce seizures.'],
  ['1%','Slide 45 gives 10%.'],
@@ -393,7 +393,7 @@ mk('SB1-039','sb-topical','local','adverse','numbers','cc2-found-camphor-10','sl
  'Camphor above 10% can produce seizures (slide 45).',
  'slide 45; T@72226 11/24'),
 
-mk('SB1-040','sb-topical','local','adverse','numbers','cc2-found-camphor-tsp','both',
+mk('SB1-040','sb-topical','local','adverse','fact','cc2-found-camphor-tsp','both',
  'How much 5% camphor can be lethal in children?', 0, [
  ['4 teaspoons','Slide 45: 4 teaspoons of 5% camphor can be lethal in children; T@72705 11/24.'],
  ['1 teaspoon','Slide 45 gives 4 teaspoons.'],
@@ -411,7 +411,7 @@ mk('SB1-041','sb-topical','dem','mech','mechanism','cc2-found-demulcent','both',
  'A demulcent coats a mucous membrane with a soothing film (slide 46). Honey is the usual ingredient (T@73520 11/24).',
  'slide 46; T@73520 11/24'),
 
-mk('SB1-042','sb-topical','dem','pk','numbers','cc2-found-demulcent-30','both',
+mk('SB1-042','sb-topical','dem','pk','fact','cc2-found-demulcent-30','both',
  'How long are demulcents usually effective?', 2, [
  ['No more than 30 minutes','Slide 46: effective for no more than 30 minutes usually; T@73762 11/24.'],
  ['About 2 hours','Slide 46 gives no more than 30 minutes.'],
@@ -425,16 +425,16 @@ mk('SB1-043','sb-topical','exp','class','fact','cc2-found-guaifenesin-class','bo
  ['An expectorant','Slide 47 lists guaifenesin under Expectorants; it helps a person expel mucus (T@74127 11/24).'],
  ['A mucolytic','Slide 48 lists acetylcysteine and dornase alfa under Mucolytics.'],
  ['A demulcent','Slide 46 describes demulcents as coating a mucous membrane.'],
- ['A true antitussive','Slide 47 puts guaifenesin among the expectorants; a true antitussive acts on the cough reflex (T@79984 11/24).']],
+ ['A true antitussive','Slide 47 puts guaifenesin among the expectorants; a true antitussive acts on the cough reflex (T@79368 11/24).']],
  'Guaifenesin is an expectorant. The mucolytics are acetylcysteine and dornase alfa (slides 47, 48).',
  'slides 47, 48; T@74127 11/24'),
 
 mk('SB1-044','sb-topical','exp','mech','mechanism','cc2-found-guaifenesin-mech','both',
- 'Guaifenesin may increase the volume of secretions and do what to their viscosity?', 0, [
- ['Reduce it','Slide 47: it may increase volume and reduce the viscosity of secretions in the trachea and bronchi (T@74350 11/24).'],
- ['Increase it','Slide 47 gives a reduction in viscosity.'],
- ['Leave it unchanged','Slide 47 gives a reduction in viscosity.'],
- ['Reverse it only in the nose','Slide 47 names the trachea and bronchi.']],
+ 'Guaifenesin may increase the volume of secretions and have what effect on their viscosity?', 0, [
+ ['Reduce viscosity','Slide 47: it may increase volume and reduce the viscosity of secretions in the trachea and bronchi (T@74350 11/24).'],
+ ['Increase viscosity','Slide 47 gives a reduction in viscosity.'],
+ ['No change in viscosity','Slide 47 gives a reduction in viscosity.'],
+ ['Briefly raise viscosity','Slide 47 names the trachea and bronchi.']],
  'Guaifenesin may increase the volume and reduce the viscosity of secretions; its mechanism is unknown (slide 47).',
  'slide 47; T@74350 11/24'),
 
@@ -447,7 +447,7 @@ mk('SB1-045','sb-topical','exp','adverse','adverse','cc2-found-guaifenesin-se','
  'Guaifenesin side effects: nausea, vomiting, dizziness, headache, rash (slide 47).',
  'slide 47; T@76425 11/24'),
 
-mk('SB1-046','sb-topical','muco','fact','fact','cc2-found-acetylcysteine-cf','both',
+mk('SB1-046','sb-topical','muco','class','fact','cc2-found-acetylcysteine-cf','both',
  'Acetylcysteine and dornase alfa are used to treat the congestion of which disease?', 2, [
  ['Cystic fibrosis','Slide 48: both treat cystic fibrosis congestion (T@77256 11/24).'],
  ['Allergic rhinitis','Slide 48 gives cystic fibrosis congestion.'],
@@ -467,10 +467,10 @@ mk('SB1-047','sb-topical','muco','mech','mechanism','cc2-found-acetylcysteine-di
 
 mk('SB1-048','sb-topical','muco','mech','mechanism','cc2-found-dornase','both',
  'Dornase alfa is an enzyme that cleaves what?', 0, [
- ['DNA','Slide 48: dornase alfa is a DNAase, a DNA cleaving enzyme; purulent mucus is composed of highly polymerized DNA (T@78035 11/24).'],
+ ['DNA in the mucus','Slide 48: dornase alfa is a DNAase, a DNA cleaving enzyme; purulent mucus is composed of highly polymerized DNA (T@78035 11/24).'],
  ['Disulfide bonds','Slide 48 gives disulfide bond breaking as a possible action of acetylcysteine.'],
- ['Mucopolysaccharide','Slide 48 gives mucopolysaccharide chains as a target of acetylcysteine, not an enzyme target of dornase alfa.'],
- ['Fibrin','Slide 48 gives DNA as the substrate of dornase alfa.']],
+ ['Mucopolysaccharides','Slide 48 gives mucopolysaccharide chains as a target of acetylcysteine, not an enzyme target of dornase alfa.'],
+ ['Fibrin strands','Slide 48 gives DNA as the substrate of dornase alfa.']],
  'Dornase alfa is a DNAase; purulent mucus is made of highly polymerized DNA, so cleaving it lowers viscosity (slide 48).',
  'slide 48; T@78035 11/24'),
 
@@ -486,19 +486,19 @@ mk('SB1-049','sb-nsaid','mech','mech','mechanism','cc2-found-nsaid-pg','both',
 
 mk('SB1-050','sb-nsaid','mech','mech','mechanism','cc2-found-aspirin-irrev','both',
  'Aspirin acts on platelet COX in which way?', 2, [
- ['It irreversibly acetylates and blocks it','Slide 51: aspirin irreversibly acetylates and blocks platelet COX (T@85897 11/24).'],
+ ['It irreversibly blocks it','Slide 51: aspirin irreversibly acetylates and blocks platelet COX (T@85897 11/24).'],
  ['It reversibly inhibits it','Slide 51 gives reversible inhibition for ibuprofen.'],
- ['It activates it','Slide 51 gives irreversible blockade by aspirin.'],
- ['It binds its peroxide-binding site','Slide 53 gives the peroxide-binding site for acetaminophen.']],
+ ['It stimulates its activity','Slide 51 gives irreversible blockade by aspirin.'],
+ ['It binds its peroxide site','Slide 53 gives the peroxide-binding site for acetaminophen.']],
  'Aspirin irreversibly acetylates and blocks platelet COX, which is why it is an antiplatelet drug; ibuprofen is reversible (slide 51).',
  'slide 51; T@85897 11/24'),
 
 mk('SB1-051','sb-nsaid','mech','mech','mechanism','cc2-found-ibuprofen-rev','both',
  'Ibuprofen inhibits COX in which way?', 3, [
- ['Reversibly','Slide 51: ibuprofen reversibly inhibits COX.'],
- ['Irreversibly','Slide 51 gives irreversible acetylation for aspirin.'],
- ['By releasing peroxide','Slide 53 ties the peroxide effect to acetaminophen.'],
- ['By blocking sodium channels','Slide 42 gives sodium channel blockade for benzonatate.']],
+ ['Reversible inhibition','Slide 51: ibuprofen reversibly inhibits COX.'],
+ ['Irreversible acetylation','Slide 51 gives irreversible acetylation for aspirin.'],
+ ['Peroxide release','Slide 53 ties the peroxide effect to acetaminophen.'],
+ ['Sodium channel block','Slide 42 gives sodium channel blockade for benzonatate.']],
  'Ibuprofen reversibly inhibits COX; aspirin does so irreversibly (slide 51).',
  'slide 51; T@85899 11/24'),
 
@@ -544,16 +544,16 @@ mk('SB1-056','sb-apap','mech','mech','mechanism','cc2-found-apap-peroxide-site',
  ['The peroxide-binding site','Slide 53: it binds the peroxide-binding site; T@91355 11/24: it binds a different place from the NSAIDs.'],
  ['The arachidonic acid channel','Slide 53 names the peroxide-binding site.'],
  ['The acetylation site','Slide 51 gives acetylation as the action of aspirin.'],
- ['The heme iron','Slide 53 names the peroxide-binding site.']],
+ ['The heme iron center','Slide 53 names the peroxide-binding site.']],
  'Acetaminophen binds the peroxide-binding site of COX (slide 53).',
  'slide 53; T@91355 11/24'),
 
 mk('SB1-057','sb-apap','mech','class','fact','cc2-found-apap-not-nsaid','both',
  'Why is acetaminophen not an NSAID?', 2, [
- ['It has no significant anti-inflammatory effect','Slide 53: no significant anti-inflammatory effects, therefore not an NSAID (T@91715 11/24).'],
- ['It does not inhibit COX at all','Slide 53: it is a weak COX-1 and COX-2 inhibitor.'],
+ ['It lacks anti-inflammatory effect','Slide 53: no significant anti-inflammatory effects, therefore not an NSAID (T@91715 11/24).'],
+ ['It does not inhibit COX in tissues','Slide 53: it is a weak COX-1 and COX-2 inhibitor.'],
  ['It has no antipyretic effect','Slide 53: it has analgesic and antipyretic effects similar to aspirin.'],
- ['It is not an analgesic','Slide 53: it raises the threshold to painful stimuli and is effective against various pains.']],
+ ['It is not effective against pain','Slide 53: it raises the threshold to painful stimuli and is effective against various pains.']],
  'Acetaminophen lacks significant anti-inflammatory effect, so it is not an NSAID, though it is an analgesic and antipyretic (slide 53).',
  'slide 53; T@91715 11/24'),
 
@@ -562,16 +562,16 @@ mk('SB1-058','sb-apap','mech','mech','mechanism','cc2-found-apap-threshold','bot
  ['Painful stimuli','Slide 53: raises threshold to painful stimuli, so it is effective against various kinds of pain (T@92381 11/24).'],
  ['Allergic stimuli','Slide 53 gives painful stimuli.'],
  ['Cough stimuli','Slide 53 gives painful stimuli.'],
- ['Thermal stimuli only','Slide 53 gives painful stimuli, without limiting it to heat.']],
+ ['Thermal stimuli','Slide 53 gives painful stimuli, without limiting it to heat.']],
  'Acetaminophen raises the pain threshold (slide 53).',
  'slide 53; T@92381 11/24'),
 
 mk('SB1-059','sb-apap','mech','mech','mechanism','cc2-found-apap-peroxide-inflam','slide',
- 'High concentrations of peroxides, as occur with inflammation, do what to acetaminophen\'s COX inhibition?', 0, [
- ['Reduce it','Slide 53: high peroxide concentrations reduce COX-inhibitory activity.'],
- ['Increase it','Slide 53 gives a reduction in COX-inhibitory activity.'],
- ['Make it irreversible','Slide 53 gives a reduction in activity; irreversible action is aspirin\'s (slide 51).'],
- ['Shift it to COX-3','Slide 53 does not describe a shift to COX-3.']],
+ 'High concentrations of peroxides, as occur with inflammation, have what effect on acetaminophen\'s COX inhibition?', 0, [
+ ['They reduce it','Slide 53: high peroxide concentrations reduce COX-inhibitory activity.'],
+ ['They increase it','Slide 53 gives a reduction in COX-inhibitory activity.'],
+ ['They make it irreversible','Slide 53 gives a reduction in activity; irreversible action is aspirin\'s (slide 51).'],
+ ['They shift it to COX-3','Slide 53 does not describe a shift to COX-3.']],
  'Peroxides rise with inflammation and weaken acetaminophen\'s COX inhibition, which fits its lack of anti-inflammatory effect (slide 53).',
  'slide 53; T@91593 11/24'),
 
@@ -584,7 +584,7 @@ mk('SB1-060','sb-apap','pk','pk','fact','cc2-found-apap-routes','slide',
  'Acetaminophen is given orally or rectally (slide 54).',
  'slide 54; T@93088 11/24'),
 
-mk('SB1-061','sb-apap','pk','pk','numbers','cc2-found-apap-halflife','both',
+mk('SB1-061','sb-apap','pk','pk','fact','cc2-found-apap-halflife','both',
  'What is the half-life of acetaminophen?', 2, [
  ['2 to 3 hours','Slide 54: half-life 2 to 3 hours, relatively unaffected by renal function (T@93199 11/24).'],
  ['30 to 60 minutes','Slide 54 gives 30 to 60 minutes as the time to peak blood concentration.'],
@@ -593,7 +593,7 @@ mk('SB1-061','sb-apap','pk','pk','numbers','cc2-found-apap-halflife','both',
  'The half-life is 2 to 3 hours. Liver disease may increase it twofold or more (slide 54).',
  'slide 54; T@93199 11/24'),
 
-mk('SB1-062','sb-apap','se','dose','numbers','cc2-found-apap-4g','both',
+mk('SB1-062','sb-apap','se','dose','fact','cc2-found-apap-4g','both',
  'What is the maximum daily dose of acetaminophen?', 0, [
  ['4 g','Slide 55: max daily dose is 4 g; T@93648 11/24.'],
  ['2 g','Slide 55 gives 4 g.'],
@@ -605,31 +605,31 @@ mk('SB1-062','sb-apap','se','dose','numbers','cc2-found-apap-4g','both',
 mk('SB1-063','sb-apap','se','counsel','fact','cc2-found-apap-alcohol','slide',
  'Acetaminophen is contraindicated with a history of what?', 1, [
  ['Alcoholism','Slide 55: contraindicated with history of alcoholism; use caution in any type of liver disease.'],
- ['Asthma','Slide 52 lists asthma as an NSAID effect, not an acetaminophen contraindication.'],
+ ['Asthma attacks','Slide 52 lists asthma as an NSAID effect, not an acetaminophen contraindication.'],
  ['Aspirin allergy','Slide 55 lists alcoholism; the aspirin allergy caution is for ibuprofen (T@90218 11/24).'],
- ['Peptic ulcer','Slide 55 lists alcoholism as the contraindication.']],
+ ['Peptic ulcers','Slide 55 lists alcoholism as the contraindication.']],
  'Acetaminophen is contraindicated with a history of alcoholism, and caution is needed with any liver disease (slide 55).',
  'slide 55'),
 
 mk('SB1-064','sb-apod','phase','adverse','adverse','cc2-found-apap-15g','both',
  'What lesion does a fatal acetaminophen dose of about 15 g cause in the liver?', 2, [
  ['Centrilobular necrosis','Slide 55: 15 g may be fatal, with severe hepatotoxicity and centrilobular necrosis.'],
- ['Cirrhosis','Slide 56 gives complete resolution without fibrosis in survivors, not cirrhosis.'],
+ ['Liver cirrhosis','Slide 56 gives complete resolution without fibrosis in survivors, not cirrhosis.'],
  ['Fatty infiltration','Slide 55 gives centrilobular necrosis.'],
- ['Cholestasis','Slide 55 gives centrilobular necrosis.']],
+ ['Bile duct injury','Slide 55 gives centrilobular necrosis.']],
  'A dose of 15 g may be fatal, with severe hepatotoxicity and centrilobular necrosis (slide 55).',
  'slide 55; T@93739 11/24'),
 
 mk('SB1-065','sb-apod','phase','adverse','fact','cc2-found-phase1','both',
- 'In phase I of acetaminophen poisoning, patients may appear how?', 3, [
- ['Normal','Slide 56: patients may appear normal in phase I (0.5 to 24 hours); T@94602 11/24.'],
- ['Jaundiced','Slide 56 gives jaundice in phase III.'],
+ 'In phase I of acetaminophen poisoning, how may patients appear?', 3, [
+ ['Clinically normal','Slide 56: patients may appear normal in phase I (0.5 to 24 hours); T@94602 11/24.'],
+ ['Deeply jaundiced','Slide 56 gives jaundice in phase III.'],
  ['Encephalopathic','Slide 56 gives hepatic encephalopathy in phase III.'],
  ['In renal failure','Slide 56 gives renal function that may deteriorate in phase II.']],
  'Phase I (0.5 to 24 hours): anorexia, nausea, vomiting, malaise and diaphoresis, with transaminases that may be elevated, and the patient may appear normal (slide 56).',
  'slide 56; T@94602 11/24'),
 
-mk('SB1-066','sb-apod','phase','adverse','numbers','cc2-found-phase3-time','both',
+mk('SB1-066','sb-apod','phase','adverse','fact','cc2-found-phase3-time','both',
  'Which phase of acetaminophen poisoning lasts from 72 to 96 hours?', 0, [
  ['Phase III','Slide 56: phase III is 72 to 96 hours, the sequelae of hepatic necrosis; T@96827 11/24.'],
  ['Phase I','Slide 56: phase I is 0.5 to 24 hours.'],
@@ -647,7 +647,7 @@ mk('SB1-067','sb-apod','phase','adverse','fact','cc2-found-phase4','both',
  'If patients survive, phase IV (4 to 14 days) brings complete resolution of hepatic dysfunction (slide 56).',
  'slide 56; T@97007 11/24'),
 
-mk('SB1-068','sb-apod','nomo','fact','fact','cc2-found-nomogram-name','both',
+mk('SB1-068','sb-apod','nomo','patho','fact','cc2-found-nomogram-name','both',
  'Which tool is used for diagnosis of the risk of liver toxicity after a single acute acetaminophen ingestion?', 2, [
  ['The Rumack-Matthew nomogram','Slide 57: Rumack-Matthew nomogram for the risk of APAP-induced hepatotoxicity after a single acute ingestion.'],
  ['The Child-Pugh score','Slide 57 gives the Rumack-Matthew nomogram.'],
@@ -659,13 +659,13 @@ mk('SB1-068','sb-apod','nomo','fact','fact','cc2-found-nomogram-name','both',
 mk('SB1-069','sb-apod','nomo','mech','fact','cc2-found-nac','both',
  'Serum concentrations above the treatment line on the nomogram indicate the need for which therapy?', 3, [
  ['N-acetylcysteine','Slide 57: concentrations above the treatment line indicate the need for N-acetylcysteine therapy (T@100433 11/24).'],
- ['Naloxone','Slide 57 gives N-acetylcysteine.'],
- ['Activated charcoal alone','Slide 57 gives N-acetylcysteine.'],
- ['Hemodialysis','Slide 57 gives N-acetylcysteine.']],
+ ['Naloxone infusion','Slide 57 gives N-acetylcysteine.'],
+ ['Activated charcoal','Slide 57 gives N-acetylcysteine.'],
+ ['Hemodialysis session','Slide 57 gives N-acetylcysteine.']],
  'Above the treatment line on the nomogram, N-acetylcysteine (NAC) is given (slide 57).',
  'slide 57; T@100433 11/24'),
 
-mk('SB1-070','sb-apod','nomo','fact','numbers','cc2-found-nomo-window','transcript',
+mk('SB1-070','sb-apod','nomo','patho','fact','cc2-found-nomo-window','transcript',
  'Between which times after ingestion is the nomogram treatment line valid?', 0, [
  ['4 and 24 hours','T@100694 and T@106399 11/24: the line starts at 4 hours and does not go past 24 hours; slide 57 axis runs 4 to 24 hours.'],
  ['0 and 12 hours','T@106399 11/24 gives 4 to 24 hours.'],

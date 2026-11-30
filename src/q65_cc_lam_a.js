@@ -1,4 +1,18 @@
-/* tmp */
+/* q65_cc_lam_a.js: FOUNDATION items (one fact each, short stem, short options, tags "foundation" + "recall") for Dr. Lam's two Exam 4 decks:
+   AllergicRhinitis.pdf (topics la-ar-*) and Lam_AllergicReactions_MotionSickness.pdf (la-ah-*, la-ms-*). "slide N" = PDF page. No transcript exists for these
+   lectures, so every item is source 'slide'; each fact was read from the slide text (pdftotext) in this session, the epinephrine device page (slide 5) from the rendered image.
+   Ids LA1-001..070. Brand and generic names are asked in one direction per drug; her learning objectives (Collect, Assess, Plan, Implement, Follow up) set the topic order.
+   Compared with Dr. Smith's CoughColdAllergyFever2026Students.pdf: fexofenadine and fruit juice agree (Smith slide 19); no other conflict reached an item.
+   Left out on purpose (two readings or unclear on the slide):
+   - Rhinitis medicamentosa mechanism: Lam slide 9 "mechanism is unknown"; Smith slide 37 "possible receptor desensitization and damage to the mucosa". No mechanism asked.
+   - Montelukast ages: Lam slide 11 (FYI) SAR over 2 years and PAR over 6 years; Smith slide 28 PAR from 6 months and SAR from 2 years. No age asked.
+   - Hypersensitivity delays on slide 2 (type 2 "5-6 days", type 3 "over 1 week", type 4 "48 hours to weeks"): printed that way but unlike the usual teaching; only the mediator and example of each type are asked.
+   - Budesonide (Rhinocort Allergy) is printed "Rx" on slide 6; Dymista is printed "OTC ... Rx-Dysmista" on slide 8; the OTC or Rx status of both is not asked.
+   - Slide 9 pseudoephedrine pregnancy cell ("must avoid during the 1st trimester; not recommended for congestion treatment") and oxymetazoline "2-3 drops": only the first trimester avoidance is asked.
+   - Slides 11-12 print "Persistent Mild AR" twice; the second block (intranasal steroid plus intranasal antihistamine) is read as moderate-severe (see q66 header). Slide 15 fluticasone case: the slide gives no keyed problem, only the timing is asked.
+   - Slide 16 is a link to an algorithm and holds no content; slide 10 practice question 2 (scopolamine counseling) has no option that matches slide 9, so it is not used.
+   Facts not asked: skin eruption with antihistamines, lactation and elderly comments, the sneezing, cough and loss of taste rows of the symptom table, immunotherapy details (FYI), the MTP category rows other than the domains and duplicate therapy. */
+
 QUESTIONS.push(
 {id:"LA1-001", skill:"patho", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-001-sens-ab",
  tags:["foundation", "recall", "fact"], source:'slide',
@@ -173,9 +187,9 @@ QUESTIONS.push(
  stem:"Which finding makes allergic rhinitis moderate-severe rather than mild?",
  options:[
   {t:"Impairment of sleep or daily activities", correct:true, why:"Slide 4: moderate-severe means one or more of impaired daily activities or sleep."},
-  {t:"Symptoms every spring", correct:false, why:"Slide 4 classifies severity by sleep and daily activities, not by the season."},
-  {t:"Runny nose with sneezing", correct:false, why:"Slide 4 classifies severity by sleep and daily activities, not by symptom type."},
-  {t:"Symptoms that are bothersome", correct:false, why:"Slide 4 uses the example of bothersome symptoms without impaired sleep or activities as mild."},
+  {t:"Symptoms that occur every spring", correct:false, why:"Slide 4 classifies severity by sleep and daily activities, not by the season."},
+  {t:"A runny nose together with sneezing", correct:false, why:"Slide 4 classifies severity by sleep and daily activities, not by symptom type."},
+  {t:"Symptoms that are bothersome but tolerable", correct:false, why:"Slide 4 uses the example of bothersome symptoms without impaired sleep or activities as mild."},
  ],
  teach:"Mild symptoms do not impair sleep or daily activities. Moderate-severe symptoms impair one or both.",
  cite:"AllergicRhinitis.pdf slide 4"},
@@ -352,10 +366,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"When is an intranasal antihistamine used with an intranasal steroid?",
  options:[
-  {t:"When the patient is under 2 years old", correct:false, why:"Slide 8 gives no age rule for adding it."},
+  {t:"When the patient is a child under 2 years old", correct:false, why:"Slide 8 gives no age rule for adding it."},
   {t:"When symptoms are not controlled with the steroid alone", correct:true, why:"Slide 8: used in combination with INS if symptoms are not controlled with an INS alone."},
-  {t:"When nasal congestion is the main symptom", correct:false, why:"Slide 11 sends congestion to a decongestant."},
-  {t:"When the patient is pregnant", correct:false, why:"Slide 8 gives no pregnancy rule for adding it."},
+  {t:"When nasal congestion is the main complaint today", correct:false, why:"Slide 11 sends congestion to a decongestant."},
+  {t:"When the patient is pregnant or breast-feeding", correct:false, why:"Slide 8 gives no pregnancy rule for adding it."},
  ],
  teach:"INAH onset is 15 minutes.",
  cite:"AllergicRhinitis.pdf slide 8"},
@@ -424,10 +438,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "adverse"], source:'slide',
  stem:"What is rhinitis medicamentosa?",
  options:[
-  {t:"An allergic reaction to nasal steroids", correct:false, why:"Slide 9 ties it to decongestant use, not to steroids."},
+  {t:"An allergic reaction to long-term nasal steroids", correct:false, why:"Slide 9 ties it to decongestant use, not to steroids."},
   {t:"Rebound congestion from prolonged decongestant use", correct:true, why:"Slide 9: rhinitis medicamentosa, also called rebound congestion, is associated with long duration of therapy."},
-  {t:"A bacterial infection of the sinuses", correct:false, why:"Slide 3 lists it under non-allergic rhinitis, separate from bacterial infection."},
-  {t:"Nasal dryness from ipratropium", correct:false, why:"Slide 10 gives dryness as an ipratropium effect."},
+  {t:"A bacterial infection of the nasal sinuses (sinusitis)", correct:false, why:"Slide 3 lists it under non-allergic rhinitis, separate from bacterial infection."},
+  {t:"Nasal dryness from using ipratropium spray", correct:false, why:"Slide 10 gives dryness as an ipratropium effect."},
  ],
  teach:"Counsel to limit decongestant use to 3 to 5 days.",
  cite:"AllergicRhinitis.pdf slide 9"},
@@ -460,10 +474,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "adverse"], source:'slide',
  stem:"What is the black box warning for montelukast about?",
  options:[
-  {t:"Severe liver injury", correct:false, why:"Slide 11 gives neuropsychiatric events."},
-  {t:"Heart rhythm problems", correct:false, why:"Slide 11 gives neuropsychiatric events."},
+  {t:"Severe liver injury with jaundice", correct:false, why:"Slide 11 gives neuropsychiatric events."},
+  {t:"Dangerous heart rhythm problems", correct:false, why:"Slide 11 gives neuropsychiatric events."},
   {t:"Serious neuropsychiatric events", correct:true, why:"Slide 11: agitation, aggression, depression, suicidal thoughts and behaviors."},
-  {t:"Severe skin reactions", correct:false, why:"Slide 11 gives neuropsychiatric events."},
+  {t:"Severe skin reactions and blisters", correct:false, why:"Slide 11 gives neuropsychiatric events."},
  ],
  teach:"Montelukast: only an adjunct when other therapies fail or are not tolerated, or in allergic rhinitis with asthma.",
  cite:"AllergicRhinitis.pdf slides 10–11"},
@@ -497,9 +511,9 @@ QUESTIONS.push(
  stem:"What is first line for allergic conjunctivitis alone?",
  options:[
   {t:"Artificial tears plus an eye antihistamine", correct:true, why:"Slide 12 lists artificial tear solution plus an ocular antihistamine/mast cell stabilizer."},
-  {t:"An oral antihistamine by itself", correct:false, why:"Slide 12 lists an oral antihistamine as second line or add-on."},
+  {t:"An oral antihistamine tablet by itself", correct:false, why:"Slide 12 lists an oral antihistamine as second line or add-on."},
   {t:"An intranasal steroid spray", correct:false, why:"Slide 12 does not list a nasal steroid for conjunctivitis alone."},
-  {t:"An ophthalmic decongestant drop", correct:false, why:"Slide 12 does not list an ophthalmic decongestant."},
+  {t:"An ophthalmic decongestant drop daily", correct:false, why:"Slide 12 does not list an ophthalmic decongestant."},
  ],
  teach:"Allergic conjunctivitis only (itchy eyes): artificial tears plus ocular antihistamine/mast cell stabilizer; second line or add-on oral antihistamine.",
  cite:"AllergicRhinitis.pdf slide 12"},
@@ -508,9 +522,9 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"Which management of rhinitis medicamentosa does mark as preferred?",
  options:[
-  {t:"Increasing how often it is sprayed", correct:false, why:"Slide 15 lists withdrawal, not more frequent use."},
-  {t:"Doubling the decongestant dose", correct:false, why:"Slide 15 lists withdrawal, not a higher dose."},
-  {t:"Adding an oral decongestant alone", correct:false, why:"Slide 15 lists systemic decongestants only as an add-on option."},
+  {t:"Increasing how often it is sprayed each day", correct:false, why:"Slide 15 lists withdrawal, not more frequent use."},
+  {t:"Doubling the decongestant dose each day", correct:false, why:"Slide 15 lists withdrawal, not a higher dose."},
+  {t:"Adding an oral decongestant by itself", correct:false, why:"Slide 15 lists systemic decongestants only as an add-on option."},
   {t:"Slowly withdrawing the topical decongestant", correct:true, why:"Slide 15 marks slow withdrawal as preferred; it also prefers replacing with topical saline."},
  ],
  teach:"Management takes 2 to 6 weeks: slow withdrawal or saline (preferred), one nostril at a time, or add intranasal steroids and/or systemic decongestants.",
@@ -640,9 +654,9 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"When may a corticosteroid be used in anaphylaxis?",
  options:[
-  {t:"As the first drug at the first signs", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
-  {t:"In place of epinephrine for hypotension", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
-  {t:"To relieve hives before epinephrine", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
+  {t:"As the first drug given at the first signs", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
+  {t:"In place of epinephrine for low blood pressure", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
+  {t:"To relieve hives before giving epinephrine", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
   {t:"After epinephrine, to reduce biphasic reaction risk", correct:true, why:"Slide 4 lists this and anaphylaxis in poorly controlled asthma; no benefit for acute anaphylaxis."},
  ],
  teach:"Methylprednisolone 1 to 2 mg/kg/dose (up to 125 mg) or equivalent; prednisone 20 mg for mild cases.",
@@ -652,10 +666,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "counsel"], source:'slide',
  stem:"Which referral is indicated for a patient with anaphylaxis?",
  options:[
-  {t:"To a cardiologist", correct:false, why:"Slide 4 names an allergist or immunologist."},
-  {t:"To an ophthalmologist", correct:false, why:"Slide 4 names an allergist or immunologist."},
+  {t:"To a cardiologist for monitoring", correct:false, why:"Slide 4 names an allergist or immunologist."},
+  {t:"To an ophthalmologist for eye review", correct:false, why:"Slide 4 names an allergist or immunologist."},
   {t:"To an allergist or immunologist", correct:true, why:"Slide 4: referral to an allergist or immunologist confirms the cause and educates on allergen avoidance."},
-  {t:"To a dermatologist", correct:false, why:"Slide 4 names an allergist or immunologist."},
+  {t:"To a dermatologist for skin testing", correct:false, why:"Slide 4 names an allergist or immunologist."},
  ],
  teach:"Counsel allergen avoidance. Pre-treat with glucocorticoids and antihistamines when an agent known to cause anaphylaxis must be given.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 4"},
@@ -688,10 +702,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"What conflict is thought to cause motion sickness?",
  options:[
-  {t:"A conflict between vestibular, visual and other proprioceptive systems", correct:true, why:"Slide 7 gives this as the thought cause; the pathogenesis is poorly understood."},
-  {t:"A conflict between the inner ear and the heart rate", correct:false, why:"Slide 7 names vestibular, visual and proprioceptive systems."},
-  {t:"A conflict between nausea and vomiting centers", correct:false, why:"Slide 7 names vestibular, visual and proprioceptive systems."},
-  {t:"A conflict between hearing and balance", correct:false, why:"Slide 7 names vestibular, visual and proprioceptive systems."},
+  {t:"A conflict among vestibular, visual and other proprioceptive systems", correct:true, why:"Slide 7 gives this as the thought cause; the pathogenesis is poorly understood."},
+  {t:"A conflict between the inner ear and the heart rate during motion", correct:false, why:"Slide 7 names vestibular, visual and proprioceptive systems."},
+  {t:"A conflict between the nausea and vomiting centers of the brain", correct:false, why:"Slide 7 names vestibular, visual and proprioceptive systems."},
+  {t:"A conflict between hearing and balance in the inner ear", correct:false, why:"Slide 7 names vestibular, visual and proprioceptive systems."},
  ],
  teach:"Triggers: rotary, vertical, low-frequency motion; virtual or visual motion such as a movie or video game.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 7"},
@@ -712,9 +726,9 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"What is the hallmark symptom of motion sickness?",
  options:[
-  {t:"Vertigo with ringing in the ears", correct:false, why:"Slide 8 lists nausea as the hallmark."},
-  {t:"Headache with a high fever", correct:false, why:"Slide 8 lists nausea as the hallmark."},
-  {t:"Chest tightness with sweating", correct:false, why:"Slide 8 lists nausea as the hallmark; sweating is a secondary sign."},
+  {t:"Vertigo with ringing in the ears and hearing loss", correct:false, why:"Slide 8 lists nausea as the hallmark."},
+  {t:"Severe headache with a high fever and chills", correct:false, why:"Slide 8 lists nausea as the hallmark."},
+  {t:"Chest tightness with sweating and arm pain", correct:false, why:"Slide 8 lists nausea as the hallmark; sweating is a secondary sign."},
   {t:"Nausea, often preceded by abdominal discomfort", correct:true, why:"Slide 8 calls nausea the hallmark symptom, often preceded by abdominal discomfort."},
  ],
  teach:"Other signs: vomiting, irritability, fatigue and drowsiness, yawning, belching, pallor, sudden sweating, increased salivation.",
@@ -784,10 +798,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "adverse"], source:'slide',
  stem:"Which effect means the scopolamine patch should be discontinued?",
  options:[
-  {t:"Dry mouth and mild thirst", correct:false, why:"Slide 9 lists dry mouth as common, not a reason to stop."},
-  {t:"Blurry vision in bright light", correct:false, why:"Slide 9 lists vision changes as common."},
+  {t:"Dry mouth with mild thirst through the day", correct:false, why:"Slide 9 lists dry mouth as common, not a reason to stop."},
+  {t:"Blurry vision when reading in bright light", correct:false, why:"Slide 9 lists vision changes as common."},
   {t:"Disorientation, confusion or hallucinations", correct:true, why:"Slide 9 lists these as serious side effects."},
-  {t:"Sensitivity to bright light", correct:false, why:"Slide 9 lists this as a common effect."},
+  {t:"Sensitivity to bright light outdoors", correct:false, why:"Slide 9 lists this as a common effect."},
  ],
  teach:"Withdrawal after 3 or more days of use: sweating, nausea, dizziness, headache, fatigue.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 9"},

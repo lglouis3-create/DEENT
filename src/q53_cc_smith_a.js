@@ -5,12 +5,12 @@
    Coverage audit of slides 1-37 (read with pdftotext and, for slides 10, 16 and 20, as images). Slides with no testable fact: 1 (title), 2 (outline), 3-4
    (learning objectives), 5, 21, 24, 26, 29 (section titles). Every other slide has at least one item here or in q54.
    Facts left out on purpose:
-   (1) Slide 11 prints an H3 column (sleep/wake cycle, energy and endocrine homeostasis). She said to ignore that column (T@16000 11/24: she meant to remove it); no item asks about H3.
+   (1) Slide 11 prints an H3 column (sleep/wake cycle, energy and endocrine homeostasis). She said to ignore that column (T@17204 11/24: she said to take out the H3 column); no item asks about H3.
    (2) Slide 10 is a receptor table "for interest's sake" (T@16664 11/24); only the H1 and H4 facts of slide 11 are asked.
    (3) Slide 13 says mast cell stabilization "may be more effective in the topical treatment of allergic conjunctivitis or allergic rhinitis"; slide 23 gives only allergic conjunctivitis. No item asks which site.
    (4) Fexofenadine and CYP3A4: slide 14 says only that "some" second generation drugs are metabolized by CYP3A4; she named fexofenadine as the main concern (T@27545 11/24). No item keys fexofenadine as a CYP3A4 substrate; the juice and OATP interaction (slide 19) is asked instead.
    (5) She said first generation drugs "usually have a little bit more mast cell stabilizing capability" than second generation ones, and that the drug list decides what she tests (T@27911 11/24); the drug list is not used here, so no item asks which individual drug stabilizes mast cells.
-   (6) Antiparkinsonian effect: she tied it to serotonin antagonism (T@29900 approx. 11/24) while slide 15 only lists it; no item asks its mechanism.
+   (6) Antiparkinsonian effect: she tied it to serotonin antagonism (T@29810 11/24) while slide 15 only lists it; no item asks its mechanism.
    (7) Phenylephrine: slide 34 lists it under drugs "no longer on the market" and also says it replaced pseudoephedrine in many products; she said it came off the oral market about 3 or 4 years ago (T@55811 11/24). Items key only the replacement fact and the little cardiovascular effect under 25 mg.
    (8) Slide 37 says oxymetazoline may agonize alpha-1A; she said it is "not super selective" (T@58495 11/24). The two agree; the slide's wording is used.
    (9) Slide 34: "Least b activity of the phenylethylamines": the Greek letter did not extract; not asked.

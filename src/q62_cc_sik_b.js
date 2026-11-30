@@ -1,10 +1,11 @@
 /* q62_cc_sik_b.js: foundation items for Dr. Sikazwe's medicinal chemistry deck, part 2 (Exam 4): slides 37-62, one directly stated fact each.
    Deck: f26DEENTACCFlu-FPImc.pdf (slide N = PDF page). No transcript exists for this deck: every item rests on the slide (source 'slide'), no T@ citations.
    Tags: 'foundation', 'recall' and one of class, fact, mechanism, metabolism, structure. Brand names are not asked (Louis: he would not ask them); functional groups are named, not bonds.
-   Coverage audit (slides 37-72). Slide 37: classes and drug lists (KB1-001, 007, 018). 38: cage, CH3 analog, potency, not extensively metabolized (002-006); CLogP and half-life numbers are in q63.
-   39: NAIs newer, sialic acid mimic, oseltamivir prodrug and first oral NAI (008-011). 40: ester hydrolysis, unchanged (012-013). 41: CO2H and X (014-015). 42: carbonate prodrug, AADAC, BXA, cap-endonuclease, mRNA synthesis (019-023).
-   45: PG definition, set-point, vasodilator PGs, COX isoforms (024-030). 46: PLA2, LOX, general structure and numbering (031-038). 48: PG roles (039-043). 50: APAP (044-049). 51: metabolism, NAPQI, GST/GSH, NAC (050-054).
-   52-53: NSAID classes, acids, -COOH rule, CNS, competitive inhibition (055-060). 54-57: salicylates, mesalamine prodrugs, salicyluric acid, SAR (061-070). 58-62: arylalkanoic acids, ibuprofen, naproxen, SAR (071-086).
+   Coverage audit (slides 37-72, every slide read as image and text). Slide 37: classes and drug lists (KB1-001, 007, 016, 017). 38: lipophilic cage, CH3 analog, potency, not extensively metabolized (002-006); the CLogP and half-life numbers are in q63.
+   39: NAIs newer, sialic acid mimic and substrate, oseltamivir prodrug and first oral NAI (008-011). 40: ester hydrolysis, zanamivir and peramivir unchanged (012-013). 41: CO2H and X (014-015). 42: carbonate prodrug, AADAC, BXA, cap-endonuclease, mRNA (018-022).
+   45: PG definition, set-point, vasodilator PGs, COX-1 and the number of isoforms (023-028). 46: PLA2, LOX, NSAID block, general structure, numbering, subscripts, head ring letters (029-037). 48: PG roles (038-042).
+   50: APAP class, actions, salicylate sensitivity, BBB, name (043-047). 51: normal dose metabolites, NAPQI, GST/GSH, adducts, NAC (048-052). 52-53: NSAID classes, organic acids, -COOH rule, CNS, competitive inhibition, lower PG (053-058).
+   54-57: ASA, salicylamide, salts, mesalamine prodrugs, salicyluric acid, ortho-OH, -COOH (059-065). 58-62: largest class, subclasses, COX 1 and 2, ibuprofen, naproxen, SAR (066-081).
    Facts left out on purpose:
    (1) Slide 41 template "5-6 membered heterocyclic ring": oseltamivir and peramivir are drawn on slide 37 with a carbocyclic ring (no ring oxygen or nitrogen), zanamivir with a ring oxygen; the slide's wording and the drawings differ, so no item keys the ring type.
    (2) Slide 47 poll (PGY9) and slide 49 poll (role of ARA): no answer printed. Slide 69 (Q5) is the same question as 49 with options; the keyed fact (ARA is the precursor of the PGs) is on slides 45-46.
@@ -12,7 +13,7 @@
    (4) Slide 72 (Q8, number of enzymes in ibuprofen to carboxyibuprofen): not printed, not keyed. Slide 71 (Q7) structures of cromolyn and diphenhydramine belong to part 1; amantadine, aspirin and APAP are used in q63.
    (5) Brand names and the 2014 Rapivab date (slides 37, 39, 60, 61): not asked. COX-3 (slide 45) is listed but nothing else is said about it.
    (6) Slides 43, 44, 63, 64 (study aids and titles): headings only. Slide 33 (antiviral vaccines not covered) is in part 1's range.
-   (7) The metabolite 2-OH ibuprofen and the 2C9/1A2 labels on slide 61 are used only in q63. */
+   (7) The 2C9/1A2 labels on slide 61 and the reaction types of the metabolites drawn on slides 60 and 61 are used only in q63. */
 (() => {
 const D = 'Allergy/Cough/Cold & Flu/Fever/Pain/Inflammation (f26DEENTACCFlu-FPImc.pdf)';
 // opts: [text, why]; the keyed option is first; k = 0..3 is the place it takes among the options.
@@ -464,7 +465,7 @@ mk('KB1-062','kb-sal','pro','pk','metabolism','kb-sal-mesalamine',
   ['Salicylic acid','Slide 56: salicylic acid comes from aspirin, salsalate and salicylic acid salts.'],
   ['Salicyluric acid','Slide 56: salicyluric acid is the major metabolite of salicylic acid.'],
   ['Acetaminophen','Acetaminophen is a para-aminophenol (slide 50).']],
- 'Slide 55: sulfasalazine and olsalazine (prodrugs) give mesalamine (the active metabolite) through drug-metabolizing enzymes.','slide 55'),
+ 'Slide 55: sulfasalazine and olsalazine are drawn as prodrugs that are converted to mesalamine, the active metabolite.','slide 55'),
 mk('KB1-063','kb-sal','met','pk','metabolism','kb-sal-major',
  'What is the major metabolite of salicylic acid?', 0,
  [['Salicyluric acid','Slide 56: salicyluric acid, the major metabolite (75%).'],

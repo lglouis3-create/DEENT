@@ -1,0 +1,448 @@
+/* q70_found_sik_ex3_a.js: foundation items (FKB-*) for Dr. Sikazwe's Exam 3 slides 5-8, 15-21 and 27-31 (Sikazwe_OOO_mc.pdf),
+   one fact each, written from the coverage audit in reviews/COVERAGE_SIK_EX3_A.md (facts with no foundation item yet).
+   Transcript: DEENT_Lecture_11.18_transcript.txt (T@ offsets, 11/18). Topics and subs are those of q27_ooo_topics.js.
+   Left out on purpose: brand-to-generic items (Louis); ClogP values on slide 31 (numbers only); cannabinoids and "Rho kinase
+   inhibitors" beyond the class-list item (slide 28 asterisk; he said only "some people swear by cannabis", T@50706, so not stressed);
+   dissolving-in-both-media wording of docusate (FK-007 teach); fluoride rinse purpose; Earex components (OT-011).
+   No source conflicts found in these slides. Note: he called the >2 mg/L fluorosis figure "a number from old literature" (T@21523). */
+QUESTIONS.push(
+{id:"FKB-001", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"prep", concept:"fkb-debrox-group",
+ tags:["foundation", "recall", "class"], source:"both",
+ stem:"Which ear preparation is in the nonwater, nonoil group?",
+ options:[
+  {t:"Colace (docusate sodium)", correct:false, why:"Colace (docusate sodium) is in the water-based group (slide 6)."},
+  {t:"Debrox (carbamide peroxide)", correct:true, why:"Slide 6 places Debrox (carbamide peroxide) in the nonwater, nonoil group; he stressed it (T@4940)."},
+  {t:"Earex (arachis, almond, camphor oils)", correct:false, why:"Earex is an oil-based preparation (arachis oil, almond oil, camphor oil; slide 6)."},
+  {t:"Hydrogen peroxide solution", correct:false, why:"Hydrogen peroxide solution is in the water-based group (slide 6)."}],
+ teach:"Slide 6: water based (acetic acid, Colace, hydrogen peroxide, sodium bicarbonate, saline), oil based (almond, arachis, Earex, olive, mineral oil) and nonwater, nonoil based (Audax, Debrox).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 6; T@4940 11/18"},
+
+{id:"FKB-002", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"prep", concept:"fkb-h2o2-group",
+ tags:["foundation", "recall", "class"], source:"both",
+ stem:"Which preparation belongs to the water-based cerumenolytic group?",
+ options:[
+  {t:"Olive oil preparation", correct:false, why:"Olive oil is in the oil-based group (slide 6)."},
+  {t:"Audax (choline salicylate, glycerine)", correct:false, why:"Audax (choline salicylate, glycerine) is in the nonwater, nonoil group (slide 6)."},
+  {t:"Earex (arachis, almond, camphor oils)", correct:false, why:"Earex is an oil-based preparation (slide 6)."},
+  {t:"Hydrogen peroxide solution", correct:true, why:"Slide 6 lists hydrogen peroxide solution under the water-based preparations; T@4940."}],
+ teach:"Slide 6 water-based preparations: acetic acid, Colace, hydrogen peroxide, sodium bicarbonate and sterile saline solution (T@4940).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 6; T@4940 11/18"},
+
+{id:"FKB-003", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"prep", concept:"fkb-mineral-oil",
+ tags:["foundation", "recall", "fact"], source:"slide",
+ stem:"Which component is in the mineral oil ear preparation?",
+ options:[
+  {t:"Choline salicylate", correct:false, why:"Choline salicylate and glycerine are the components of Audax (slide 6)."},
+  {t:"Arachis oil", correct:false, why:"Arachis oil is the component of the arachis oil preparation (slide 6)."},
+  {t:"Liquid petrolatum", correct:true, why:"Slide 6 pairs mineral oil with liquid petrolatum."},
+  {t:"Rectified camphor oil", correct:false, why:"Rectified camphor oil is one of the three components of Earex (slide 6)."}],
+ teach:"Slide 6: mineral oil (liquid petrolatum) is an oil-based preparation whose component is liquid petrolatum.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 6"},
+
+{id:"FKB-004", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"docu", concept:"fkb-docu-charge",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Docusate sodium is which type of surfactant by charge?",
+ options:[
+  {t:"Cationic", correct:false, why:"Cationic surfactants are the mouth rinse agents such as cetylpyridinium (slide 21); slide 7 calls docusate anionic."},
+  {t:"Nonionic", correct:false, why:"Slide 7 describes docusate as an anionic surfactant."},
+  {t:"Anionic", correct:true, why:"Slide 7: docusate Na is a -SO3H anionic surfactant."},
+  {t:"Zwitterionic", correct:false, why:"Slide 7 gives one charge, anionic."}],
+ teach:"Slide 7: docusate Na is an anionic surfactant that increases water entry to emulsify cerumen.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 7"},
+
+{id:"FKB-005", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"docu", concept:"fkb-docu-so3h",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Which group makes docusate sodium an anionic surfactant?",
+ options:[
+  {t:"Quaternary ammonium", correct:false, why:"A quaternary ammonium would give a cation; slide 7 shows an anionic -SO3H group."},
+  {t:"Hydroxyl (-OH) group", correct:false, why:"Slide 7 names the -SO3H group as the anionic feature, not a hydroxyl."},
+  {t:"Primary amine (-NH2)", correct:false, why:"An amine would not make it anionic; slide 7 names -SO3H."},
+  {t:"Sulfonate (-SO3H)", correct:true, why:"Slide 7: docusate Na is a -SO3H anionic surfactant."}],
+ teach:"Slide 7: the -SO3H group makes docusate Na an anionic surfactant.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 7"},
+
+{id:"FKB-006", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"carb", concept:"fkb-cp-complex",
+ tags:["foundation", "recall", "chem"], source:"both",
+ stem:"Carbamide peroxide is a 1:1 complex of which two compounds?",
+ options:[
+  {t:"Urea and hydrogen peroxide", correct:true, why:"Slide 8: a 1:1 urea·H2O2 complex; T@7834."},
+  {t:"Urea and sterile water", correct:false, why:"Water is not the partner; the complex holds hydrogen peroxide (slide 8)."},
+  {t:"Glycerin and hydrogen peroxide", correct:false, why:"Glycerol is only a vehicle he mentioned (T@8000), not part of the complex (slide 8)."},
+  {t:"Urea and sodium bicarbonate", correct:false, why:"Slide 8 gives urea with hydrogen peroxide."}],
+ teach:"Slide 8: carbamide peroxide (Debrox) is a 1:1 urea·H2O2 complex that dissociates to urea and H2O2 (T@7834).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 8; T@7834 11/18"},
+
+{id:"FKB-007", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"carb", concept:"fkb-cp-gas",
+ tags:["foundation", "recall", "mechanism"], source:"both",
+ stem:"Which gas forms when hydrogen peroxide from Debrox breaks down?",
+ options:[
+  {t:"Carbon dioxide (CO2)", correct:false, why:"Slide 8 shows catalase converting H2O2 to oxygen and water."},
+  {t:"Nitrogen gas (N2)", correct:false, why:"Slide 8 shows oxygen (O2) forming."},
+  {t:"Hydrogen gas (H2)", correct:false, why:"The products on slide 8 are O2 and water."},
+  {t:"Oxygen gas (O2)", correct:true, why:"Slide 8: Debrox releases H2O2, which generates effervescing O2; T@8182."}],
+ teach:"Slide 8: H2O2 released from carbamide peroxide generates effervescing O2 (with water), and the effervescence breaks up ear wax (T@8182).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 8; T@8182 11/18"},
+
+{id:"FKB-008", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"carb", concept:"fkb-cp-catalase",
+ tags:["foundation", "recall", "mechanism"], source:"both",
+ stem:"Which enzyme acts on the hydrogen peroxide released from carbamide peroxide?",
+ options:[
+  {t:"Acetylcholinesterase", correct:false, why:"Acetylcholinesterase inactivates acetylcholine (cholinergic drugs), not hydrogen peroxide."},
+  {t:"Carbonic anhydrase", correct:false, why:"Carbonic anhydrase handles CO2 and water (the zolamide target), not hydrogen peroxide."},
+  {t:"Catalase enzyme", correct:true, why:"Slide 8 shows catalase converting H2O2 to O2 and water; he noted catalase is present in cerumen (T@8182)."},
+  {t:"Esterase enzymes", correct:false, why:"Esterases hydrolyze esters such as latanoprost; slide 8 names catalase."}],
+ teach:"Slide 8: catalase breaks H2O2 down to oxygen and water; it is present in earwax (T@8182).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 8; T@8182 11/18"},
+
+{id:"FKB-009", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"carb", concept:"fkb-cp-effervesce",
+ tags:["foundation", "recall", "mechanism"], source:"slide",
+ stem:"What does the effervescence from Debrox do to ear wax?",
+ options:[
+  {t:"Hardens the wax", correct:false, why:"The effect is the opposite; slide 8 says effervescence breaks up ear wax."},
+  {t:"Dries the wax out", correct:false, why:"Slide 8 gives a physical break-up of the wax, not drying."},
+  {t:"Neutralizes its acid", correct:false, why:"Slide 8 describes oxygen bubbling, not acid neutralization."},
+  {t:"Breaks up the wax", correct:true, why:"Slide 8: effervescence breaks up ear wax."}],
+ teach:"Slide 8: Debrox releases H2O2, which generates effervescing O2; the effervescence breaks up the ear wax.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 8"},
+
+{id:"FKB-010", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"cause", concept:"fkb-oral-goal",
+ tags:["foundation", "recall", "mechanism"], source:"both",
+ stem:"Which is a goal of drug therapy for tooth decay and gingivitis?",
+ options:[
+  {t:"Suppress bacteria", correct:true, why:"Slide 15 lists suppressing bacteria with remineralizing enamel, neutralizing acid and numbing pain; T@14412."},
+  {t:"Promote plaque growth", correct:false, why:"Plaque drives decay; the slide 15 goals reduce its cause."},
+  {t:"Acidify the saliva", correct:false, why:"A goal is to neutralize acid (slide 15), not add to it."},
+  {t:"Lower enamel mineral content", correct:false, why:"A goal is to remineralize enamel (slide 15)."}],
+ teach:"Slide 15 goals: remineralize enamel, suppress bacteria, neutralize acid and numb pain (T@14412).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 15; T@14412 11/18"},
+
+{id:"FKB-011", skill:"patho", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"cause", concept:"fkb-plaque",
+ tags:["foundation", "recall", "patho"], source:"both",
+ stem:"Which agent forms plaque on the teeth and gums?",
+ options:[
+  {t:"Acid drinks", correct:false, why:"Acid drinks erode enamel; the plaque is formed by bacteria (slide 16)."},
+  {t:"Fluoride ions", correct:false, why:"Fluoride protects enamel; bacteria form plaque (slide 16)."},
+  {t:"Bacteria", correct:true, why:"Slide 16: bacteria form plaque on teeth and gums; T@16181."},
+  {t:"Enamel crystals", correct:false, why:"Enamel is the tooth mineral that plaque acids attack (slide 16)."}],
+ teach:"Slide 16: bacteria form plaque on the teeth and gums, and convert sugars into acids that erode enamel (T@16181).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 16; T@16181 11/18"},
+
+{id:"FKB-012", skill:"patho", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"cause", concept:"fkb-acid-drinks",
+ tags:["foundation", "recall", "patho"], source:"both",
+ stem:"Acid drinks contribute to cavities by doing what to enamel?",
+ options:[
+  {t:"Eroding its surface", correct:true, why:"Slide 16: acid drinks can erode enamel; T@17039."},
+  {t:"Hardening its surface", correct:false, why:"Acid removes mineral; slide 16 says it erodes enamel."},
+  {t:"Adding fluoride to it", correct:false, why:"Fluoride comes from toothpastes and gels (slide 17), not acid drinks."},
+  {t:"Thickening its layer", correct:false, why:"Slide 16 gives erosion, not thickening."}],
+ teach:"Slide 16: acid drinks can erode enamel; he gave very acidic soft drinks as an example (T@17039).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 16; T@17039 11/18"},
+
+{id:"FKB-013", skill:"patho", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"cause", concept:"fkb-smoking",
+ tags:["foundation", "recall", "patho"], source:"both",
+ stem:"How does smoking contribute to tooth decay?",
+ options:[
+  {t:"It raises saliva pH and kills the oral bacteria", correct:false, why:"Slide 16 says the opposite: smoking alters saliva pH and promotes bacterial growth."},
+  {t:"It coats enamel with a layer of fluoride", correct:false, why:"Fluoride layers come from fluoride products (slide 17), not smoking."},
+  {t:"It alters saliva pH, promoting bacterial growth", correct:true, why:"Slide 16: smoking alters saliva pH and promotes bacterial growth; T@17571."},
+  {t:"It dries and shrinks the enamel crystals", correct:false, why:"Slide 16 gives saliva pH and bacterial growth as the effects."}],
+ teach:"Slide 16: smoking alters saliva pH and promotes bacterial growth, which can erode enamel (T@17571).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 16; T@17571 11/18"},
+
+{id:"FKB-014", skill:"patho", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"cause", concept:"fkb-substance-use",
+ tags:["foundation", "recall", "patho"], source:"both",
+ stem:"Why can substance use such as methamphetamine or crack cocaine lead to tooth decay?",
+ options:[
+  {t:"It directly adds fluoride and calcium to the saliva", correct:false, why:"Slide 16 lists substance use as a cause of decay, so it is not protective like fluoride."},
+  {t:"It stops oral bacteria from converting sugars to acid", correct:false, why:"The bacteria keep converting sugars into acids (slide 16); substance use does not stop this."},
+  {t:"It makes the enamel crystals larger and denser", correct:false, why:"Slide 16 gives no such effect; he tied it to poor oral hygiene (T@17571)."},
+  {t:"Oral hygiene is lost, so bacteria build up", correct:true, why:"Slide 16 lists substance use as a cause; he explained that these patients cannot regulate oral hygiene and bacteria accumulate (T@17571)."}],
+ teach:"Slide 16 lists substance use (meth, crack cocaine) among the causes of tooth decay; in lecture he linked it to lost oral hygiene and accumulating bacteria (T@17571).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 16; T@17571 11/18"},
+
+{id:"FKB-015", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"fluor", concept:"fkb-fluoride-forms",
+ tags:["foundation", "recall", "class"], source:"slide",
+ stem:"Which compound is a fluoride source in toothpaste?",
+ options:[
+  {t:"Sodium bicarbonate", correct:false, why:"Sodium bicarbonate is a non-fluoride abrasive and pH-raising agent (slide 19)."},
+  {t:"Sodium monofluorophosphate", correct:true, why:"Slide 17 lists Na2PO3F, SnF2 and NaF as fluoride toothpastes or gels."},
+  {t:"Calcium sodium phosphosilicate", correct:false, why:"CSPS is a non-fluoride bioactive glass (slide 19)."},
+  {t:"Nanohydroxyapatite", correct:false, why:"nHA is a non-fluoride remineralizer (slide 19)."}],
+ teach:"Slide 17: fluoride toothpastes or gels contain Na2PO3F (sodium monofluorophosphate), SnF2 (stannous fluoride) or NaF (sodium fluoride).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slides 17, 19"},
+
+{id:"FKB-016", skill:"adverse", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"fluor", concept:"fkb-fluorosis-level",
+ tags:["foundation", "recall", "fact"], source:"both",
+ stem:"Fluoride above which level can cause enamel fluorosis?",
+ options:[
+  {t:"Above 0.5 mg/L", correct:false, why:"Slide 18 gives a higher level, more than 2 mg/L."},
+  {t:"Above 1 mg/L", correct:false, why:"Slide 18 gives more than 2 mg/L."},
+  {t:"Above 2 mg/L", correct:true, why:"Slide 18: too much fluoride (>2 mg/L) can cause enamel fluorosis; he called it a number from old literature (T@21523)."},
+  {t:"Above 10 mg/L", correct:false, why:"Slide 18 gives more than 2 mg/L."}],
+ teach:"Slide 18: more than 2 mg/L fluoride can cause enamel fluorosis, seen as white spots that can later turn brown (T@21523, T@21829).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 18; T@21523 11/18"},
+
+{id:"FKB-017", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"fluor", concept:"fkb-fluoride-mineralization",
+ tags:["foundation", "recall", "mechanism"], source:"slide",
+ stem:"Besides forming fluorapatite, fluoride ions in toothpaste enhance which process?",
+ options:[
+  {t:"Plaque formation", correct:false, why:"Fluoride helps prevent decay; slide 18 lists mineral deposition."},
+  {t:"Mineral deposition", correct:true, why:"Slide 18: fluoride forms fluorapatite from hydroxyapatite and enhances mineral deposition."},
+  {t:"Bacterial acid production", correct:false, why:"Slide 18 does not list effects on bacterial acids."},
+  {t:"Enamel erosion by acid", correct:false, why:"Fluoride makes enamel more resistant to acid erosion (slide 17)."}],
+ teach:"Slide 18: fluoride ions form fluorapatite from hydroxyapatite and enhance mineral deposition (mineralization).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 18"},
+
+{id:"FKB-018", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"nonf", concept:"fkb-nahco3-role",
+ tags:["foundation", "recall", "class"], source:"both",
+ stem:"Sodium bicarbonate in a toothpaste acts as which kind of agent?",
+ options:[
+  {t:"A bioactive glass-type agent", correct:false, why:"That describes calcium sodium phosphosilicate (slide 19)."},
+  {t:"A reactive calcium phosphate salt", correct:false, why:"That describes amorphous calcium phosphate (slide 19)."},
+  {t:"A fluoride-releasing agent", correct:false, why:"Sodium bicarbonate is a non-fluoride ingredient (slide 19)."},
+  {t:"An abrasive and pH-raising agent", correct:true, why:"Slide 19: NaHCO3 is an abrasive and mouth-pH elevating agent; T@22690."}],
+ teach:"Slide 19: sodium bicarbonate is an abrasive that also raises mouth pH, neutralizing acid (T@22690).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 19; T@22690 11/18"},
+
+{id:"FKB-019", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"nonf", concept:"fkb-nha-bond",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Nanohydroxyapatite crystals in toothpaste bond to which mineral?",
+ options:[
+  {t:"Fluorapatite", correct:false, why:"Slide 19 says nHA crystals bond to hydroxyapatite."},
+  {t:"Calcium carbonate", correct:false, why:"Slide 19 names hydroxyapatite."},
+  {t:"Hydroxyapatite", correct:true, why:"Slide 19: the 50–1000 nm nHA crystals bond to hydroxyapatite."},
+  {t:"Hydroxycarbonate apatite", correct:false, why:"HCA is what calcium sodium phosphosilicate deposits (slide 19)."}],
+ teach:"Slide 19: 10% nanohydroxyapatite (nHA), 50–1000 nm crystals, bond to the hydroxyapatite of enamel.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 19"},
+
+{id:"FKB-020", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"nonf", concept:"fkb-nha-size",
+ tags:["foundation", "recall", "fact"], source:"slide",
+ stem:"What crystal size is given for nanohydroxyapatite in toothpaste?",
+ options:[
+  {t:"5–10 nm", correct:false, why:"Slide 19 gives 50–1000 nm."},
+  {t:"50–1000 nm", correct:true, why:"Slide 19: nanohydroxyapatite (10% nHA) has 50–1000 nm crystals."},
+  {t:"5–10 µm", correct:false, why:"Slide 19 gives nanometer-sized crystals, 50–1000 nm."},
+  {t:"50–100 µm", correct:false, why:"Slide 19 gives 50–1000 nm."}],
+ teach:"Slide 19: 10% nanohydroxyapatite has crystals of 50–1000 nm that bond to hydroxyapatite.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 19"},
+
+{id:"FKB-021", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"nonf", concept:"fkb-csps-hca",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Calcium sodium phosphosilicate reacts with oral fluids to deposit which material?",
+ options:[
+  {t:"Fluorapatite crystals on enamel", correct:false, why:"Fluorapatite comes from fluoride ions acting on hydroxyapatite (slide 17)."},
+  {t:"Calcium fluoride deposits on enamel", correct:false, why:"Slide 19 names crystalline hydroxycarbonate apatite."},
+  {t:"Hydroxycarbonate apatite (HCA)", correct:true, why:"Slide 19: CSPS reacts with oral fluids to deposit crystalline hydroxycarbonate apatite (HCA)."},
+  {t:"Amorphous silica glass layer", correct:false, why:"Slide 19 names HCA as the deposit."}],
+ teach:"Slide 19: CSPS is a bioactive glass that reacts with oral fluids to deposit crystalline hydroxycarbonate apatite (HCA).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 19"},
+
+{id:"FKB-022", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"nonf", concept:"fkb-acp-ions",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Amorphous calcium phosphate releases which ions on contact with saliva?",
+ options:[
+  {t:"Na+ and F− ions", correct:false, why:"Slide 19 gives Ca2+ and PO4 ions; the fluoride sources are on slide 17."},
+  {t:"Sn2+ and Cl− ions", correct:false, why:"Slide 19 gives Ca2+ and PO4 ions."},
+  {t:"Ca2+ and HCO3− ions", correct:false, why:"Slide 19 gives phosphate (PO4), not bicarbonate."},
+  {t:"Ca2+ and PO4 ions", correct:true, why:"Slide 19: ACP is a reactive salt mixture that releases Ca2+ and PO4 ions to remineralize enamel."}],
+ teach:"Slide 19: amorphous calcium phosphate (ACP) releases Ca2+ and PO4 ions on contact with saliva to remineralize enamel (T@24358).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 19; T@24358 11/18"},
+
+{id:"FKB-023", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-nahco3-rinse",
+ tags:["foundation", "recall", "mechanism"], source:"both",
+ stem:"What does a sodium bicarbonate mouth rinse do to saliva pH?",
+ options:[
+  {t:"Lowers the saliva pH", correct:false, why:"Bicarbonate is basic; slide 20 gives raised saliva pH and less growth of acidic bacteria."},
+  {t:"Raises the saliva pH", correct:true, why:"Slide 20: NaHCO3 raises saliva pH and lowers growth of acidic bacteria; T@22690."},
+  {t:"Leaves the pH unchanged", correct:false, why:"Slide 20 lists the rinse's effect on saliva pH as an increase."},
+  {t:"Locks it at the acidic level", correct:false, why:"Slide 20 gives a pH increase."}],
+ teach:"Slide 20: a sodium bicarbonate rinse raises saliva pH and reduces growth of acidic bacteria (T@22690).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 20; T@22690 11/18"},
+
+{id:"FKB-024", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-listerine",
+ tags:["foundation", "recall", "fact"], source:"both",
+ stem:"Which ingredient is in Listerine mouth rinse, as named in lecture?",
+ options:[
+  {t:"Chlorhexidine gluconate", correct:false, why:"Chlorhexidine is a separate biguanide rinse (slide 21), not among the Listerine ingredients on slide 20."},
+  {t:"Benzocaine (anesthetic)", correct:false, why:"Benzocaine is a gel or combination anesthetic (slide 20), not a Listerine ingredient there."},
+  {t:"Carbamide peroxide (10%)", correct:false, why:"Carbamide peroxide 10% is the canker sore rinse (slide 20), listed separately from Listerine."},
+  {t:"Thymol (antiseptic)", correct:true, why:"Slide 20: Listerine contains thymol, eucalyptol, methyl salicylate and menthol; T@25538."}],
+ teach:"Slide 20: Listerine contains thymol, eucalyptol, methyl salicylate and menthol, a mixture of antiseptic and anti-inflammatory agents (T@25538).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 20; T@25538 11/18"},
+
+{id:"FKB-025", skill:"pk", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-benzo-cyp",
+ tags:["foundation", "recall", "pk"], source:"slide",
+ stem:"Which enzymes convert benzocaine to its hydroxylamine metabolite?",
+ options:[
+  {t:"Esterase enzymes", correct:false, why:"Slide 20 shows CYPs forming the hydroxylamine."},
+  {t:"Catalase enzyme", correct:false, why:"Catalase acts on hydrogen peroxide (slide 8)."},
+  {t:"Carbonic anhydrase enzyme", correct:false, why:"Carbonic anhydrase handles CO2 and water; slide 20 shows CYPs."},
+  {t:"Cytochrome P450 (CYPs)", correct:true, why:"Slide 20: CYPs convert benzocaine to the hydroxylamine linked to methemoglobinemia."}],
+ teach:"Slide 20: CYP enzymes oxidize benzocaine's amine to a hydroxylamine, the metabolite linked to methemoglobinemia.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 20"},
+
+{id:"FKB-026", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-chx-class",
+ tags:["foundation", "recall", "class"], source:"both",
+ stem:"Chlorhexidine gluconate is which type of salt?",
+ options:[
+  {t:"A pyridinium salt", correct:false, why:"Cetylpyridinium chloride is the pyridinium salt (slide 21)."},
+  {t:"A biguanide salt", correct:true, why:"Slide 21: chlorhexidine gluconate is a biguanide salt, cationic at physiological pH; T@28058."},
+  {t:"A carbamate salt", correct:false, why:"Slide 21 gives biguanide."},
+  {t:"A sulfonate salt", correct:false, why:"A sulfonate is the anionic group of docusate (slide 7), not of chlorhexidine."}],
+ teach:"Slide 21: chlorhexidine gluconate is a biguanide salt, cationic at physiological pH; cetylpyridinium chloride is a cationic pyridinium salt (T@28058).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 21; T@28058 11/18"},
+
+{id:"FKB-027", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-rinse-binding",
+ tags:["foundation", "recall", "mechanism"], source:"slide",
+ stem:"How do the cationic mouth rinses first bind the bacterial cell wall?",
+ options:[
+  {t:"By electrostatic binding", correct:true, why:"Slide 21: they electrostatically bind to the bacterial cell wall."},
+  {t:"By forming covalent bonds", correct:false, why:"Slide 21 gives electrostatic binding."},
+  {t:"By cleaving the wall with an enzyme", correct:false, why:"Slide 21 gives binding and tail insertion, not enzyme action."},
+  {t:"By releasing oxygen bubbles", correct:false, why:"Oxygen bubbling is the action of carbamide peroxide (slide 8)."}],
+ teach:"Slide 21: chlorhexidine and cetylpyridinium bind electrostatically to the bacterial cell wall, then their lipophilic tails insert into it.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 21"},
+
+{id:"FKB-028", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-rinse-tails",
+ tags:["foundation", "recall", "mechanism"], source:"slide",
+ stem:"What do the lipophilic tails of chlorhexidine and cetylpyridinium do once inserted in the bacterial cell wall?",
+ options:[
+  {t:"Seal the wall against acid", correct:false, why:"Slide 21 says the tails disrupt cell wall integrity."},
+  {t:"Disrupt cell wall integrity", correct:true, why:"Slide 21: the lipophilic tails insert into the wall and disrupt its integrity."},
+  {t:"Deposit hydroxycarbonate apatite", correct:false, why:"HCA is deposited by calcium sodium phosphosilicate (slide 19)."},
+  {t:"Release hydrogen peroxide", correct:false, why:"Hydrogen peroxide comes from carbamide peroxide (slide 8)."}],
+ teach:"Slide 21: the cationic head binds the wall electrostatically and the lipophilic tail inserts into it, disrupting cell wall integrity.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 21"},
+
+{id:"FKB-029", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-imidazoline",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Which description fits an imidazoline?",
+ options:[
+  {t:"A five-membered ring with N-H and C=N nitrogens", correct:true, why:"Slide 27 draws the imidazoline ring: five members, N-H and C=N, two saturated carbons."},
+  {t:"A carbonyl carbon bonded to NH2 and O-CH3", correct:false, why:"That is a carbamate (slide 27)."},
+  {t:"A sulfur with two oxygens bonded to an N-H", correct:false, why:"That is a sulfonamide (slide 27)."},
+  {t:"Four fused rings: three six-membered, one five-membered", correct:false, why:"That is the steroid skeleton (slide 27)."}],
+ teach:"Slide 27 shows the ophthalmic drug functional groups: imidazoline, sulfone, sulfonamide, aryloxypropanolamine, carbamate, ester, a prostanoic skeleton and a steroid skeleton.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 27"},
+
+{id:"FKB-030", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-sulfonamide",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Which description fits a sulfonamide?",
+ options:[
+  {t:"A five-membered ring with two nitrogens", correct:false, why:"That is the imidazoline ring (slide 27)."},
+  {t:"A carbonyl carbon bonded to NH2 and O-CH3", correct:false, why:"That is a carbamate (slide 27)."},
+  {t:"A carbonyl carbon bonded to a carbon and an O-alkyl", correct:false, why:"That is an ester (slide 27)."},
+  {t:"A sulfur with two oxygens, a carbon and an N-H", correct:true, why:"Slide 27 draws the sulfonamide: S(=O)2 bonded to carbon and to N-H (the sulfone has carbon on both sides)."}],
+ teach:"Slide 27: a sulfonamide is S(=O)2 bonded to a carbon and an N-H; the drawn sulfone has carbons on both sides of the sulfur.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 27"},
+
+{id:"FKB-031", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-carbamate",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Which description fits a carbamate?",
+ options:[
+  {t:"A carbonyl carbon bonded to NH2 and O-CH3", correct:true, why:"Slide 27 draws the carbamate as H2N-C(=O)-O-CH3."},
+  {t:"A carbonyl carbon bonded to CH3 and O-CH3", correct:false, why:"That is an ester (slide 27)."},
+  {t:"A sulfur with two oxygens bonded to a carbon and an N-H", correct:false, why:"That is a sulfonamide (slide 27)."},
+  {t:"A benzene ring joined by O to a propanolamine chain", correct:false, why:"That is the aryloxypropanolamine (slide 27)."}],
+ teach:"Slide 27: a carbamate is H2N-C(=O)-O-CH3; the ester drawn beside it has CH3 in place of NH2.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 27"},
+
+{id:"FKB-032", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-steroid",
+ tags:["foundation", "recall", "chem"], source:"slide",
+ stem:"Which skeleton is the steroid drawn among the ophthalmic drug groups?",
+ options:[
+  {t:"A single five-membered ring with two long chains", correct:false, why:"That is the prostanoic acid skeleton of the prostaglandin analogs (slide 27)."},
+  {t:"Two six-membered rings joined through an oxygen atom", correct:false, why:"Slide 27 shows no such skeleton."},
+  {t:"A benzene ring bonded to an imidazoline ring", correct:false, why:"That is the aryl imidazoline of the alpha 2 agonists (slide 31)."},
+  {t:"Three six-membered rings and one five-membered ring", correct:true, why:"Slide 27 draws the steroid as four fused rings, three six-membered and one five-membered, with two methyl groups."}],
+ teach:"Slide 27: the steroid skeleton is four fused rings (three six-membered, one five-membered) with two methyl groups; the prostanoic skeleton is one five-membered ring with two chains.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slides 27, 31"},
+
+{id:"FKB-033", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"gl", concept:"fkb-gl-adrenergic",
+ tags:["foundation", "recall", "class"], source:"slide",
+ stem:"Which pair of adrenergic drug classes is listed for glaucoma?",
+ options:[
+  {t:"Alpha 1 agonists and beta agonists", correct:false, why:"Slide 28 lists alpha 2 agonists and beta antagonists."},
+  {t:"Alpha 2 agonists and beta antagonists", correct:true, why:"Slide 28: adrenergic agents for glaucoma are alpha 2 agonists and beta antagonists."},
+  {t:"Alpha 2 antagonists and beta agonists", correct:false, why:"Slide 28 lists the reverse pairing: alpha 2 agonists and beta antagonists."},
+  {t:"Alpha 1 antagonists and beta agonists", correct:false, why:"Slide 28 lists alpha 2 agonists and beta antagonists."}],
+ teach:"Slide 28 glaucoma treatments: adrenergic agents (alpha 2 agonists, beta antagonists), carbonic anhydrase inhibitors, cholinergic agents, PG receptor agonists, Rho kinase inhibitors and cannabinoids (asterisk).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 28"},
+
+{id:"FKB-034", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"gl", concept:"fkb-gl-rock",
+ tags:["foundation", "recall", "class"], source:"slide",
+ stem:"Which drug class is listed among the glaucoma treatments?",
+ options:[
+  {t:"H1 antihistamines", correct:false, why:"H1 antihistamines treat allergic conjunctivitis, not glaucoma (slide 28 list)."},
+  {t:"Mast cell stabilizers", correct:false, why:"Mast cell stabilizers are allergy drugs, not in the slide 28 glaucoma list."},
+  {t:"Topical glucocorticoids", correct:false, why:"Glucocorticoids are not a glaucoma treatment on slide 28 and can raise eye pressure."},
+  {t:"Rho kinase inhibitors", correct:true, why:"Slide 28 lists Rho kinase inhibitor(s) among the glaucoma treatments."}],
+ teach:"Slide 28 lists adrenergic agents, carbonic anhydrase inhibitors, cholinergic agents, PG receptor agonists, Rho kinase inhibitors and cannabinoids (asterisk).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 28"},
+
+{id:"FKB-035", skill:"pk", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"adme", concept:"fkb-cornea-sandwich",
+ tags:["foundation", "recall", "pk"], source:"both",
+ stem:"The cornea is built as which layered sandwich?",
+ options:[
+  {t:"Water/lipid/water", correct:false, why:"Slide 29 gives lipid/water/lipid."},
+  {t:"Protein/lipid/protein", correct:false, why:"Slide 29 gives lipid/water/lipid."},
+  {t:"Lipid/water/lipid", correct:true, why:"Slide 29: the cornea is a lipid/water/lipid sandwich; T@42974."},
+  {t:"Water/water/lipid", correct:false, why:"Slide 29 gives lipid/water/lipid."}],
+ teach:"Slide 29: the cornea is a lipid/water/lipid sandwich, so less drug enters through it than through the conjunctiva (T@42974).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 29; T@42974 11/18"},
+
+{id:"FKB-036", skill:"pk", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"adme", concept:"fkb-more-entry",
+ tags:["foundation", "recall", "pk"], source:"both",
+ stem:"Which ocular tissue allows more drug entry?",
+ options:[
+  {t:"Lens tissue", correct:false, why:"Slide 29 names the cornea and conjunctiva as the absorption routes."},
+  {t:"Vitreous humor", correct:false, why:"Slide 29 names the cornea and conjunctiva as the absorption routes."},
+  {t:"Retinal tissue", correct:false, why:"Slide 29 names the cornea and conjunctiva as the absorption routes."},
+  {t:"Conjunctiva", correct:true, why:"Slide 29: conjunctiva means more drug entry, cornea less; T@43688."}],
+ teach:"Slide 29: drugs are absorbed via the cornea (less entry) and the conjunctiva (more entry, with influx and efflux transporters and esterase/CYP enzymes).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 29; T@43688 11/18"},
+
+{id:"FKB-037", skill:"pk", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"adme", concept:"fkb-conj-enzymes",
+ tags:["foundation", "recall", "pk"], source:"slide",
+ stem:"Which enzymes in the conjunctiva can metabolize drugs?",
+ options:[
+  {t:"Esterase and CYP enzymes", correct:true, why:"Slide 29: the conjunctiva has esterase and CYP enzymes."},
+  {t:"Catalase and carbonic anhydrase", correct:false, why:"Slide 29 lists esterase and CYP enzymes for the conjunctiva."},
+  {t:"Acetylcholinesterase and MAO", correct:false, why:"Slide 29 lists esterase and CYP enzymes."},
+  {t:"Kinases and phosphatases", correct:false, why:"Slide 29 lists esterase and CYP enzymes."}],
+ teach:"Slide 29: the conjunctiva has influx and efflux transporters and esterase/CYP enzymes, and more drug enters through it.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 29"},
+
+{id:"FKB-038", skill:"pk", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"adme", concept:"fkb-lipo-cornea",
+ tags:["foundation", "recall", "pk"], source:"both",
+ stem:"Which route is the primary entry for small lipophilic eye drugs?",
+ options:[
+  {t:"The conjunctiva", correct:false, why:"Slide 30: hydrophilic drugs enter via the conjunctiva."},
+  {t:"The corneal route", correct:true, why:"Slide 30: lipophilic drugs enter via the cornea; T@45099."},
+  {t:"The lacrimal duct", correct:false, why:"Slide 30 names the cornea and conjunctiva as the entry routes."},
+  {t:"The eyelid margin", correct:false, why:"Slide 30 names the cornea and conjunctiva as the entry routes."}],
+ teach:"Slide 30: lipophilic drugs enter via the cornea, hydrophilic drugs via the conjunctiva; he said small lipophilic and large hydrophilic (T@45099).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 30; T@45099 11/18"},
+
+{id:"FKB-039", skill:"pk", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"adme", concept:"fkb-hydro-conj",
+ tags:["foundation", "recall", "pk"], source:"both",
+ stem:"Which route is the primary entry for large hydrophilic eye drugs?",
+ options:[
+  {t:"The conjunctival route", correct:true, why:"Slide 30: hydrophilic drugs enter via the conjunctiva; T@45099."},
+  {t:"The corneal route", correct:false, why:"Slide 30: lipophilic drugs enter via the cornea."},
+  {t:"The lacrimal duct", correct:false, why:"Slide 30 names the cornea and conjunctiva as the entry routes."},
+  {t:"The eyelid margin", correct:false, why:"Slide 30 names the cornea and conjunctiva as the entry routes."}],
+ teach:"Slide 30: hydrophilic drugs enter via the conjunctiva, lipophilic drugs via the cornea (T@45099).",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 30; T@45099 11/18"},
+
+{id:"FKB-040", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-a2", sub:"class", concept:"fkb-brimo-class",
+ tags:["foundation", "recall", "class"], source:"slide",
+ stem:"Brimonidine tartrate belongs to which chemical class?",
+ options:[
+  {t:"Aryloxypropanolamine", correct:false, why:"Aryloxypropanolamines are the beta antagonists such as timolol (slide 33)."},
+  {t:"Sulfonamide class", correct:false, why:"Sulfonamides are the carbonic anhydrase inhibitors (slides 36–38)."},
+  {t:"Imidazoline class", correct:true, why:"Slide 31 lists brimonidine with clonidine and apraclonidine as imidazolines."},
+  {t:"Carbamate class", correct:false, why:"Carbamates are among the cholinergics (slide 40)."}],
+ teach:"Slide 31: clonidine, apraclonidine and brimonidine are imidazoline alpha 2 receptor agonists that lower aqueous humor production and raise outflow.",
+ cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 31"}
+);
