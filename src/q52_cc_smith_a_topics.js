@@ -7,7 +7,7 @@ TOPIC_DECKS.push(
    topics:['sa-hist', 'sa-ah', 'sa-gen', 'sa-mc', 'sa-lt', 'sa-dec']});
 
 TOPICS.push(
- {id:'sa-hist', name:'Histamine: sources, release and receptors', prof:'Smith',
+ {id:'sa-hist', name:'Histamine: sources, release, receptors', prof:'Smith',
   cite:'slides 7–11 · taught 11/24', subs:[
    {id:'where',   name:'Where histamine is stored and what it does there', cite:'slide 7'},
    {id:'release', name:'How histamine is released', cite:'slides 8–9'},
@@ -18,7 +18,7 @@ TOPICS.push(
    {id:'uses', name:'What each generation is used for', cite:'slide 6'},
    {id:'inv',  name:'Inverse agonism at the H1 receptor', cite:'slide 12'},
    {id:'msc',  name:'Mast cell stabilization', cite:'slide 13'}]},
- {id:'sa-gen', name:'First and second generation antihistamines', prof:'Smith',
+ {id:'sa-gen', name:'First vs second generation antihistamines', prof:'Smith',
   cite:'slides 14–20 · taught 11/24', subs:[
    {id:'diff',  name:'How the generations differ', cite:'slide 14'},
    {id:'pd',    name:'Extra receptor actions of the first generation', cite:'slides 15–16'},
@@ -28,11 +28,11 @@ TOPICS.push(
   cite:'slides 22–25 · taught 11/24', subs:[
    {id:'crom', name:'Cromolyn sodium, the nasal mast cell stabilizer', cite:'slides 22–23'},
    {id:'cs',   name:'Corticosteroids in allergic conditions', cite:'slide 25'}]},
- {id:'sa-lt', name:'Montelukast, the leukotriene receptor antagonist', prof:'Smith',
+ {id:'sa-lt', name:'Montelukast (leukotriene antagonist)', prof:'Smith',
   cite:'slides 26–28 · taught 11/24', subs:[
    {id:'path', name:'Leukotrienes and what they do', cite:'slide 27'},
    {id:'mont', name:'Montelukast: target, ages, dosing, adverse effects', cite:'slide 28'}]},
- {id:'sa-dec', name:'Decongestants: nasal vessels and alpha agonists', prof:'Smith',
+ {id:'sa-dec', name:'Decongestants and alpha agonists', prof:'Smith',
   cite:'slides 29–37 · taught 11/24', subs:[
    {id:'nose',   name:'Nasal vessels and the alpha receptors', cite:'slides 30–32'},
    {id:'uses',   name:'Approved uses', cite:'slide 33'},

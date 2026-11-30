@@ -13,7 +13,7 @@ TOPICS.push(
    {id:'type1', name:'Type 1 allergy and what histamine does', cite:'slide 4'},
    {id:'bios',  name:'Histamine made from L-histidine; release from mast cells', cite:'slide 5'},
    {id:'pharm', name:'The three groups of allergy drugs', cite:'slide 6'}]},
- {id:'ka-h1', name:'Antihistamines: first and second generation', prof:'Sikazwe',
+ {id:'ka-h1', name:'Antihistamines: two generations', prof:'Sikazwe',
   cite:'slides 7–9, 15–16', subs:[
    {id:'gens', name:'Two generations and their chemical classes', cite:'slide 7'},
    {id:'g1act', name:'First-generation actions: sedating, non-selective', cite:'slide 8'},
