@@ -140,7 +140,7 @@ mk('KA2-015','ka-g2','sar','chem',['hard','reasoning'],'ka-h-sar-primary',
  ['A terminal tertiary nitrogen','Slide 21: terminal 3° N.'],
  ['Aryl groups that are free or fused','Met: two aryl groups are allowed free or fused (slide 21).'],
  ['An alkyl or alkene linker','Met: the alkyl linker fits slide 21.'],
- ['Small to bulkier R-groups on N','A primary amine has no R-groups on N, but the failed requirement is the tertiary nitrogen itself.']],
+ ['A linker that may be branched or cyclic','Met: slide 21 allows the alkyl linker to be branched or cyclic.']],
  'Slide 21 SAR: terminal tertiary N; Ar groups (free or fused); alkyl or alkene linker (branched or cyclic); small to bulkier R-groups on N.', 'slide 21'),
 
 mk('KA2-016','ka-g2','sar','chem',['hard','reasoning'],'ka-h-sar-fused',
