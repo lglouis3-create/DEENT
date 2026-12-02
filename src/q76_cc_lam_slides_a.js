@@ -143,7 +143,7 @@ QUESTIONS.push(
  cite:"(Lam_AllergicRhinitis_slides.pdf) slides 12–13, 16–19; AllergicRhinitis.pdf slides 3–4; T@60700 12/01"},
 
 {id:"LAS-012", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"cases", concept:"las-012-cat-plan-poll",
- tags:["case", "poll"], source:'slide',
+ tags:["case", "poll"], source:'both',
  stem:"The same patient sneezes and has a runny nose and itchy eyes only when visiting a sister with a cat; sleep and daily activities are not affected. What would you recommend for treatment of the allergic rhinitis?",
  options:[
   {t:"Pseudoephedrine", correct:false, why:"A decongestant is added only for congestion, which she does not have."},
@@ -151,24 +151,24 @@ QUESTIONS.push(
   {t:"Oxymetazoline", correct:false, why:"A topical decongestant is for congestion only and is limited to a few days."},
   {t:"Fluticasone", correct:false, why:"The updated regimen lists the intranasal steroid after the antihistamine for episodic AR; it takes 1 to 2 weeks."},
  ],
- teach:"Episodic AR (updated regimen): oral or intranasal antihistamine, then intranasal steroid; add a decongestant for congestion.",
- cite:"(Lam_AllergicRhinitis_slides.pdf) slides 44–47; Lam_AR_InitialRegimen_updated.pdf page 5; AllergicRhinitis.pdf slide 13"},
+ teach:"Episodic AR (updated regimen): oral or intranasal antihistamine, then intranasal steroid; add a decongestant for congestion. She worked this case on 12/02: episodic, and mild or moderate does not change the plan; loratadine is the antihistamine (T@13297, T@13550 12/02).",
+ cite:"(Lam_AllergicRhinitis_slides.pdf) slides 44–47; Lam_AR_InitialRegimen_updated.pdf page 5; AllergicRhinitis.pdf slide 13; T@13297, T@13550 12/02"},
 
 {id:"LAS-013", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"cases", concept:"las-013-spring-plan-poll",
  tags:["case", "poll"], source:'both',
  stem:"A patient has a runny nose, nasal congestion and sneezing every spring, daily through the season, and cannot sleep or walk the dog. What would you recommend as the initial treatment of the allergic rhinitis?",
  options:[
   {t:"Budesonide and azelastine", correct:true, why:"Persistent moderate-severe AR: 1st line is an intranasal steroid plus an intranasal antihistamine (updated regimen; class poll 100%, slide 43)."},
-  {t:"Fluticasone and triamcinolone", correct:false, why:"Two intranasal steroids are duplicate therapy."},
-  {t:"Pseudoephedrine and oxymetazoline", correct:false, why:"Two decongestants treat congestion only and do not treat sneezing or runny nose."},
-  {t:"Diphenhydramine and pseudoephedrine", correct:false, why:"Neither is an intranasal steroid, the base of persistent AR therapy."},
+  {t:"Fluticasone and triamcinolone", correct:false, why:"Two intranasal steroids are duplicate therapy (T@11793 12/02)."},
+  {t:"Pseudoephedrine and oxymetazoline", correct:false, why:"An oral and an intranasal decongestant are duplicate therapy: same action, same use (T@11976 12/02); neither treats sneezing or runny nose."},
+  {t:"Diphenhydramine and pseudoephedrine", correct:false, why:"A first-generation antihistamine has more risk than benefit in AR, and there is no steroid (T@12223, T@12526 12/02)."},
  ],
- teach:"Congestion on top of the regimen can take an oral or topical decongestant.",
- cite:"(Lam_AllergicRhinitis_slides.pdf) slides 39, 42–43; Lam_AR_InitialRegimen_updated.pdf page 4; AllergicRhinitis.pdf slide 13; T@90967 12/01"},
+ teach:"Her case 1 on 12/02 (handout page 13): classify first (persistent, moderate-severe), recall the classes (intranasal steroid plus intranasal antihistamine, plus a decongestant for the congestion), then match the options. She said the full answer adds a decongestant and this option is from an old slide (T@9715, T@10206, T@10999 12/02). Her tip: answer before looking at the options (T@9416 12/02).",
+ cite:"(Lam_AllergicRhinitis_slides.pdf) slides 39, 42–43; Lam_AR_InitialRegimen_updated.pdf page 4; AllergicRhinitis.pdf slide 13; T@90967 12/01; T@9923, T@11793 12/02"},
 
 {id:"LAS-014", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"las-014-int-modsev-list",
  tags:["hard", "two-facts"], source:'slide',
- stem:"A patient has sneezing and itching 2 days a week for 3 weeks, and it keeps her from working. Which regimen is on Dr. Lam's updated list for this classification?",
+ stem:"A patient has sneezing and itching 2 days a week for 3 weeks, and it keeps her from working. Which initial regimen fits her?",
  options:[
   {t:"Intranasal steroid plus intranasal antihistamine", correct:true, why:"Two days a week for 3 weeks with impaired activity is intermittent moderate-severe; the updated regimen lists INS, oral AH or INAH, or INAH + INS."},
   {t:"An oral decongestant taken alone for two weeks", correct:false, why:"Decongestants are added for congestion only, and oral use is short term."},
@@ -180,7 +180,7 @@ QUESTIONS.push(
 
 {id:"LAS-015", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"conj", concept:"las-015-conj-addon",
  tags:["hard", "case"], source:'slide',
- stem:"A patient with itchy, watery eyes and no nasal symptoms has used artificial tears with ketotifen eye drops for a week and still itches. What does Dr. Lam's updated regimen add?",
+ stem:"A patient with itchy, watery eyes and no nasal symptoms has used artificial tears with ketotifen eye drops for a week and still itches. What is added next?",
  options:[
   {t:"An oral antihistamine", correct:true, why:"Updated regimen, conjunctivitis only: artificial tears plus an ocular antihistamine/mast cell stabilizer, add-on oral antihistamine."},
   {t:"An intranasal steroid spray", correct:false, why:"The conjunctivitis-only page lists no nasal steroid."},
@@ -199,18 +199,18 @@ QUESTIONS.push(
   {t:"Oral decongestant every 4 to 6 hours", correct:false, why:"Decongestants are added only for congestion."},
   {t:"Montelukast tablet at bedtime", correct:false, why:"She called montelukast usually a last line agent."},
  ],
- teach:"Episodic: symptoms on exposure to an allergen that is not part of the person's environment.",
- cite:"(Lam_AR_InitialRegimen_updated.pdf) page 5; AllergicRhinitis.pdf slides 4, 12; T@88767 12/01"},
+ teach:"Episodic: symptoms on exposure to an allergen that is not part of the person's environment. An antihistamine first for its quick onset; add an intranasal steroid if she will be exposed many times (T@7495, T@8048 12/02).",
+ cite:"(Lam_AR_InitialRegimen_updated.pdf) page 5; AllergicRhinitis.pdf slides 4, 12; T@88767 12/01; T@7495, T@8048 12/02"},
 
 {id:"LAS-017", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"cases", concept:"las-017-flut-day5-add",
- tags:["hard", "case", "two-facts"], source:'slide',
- stem:"A 27-year-old with moderate persistent AR diagnosed by the PCP has used fluticasone propionate 2 sprays each nostril once daily for 5 days with no meaningful relief. Which adjustment fits her updated regimen?",
+ tags:["hard", "case", "two-facts"], source:'both',
+ stem:"A 27-year-old with moderate persistent AR diagnosed by the PCP has used fluticasone propionate 2 sprays each nostril once daily for 5 days with no meaningful relief. Which adjustment fits best?",
  options:[
-  {t:"Add an intranasal antihistamine such as azelastine", correct:true, why:"Persistent moderate-severe AR starts with an intranasal steroid plus an intranasal antihistamine; azelastine acts in about 15 minutes while the steroid needs 1 to 2 weeks."},
+  {t:"Add an intranasal antihistamine such as azelastine", correct:true, why:"Her answer on 12/02: not enough time on the steroid (full effect at about 14 days), so add an oral or intranasal antihistamine bridge, such as azelastine (T@17540, T@17742, T@19060 12/02)."},
   {t:"Switch to triamcinolone nasal spray each morning", correct:false, why:"Another intranasal steroid has the same 1 to 2 week onset and leaves out the antihistamine."},
   {t:"Increase fluticasone to 4 sprays in each nostril", correct:false, why:"Fluticasone propionate is 1 to 2 sprays each nostril daily; a higher dose does not speed it."},
   {t:"Add oxymetazoline spray daily for the next 2 weeks", correct:false, why:"Topical decongestants are limited to a few days because of rebound congestion."},
  ],
- teach:"Slide 53 prints this case without a key; the problem category (Task 1) is not keyed here.",
- cite:"(Lam_AllergicRhinitis_slides.pdf) slides 24–25, 29, 39, 53; Lam_AR_InitialRegimen_updated.pdf page 4; AllergicRhinitis.pdf slides 6, 8, 15"}
+ teach:"Slide 53 prints this case without a key; she worked it on 12/02 as case 4. The problem: not enough duration for the steroid. The fix: an oral antihistamine (loratadine, desloratadine, cetirizine, fexofenadine) or an intranasal one (azelastine) until the steroid works (T@17540, T@19060 12/02).",
+ cite:"(Lam_AllergicRhinitis_slides.pdf) slides 24–25, 29, 39, 53; Lam_AR_InitialRegimen_updated.pdf page 4; AllergicRhinitis.pdf slides 6, 8, 15; T@17540, T@17742 12/02"}
 );

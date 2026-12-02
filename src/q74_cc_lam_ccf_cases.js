@@ -1,7 +1,9 @@
 /* q74_cc_lam_ccf_cases.js: CASE items for Dr. Lam's "Cough, Cold, and Fever" lecture (Exam 4; lectures 12/02 and 12/03). Ids LCC-*. Topics lc-* (q67_cc_lam_b_topics.js).
    Her exam problems are a short case with two drop-down blanks (Louis, 2026-12-02). LCC-001..016 are one multiple-choice item per blank of the eight drop-down cases
    in the Guides (guide_ex4_lnc.js, cases 1-8, in order; same key). LCC-017..030 are further case items built on her slides.
-   Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); no transcript of her lectures exists yet, so every item is source:'slide'.
+   Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); items were written before a transcript existed.
+   12/02 transcript (src/decks/DEENT_Lecture_12.02_transcript.txt, gitignored; her cold and cough part runs from about T@22,900 to the end, which stops
+   mid-sentence at first-generation antihistamine cautions): items she spoke to carry a T@<offset> 12/02 cite and source:'both'; the others stay source:'slide'.
    Left out on purpose (conflicts inside her slides; none is keyed):
    Checked 2026-12-02 against her full deck Lam_CoughColdFever_slides.pdf (101 slides): (1), (3) and (6) are settled there and keyed in q77_cc_lam_slides_b.js (LCS-005, LCS-009,
    LCS-011, LCS-012); LCC-014's adult acetaminophen distractor now shows 325-650 mg (deck slide 90; handout 325-1,000 mg, still open).
@@ -21,7 +23,7 @@ function mk(id, topic, sub, skill, tags, concept, stem, opts, teach, cite) {
   const rest = opts.slice(1).map(o => ({t:o[0], correct:false, why:o[1]}));
   const options = rest.slice();
   options.splice(k, 0, {t:opts[0][0], correct:true, why:opts[0][1]});
-  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lcc-' + concept, tags, source:'slide',
+  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lcc-' + concept, tags, source:/T@/.test(cite) ? 'both' : 'slide',
           stem, options, teach, cite: D + ' ' + cite};
 }
 const C1 = 'A 26-year-old started 3 days ago with a sore throat, then a runny nose, sneezing and a mild productive cough. She has no itchy eyes and no shortness of breath. Her oral temperature is 98.8 F. She has no medical conditions and takes no medicines.';
@@ -41,7 +43,7 @@ mk('LCC-001','lc-diff','table','tell',['case','exam-style'],'c1-ill',
  ['Allergic rhinitis','Allergic rhinitis has no sore throat and starts abruptly (slides 4-5).'],
  ['Influenza (the flu)','Influenza has no sneezing and starts abruptly (slide 4).'],
  ['A COVID-19 infection','COVID-19 has no sneezing (slide 4).']],
- 'Sore throat first, sneezing ++ and a gradual start: the common cold. Sneezing is absent in influenza and COVID-19; sore throat is absent in allergic rhinitis.', 'slides 4-5'),
+ 'Sore throat first, sneezing ++ and a gradual start: the common cold. Sneezing is absent in influenza and COVID-19; sore throat is absent in allergic rhinitis.', 'slides 4-5; T@30182 12/02'),
 
 mk('LCC-002','lc-diff','coldx','counsel',['case','exam-style'],'c1-self',
  C1 + ' Is she a candidate for self-care?', [
@@ -65,7 +67,7 @@ mk('LCC-004','lc-diff','coldx','counsel',['case','exam-style','two-facts'],'c2-s
  ['Yes: her symptoms began only this morning','How recently symptoms began is not an exclusion; her COPD is (slides 5-6).'],
  ['Yes: no fever has been measured','A missing temperature does not remove the COPD exclusion (slides 5-6).'],
  ['No: the lack of sneezing excludes it','Absent sneezing helps name the illness; it is not an exclusion (slides 4-6).']],
- 'Asthma, COPD and heart failure exclude self-care of a cold; asthma, COPD, CHF, diabetes and sickle cell anemia exclude self-care of a cough.', 'slides 5-6'),
+ 'Asthma, COPD and heart failure exclude self-care of a cold; asthma, COPD, CHF, diabetes and sickle cell anemia exclude self-care of a cough.', 'slides 5-6; T@33311 12/02'),
 
 mk('LCC-005','lc-collect','cls','epi',['case','exam-style'],'c3-cls',
  C3 + ' How is her cough classified?', [
@@ -81,7 +83,7 @@ mk('LCC-006','lc-diff','coughx','counsel',['case','exam-style','two-facts'],'c3-
  ['Self-care with dextromethorphan','Her cough is past 2-3 weeks, so self-care is excluded (slide 6).'],
  ['Self-care with guaifenesin','Her cough is past 2-3 weeks, so self-care is excluded (slide 6).'],
  ['Self-care with honey and fluids','Non-drug care does not lift the 2-3 week exclusion (slide 6).']],
- 'A cough that does not subside after 2-3 weeks excludes self-care; a chronic cough also raises the question of an ACE inhibitor.', 'slides 4, 6, 17'),
+ 'A cough that does not subside after 2-3 weeks excludes self-care; a chronic cough also raises the question of an ACE inhibitor.', 'slides 4, 6, 17; T@29809 12/02'),
 
 mk('LCC-007','lc-decon','case','case',['case','exam-style','two-facts'],'c4-prod',
  C4 + ' Which product is the best choice for him?', [
@@ -97,7 +99,7 @@ mk('LCC-008','lc-decon','pse','adverse',['case','exam-style'],'c4-why',
  ['His knee osteoarthritis','Osteoarthritis is on neither interaction table (slides 9-11).'],
  ['His GERD (reflux)','GERD is on neither interaction table (slides 9-11).'],
  ['His blood pressure','124/78 is under the 140/90 of uncontrolled hypertension (slide 9).']],
- 'Pseudoephedrine cautions: uncontrolled hypertension over 140/90, CV disease, diabetes, hyperthyroidism, glaucoma, BPH. Antihistamine contraindications: narrow-angle glaucoma, symptomatic BPH.', 'slides 9-11'),
+ 'Pseudoephedrine cautions: uncontrolled hypertension over 140/90, CV disease, diabetes, hyperthyroidism, glaucoma, BPH. Antihistamine contraindications: narrow-angle glaucoma, symptomatic BPH.', 'slides 9-11; T@49133 12/02'),
 
 mk('LCC-009','lc-decon','anti','adverse',['case','exam-style'],'c5-dph',
  C5 + ' What is the best reply about diphenhydramine?', [
@@ -105,7 +107,7 @@ mk('LCC-009','lc-decon','anti','adverse',['case','exam-style'],'c5-dph',
  ['It is fine at 25 to 50 mg at bedtime','The adult dose is right, but slide 11 says to avoid it in the elderly.'],
  ['It is fine under 300 mg a day','The daily maximum is right, but slide 11 says to avoid it in the elderly.'],
  ['It is fine with a decongestant','Adding a product does not change the elderly warning (slide 11).']],
- 'First-generation antihistamines in the elderly: avoid (anticholinergic effects, confusion, falls).', 'slides 10-11'),
+ 'First-generation antihistamines in the elderly: avoid (anticholinergic effects, confusion, falls).', 'slides 10-11; T@51935 12/02'),
 
 mk('LCC-010','lc-decon','regimen','case',['case','exam-style','two-facts'],'c5-alt',
  C5 + ' Which option suits her sleeplessness from congestion?', [
@@ -113,7 +115,7 @@ mk('LCC-010','lc-decon','regimen','case',['case','exam-style','two-facts'],'c5-a
  ['Chlorpheniramine at bedtime','Chlorpheniramine is also first generation, avoided in the elderly (slide 11).'],
  ['Guaifenesin AC at bedtime','AC means codeine (slide 16), used with caution in the elderly (slide 14).'],
  ['Clemastine at bedtime','Clemastine is also first generation, avoided in the elderly (slides 10-11).']],
- 'If congestion causes sleeplessness: an intranasal decongestant, or nighttime antihistamine products; in the elderly the antihistamine is avoided.', 'slides 8, 10-11'),
+ 'If congestion causes sleeplessness: an intranasal decongestant, or nighttime antihistamine products; in the elderly the antihistamine is avoided.', 'slides 8, 10-11; T@43800 12/02'),
 
 mk('LCC-011','lc-collect','pres','tell',['case','exam-style'],'c6-type',
  C6 + ' How is his cough classified?', [
@@ -170,7 +172,7 @@ mk('LCC-017','lc-diff','coldx','counsel',['case','hard'],'infant-cold',
  ['Saline drops and a nasal aspirator at home','Those are non-drug options (slides 6-7), but his age excludes self-care (slide 5).'],
  ['Treat at home, as he has no fever','The age exclusion stands without a fever (slide 5).'],
  ['Use aromatic oils on his chest at night','Aromatic oils are for children over 2 (slide 7), and his age excludes self-care (slide 5).']],
- 'Infants under 3 months are excluded from self-care of a cold whatever the symptoms.', 'slides 5-7'),
+ 'Infants under 3 months are excluded from self-care of a cold whatever the symptoms.', 'slides 5-7; T@33727 12/02'),
 
 mk('LCC-018','lc-diff','coldx','counsel',['case','hard'],'steroid-cold',
  'Mr. Patel, 47, takes prednisone every day for rheumatoid arthritis. He has had a runny nose and sneezing for 2 days, with no fever. What is the best action?', [
@@ -178,7 +180,7 @@ mk('LCC-018','lc-diff','coldx','counsel',['case','hard'],'steroid-cold',
  ['Self-care: no fever is present','The steroid exclusion applies without a fever (slide 5).'],
  ['Self-care with pseudoephedrine for 3-5 days','His steroid therapy excludes self-care (slide 5).'],
  ['Self-care: rheumatoid arthritis is not on the list','The steroid he takes is on the list (slide 5).']],
- 'Chronic immunosuppressant therapy such as oral steroids, and HIV, exclude self-care of a cold or cough.', 'slides 5-6'),
+ 'Chronic immunosuppressant therapy such as oral steroids, and HIV, exclude self-care of a cold or cough.', 'slides 5-6; T@33930 12/02'),
 
 mk('LCC-019','lc-diff','coughx','counsel',['case','hard','two-facts'],'tb-cough',
  'Ms. Ortiz, 39, has had a cough for 10 days. She mentions night sweats and has lost weight without trying. She cared for a relative with TB last year. What is the best action?', [
@@ -194,7 +196,7 @@ mk('LCC-020','lc-nondrug','cough','counsel',['case','hard'],'honey-child',
  ['Codeine syrup at bedtime','Codeine cannot be used under 18 (slide 14).'],
  ['Benzonatate capsules at bedtime','Benzonatate is for children 10 years and older (slide 12).'],
  ['A warm-mist vaporizer at bedtime','Slide 7 prefers cool mist: fewer bacteria grow at cooler temperatures.']],
- 'Honey: avoid under 1 year (infant botulism); better than placebo and as effective as dextromethorphan in children. Cool mist is preferred.', 'slides 7, 12, 14'),
+ 'Honey: avoid under 1 year (infant botulism); better than placebo and as effective as dextromethorphan in children. Cool mist is preferred. In lecture (12/02) she said honey did better than OTC cough products in children.', 'slides 7, 12, 14; T@40263 12/02'),
 
 mk('LCC-021','lc-cough-rx','dm','counsel',['case','hard'],'tx-age',
  'A 16-year-old with a dry, hacking cough from a cold comes alone to buy Delsym at a pharmacy in Texas. What is correct?', [
@@ -229,7 +231,7 @@ mk('LCC-024','lc-cough-rx','natural','counsel',['case','hard'],'vitc-onset',
  'Vitamin C: routine use over 2 g a day may shorten colds (8% adults, 14% children); no effect once a cold has started; kidney stones, GI upset over 4 g a day.', 'slide 15'),
 
 mk('LCC-025','lc-cough-rx','natural','counsel',['case','hard'],'zinc-use',
- 'A patient with a cold that began 12 hours ago asks how to use zinc. Which advice matches the slides?', [
+ 'A patient with a cold that began 12 hours ago asks how to use zinc. Which advice is correct?', [
  ['Oral zinc every 2-4 hours, from now','Slide 15: oral zinc started within 24 hours of onset, taken every 2-4 hours.'],
  ['Zinc nasal spray, twice a day','The nasal spray was removed from the market: anosmia (slide 15).'],
  ['Oral zinc once daily, started after 3 days','Slide 15 starts it within 24 hours, every 2-4 hours.'],
@@ -258,7 +260,7 @@ mk('LCC-028','lc-decon','pse','adverse',['case','hard'],'pse-night',
  ['Add diphenhydramine at bedtime','Slide 9 advises morning dosing for the insomnia, not a second drug.'],
  ['Double the evening dose to finish sooner','A higher dose adds stimulation (slide 9).'],
  ['Continue it nightly for 3 more weeks','Pseudoephedrine is limited to 3-5 days (slide 9), max 5 days on her slide deck (Lam_CoughColdFever_slides.pdf slide 30).']],
- 'Pseudoephedrine CNS stimulation: restlessness, insomnia (take in the morning), anxiety, tremors; limit to 3-5 days.', 'slide 9'),
+ 'Pseudoephedrine CNS stimulation: restlessness, insomnia (take in the morning), anxiety, tremors; limit to 3-5 days.', 'slide 9; T@48119 12/02'),
 
 mk('LCC-029','lc-decon','pse','counsel',['case','hard'],'pse-lact',
  'A breastfeeding mother with nasal congestion from a cold asks about pseudoephedrine. What should she be told?', [
@@ -266,7 +268,7 @@ mk('LCC-029','lc-decon','pse','counsel',['case','hard'],'pse-lact',
  ['It passes into milk in large amounts','Slide 9 says excretion in breast milk is minimal.'],
  ['It is avoided only in the first 6 months','Slide 9 gives no such rule; the 1st-trimester rule is for pregnancy.'],
  ['It increases milk supply','Slide 9 says it decreases milk supply.']],
- 'Pseudoephedrine in lactation: lowers milk supply (increase hydration), minimal excretion; in pregnancy avoid the 1st trimester.', 'slide 9'),
+ 'Pseudoephedrine in lactation: lowers milk supply (increase hydration), minimal excretion; in pregnancy avoid the 1st trimester. In lecture (12/02) she added that some drug reaches the milk, so the infant may be agitated or irritable.', 'slide 9; T@49643 12/02'),
 
 mk('LCC-030','lc-fever-rx','follow','epi',['case','hard','two-facts'],'adult-fever-day',
  'Ms. Kent, 30, has had a fever for 2 days and takes acetaminophen 650 mg every 6 hours. She asks when she should see a provider if the fever continues. What is correct?', [

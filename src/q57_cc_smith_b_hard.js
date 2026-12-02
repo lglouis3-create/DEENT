@@ -45,9 +45,9 @@ QUESTIONS.push(
 
 // ---------- decongestants ----------
 mk('SB2-001','sb-dc-drugs','pse','counsel',['case','two-facts'],'cc2-hard-older-pt-decongestant','both',
- 'Mr. Alvarez, 72, has hypertension and a stuffy nose from a cold. Which approach fits Dr. Smith\'s advice for an older patient with a cardiovascular concern?', 0, [
+ 'Mr. Alvarez, 72, has hypertension and a stuffy nose from a cold. Which decongestant approach suits him best?', 0, [
  ['A topical alpha-2 agonist, used for no more than 3 days','T@58091 11/24: keep older patients away from the oral decongestants and use a topical one; T@60711: no more than 3 days.'],
- ['Oral pseudoephedrine taken daily until the cold clears','Slide 36: pseudoephedrine raises blood pressure and heart rate and can cause hypertension and ischemia; she tries to limit it in older patients.'],
+ ['Oral pseudoephedrine taken every day until the cold clears','Slide 36: pseudoephedrine raises blood pressure and heart rate and can cause hypertension and ischemia; she tries to limit it in older patients.'],
  ['Oral ephedrine, which is milder on the heart','Slide 34: ephedrine was banned in 2004 for cardiac problems; slide 35: pseudoephedrine is only 1/4 as potent on the cardiovascular system as ephedrine.'],
  ['An oral alpha-2 agonist at a low dose','Slide 37 lists the alpha-2 agonists as used topically.']],
  'Oral alpha-1 agonists raise blood pressure and heart rate (slide 36), so Dr. Smith limits them in older patients and points to the topical alpha-2 agonists (slide 37), with the 3-day limit that prevents rebound congestion (T@58091, T@60711 11/24).',
@@ -63,10 +63,10 @@ mk('SB2-007','sb-dc-drugs','a2','mech',['reasoning'],'cc2-hard-oxy-selectivity',
  'slide 37; T@58495 11/24'),
 
 mk('SB2-008','sb-dc-drugs','rm','counsel',['case','reasoning'],'cc2-hard-counsel-3days','both',
- 'A customer asks how long to use a medicated oxymetazoline spray for a cold. Which advice reflects the risk Dr. Smith described?', 2, [
- ['Use it for no more than 3 days in a row to avoid rebound congestion','T@59809 and T@60711 11/24: not more than 3 days in a row, because stopping after longer use gives rebound congestion.'],
+ 'A customer asks how long to use a medicated oxymetazoline spray for a cold. What should the pharmacist advise?', 2, [
+ ['Limit it to 3 days in a row to avoid rebound congestion','T@59809 and T@60711 11/24: not more than 3 days in a row, because stopping after longer use gives rebound congestion.'],
  ['Use it until the congestion is gone, for as long as that takes','T@59809 11/24: use beyond 3 days risks rebound congestion (rhinitis medicamentosa).'],
- ['Use it for up to 2 weeks and then stop all at once','T@59809 11/24 gives 3 days; stopping after longer use is when rebound congestion appears.'],
+ ['Use it for up to 2 weeks and then stop it all at once','T@59809 11/24 gives 3 days; stopping after longer use is when rebound congestion appears.'],
  ['Use it for 7 days at a lower dose to avoid CNS depression','T@60711 11/24 gives 3 days; the limit is about rebound congestion, not about CNS depression.']],
  'Counsel no more than 3 days in a row for the nasal decongestants: longer use and then stopping gives rebound congestion (T@59809 11/24; slide 37).',
  'slide 37; T@59809 11/24; T@60711 11/24'),
@@ -200,9 +200,9 @@ mk('SB2-023','sb-nsaid','mech','mech',['reasoning'],'cc2-hard-asa-antiplatelet',
  'slide 51; T@85897 11/24; T@86374 11/24'),
 
 mk('SB2-024','sb-nsaid','ibu','counsel',['case'],'cc2-hard-asa-child-fever','transcript',
- 'A mother wants to give her child aspirin for a fever. What does Dr. Smith\'s lecture say?', 0, [
+ 'A mother wants to give her child aspirin for a fever. What should the pharmacist tell her?', 0, [
  ['Aspirin is not used for fever, especially in children','T@88147 11/24: "We don\'t use aspirin for fever, especially in kids"; she asked whether the class knew about Reye\'s syndrome.'],
- ['Aspirin is the preferred antipyretic in children','T@87937 11/24: ibuprofen is better tolerated than aspirin.'],
+ ['Aspirin is the preferred antipyretic for young children','T@87937 11/24: ibuprofen is better tolerated than aspirin.'],
  ['Aspirin is acceptable for fever if given rectally','Slide 54 gives rectal use for acetaminophen; the lecture does not allow aspirin for fever.'],
  ['Aspirin is acceptable for fever at a low dose','T@88147 11/24: aspirin is not used for fever, and she gave no low-dose exception.']],
  'Aspirin has quite significant side effects, so it is not used for fever, especially in children (T@87980 and T@88147 11/24). Ibuprofen and acetaminophen are the fever drugs of this lecture.',
@@ -227,7 +227,7 @@ mk('SB2-026','sb-nsaid','ibu','counsel',['case','numbers'],'cc2-hard-ibu-pregnan
  'T@90281 11/24'),
 
 mk('SB2-027','sb-nsaid','ibu','adverse',['case','numbers'],'cc2-hard-ibu-gi','transcript',
- 'A patient had stomach upset from aspirin and asks about ibuprofen. Which statement is correct?', 1, [
+ 'A patient had stomach upset from aspirin and asks about ibuprofen. How does ibuprofen compare with aspirin for GI tolerance?', 1, [
  ['It is better tolerated, but 5 to 15% still have GI effects','T@87937 and T@88425 11/24: better tolerated than aspirin, yet 5 to 15% of patients can have GI side effects.'],
  ['Ibuprofen has no GI risk, because it inhibits COX reversibly','T@88425 11/24: about 5 to 15% of patients still have GI effects.'],
  ['Ibuprofen is less well tolerated than aspirin, so it should be avoided','T@87937 11/24: it is better tolerated than aspirin.'],
@@ -273,8 +273,8 @@ mk('SB2-031','sb-apap','pk','pk',['case','reasoning'],'cc2-hard-apap-halflife','
  'slide 54; T@93199 11/24'),
 
 mk('SB2-032','sb-apap','se','counsel',['case'],'cc2-hard-apap-alcohol','slide',
- 'A man with a history of alcoholism asks for OTC acetaminophen for a headache. Which statement is correct?', 0, [
- ['Acetaminophen is contraindicated with a history of alcoholism','Slide 55: contraindicated with history of alcoholism; caution in any liver disease.'],
+ 'A man with a history of alcoholism asks for OTC acetaminophen for a headache. What should the pharmacist tell him?', 0, [
+ ['Acetaminophen is contraindicated for him','Slide 55: contraindicated with history of alcoholism; caution in any liver disease.'],
  ['Acetaminophen is allowed if he stays under 4 g a day','Slide 55 gives 4 g as the maximum daily dose and also the contraindication.'],
  ['Acetaminophen is allowed if he takes it rectally','Slide 54 gives rectal use as a route, with no exception to the contraindication.'],
  ['Acetaminophen is allowed because it is not an NSAID','Slide 53 gives its lack of anti-inflammatory effect; slide 55 states the contraindication.']],
@@ -338,11 +338,11 @@ mk('SB2-038','sb-apod','phase','patho',['reasoning'],'cc2-hard-hepatorenal','tra
 
 // ---------- nomogram ----------
 mk('SB2-039','sb-apod','nomo','patho',['case','reasoning'],'cc2-hard-nomo-8h-30','transcript',
- 'A patient arrives 8 hours after a single acute acetaminophen ingestion with a serum level of 30 mcg/mL. Following Dr. Smith\'s example, what does the nomogram suggest?', 0, [
- ['The level is below the treatment line, so NAC is probably not needed','T@99710 11/24: at 8 hours and about 30 mcg/mL the patient probably does not need NAC and will clear the drug.'],
- ['The level is above the treatment line, so NAC is needed','T@99710 11/24 gives NAC for levels above the line, such as 150 mcg/mL at 8 hours; 30 mcg/mL falls below it.'],
- ['The nomogram cannot be used, because 8 hours is too early','T@100694 11/24: the line starts at 4 hours, so 8 hours is within it.'],
- ['The nomogram cannot be used, because 8 hours is too late','T@106399 11/24: the line is valid from 4 to 24 hours, so 8 hours is within it.']],
+ 'A patient arrives 8 hours after a single acute acetaminophen ingestion with a serum level of 30 mcg/mL. What does the nomogram suggest?', 0, [
+ ['Below the treatment line, so NAC is probably not needed','T@99710 11/24: at 8 hours and about 30 mcg/mL the patient probably does not need NAC and will clear the drug.'],
+ ['Above the treatment line, so NAC should be started now','T@99710 11/24 gives NAC for levels above the line, such as 150 mcg/mL at 8 hours; 30 mcg/mL falls below it.'],
+ ['Not usable, because 8 hours is too early for the nomogram','T@100694 11/24: the line starts at 4 hours, so 8 hours is within it.'],
+ ['Not usable, because 8 hours is too late for the nomogram','T@106399 11/24: the line is valid from 4 to 24 hours, so 8 hours is within it.']],
  'On the nomogram, concentrations above the treatment line need NAC; Dr. Smith\'s example of about 30 mcg/mL at 8 hours falls below it (slide 57; T@99710 11/24).',
  'slide 57; T@99710 11/24'),
 
@@ -356,7 +356,7 @@ mk('SB2-040','sb-apod','nomo','patho',['case','reasoning'],'cc2-hard-nomo-8h-150
  'slide 57; T@99710 11/24'),
 
 mk('SB2-041','sb-apod','nomo','patho',['case','reasoning'],'cc2-hard-nomo-2h','transcript',
- 'A patient arrives 2 hours after a suspected acetaminophen ingestion and acetaminophen is detected in the blood. What does Dr. Smith suggest?', 1, [
+ 'A patient arrives 2 hours after a suspected acetaminophen ingestion and acetaminophen is detected in the blood. What is the next step?', 1, [
  ['Give NAC, since no line exists before 4 hours','T@100694 and T@101273 11/24: the line starts at 4 hours, and no safe level is known before that, so she would go ahead and give NAC.'],
  ['Wait 24 hours, then plot the level','T@101273 11/24: within the first 4 hours NAC is given because the data do not tell what is safe.'],
  ['Plot the 2 hour level and withhold NAC if low','T@100694 11/24: the line starts at 4 hours, so a 2 hour level cannot be placed on it.'],

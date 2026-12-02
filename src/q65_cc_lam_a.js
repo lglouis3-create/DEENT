@@ -11,6 +11,7 @@
    - Slide 9 pseudoephedrine pregnancy cell ("must avoid during the 1st trimester; not recommended for congestion treatment") and oxymetazoline "2-3 drops": only the first trimester avoidance is asked.
    - Slides 11-12 print "Persistent Mild AR" twice; her 12/01 lecture settles it: persistent moderate-severe is an intranasal steroid plus an intranasal antihistamine (T@90967 12/01). Slide 15 fluticasone case: the slide gives no keyed problem and she did not discuss it on 12/01, so only the timing is asked.
    - 12/01 lecture (src/decks/DEENT_Lecture_12.01_transcript.txt): she said she will not test pathophysiology (T@52310), the intranasal steroid age cutoffs (T@69406), the HIV drug interaction (T@70567) and the itching after stopping an antihistamine (T@72964); LA1-001..004, 022, 023 and 028 are lowYield, and LA1-033 (eye drops: she is not focusing on them, T@77307 12/01).
+   - 12/02 lecture (src/decks/DEENT_Lecture_12.02_transcript.txt): she listed four ways to manage rebound congestion and said "I'm not going to test you on this" (T@15736 12/02); LA1-043 is lowYield. LA1-026, 030 and 043 now also cite 12/02 (source 'both').
    Second review 2026-12-02: LA1-037 and LA1-041 removed as duplicates (kept: LC1-050, LT-023); LA1-022 key is now budesonide; options rebalanced so the key does not stand out. Montelukast ages versus Dr. Smith were not addressed (she called it a last line agent, T@87388): still not keyed.
    - Slide 16 is a link to an algorithm and holds no content; slide 10 practice question 2 (scopolamine counseling) has no option that matches slide 9, so it is not used.
    Facts not asked: skin eruption with antihistamines, lactation and elderly comments, the sneezing, cough and loss of taste rows of the symptom table, immunotherapy details (FYI), the MTP category rows other than the domains and duplicate therapy. */
@@ -282,7 +283,7 @@ QUESTIONS.push(
 
 {id:"LA1-023", skill:"dose", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la1-023-ins-age2",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which intranasal corticosteroid listed can be used from age 2 years?",
+ stem:"Which of these intranasal corticosteroids can be used from age 2 years?",
  options:[
   {t:"Beclomethasone", correct:false, why:"Slide 6 gives 4 years and older for beclomethasone."},
   {t:"Budesonide", correct:false, why:"Slide 6 gives 6 years and older for budesonide."},
@@ -317,7 +318,7 @@ QUESTIONS.push(
  cite:"AllergicRhinitis.pdf slide 7"},
 
 {id:"LA1-026", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"oral", concept:"la1-026-rx-ah",
- tags:["foundation", "recall", "fact"], source:'slide',
+ tags:["foundation", "recall", "fact"], source:'both',
  stem:"Which oral second-generation antihistamine is prescription only?",
  options:[
   {t:"Desloratadine", correct:true, why:"Slide 7 marks desloratadine (Clarinex) as Rx."},
@@ -325,8 +326,8 @@ QUESTIONS.push(
   {t:"Loratadine", correct:false, why:"Slide 7 marks loratadine as OTC."},
   {t:"Fexofenadine", correct:false, why:"Slide 7 marks fexofenadine as OTC."},
  ],
- teach:"Desloratadine (Clarinex) 5 mg daily is the Rx drug in the oral list.",
- cite:"AllergicRhinitis.pdf slide 7"},
+ teach:"Desloratadine (Clarinex) 5 mg daily is the Rx drug in the oral list. She said an exam question asking for an OTC recommendation will offer OTC products only (T@22361, T@22622 12/02).",
+ cite:"AllergicRhinitis.pdf slide 7; T@22361 12/02"},
 
 {id:"LA1-027", skill:"dose", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"oral", concept:"la1-027-fexo-dose",
  tags:["foundation", "recall", "dose"], source:'slide',
@@ -365,7 +366,7 @@ QUESTIONS.push(
  cite:"AllergicRhinitis.pdf slide 7"},
 
 {id:"LA1-030", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"inah", concept:"la1-030-inah-role",
- tags:["foundation", "recall", "fact"], source:'slide',
+ tags:["foundation", "recall", "fact"], source:'both',
  stem:"When is an intranasal antihistamine used with an intranasal steroid?",
  options:[
   {t:"When the patient is a child under 2 years old", correct:false, why:"Slide 8 gives no age rule for adding it."},
@@ -373,8 +374,8 @@ QUESTIONS.push(
   {t:"When nasal congestion is the main complaint today", correct:false, why:"Slide 11 sends congestion to a decongestant."},
   {t:"When the patient is pregnant or breast-feeding", correct:false, why:"Slide 8 gives no pregnancy rule for adding it."},
  ],
- teach:"INAH onset is 15 minutes.",
- cite:"AllergicRhinitis.pdf slide 8"},
+ teach:"INAH onset is 15 minutes. In persistent moderate-severe AR the pair is started together from the start, because of the severity (T@6164 12/02).",
+ cite:"AllergicRhinitis.pdf slide 8; T@6164 12/02"},
 
 {id:"LA1-031", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"inah", concept:"la1-031-azelastine",
  tags:["foundation", "recall", "adverse"], source:'slide',
@@ -496,8 +497,8 @@ QUESTIONS.push(
  teach:"Allergic conjunctivitis only (itchy eyes): artificial tears plus ocular antihistamine/mast cell stabilizer; add-on oral antihistamine (her updated regimen). Slide 40 of the slide deck numbers them 1st tears, 2nd eye drop, 3rd oral antihistamine; the updated regimen replaces it.",
  cite:"AllergicRhinitis.pdf slide 12; Lam_AR_InitialRegimen_updated.pdf page 6"},
 
-{id:"LA1-043", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"mtp", concept:"la1-043-rm-mgmt",
- tags:["foundation", "recall", "fact"], source:'slide',
+{id:"LA1-043", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-follow", sub:"mtp", concept:"la1-043-rm-mgmt",
+ tags:["foundation", "recall", "fact"], source:'both',
  stem:"Which management of rhinitis medicamentosa is preferred?",
  options:[
   {t:"Increasing how often it is sprayed each day", correct:false, why:"Slide 15 lists withdrawal, not more frequent use."},
@@ -505,8 +506,8 @@ QUESTIONS.push(
   {t:"Adding an oral decongestant by itself", correct:false, why:"Slide 15 lists systemic decongestants only as an add-on option."},
   {t:"Slowly withdrawing the topical decongestant", correct:true, why:"Slide 15 marks slow withdrawal as preferred; it also prefers replacing with topical saline."},
  ],
- teach:"Management takes 2 to 6 weeks: slow withdrawal or saline (preferred), one nostril at a time, or add intranasal steroids and/or systemic decongestants.",
- cite:"AllergicRhinitis.pdf slide 15"},
+ teach:"Management takes 2 to 6 weeks: slow withdrawal or saline (preferred), one nostril at a time, or add intranasal steroids and/or systemic decongestants. lowYield: on 12/02 she listed these four options and said \"I'm not going to test you on this\" (T@15717, T@15736 12/02).",
+ cite:"AllergicRhinitis.pdf slide 15; T@15717, T@15736 12/02"},
 
 {id:"LA1-044", skill:"patho", prof:'Lam', tier:'new', topic:"la-ah-present", sub:"sys", concept:"la1-044-systems",
  tags:["foundation", "recall", "fact"], source:'slide',

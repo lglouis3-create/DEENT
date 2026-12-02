@@ -1,6 +1,11 @@
 /* q69_cc_lam_b_hard.js: HARDER items for Dr. Lam's "Cough, Cold, and Fever" lecture (Exam 4): patient cases in her style (assess the patient, choose the
    product, counsel, refer), two facts combined, reverse direction and numbers. Topics lc-* (q67_cc_lam_b_topics.js). Ids LC2-*.
-   Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); no transcript of her lecture exists, so every item is source:'slide'.
+   Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); items were written before a transcript existed.
+   12/02 transcript (src/decks/DEENT_Lecture_12.02_transcript.txt, gitignored; her cold and cough part runs from about T@22,900 to the end, which stops
+   mid-sentence at first-generation antihistamine cautions): items she spoke to carry a T@<offset> 12/02 cite and source:'both'; the others stay source:'slide'.
+   12/02 lecture against these items: (a) nasal spray: she said "head down", about 1/4 inch in, away from the septum (T@50305) without naming the device; the handout
+   (slide 16) keeps the head upright for a squeeze bottle and tilts it forward for a pump spray. LC2-033 keeps the handout's bottle technique; LCT-011 asks the pump spray.
+   (b) post-infectious cough: she said about 8 weeks and no antibiotic (T@28938); the 3-week referral of slide 17 (LC2-034) was not spoken but not contradicted.
    Two items are her own slide questions kept once with her options (LC2-001 sore throat first, page 5; LC2-010 temporal thermometer, page 20;
    LC2-013 the 68-year-old with BPH, hypertension and glaucoma, page 11); the others are new patients built on the same facts. Her slide cases (page 17-18 chesty cough, page 23-24
    20-month-old) are built on, with her seven questions as the pattern.
@@ -32,12 +37,12 @@ function mk(id, topic, sub, skill, tags, concept, stem, opts, teach, cite) {
   const rest = opts.slice(1).map(o => ({t:o[0], correct:false, why:o[1]}));
   const options = rest.slice();
   options.splice(k, 0, {t:opts[0][0], correct:true, why:opts[0][1]});
-  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lc2-' + concept, tags, source:'slide',
+  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lc2-' + concept, tags, source:/T@/.test(cite) ? 'both' : 'slide',
           stem, options, teach, cite: D + ' ' + cite};
 }
 // select-all item: opts = [text, correct, why]
 function mkm(id, topic, sub, skill, tags, concept, stem, opts, teach, cite) {
-  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lc2-' + concept, multi:true, tags, source:'slide',
+  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lc2-' + concept, multi:true, tags, source:/T@/.test(cite) ? 'both' : 'slide',
           stem, options: opts.map(o => ({t:o[0], correct:o[1], why:o[2]})), teach, cite: D + ' ' + cite};
 }
 QUESTIONS.push(
@@ -49,7 +54,7 @@ mk('LC2-001','lc-diff','table','tell',['case','exam-style'],'poll-cold',
  ['Allergic Rhinitis','Sore throat is absent in allergic rhinitis, and its onset is abrupt (slide 5).'],
  ['Influenza (flu)','Sneezing is absent in influenza, and its onset is abrupt (slide 4).'],
  ['COVID-19 infection','Sneezing is absent in COVID-19 (slide 4).']],
- 'A sore throat that comes first and sneezing together point to the common cold: sore throat ++ (first symptom), sneezing ++, gradual onset.', 'slides 4-5'),
+ 'A sore throat that comes first and sneezing together point to the common cold: sore throat ++ (first symptom), sneezing ++, gradual onset. In lecture (12/02) the class answered the common cold, because the start was gradual and began with a sore throat.', 'slides 4-5; T@32522 12/02'),
 
 mk('LC2-002','lc-diff','table','tell',['case','hard'],'flu-case',
  'Mr. Okafor, 34, comes to the pharmacy because he woke up this morning with a sore throat, muscle aches, marked tiredness, a dry cough and a runny nose. He felt well yesterday. He has no sneezing and no itchy eyes. Which illness is most likely?', [
@@ -57,7 +62,7 @@ mk('LC2-002','lc-diff','table','tell',['case','hard'],'flu-case',
  ['COVID-19 infection','COVID-19 shares aches and tiredness but its onset is gradual (slide 4).'],
  ['Common cold','A cold begins gradually, with only +/- aches and tiredness and ++ sneezing (slide 4).'],
  ['Allergic rhinitis','Allergic rhinitis has no muscle aches or tiredness and has itchy eyes (slides 4-5).']],
- 'Abrupt onset with ++ aches and tiredness and no sneezing separates influenza from the cold and allergic rhinitis; onset (abrupt against gradual) separates it from COVID-19.', 'slides 4-5'),
+ 'Abrupt onset with ++ aches and tiredness and no sneezing separates influenza from the cold and allergic rhinitis; onset (abrupt against gradual) separates it from COVID-19.', 'slides 4-5; T@30638 12/02'),
 
 mk('LC2-003','lc-diff','table','tell',['case','hard'],'covid-case',
  'Ms. Reyes, 41, reports that over three days she developed a dry cough, muscle aches, tiredness, a sore throat and shortness of breath. She says she has not sneezed once. Which illness is most likely?', [
@@ -65,7 +70,7 @@ mk('LC2-003','lc-diff','table','tell',['case','hard'],'covid-case',
  ['Influenza (flu)','Influenza has the same symptoms but begins abruptly; her symptoms built over three days (slide 4).'],
  ['Common cold','A cold has only +/- aches, tiredness and cough and is -- for shortness of breath (slides 4-5).'],
  ['Allergic rhinitis','Allergic rhinitis has no aches or tiredness and has sneezing (slides 4-5).']],
- 'COVID-19 and influenza share most symptoms; gradual onset and a usually dry cough point to COVID-19, abrupt onset to influenza.', 'slides 4-5'),
+ 'COVID-19 and influenza share most symptoms; gradual onset and a usually dry cough point to COVID-19, abrupt onset to influenza. In lecture (12/02) she said the COVID-19 cough can be dry or productive and that loss of taste or smell and shortness of breath may occur; encourage testing.', 'slides 4-5; T@30854 12/02'),
 
 mk('LC2-004','lc-diff','table','tell',['reverse','hard'],'itch-split',
  'Which finding best separates allergic rhinitis from the common cold?', [
@@ -81,7 +86,7 @@ mk('LC2-005','lc-collect','cls','epi',['case','hard'],'subacute-case',
  ['Acute cough; an antibiotic is needed after 3 weeks','Acute means under 3 weeks, and slide 4 does not call for an antibiotic here.'],
  ['Chronic cough; ask about ACE inhibitors and reflux disease','Chronic means over 8 weeks (slide 4).'],
  ['Acute bacterial bronchitis; an antibiotic is needed now','Slide 4 says subacute cough does not require an antibiotic unless bacterial sinusitis or whooping cough is a concern.']],
- 'Subacute cough (3-8 weeks): 11-25% of patients develop post-infectious cough from inflammation and impaired mucous clearance; antibiotics are for concern of bacterial sinusitis (symptoms over 10 days, worsening after improvement) or whooping cough.', 'slide 4'),
+ 'Subacute cough (3-8 weeks): 11-25% of patients develop post-infectious cough from inflammation and impaired mucous clearance; antibiotics are for concern of bacterial sinusitis (symptoms over 10 days, worsening after improvement) or whooping cough. In lecture (12/02): post-infectious cough can last about 8 weeks while the damaged epithelium heals, and it needs no antibiotic.', 'slide 4; T@28938 12/02'),
 
 mk('LC2-006','lc-collect','flags','adverse',['case','reasoning'],'acei-case',
  'Mr. Bell, 58, has had a dry cough for 10 weeks. He does not smoke and has no reflux or asthma. His hypertension medicine, started 3 months ago, is lisinopril. Which should the pharmacist suspect first?', [
@@ -89,7 +94,7 @@ mk('LC2-006','lc-collect','flags','adverse',['case','reasoning'],'acei-case',
  ['Pertussis (whooping cough)','Pertussis is listed under acute cough (slide 4).'],
  ['Acute bacterial sinusitis','Acute bacterial sinusitis is listed under acute cough (slide 4).'],
  ['Environmental irritants','Environmental irritants are listed under acute cough (slide 4).']],
- 'Chronic cough (over 8 weeks): smoking, post-nasal drip, asthma, GERD and ACE inhibitors; the acute causes do not last this long.', 'slide 4'),
+ 'Chronic cough (over 8 weeks): smoking, post-nasal drip, asthma, GERD and ACE inhibitors; the acute causes do not last this long.', 'slide 4; T@29809 12/02'),
 
 mk('LC2-007','lc-collect','flags','tell',['case','hard'],'copd-flag',
  'Mr. Santos, 66, has a 40-year smoking history and a cough with mucus production that has lasted 4 months. Which condition does this combination raise concern for?', [
@@ -106,10 +111,10 @@ mk('LC2-008','lc-diff','coldx','counsel',['case','hard'],'asthma-refer',
  ['Recommend a saline nasal spray and fluids as self-care','Self-care is not appropriate with underlying asthma (slide 5).'],
  ['Recommend oral pseudoephedrine for the nasal congestion','Self-care is not appropriate here, and pseudoephedrine is a stimulant (slide 9).'],
  ['Recommend an antibiotic to clear the runny nose','Antibiotics are ineffective for the common cold (slide 8).']],
- 'Exclusions for self-care of a cold include breathing trouble, chronic cardiopulmonary disease, a high temperature, infants under 3 months, HIV or immunosuppression, worsening symptoms, frailty and hypersensitivity to the OTC medicine.', 'slides 5, 8'),
+ 'Exclusions for self-care of a cold include breathing trouble, chronic cardiopulmonary disease, a high temperature, infants under 3 months, HIV or immunosuppression, worsening symptoms, frailty and hypersensitivity to the OTC medicine.', 'slides 5, 8; T@33311 12/02'),
 
 mk('LC2-009','lc-diff','coughx','counsel',['case','hard'],'croup-case',
- 'A mother says her 5-year-old has a barking cough and makes a high-pitched noise when breathing in. Which statement is correct?', [
+ 'A mother says her 5-year-old has a barking cough and makes a high-pitched noise when breathing in. What does this suggest, and can the child be treated with self-care?', [
  ['This suggests croup, which excludes self-care','A barking cough with inspiratory stridor (croup) is an exclusion for self-care of cough (slide 6).'],
  ['This suggests pertussis, which excludes self-care','Pertussis is cough spells ending in a whooping sound (slide 6).'],
  ['This suggests aspiration pneumonia, which excludes self-care','Aspiration pneumonia is a cough that begins suddenly without fever or URI symptoms (slide 6).'],
@@ -139,7 +144,7 @@ mk('LC2-012','lc-nondrug','cough','counsel',['case','hard'],'honey-infant',
  ['Honey is fine at this age because it works like dextromethorphan','Slide 7: honey is as effective as dextromethorphan in children, but it is avoided under 1 year.'],
  ['Honey is fine after 6 months in a warm drink','Slide 7 gives under 1 year as the age to avoid.'],
  ['Honey is fine if the cough is productive','Slide 7 gives the age limit regardless of cough type.']],
- 'Honey is better than placebo and as effective as dextromethorphan for cough suppression in children, but is avoided under 1 year.', 'slide 7'),
+ 'Honey is better than placebo and as effective as dextromethorphan for cough suppression in children, but is avoided under 1 year. In lecture (12/02) she gave the botulism reason and said honey did better than OTC cough products in children.', 'slide 7; T@39850 12/02'),
 
 // ---------- decongestants and antihistamines (slides 8-11) ----------
 mk('LC2-013','lc-decon','case','case',['case','exam-style','two-facts'],'poll-bph',
@@ -148,7 +153,7 @@ mk('LC2-013','lc-decon','case','case',['case','exam-style','two-facts'],'poll-bp
  ['Pseudoephedrine','Uncontrolled hypertension (>140/90), BPH and glaucoma all worsen with pseudoephedrine (slide 9).'],
  ['Diphenhydramine','Contraindicated with symptomatic BPH, and avoided in the elderly (slide 11).'],
  ['Chlorpheniramine','Contraindicated with symptomatic BPH, and avoided in the elderly (slide 11).']],
- 'Pseudoephedrine worsens hypertension, BPH and glaucoma; first-generation antihistamines are contraindicated in symptomatic BPH and avoided in the elderly.', 'slides 9-11'),
+ 'Pseudoephedrine worsens hypertension, BPH and glaucoma; first-generation antihistamines are contraindicated in symptomatic BPH and avoided in the elderly.', 'slides 9-11; T@48635 12/02'),
 
 mkm('LC2-015','lc-decon','pse','adverse',['case','two-facts'],'maoi-select',
  'Mr. Dalton takes phenelzine and has a cold with congestion and a nonproductive cough. Which products should be avoided? Select all that apply.', [
@@ -156,7 +161,7 @@ mkm('LC2-015','lc-decon','pse','adverse',['case','two-facts'],'maoi-select',
  ['Dextromethorphan',true,'MAOIs with dextromethorphan risk serotonin syndrome; avoid, and do not take within 14 days after stopping an MAOI (slide 13).'],
  ['Guaifenesin alone',false,'No MAOI interaction is listed for guaifenesin (slide 14).'],
  ['A saline nasal spray',false,'A saline spray is a non-drug measure for congestion (slide 6).']],
- 'MAOIs interact with pseudoephedrine (hypertension) and dextromethorphan (serotonin syndrome).', 'slides 6, 9, 13-14'),
+ 'MAOIs interact with pseudoephedrine (hypertension) and dextromethorphan (serotonin syndrome).', 'slides 6, 9, 13-14; T@48362 12/02'),
 
 mk('LC2-016','lc-decon','pse','dose',['case','numbers','two-facts'],'pse-limit',
  'A patient has already bought 8 grams of pseudoephedrine this month and asks for 1.5 grams more today. What should the pharmacist do?', [
@@ -164,7 +169,7 @@ mk('LC2-016','lc-decon','pse','dose',['case','numbers','two-facts'],'pse-limit',
  ['Sell it, because it is under the 3.6 gram daily limit','1.5 g is under the daily limit, but 8 g plus 1.5 g passes the monthly limit of 9 grams (slide 9).'],
  ['Sell it, because it is sold behind the counter anyway','Behind-the-counter status does not remove the purchase limits (slide 9).'],
  ['Sell it, since the 9 gram limit applies per week','The limit is 9 grams per month, not per week (slide 9).']],
- 'Limits: 3.6 grams daily and 9 grams per month; short-term use of 3-5 days (her slide deck: max 5 days, Lam_CoughColdFever_slides.pdf slide 30).', 'slide 9'),
+ 'Limits: 3.6 grams daily and 9 grams per month; short-term use of 3-5 days (her slide deck: max 5 days, Lam_CoughColdFever_slides.pdf slide 30).', 'slide 9; T@47808 12/02'),
 
 mk('LC2-018','lc-decon','intra','adverse',['hard','reasoning'],'insomnia-decon',
  'Ms. Pratt has congestion that keeps her awake at night. Oral pseudoephedrine would add insomnia. Which option suits a patient whose complaint is sleeplessness?', [
@@ -172,7 +177,7 @@ mk('LC2-018','lc-decon','intra','adverse',['hard','reasoning'],'insomnia-decon',
  ['Oral pseudoephedrine at bedtime','Pseudoephedrine causes insomnia, so it is taken in the morning (slide 9).'],
  ['Dextromethorphan at bedtime','Not a measure listed for sleeplessness (slide 8).'],
  ['A codeine product at bedtime','Not a measure listed for sleeplessness; codeine is not OTC in Texas (slide 13).']],
- 'If sleeplessness is a complaint: an intranasal decongestant, or a nighttime antihistamine or alcohol-containing product.', 'slides 8-9'),
+ 'If sleeplessness is a complaint: an intranasal decongestant, or a nighttime antihistamine or alcohol-containing product. In lecture (12/02) she named an intranasal decongestant or a nighttime antihistamine for a patient who cannot sleep.', 'slides 8-9; T@43800 12/02'),
 
 mk('LC2-019','lc-decon','anti','counsel',['case','hard'],'elderly-dph',
  'Mrs. Kim, 78, has a cold and asks for diphenhydramine to help her sleep. What is the best response?', [
@@ -180,7 +185,7 @@ mk('LC2-019','lc-decon','anti','counsel',['case','hard'],'elderly-dph',
  ['Allow it at 25 mg at bedtime, since adult dosing applies','Slide 11 says to avoid use in the elderly.'],
  ['Allow it, since its sedation helps her sleep at night','Slide 11 lists sedation as part of why the elderly should avoid it.'],
  ['Allow it with a decongestant to offset the daytime sedation','Slide 11 says to avoid it in the elderly and slide 9 limits pseudoephedrine.']],
- 'First-generation antihistamines: avoid in the elderly; contraindicated with symptomatic BPH; caution in narrow-angle glaucoma.', 'slide 11'),
+ 'First-generation antihistamines: avoid in the elderly; contraindicated with symptomatic BPH; caution in narrow-angle glaucoma.', 'slide 11; T@51935 12/02'),
 
 mk('LC2-020','lc-decon','anti','adverse',['case','two-facts'],'phenytoin-cpm',
  'A patient who takes phenytoin wants a first-generation antihistamine for cough from post-nasal drip. Which one needs monitoring or should be avoided?', [
@@ -212,7 +217,7 @@ mk('LC2-023','lc-collect','pres','tell',['reverse','hard'],'fgah-role',
  ['An oral antitussive such as benzonatate','Oral antitussives are not recommended for acute cough of a cold (slide 12).'],
  ['An expectorant such as guaifenesin','Guaifenesin lacks evidence for acute cough due to a cold (slide 14).'],
  ['An opioid such as codeine syrup','Codeine is not OTC in Texas and carries a black box warning (slides 13-14).']],
- 'Cough regimen: an oral decongestant with a first-generation antihistamine, or local antitussives.', 'slides 8, 10'),
+ 'Cough regimen: an oral decongestant with a first-generation antihistamine, or local antitussives. In lecture (12/02) she said the first-generation antihistamine is used here for the cough (from postnasal drip).', 'slides 8, 10; T@45462 12/02'),
 
 mk('LC2-024','lc-decon','pse','class',['case','hard'],'mucinexd',
  'Mr. Torres has BPH and uncontrolled hypertension and has a chesty cough. Which product should he avoid?', [
@@ -245,7 +250,7 @@ mk('LC2-027','lc-cough-rx','menthol','adverse',['case','hard'],'vaporub-toddler'
  ['Do not use it; the risk is methemoglobinemia','Methemoglobinemia is the risk of topical analgesics under 2 years (slide 12).'],
  ['Do not use it; camphor can cause Reye syndrome','Reye syndrome is the aspirin risk in children under 16 (slide 22).'],
  ['Use it on the chest; it is safe at any age','Slide 12 says to avoid it under 2 years.']],
- 'Camphor and menthol: avoid under 2 years (CNS toxicity); elderly, pregnancy and lactation are safe; evidence for cough is not strong.', 'slide 12'),
+ 'Camphor and menthol: avoid under 2 years (CNS toxicity); elderly, pregnancy and lactation are safe; evidence for cough is not strong. In lecture (12/02): aromatherapy (menthol, camphor, eucalyptus) only from 2 years.', 'slide 12; T@38529 12/02'),
 
 mk('LC2-028','lc-cough-rx','oral','class',['case','reasoning'],'benzonatate-cold',
  'Ms. Lee, 32, has a productive cough from a cold and asks for benzonatate. What is the best response?', [
@@ -302,10 +307,10 @@ mk('LC2-034','lc-counsel','follow','epi',['case','hard'],'cough-3wk',
  ['Recommend an antibiotic, since a cough over 2 weeks is bacterial','Slide 4: post-infectious cough does not require an antibiotic unless bacterial sinusitis or whooping cough is a concern.'],
  ['Recommend codeine syrup for the cough that remains','Codeine is not OTC in Texas and has a black box warning (slides 13-14).'],
  ['Give no follow up, since a cough can last up to 8 weeks','Slide 17 says the cough may last up to 8 weeks but also says to refer at 3 weeks.']],
- 'Cold symptoms other than cough improve in 7-14 days; cough may last up to 8 weeks; a cough not resolved by 3 weeks is referred.', 'slides 4, 17'),
+ 'Cold symptoms other than cough improve in 7-14 days; cough may last up to 8 weeks; a cough not resolved by 3 weeks is referred. In lecture (12/02) she said a post-infectious cough can take about 8 weeks to settle and needs no antibiotic; the handout still refers a cough not resolved by 3 weeks.', 'slides 4, 17; T@28938 12/02'),
 
 mk('LC2-035','lc-counsel','case','case',['case','exam-style','two-facts'],'copd-self-care',
- 'A 52-year-old woman with COPD and type 2 diabetes has a productive cough with yellow-green mucus that has worsened over 2 weeks despite guaifenesin. She also has shortness of breath playing with her grandchildren. Which statement about self-care is correct?', [
+ 'A 52-year-old woman with COPD and type 2 diabetes has a productive cough with yellow-green mucus that has worsened over 2 weeks despite guaifenesin. She also has shortness of breath playing with her grandchildren. Is she a candidate for self-care?', [
  ['Not eligible, because of her dyspnea and COPD','Slide 6 lists difficulty breathing or dyspnea, and chronic illness (asthma, COPD, CHF, diabetes), as exclusions.'],
  ['Eligible if the guaifenesin dose is raised','Slide 6 excludes her, and slide 14 notes a lack of evidence for guaifenesin in acute cough.'],
  ['Eligible, because the sore throat and fever resolved','The resolved cold symptoms do not remove the exclusions on slide 6.'],
@@ -330,19 +335,19 @@ mk('LC2-037','lc-fever','patho','patho',['reasoning','hard'],'chills-setpoint',
  'A pyrogen leads to PGE2, which resets the hypothalamic set point; the temperature-raising responses follow until the new set point is reached.', 'slide 18'),
 
 mk('LC2-038','lc-fever','measure','tell',['case','numbers'],'toddler-temporal',
- 'A 2-year-old has a temporal artery reading of 100.2 F. Which statement is correct?', [
- ['It is not a fever, because the cutoff for ages 3 to 47 months is above 100.3 F','Slide 20: temporal fever for 3-47 months old is above 100.3 F.'],
- ['It is a fever, because a temporal reading above 100.1 F is a fever at any age','Above 100.1 F applies to children over 4 years (slide 20).'],
- ['It is a fever, because the cutoff for ages 0 to 2 months is above 100.7 F','That cutoff of above 100.7 F is for ages 0 to 2 months, and 100.2 F is below it (slide 20).'],
- ['It is a fever, because above 99.5 F is a fever','Above 99.5 F is the oral cutoff (slide 20).']],
+ 'A 2-year-old has a temporal artery reading of 100.2 F. Does this reading count as a fever?', [
+ ['No; for ages 3 to 47 months the cutoff is above 100.3 F','Slide 20: temporal fever for 3-47 months old is above 100.3 F.'],
+ ['Yes; a temporal reading above 100.1 F is a fever at any age','Above 100.1 F applies to children over 4 years (slide 20).'],
+ ['Yes; for ages 0 to 2 months the cutoff is above 100.7 F','That cutoff of above 100.7 F is for ages 0 to 2 months, and 100.2 F is below it (slide 20).'],
+ ['Yes; any reading above 99.5 F is a fever','Above 99.5 F is the oral cutoff (slide 20).']],
  'Temporal cutoffs depend on age: 0-2 months above 100.7 F; 3-47 months above 100.3 F; over 4 years above 100.1 F.', 'slide 20'),
 
 mk('LC2-039','lc-fever','measure','tell',['case','numbers'],'axillary-994',
- 'An adult has an axillary temperature of 99.4 F. Which statement is correct?', [
- ['It is a fever, because the axillary cutoff is above 99 F','Slide 20: axillary normal range is 94.5-99 F; fever is above 99 F.'],
- ['It is not a fever, because the cutoff is above 99.5 F','Above 99.5 F is the oral cutoff (slide 20).'],
- ['It is not a fever, because the cutoff is above 100.4 F','Above 100.4 F is the rectal and tympanic cutoff (slide 20).'],
- ['It is not a fever, because the cutoff is above 100.1 F','Above 100.1 F is the temporal cutoff for those over 4 years (slide 20).']],
+ 'An adult has an axillary temperature of 99.4 F. Does this reading count as a fever?', [
+ ['Yes; the axillary cutoff is above 99 F','Slide 20: axillary normal range is 94.5-99 F; fever is above 99 F.'],
+ ['No; the axillary cutoff is above 99.5 F','Above 99.5 F is the oral cutoff (slide 20).'],
+ ['No; the axillary cutoff is above 100.4 F','Above 100.4 F is the rectal and tympanic cutoff (slide 20).'],
+ ['No; the axillary cutoff is above 100.1 F','Above 100.1 F is the temporal cutoff for those over 4 years (slide 20).']],
  'Sites differ: rectal and tympanic above 100.4 F, oral above 99.5 F, axillary above 99 F.', 'slide 20'),
 
 mk('LC2-040','lc-fever','measure','tell',['hard','reverse'],'same-cutoff',
@@ -444,7 +449,7 @@ mk('LC2-051','lc-fever-rx','meds','case',['case','two-facts'],'five-month',
  'Ibuprofen: over 6 months; acetaminophen: safe in pediatrics; aspirin: not for children under 16.', 'slides 22-23'),
 
 mk('LC2-052','lc-fever-rx','special','counsel',['case','two-facts'],'elderly-antipyretic',
- 'A 76-year-old has a fever and asks which antipyretic is safer. Which statement is correct?', [
+ 'A 76-year-old has a fever and asks which antipyretic is safer. What should the pharmacist tell him?', [
  ['Acetaminophen is safe; ibuprofen needs caution','Slide 23: elderly, ibuprofen use with caution, increased risk of serious side effects; acetaminophen safe.'],
  ['Ibuprofen is safe; acetaminophen needs caution','Slide 23 gives ibuprofen the caution.'],
  ['Both are avoided in the elderly','Slide 23 lists acetaminophen as safe in the elderly.'],

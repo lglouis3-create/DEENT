@@ -9,10 +9,16 @@
      from 2 years (slide 46). LCS-011..013.
    - Her two patient cases now carry her printed answers (slides 64, 66, 97, 99, 101): LCS-003..009 and LCS-020.
    Still open after the deck (not keyed here): adult acetaminophen 325-650 mg (slide 90) against 325-1000 mg (handout); rhinitis medicamentosa limit
-   3 days (slide 35) against 3-5 days (handout); benzonatate in pregnancy and breastfeeding "limited data" (slide 45) against "avoid" (slide 68);
+   3 days (slide 35) against 3-5 days (handout) (settled by the 12/02 lecture, below); benzonatate in pregnancy and breastfeeding "limited data" (slide 45) against "avoid" (slide 68);
    oxymetazoline doses (no dose on slide 34); mg not mL (slide 60) against her 4 or 5 mL answer (slide 101); ibuprofen over 6 months (slide 89)
    against 6 months and older (slide 92). Her poll on slide 15 shows 100% for COVID-19 with no class answers recorded; the slide 13 table supports the
-   common cold, which LC2-001 keys. No transcript exists, so every item is source:'slide'. */
+   common cold, which LC2-001 keys. Items were written before a transcript existed.
+   12/02 transcript (src/decks/DEENT_Lecture_12.02_transcript.txt, gitignored; her cold and cough part runs from about T@22,900 to the end, which stops
+   mid-sentence at first-generation antihistamine cautions): items she spoke to carry a T@<offset> 12/02 cite and source:'both'; the others stay source:'slide'.
+   Settled by the 12/02 lecture: rhinitis medicamentosa limit. In her allergic rhinitis part she said "3 days. In literature, you may see 3 to 5 days, but typically
+   on the labeling, you'll see 3 days" (T@3357), and in the cold part accepted "3 to 5 days" (T@50203); both numbers are hers: label 3 days, literature 3-5 days.
+   LCT-012 (q80) keys the 3-day label limit with 3-5 days named as the literature range. Still open (the transcript stops before them): adult acetaminophen
+   325-650 vs 325-1000 mg; benzonatate in pregnancy; oxymetazoline doses; mg not mL; ibuprofen at 6 months. */
 (() => {
 const D = 'Lectures 17–18 (Cough_Cold_Fever.pdf; slides in Lam_CoughColdFever_slides.pdf)';
 const POS = [2, 0, 3, 1, 1, 3, 0, 2, 0, 1, 3, 2, 1, 0, 2, 3];
@@ -23,12 +29,12 @@ function mk(id, topic, sub, skill, tags, concept, stem, opts, teach, cite) {
   const rest = opts.slice(1).map(o => ({t:o[0], correct:false, why:o[1]}));
   const options = rest.slice();
   options.splice(k, 0, {t:opts[0][0], correct:true, why:opts[0][1]});
-  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lcs-' + concept, tags, source:'slide',
+  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lcs-' + concept, tags, source:/T@/.test(cite) ? 'both' : 'slide',
           stem, options, teach, cite: D + ' ' + cite};
 }
 // select-all item: opts = [text, correct, why]
 function mkm(id, topic, sub, skill, tags, concept, stem, opts, teach, cite) {
-  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lcs-' + concept, multi:true, tags, source:'slide',
+  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lcs-' + concept, multi:true, tags, source:/T@/.test(cite) ? 'both' : 'slide',
           stem, options: opts.map(o => ({t:o[0], correct:o[1], why:o[2]})), teach, cite: D + ' ' + cite};
 }
 QUESTIONS.push(
@@ -118,7 +124,7 @@ mk('LCS-010','lc-fever-rx','meds','dose',['numbers','case','exam-style'],'apap-h
 
 // ---------- oral temperature: two numbers, two jobs (slides 16, 79, 97) ----------
 mk('LCS-011','lc-fever','measure','tell',['case','two-facts','hard'],'oral-100',
- 'A 30-year-old with a runny nose and sneezing for 2 days has an oral temperature of 100.0 F. He has no other symptoms or conditions. Which statement is correct?', [
+ 'A 30-year-old with a runny nose and sneezing for 2 days has an oral temperature of 100.0 F. He has no other symptoms or conditions. Does he have a fever, and can he use self-care?', [
  ['It is a fever, but it does not exclude self-care','Over 99.5 F oral is a fever (slides 79, 97); the cold exclusion is an oral temperature over 100.4 F (slide 16).'],
  ['It is not a fever, since the oral cutoff is 100.4 F','The oral fever cutoff is over 99.5 F (slide 79); 100.4 F is the self-care exclusion (slide 16).'],
  ['It is a fever, and any fever excludes self-care now','Slide 16 excludes a temperature over 100.4 F (oral), not every fever.'],
@@ -132,7 +138,7 @@ mk('LCS-012','lc-decon','regimen','class',['case','reasoning'],'peds-2to4',
  ['Benzonatate capsules','Slide 67: avoid benzonatate in children under 10 years.'],
  ['Oxymetazoline nasal spray','Slide 67: avoid intranasal decongestants in children under 6 years (CNS depression).'],
  ['Benzocaine lozenges','Slide 67: avoid lozenges in children under 5 years (choking hazard).']],
- 'Slide 67: the FDA and OTC labels recommend against cough and cold products under 4, but a pharmacist can recommend certain products at 2-4 years, except 1st-generation antihistamines (caution under 6), intranasal decongestants (under 6), lozenges (under 5), codeine (under 18) and benzonatate (under 10).', 'slides 29, 46, 67'),
+ 'Slide 67: the FDA and OTC labels recommend against cough and cold products under 4, but a pharmacist can recommend certain products at 2-4 years, except 1st-generation antihistamines (caution under 6), intranasal decongestants (under 6), lozenges (under 5), codeine (under 18) and benzonatate (under 10). In lecture (12/02) she framed it as: if the pediatrician says to use the product, the pharmacist can give the dose for the age and explain its use.', 'slides 29, 46, 67; T@46956 12/02'),
 
 mk('LCS-013','lc-decon','intra','adverse',['reverse','hard'],'intra-under6',
  'Why are intranasal decongestants avoided in children younger than 6 years?', [
@@ -165,7 +171,7 @@ mkm('LCS-016','lc-decon','anti','counsel',['two-facts','hard'],'bf-safe',
  ['Phenol spray',true,'Slide 68 lists phenol as safe in breastfeeding (it is avoided in pregnancy).'],
  ['Codeine syrup',false,'Slide 68 lists codeine under avoid in breastfeeding.'],
  ['Benzonatate',false,'Slide 68 lists benzonatate under avoid in breastfeeding.']],
- 'Avoid in breastfeeding (slide 68): benzonatate, 1st-generation antihistamines (used on rare occasions; chlorpheniramine is ok if needed, slide 39) and codeine.', 'slides 39, 68'),
+ 'Avoid in breastfeeding (slide 68): benzonatate, 1st-generation antihistamines (used on rare occasions; chlorpheniramine is ok if needed, slide 39) and codeine.', 'slides 39, 68; T@49643 12/02'),
 
 // ---------- decongestants (slides 25, 30, 35) ----------
 mk('LCS-017','lc-decon','intra','counsel',['case','reasoning'],'rm-manage',
@@ -182,7 +188,7 @@ mk('LCS-018','lc-decon','pse','dose',['numbers','hard'],'pse-max5',
  ['10 days','Slide 30 gives a maximum of 5 days.'],
  ['14 days','Slide 30 gives a maximum of 5 days.'],
  ['7 days','Slide 30 gives a maximum of 5 days.']],
- 'Pseudoephedrine (Sudafed): behind the counter; max 5 days; adverse effects rhinitis medicamentosa, CV stimulation and CNS stimulation (slide 30).', 'slide 30'),
+ 'Pseudoephedrine (Sudafed): behind the counter; max 5 days; adverse effects rhinitis medicamentosa, CV stimulation and CNS stimulation (slide 30). In lecture (12/02) she gave the same 5 days, to prevent rebound congestion.', 'slide 30; T@47859 12/02'),
 
 mk('LCS-019','lc-decon','regimen','class',['reasoning','hard'],'avoid-combo',
  'Which approach to choosing OTC products for a cold is recommended?', [
@@ -190,7 +196,7 @@ mk('LCS-019','lc-decon','regimen','class',['reasoning','hard'],'avoid-combo',
  ['Use one multi-symptom product for all symptoms','Slide 25 says to avoid combination products.'],
  ['Start an antibiotic if symptoms last 3 days','Slide 25: there is no cure for the common cold and antibiotics are ineffective.'],
  ['Treat every symptom with its own drug at once','Slide 25 selects by the most problematic symptom, as adjunctive treatment.']],
- 'No cure for the common cold; antibiotics are ineffective; OTC medicines are adjunctive, chosen for the most problematic symptom; avoid combination products (slide 25).', 'slide 25'),
+ 'No cure for the common cold; antibiotics are ineffective; OTC medicines are adjunctive, chosen for the most problematic symptom; avoid combination products (slide 25). In lecture (12/02): avoid combination products, since symptoms come and go in sequence and each extra drug adds exposure.', 'slide 25; T@42275 12/02'),
 
 mk('LCS-020','lc-fever','goals','epi',['case','exam-style'],'recur-before1',
  'A 20-month-old with a fever had one febrile seizure at 10 months. Which risk factor for a recurrent febrile seizure does she have?', [

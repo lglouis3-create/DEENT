@@ -131,7 +131,7 @@ QUESTIONS.push(
 
 {id:"LAC-011", skill:"case", prof:'Lam', tier:'new', topic:"la-ms-plan", sub:"scop", concept:"lac-011-elderly-scop-confusion",
  tags:["hard", "case", "two-facts"], source:'slide',
- stem:"A 79-year-old woman with mild memory problems asks for a scopolamine patch for a 5-day cruise. Which statement is correct?",
+ stem:"A 79-year-old woman with mild memory problems asks for a scopolamine patch for a 5-day cruise. What should the pharmacist advise?",
  options:[
   {t:"Use it; dry mouth would mean stopping it at once", correct:false, why:"Slide 9 lists dry mouth as a common side effect, and scopolamine is avoided in the elderly."},
   {t:"Avoid it in older adults; confusion would mean stopping it", correct:true, why:"Slide 9: avoid in the elderly; discontinue if the patient becomes disoriented, confused or hallucinates."},
@@ -167,7 +167,7 @@ QUESTIONS.push(
 
 {id:"LAC-014", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"anti", concept:"lac-014-adult-h1h2-doses",
  tags:["hard", "case", "numbers", "two-facts"], source:'slide',
- stem:"After IM epinephrine, an adult's breathing is normal but widespread hives remain. Which antihistamine regimen matches the handout?",
+ stem:"After IM epinephrine, an adult's breathing is normal but widespread hives remain. Which antihistamine regimen is appropriate?",
  options:[
   {t:"Famotidine 20 mg by itself, repeated in 5 to 15 minutes", correct:false, why:"Slide 3 says to use both H1 and H2 antagonists; 5 to 15 minutes is the auto-injector interval."},
   {t:"Diphenhydramine 25 to 50 mg plus famotidine 20 mg", correct:true, why:"Slide 3: use both H1 and H2 antagonists; adults diphenhydramine 25 to 50 mg and famotidine 20 mg."},
@@ -179,7 +179,7 @@ QUESTIONS.push(
 
 {id:"LAC-015", skill:"case", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"steroid", concept:"lac-015-steroid-asthma",
  tags:["hard", "case", "reasoning"], source:'slide',
- stem:"Which patient with anaphylaxis is a case where the handout allows a corticosteroid in addition to epinephrine?",
+ stem:"In which patient with anaphylaxis may a corticosteroid be added to epinephrine?",
  options:[
   {t:"A patient with hives only, instead of epinephrine", correct:false, why:"Slide 4 gives steroids no benefit for acute anaphylaxis; they are not a substitute."},
   {t:"A patient with low blood pressure, before epinephrine", correct:false, why:"Slide 4 places steroids after appropriate doses of IM epinephrine."},
@@ -191,7 +191,7 @@ QUESTIONS.push(
 
 {id:"LAC-016", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"steroid", concept:"lac-016-prednisone-mild",
  tags:["hard", "numbers"], source:'slide',
- stem:"For a mild case, which corticosteroid dose does the handout list?",
+ stem:"Which corticosteroid dose is used for a mild case of anaphylaxis?",
  options:[
   {t:"Hydrocortisone 0.5 mg", correct:false, why:"0.5 mg is the in-hospital adult epinephrine dose on slide 3."},
   {t:"Prednisone 125 mg", correct:false, why:"125 mg is the methylprednisolone upper limit on slide 4."},
@@ -263,7 +263,7 @@ QUESTIONS.push(
 
 {id:"LAC-022", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"ref", concept:"lac-022-referral",
  tags:["hard", "case", "counseling"], source:'slide',
- stem:"A woman was treated in the emergency department for anaphylaxis after a restaurant meal; the cause is not known. Which next step does the handout recommend?",
+ stem:"A woman was treated in the emergency department for anaphylaxis after a restaurant meal; the cause is not known. What is the recommended next step?",
  options:[
   {t:"Daily diphenhydramine to prevent a repeat", correct:false, why:"Slide 4 recommends referral and avoidance, not daily antihistamines."},
   {t:"Referral to an allergist or immunologist", correct:true, why:"Slide 4: referral is indicated to confirm the etiology and educate on allergen avoidance."},
@@ -275,7 +275,7 @@ QUESTIONS.push(
 
 {id:"LAC-023", skill:"patho", prof:'Lam', tier:'new', topic:"la-ah-present", sub:"bi", concept:"lac-023-time-to-peak",
  tags:["hard", "numbers"], source:'slide',
- stem:"A patient with a new bee sting allergy asks how quickly anaphylaxis symptoms reach their worst. What does the handout say?",
+ stem:"A patient with a new bee sting allergy asks how soon anaphylaxis symptoms would reach peak severity. What is the usual time frame?",
  options:[
   {t:"Within about 1 to 8 hours", correct:false, why:"Slide 1 gives 1 to 8 hours as the possible quiet period before a second response."},
   {t:"After about 1 to 2 days", correct:false, why:"Slide 1 says initial symptoms develop rapidly."},

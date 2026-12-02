@@ -6,6 +6,8 @@
    and are not keyed (details in the q65 header). Resolved: LA2-003 (persistent moderate-severe AR) matches her 12/01 statement that moderate-severe persistent AR gets an intranasal steroid plus an intranasal antihistamine (T@90967 12/01; slide 12 prints its heading as "Persistent Mild AR"); her updated initial regimen (Lam_AR_InitialRegimen_updated.pdf page 4) and slide 39 of Lam_AllergicRhinitis_slides.pdf print it under Moderate-Severe.
    Regimen items follow her updated initial regimen (2026-12), which replaces the handout slide 11-12 table.
    lowYield (she said she will not test them, 12/01): LA2-001 (episodic severity, T@61141), LA2-008 (antihistamine stop itching and taper, T@72964), LA2-020 (HIV protease inhibitor with nasal steroids, T@70567), LA2-021 (nasal steroid ages, T@69406).
+   lowYield (12/02): LA2-030 (management of rebound congestion: she listed four options and said "I'm not going to test you on this", T@15736 12/02).
+   12/02 lecture (DEENT_Lecture_12.02_transcript.txt, "12/02"): she worked the spring case (LA2-003), the oxymetazoline case (LA2-029) and the fluticasone day-5 case (LA2-023) in class; her reasons are added to those items.
    Arithmetic items (LA2-027 maoi, LA2-028 pseudoephedrine month, epinephrine and steroid doses, patch times) use only numbers printed on the slides.
    Left out on purpose: the diphenhydramine-before-famotidine order, famotidine child dose, any hypersensitivity delay time, Dymista/Ryaltris OTC status, and the fluticasone day-5 "medication therapy problem" label (no key on the slide). */
 
@@ -38,13 +40,13 @@ QUESTIONS.push(
  tags:["hard", "case"], source:'both',
  stem:"A 41-year-old man has had daily spring congestion, runny nose and sneezing for 6 weeks, and it is disturbing his sleep. Which initial regimen fits best?",
  options:[
-  {t:"Fluticasone plus triamcinolone", correct:false, why:"These are two intranasal steroids, which is duplicate therapy."},
+  {t:"Fluticasone plus triamcinolone", correct:false, why:"These are two intranasal steroids, which is duplicate therapy (T@11793 12/02)."},
   {t:"Budesonide plus azelastine", correct:true, why:"An intranasal steroid with an intranasal antihistamine fits persistent AR with impaired sleep."},
-  {t:"Pseudoephedrine plus oxymetazoline", correct:false, why:"These are two decongestants, which treat congestion only and risk rebound congestion."},
-  {t:"Diphenhydramine plus pseudoephedrine", correct:false, why:"Neither is an intranasal steroid, which is the foundation of persistent AR therapy."},
+  {t:"Pseudoephedrine plus oxymetazoline", correct:false, why:"Two decongestants, oral and intranasal, are duplicate therapy: same action, same use (T@11976 12/02); neither treats the sneezing or runny nose."},
+  {t:"Diphenhydramine plus pseudoephedrine", correct:false, why:"A first-generation antihistamine has more risk than benefit in AR, and there is no steroid (T@12223, T@12526 12/02)."},
  ],
- teach:"Persistent AR with impaired sleep is moderate-severe. He starts an intranasal steroid together with an intranasal antihistamine, because the antihistamine acts quickly while the steroid needs 1 to 2 weeks.",
- cite:"AllergicRhinitis.pdf slides 11–13; Lam_AR_InitialRegimen_updated.pdf page 4; Lam_AllergicRhinitis_slides.pdf slides 39, 42–43; T@90967 12/01"},
+ teach:"Persistent AR with impaired sleep is moderate-severe. He starts an intranasal steroid together with an intranasal antihistamine, because the antihistamine acts quickly while the steroid needs 1 to 2 weeks. On 12/02 she said that with congestion the full answer also adds a decongestant; the printed option without one is from an old slide (T@10206, T@10999 12/02).",
+ cite:"AllergicRhinitis.pdf slides 11–13; Lam_AR_InitialRegimen_updated.pdf page 4; Lam_AllergicRhinitis_slides.pdf slides 39, 42–43; T@90967 12/01; T@9923, T@10206 12/02"},
 
 {id:"LA2-004", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"mtp", concept:"la2-004-duplicate-ins",
  tags:["hard", "case", "reasoning"], source:'slide',
@@ -119,7 +121,7 @@ QUESTIONS.push(
  cite:"AllergicRhinitis.pdf slide 10"},
 
 {id:"LA2-012", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"la2-012-mild-int-cong",
- tags:["hard", "case", "two-facts"], source:'slide',
+ tags:["hard", "case", "two-facts"], source:'both',
  stem:"A patient with intermittent mild allergic rhinitis has sneezing, rhinorrhea and a stuffy nose. Which regimen fits best?",
  options:[
   {t:"Intranasal ipratropium spray alone", correct:false, why:"Slide 10 limits ipratropium to rhinorrhea."},
@@ -127,8 +129,8 @@ QUESTIONS.push(
   {t:"Cromolyn nasal spray 3 to 6 times daily alone", correct:false, why:"Slide 10 says cromolyn is not as effective as other agents."},
   {t:"An oral antihistamine plus a decongestant", correct:true, why:"Slide 11: intermittent mild AR takes an oral or intranasal antihistamine or intranasal steroid, with a decongestant added for congestion."},
  ],
- teach:"Add (+) congestion: oral or topical decongestant. Her updated regimen lists an oral antihistamine, an intranasal antihistamine or an intranasal steroid for mild intermittent AR.",
- cite:"AllergicRhinitis.pdf slides 10–11; Lam_AR_InitialRegimen_updated.pdf page 2"},
+ teach:"Add (+) congestion: oral or topical decongestant. Her updated regimen lists an oral antihistamine, an intranasal antihistamine or an intranasal steroid for mild intermittent AR; she said any of the three is allowed because the symptoms are neither severe nor frequent (T@1704, T@3134, T@3273 12/02).",
+ cite:"AllergicRhinitis.pdf slides 10–11; Lam_AR_InitialRegimen_updated.pdf page 2; T@1704, T@3273 12/02"},
 
 {id:"LA2-013", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"conj", concept:"la2-013-eyes-only",
  tags:["hard", "case"], source:'slide',
@@ -240,16 +242,16 @@ QUESTIONS.push(
  cite:"AllergicRhinitis.pdf slide 6"},
 
 {id:"LA2-023", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"cases", concept:"la2-023-ins-day5",
- tags:["hard", "case", "reasoning"], source:'slide',
+ tags:["hard", "case", "reasoning"], source:'both',
  stem:"A patient with persistent allergic rhinitis started fluticasone propionate 5 days ago and reports no meaningful relief. Which counseling point fits?",
  options:[
   {t:"It should work within 15 minutes, so stop it", correct:false, why:"Slide 8 gives a 15 minute onset for intranasal antihistamines."},
   {t:"It should work within 1 to 3 hours, so switch drugs", correct:false, why:"Slide 7 gives a 1 to 3 hour onset for oral antihistamines."},
-  {t:"Onset takes 1 to 2 weeks, so continue it consistently", correct:true, why:"Slide 6 gives an onset of relief of 1 to 2 weeks."},
+  {t:"Onset takes 1 to 2 weeks, so continue it consistently", correct:true, why:"Slide 6 gives an onset of relief of 1 to 2 weeks; she said full effect takes about 14 days (T@17663 12/02)."},
   {t:"It works best when used as needed", correct:false, why:"Slide 6 describes regular daily dosing."},
  ],
- teach:"For moderate-severe persistent AR her updated regimen starts an intranasal steroid together with an intranasal antihistamine, which acts in 15 minutes; a decongestant is added for congestion.",
- cite:"AllergicRhinitis.pdf slides 6, 12, 15"},
+ teach:"On 12/02 she called this problem not enough time on the drug (full effect at about 14 days) and added an oral or intranasal antihistamine as a bridge (T@17540, T@17742 12/02). For moderate-severe persistent AR her updated regimen starts the steroid together with an intranasal antihistamine, which acts in 15 minutes.",
+ cite:"AllergicRhinitis.pdf slides 6, 12, 15; T@17540, T@17742 12/02"},
 
 {id:"LA2-024", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"crom", concept:"la2-024-crom-case",
  tags:["hard", "case", "two-facts"], source:'slide',
@@ -300,19 +302,19 @@ QUESTIONS.push(
  cite:"AllergicRhinitis.pdf slide 10"},
 
 {id:"LA2-029", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"cases", concept:"la2-029-afrin",
- tags:["hard", "case", "reasoning"], source:'slide',
+ tags:["hard", "case", "reasoning"], source:'both',
  stem:"A 32-year-old has used oxymetazoline 0.05% two sprays in each nostril twice daily for 10 days. Her congestion is worse and returns after each dose. What explains this?",
  options:[
   {t:"An allergic reaction to the nasal steroid she forgot", correct:false, why:"Slide 15 describes oxymetazoline use, not a steroid."},
-  {t:"A dose that is too low, so she should use it more often", correct:false, why:"Slide 15 lists slow withdrawal as preferred."},
+  {t:"A dose that is too low, so she should use it more often", correct:false, why:"She called this an adverse drug reaction from too long a duration, a safety problem, not an effectiveness one (T@15113, T@15553 12/02)."},
   {t:"Rhinitis medicamentosa from use well beyond 3 to 5 days", correct:true, why:"Slide 9 limits decongestant use to 3 to 5 days; long therapy is associated with rebound congestion."},
   {t:"Viral spread to the sinuses from the first sprays", correct:false, why:"Slide 9 names rebound congestion as the effect of long use."},
  ],
- teach:"Management (2 to 6 weeks): slow withdrawal or replacement with topical saline (preferred), one nostril at a time, or add intranasal steroids and/or systemic decongestants.",
- cite:"AllergicRhinitis.pdf slides 9, 15"},
+ teach:"She said the intranasal limit is 3 days and this patient used it for 10 (T@15113 12/02). How rebound congestion is managed is not tested (T@15736 12/02).",
+ cite:"AllergicRhinitis.pdf slides 9, 15; T@15113, T@15553 12/02"},
 
-{id:"LA2-030", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"cases", concept:"la2-030-afrin-mgmt",
- tags:["hard", "case"], source:'slide',
+{id:"LA2-030", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-follow", sub:"cases", concept:"la2-030-afrin-mgmt",
+ tags:["hard", "case"], source:'both',
  stem:"The patient with rebound congestion from oxymetazoline asks what to do. Which plan fits best?",
  options:[
   {t:"Increase the sprays to four per nostril each time", correct:false, why:"Slide 15 lists withdrawal, not higher use."},
@@ -320,8 +322,8 @@ QUESTIONS.push(
   {t:"Stop all treatment and use no saline or other spray", correct:false, why:"Slide 15 prefers saline to soothe the irritated mucosa."},
   {t:"Switch to a second decongestant nasal spray product", correct:false, why:"Slide 15 lists replacement with saline, not another decongestant."},
  ],
- teach:"Other options: restrict to one nostril at a time; add intranasal steroids and/or systemic decongestants.",
- cite:"AllergicRhinitis.pdf slide 15"},
+ teach:"Other options: restrict to one nostril at a time; switch to an intranasal steroid with or without an oral decongestant. lowYield: on 12/02 she gave these four options and said she will not test them (T@15717, T@15736 12/02).",
+ cite:"AllergicRhinitis.pdf slide 15; T@15717, T@15736 12/02"},
 
 {id:"LA2-031", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"monte", concept:"la2-031-monte-case",
  tags:["hard", "case"], source:'slide',

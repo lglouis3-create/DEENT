@@ -137,7 +137,7 @@ QUESTIONS.push(
 
 {id:"OP2-012", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"fluor", concept:"oo-p-fluoride-supported", multi:true,
  tags:["practice-q4", "select-all"], source:"both",
- stem:"Select all that apply. No partial credit will be given. Which statements about fluoride ions in toothpaste or gel are correct?",
+ stem:"Select all that apply. No partial credit will be given. Which effects can fluoride ions from toothpaste or gel have?",
  options:[
   {t:"They convert hydroxyapatite into fluorapatite", correct:true, why:"Slide 17: fluoride ions convert hydroxyapatite, Ca10(PO4)6(OH)2, into fluorapatite, Ca10(PO4)6F2."},
   {t:"They raise the pH of the mouth and neutralize acid", correct:false, why:"That role belongs to sodium bicarbonate (slide 19); fluoride acts on the mineral of enamel."},

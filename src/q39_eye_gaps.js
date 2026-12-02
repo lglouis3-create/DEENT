@@ -151,7 +151,7 @@ mk('EG-011','adverse','ey-de','var','ey-g-vareni-rare',['list','multi','side-eff
 
 // ---------- dry eye treatment order ----------
 mk('EG-012','counsel','ey-de','what','ey-g-de-lubricants-first',['case','counseling'],'transcript',
- 'A patient has dry eyes and has tried no treatment. Which step usually comes before the prescription drugs discussed in class?', 1, [
+ 'A patient has dry eyes and has tried no treatment. Which treatment is usually tried first, before any prescription dry eye drug?', 1, [
  ['Over-the-counter lubricating drops, such as artificial tears','In class: patients first use "lubricating drops for the eye", and the prescription drugs "are usually not first line approaches" (T@55648, T@55923 11/17); she later moved "from the OTC lubricating products like the artificial tears" to the anti-inflammatory drugs (T@57545 11/17). The drug chart lists carboxymethylcellulose, hydroxypropyl cellulose and artificial tears as the lubricants.'],
  ['Ophthalmic cyclosporine to lower the inflammation in the tear glands','Slides 64-67: a prescription calcineurin inhibitor, used when tear production is suppressed by inflammation, after the lubricants.'],
  ['Ophthalmic loteprednol to lower inflammatory gene expression','Slide 69: a prescription corticosteroid used for its anti-inflammatory properties, after the lubricants.'],

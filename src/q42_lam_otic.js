@@ -473,7 +473,7 @@ QUESTIONS.push(
  tags:["hard", "case"], source:"both",
  stem:"Priya, 12, has ear fullness and itching from wax, with no discharge, pain, tubes or surgery. A parent asks for carbamide peroxide. One printed age rule excludes patients under 12 and another gives the product for ages 12 and older. What is the answer?",
  options:[
-  {t:"Refer: children 12 years or under are not treated, as she said in class", correct:false, why:"She said she does not treat children 12 years or under."},
+  {t:"Refer: children aged 12 years or under are not treated with self-care", correct:false, why:"She said she does not treat children 12 years or under."},
   {t:"Treat: slide excludes under 12 and handout says 12 and older", correct:true, why:"The slide lists less than 12 years as an exclusion and the handout gives 12 years and older."},
   {t:"Treat: there is no age limit for carbamide peroxide in impacted cerumen", correct:false, why:"An age limit is listed."},
   {t:"Refer: ear fullness with itching is an infection until proven otherwise", correct:false, why:"Fullness and itching are the usual presentation of impaction."}],

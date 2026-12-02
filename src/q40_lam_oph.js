@@ -98,7 +98,7 @@ QUESTIONS.push(
 
 {id:"LOD-009", skill:"counsel", prof:'Lam', tier:'new', topic:"lo-de-plan", sub:"nondrug", concept:"lo-de-nondrug-vent",
  tags:["case", "hard"], source:"both",
- stem:"Ms. Park, 38, has dry, gritty eyes. She works eight hours a day at a computer, directly under an air-conditioning vent. Which non-drug advice best matches the cause?",
+ stem:"Ms. Park, 38, has dry, gritty eyes. She works eight hours a day at a computer, directly under an air-conditioning vent. Which non-drug advice addresses the cause?",
  options:[
   {t:"Check the pollen count and keep the windows closed during the day", correct:false, why:"Pollen count and closed windows are measures for allergic conjunctivitis, not for evaporation from a vent."},
   {t:"Move her workstation away from the vent and limit screen time", correct:true, why:"The cause is air that increases evaporation of the tear film plus long screen exposure, so the fix is to move away from the vent and rest the eyes."},
@@ -275,23 +275,23 @@ QUESTIONS.push(
 
 {id:"LOD-025", skill:"pk", prof:'Lam', tier:'new', topic:"lo-de-rx", sub:"dur", concept:"lo-de-rx-duration-pair",
  tags:["list"], source:"both",
- stem:"Which pairing of dry eye prescription and expected length of therapy is correct?",
+ stem:"A patient starts lifitegrast for dry eye. How long is therapy expected to last?",
  options:[
-  {t:"Lifitegrast, about 12 weeks", correct:true, why:"Lifitegrast is used for about 12 weeks, around 3 months."},
-  {t:"Varenicline nasal spray, about 6 months", correct:false, why:"Varenicline is used for about 4 weeks."},
-  {t:"Cyclosporine, about 4 weeks", correct:false, why:"Cyclosporine is expected to be used for about 6 months or longer."},
-  {t:"A topical corticosteroid, about 12 weeks", correct:false, why:"Corticosteroids are used for a very short time."}],
+  {t:"About 12 weeks", correct:true, why:"Lifitegrast is used for about 12 weeks, around 3 months."},
+  {t:"About 4 weeks", correct:false, why:"About 4 weeks is the expected length for varenicline nasal spray."},
+  {t:"About 6 months or longer", correct:false, why:"About 6 months or longer is the expected length for cyclosporine."},
+  {t:"A very short course", correct:false, why:"A very short course is the plan for a topical corticosteroid."}],
  teach:"Expected lengths: cyclosporine about 6 months or longer, lifitegrast about 12 weeks, varenicline nasal spray about 4 weeks, and a topical corticosteroid very short. All but the corticosteroid are dosed twice daily.",
  cite:"Lecture 13 (Lam_OphthalmicDisorders.pdf) slides 18, 19, 21 and handout; T@14361, T@15647 11/20"},
 
 {id:"LOD-026", skill:"adverse", prof:'Lam', tier:'new', topic:"lo-de-rx", sub:"ae", concept:"lo-de-rx-ae-pair",
  tags:["list"], source:"both",
- stem:"Which pairing of dry eye prescription and common side effect is correct?",
+ stem:"A patient starts varenicline for dry eye. Which side effects are common?",
  options:[
-  {t:"Cyclosporine: distortion of taste", correct:false, why:"Distorted taste, or dysgeusia, is the lifitegrast effect."},
-  {t:"Varenicline nasal spray: nasal irritation, sneezing and coughing", correct:true, why:"These are the nasal spray's expected effects."},
-  {t:"Varenicline nasal spray: decreased visual acuity", correct:false, why:"Decreased visual acuity is listed for lifitegrast."},
-  {t:"Lifitegrast: ocular burning, stinging and foreign body sensation", correct:false, why:"Burning, stinging and a foreign body feeling are the cyclosporine effects."}],
+  {t:"Distorted taste after each dose", correct:false, why:"Distorted taste, or dysgeusia, is the lifitegrast effect."},
+  {t:"Nasal irritation, sneezing and coughing", correct:true, why:"These are the nasal spray's expected effects."},
+  {t:"Decreased visual acuity after dosing", correct:false, why:"Decreased visual acuity is listed for lifitegrast."},
+  {t:"Ocular burning and stinging with a foreign body feeling", correct:false, why:"Burning, stinging and a foreign body feeling are the cyclosporine effects."}],
  teach:"Cyclosporine: burning, stinging, foreign body sensation. Lifitegrast: dysgeusia, application site irritation, decreased acuity. Varenicline: coughing, sneezing, throat irritation. Link each effect to where the drug goes.",
  cite:"Lecture 13 (Lam_OphthalmicDisorders.pdf) slides 18, 19, 21 and handout; T@15623, T@13713 11/20"},
 
@@ -375,7 +375,7 @@ QUESTIONS.push(
 
 {id:"LOD-034", skill:"counsel", prof:'Lam', tier:'new', topic:"lo-cj-plan", sub:"nondrug", concept:"lo-cj-nondrug-dander",
  tags:["case"], source:"both",
- stem:"Mr. Garza, 33, has allergic conjunctivitis from his cat's dander. He will not give up the cat. Which non-drug advice best matches the cause?",
+ stem:"Mr. Garza, 33, has allergic conjunctivitis from his cat's dander. He will not give up the cat. Which non-drug advice addresses the cause?",
  options:[
   {t:"Wash his clothes frequently and use air filtration at home", correct:true, why:"Washing clothes and air filtration reduce dander, which is the cause."},
   {t:"Reposition the workstation away from the heating and air-conditioning vents", correct:false, why:"Moving away from vents is for tear film evaporation in dry eye."},
@@ -397,7 +397,7 @@ QUESTIONS.push(
 
 {id:"LOD-036", skill:"class", prof:'Lam', tier:'new', topic:"lo-cj-plan", sub:"first", concept:"lo-cj-first-line",
  tags:["list"], source:"both",
- stem:"What is the first-line OTC regimen she taught for allergic conjunctivitis?",
+ stem:"What is the first-line OTC regimen for allergic conjunctivitis?",
  options:[
   {t:"An ophthalmic decongestant plus artificial tears", correct:false, why:"Decongestants reduce redness, that is all they do, and they are not recommended for allergic conjunctivitis."},
   {t:"Cetirizine eye drops alone", correct:false, why:"Cetirizine is for mild disease and acts on histamine alone."},
@@ -408,7 +408,7 @@ QUESTIONS.push(
 
 {id:"LOD-037", skill:"mech", prof:'Lam', tier:'new', topic:"lo-cj-plan", sub:"first", concept:"lo-cj-tears-role-select", multi:true,
  tags:["list", "multi"], source:"both",
- stem:"Which statements about artificial tears in allergic conjunctivitis are correct? Select all that apply.",
+ stem:"What do artificial tears do for a patient with allergic conjunctivitis? Select all that apply.",
  options:[
   {t:"They help the eye heal faster", correct:false, why:"She said they do not help the eyes heal faster."},
   {t:"They give some symptom relief", correct:true, why:"They provide a little symptom relief."},
@@ -453,7 +453,7 @@ QUESTIONS.push(
 
 {id:"LOD-041", skill:"counsel", prof:'Lam', tier:'new', topic:"lo-cj-plan", sub:"dual", concept:"lo-cj-age-select", multi:true,
  tags:["list", "multi"], source:"both",
- stem:"Which statements about age limits for OTC dual-acting eye drops are correct? Select all that apply.",
+ stem:"A parent asks about OTC dual-acting eye drops for a child. Which age limits apply? Select all that apply.",
  options:[
   {t:"Ketotifen can be used in children 2 years or older", correct:false, why:"Ketotifen starts at 3 years."},
   {t:"Olopatadine can be used in children 2 years or older", correct:true, why:"Olopatadine is listed for patients 2 years and older."},
@@ -509,7 +509,7 @@ QUESTIONS.push(
 
 {id:"LOD-046", skill:"class", prof:'Lam', tier:'new', topic:"lo-cj-plan", sub:"decon", concept:"lo-cj-decongestant-select", multi:true,
  tags:["list", "multi"], source:"both",
- stem:"Which statements about ophthalmic decongestants are correct? Select all that apply.",
+ stem:"What should a patient know before using an OTC ophthalmic decongestant? Select all that apply.",
  options:[
   {t:"They are limited to about 72 hours of use", correct:true, why:"Beyond 72 hours they can cause rebound conjunctival hyperemia."},
   {t:"Absorption can raise the blood pressure", correct:true, why:"She named a blood pressure increase from systemic absorption."},
@@ -599,10 +599,10 @@ QUESTIONS.push(
 
 {id:"LOD-054", skill:"counsel", prof:'Lam', tier:'new', topic:"lo-gen", sub:"pres", concept:"lo-gen-pf-tradeoff-select", multi:true,
  tags:["list", "multi"], source:"both",
- stem:"Which statements about preservative-free eye drops are correct? Select all that apply.",
+ stem:"A patient switches to preservative-free eye drops. What should she know about them? Select all that apply.",
  options:[
   {t:"They are easier to contaminate during use, so strict hygiene is needed", correct:true, why:"Contamination is easier, which is why patients must wash their hands and keep the tip from touching the eye."},
-  {t:"They can cost more", correct:true, why:"They tend to be more expensive, which she raised as a barrier."},
+  {t:"They tend to cost more than drops with a preservative", correct:true, why:"They tend to be more expensive, which she raised as a barrier."},
   {t:"They keep for 30 days after opening because they have no preservative", correct:false, why:"The 30-day discard rule applies to opened bottles, and unit-dose vials are discarded after use."},
   {t:"They cause less irritation in patients who are sensitive to preservatives", correct:true, why:"Less ocular irritation is the advantage."},
   {t:"A unit-dose vial may be saved for the next day to lower the cost", correct:false, why:"Unit-dose products are single use, and the unused drops are discarded after use."}],

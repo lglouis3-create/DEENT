@@ -65,11 +65,11 @@ mk('KA2-005','ka-h1','g1act','mech',['hard','reasoning'],'ka-h-nonselective',
  'Slide 8: first-generation agents are CNS and peripherally active and bind non-selectively, adding anti-cholinergic, anti-dopaminergic and anti-adrenergic actions to the antihistamine effect.', 'slides 8, 15'),
 
 mk('KA2-006','ka-h1','g2act','mech',['hard','two-facts'],'ka-h-g2-profile',
- 'Which pairing of generation and activity profile is correct?', [
- ['Second generation: less CNS acting and less anti-cholinergic','Slide 15: less CNS acting, more peripherally active, less sedating, less anti-cholinergic.'],
- ['First generation: peripherally selective and non-sedating','Slide 8: first-generation agents are CNS and peripherally active, and sedating.'],
- ['Second generation: more anti-cholinergic and more sedating','Slide 15 gives the opposite.'],
- ['First generation: less CNS acting and less sedating','Slide 15 gives these to the second generation.']],
+ 'Compared with first generation antihistamines, what activity profile do second generation agents have?', [
+ ['Less CNS acting and less anti-cholinergic','Slide 15: less CNS acting, more peripherally active, less sedating, less anti-cholinergic.'],
+ ['Equally CNS acting, but less sedating','Slide 15: second generation agents are less CNS acting.'],
+ ['More anti-cholinergic and more sedating','Slide 15 gives the opposite.'],
+ ['Less peripherally active and less sedating','Slide 15: second generation agents are more peripherally active.']],
  'Slides 8 and 15: first generation is CNS and peripherally active, sedating and non-selective; second generation is less CNS acting, more peripherally active, less sedating and less anti-cholinergic.', 'slides 8, 15'),
 
 mk('KA2-007','ka-h1','g2list','class',['hard','two-facts'],'ka-h-cetir-gen-class',
@@ -308,11 +308,11 @@ mk('KA2-036','ka-la','tox','adverse',['hard','case'],'ka-h-methb-case',
  'Slide 31: P450 converts benzocaine to benzocaine hydroxylamine, the metabolite linked to methemoglobinemia.', 'slide 31'),
 
 mk('KA2-037','ka-la','tox','adverse',['hard','two-facts'],'ka-h-la-tox-pair',
- 'Which pairing of local anesthetic and toxicity is correct?', [
- ['Benzocaine: methemoglobinemia; amide anesthetics: CV effects in overdose','Slide 31 toxicity line.'],
- ['Benzocaine: CV effects; amide anesthetics: methemoglobinemia','Slide 31 has these reversed.'],
- ['Benzocaine: ototoxicity; amide anesthetics: liver damage','Not on slide 31.'],
- ['Benzocaine: no toxicity; amide anesthetics: methemoglobinemia','Slide 31 names methemoglobinemia for benzocaine\'s metabolite.']],
+ 'Which toxicity is linked to benzocaine, and which to the amide anesthetics in overdose?', [
+ ['Benzocaine: methemoglobinemia; amides: cardiovascular effects','Slide 31 toxicity line.'],
+ ['Benzocaine: cardiovascular effects; amide anesthetics: methemoglobinemia','Slide 31 has these reversed.'],
+ ['Benzocaine: ototoxicity; amides: liver damage','Not on slide 31.'],
+ ['Benzocaine: no toxicity; amides: methemoglobinemia','Slide 31 names methemoglobinemia for benzocaine\'s metabolite.']],
  'Slide 31: CV effects (e.g., amide anesthetic overdoses); methemoglobinemia (benzocaine\'s hydroxylamine metabolite).', 'slide 31'),
 
 // ---------- decongestants and scope ----------

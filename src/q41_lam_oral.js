@@ -218,7 +218,7 @@ QUESTIONS.push(
 
 {id:"LOR-020", skill:"patho", prof:'Lam', tier:'new', topic:"lr-ras", sub:"etio", concept:"lr-ras-cause-unknown",
  tags:["hard"], source:"both",
- stem:"Ms. Kim, 22, asks what causes her canker sores. Which statement is accurate?",
+ stem:"Ms. Kim, 22, asks what causes her canker sores. What should the pharmacist tell her?",
  options:[
   {t:"The cause is unknown; trauma, nutrition and drugs are triggers", correct:true, why:"She said the exact cause is not known, but there are triggers: local trauma, systemic or immunologic conditions, nutritional conditions, medications and others."},
   {t:"They are caused by bacterial invasion of the tooth pulp", correct:false, why:"This is toothache. Canker sores are ulcers on the mouth lining."},
@@ -386,7 +386,7 @@ QUESTIONS.push(
 
 {id:"LOR-035", skill:"patho", prof:'Lam', tier:'new', topic:"lr-hsl", sub:"path", concept:"lr-hsl-virus",
  tags:["hard"], source:"both",
- stem:"Which statement about the cause of cold sores is correct?",
+ stem:"What causes cold sores?",
  options:[
   {t:"They result from bacterial invasion that causes inflammation", correct:false, why:"This is the mechanism of toothache."},
   {t:"They are caused by HSV-2, which also causes canker sores", correct:false, why:"HSV-2 is associated with genital sores and is covered in the ID module. Her answer for the cause of canker sores is that the exact cause is unknown."},
@@ -588,12 +588,12 @@ QUESTIONS.push(
 
 {id:"LOR-053", skill:"tell", prof:'Lam', tier:'new', topic:"lr-diff", sub:"diff", concept:"lr-diff-pair",
  tags:["hard"], source:"both",
- stem:"Which pairing of condition and presentation is correct?",
+ stem:"How do a canker sore and a cold sore each present?",
  options:[
-  {t:"Cold sore: a flat, crater-like ulcer on the tongue and soft palate", correct:false, why:"A flat ulcer is not a cold sore. The oval, flat ulcer describes a minor canker sore and the crateriform one a major canker sore; both are inside the mouth."},
-  {t:"Canker sore: a gray, round ulcer inside the mouth on movable mucosa", correct:true, why:"The canker sore is an ulcer inside the mouth on non-keratinized mucosa such as the tongue, floor of the mouth and inside of the lips and cheeks."},
-  {t:"Cold sore: a gray, round ulcer inside the cheek with a red halo", correct:false, why:"This is the canker sore presentation."},
-  {t:"Canker sore: red fluid-filled vesicles at the junction of lip and skin", correct:false, why:"This is the cold sore presentation."}],
+  {t:"Canker sore: a gray ulcer on the outer lip; cold sore: vesicles on the tongue and soft palate", correct:false, why:"Canker sores are ulcers inside the mouth, not on the outer lip, and cold sores are vesicles at the junction of lip and skin, not on the tongue and soft palate."},
+  {t:"Canker sore: a gray, round ulcer inside the mouth; cold sore: vesicles where lip meets skin", correct:true, why:"The canker sore is an ulcer inside the mouth on non-keratinized mucosa such as the tongue, floor of the mouth and inside of the lips and cheeks; the cold sore is red fluid-filled vesicles at the junction of lip and skin."},
+  {t:"Canker sore: vesicles where lip meets skin; cold sore: a gray, round ulcer inside the mouth", correct:false, why:"The presentations are swapped: the gray, round ulcer inside the mouth is the canker sore, and vesicles at the lip and skin junction are the cold sore."},
+  {t:"Both: red, fluid-filled vesicles at the junction of the lip and the skin", correct:false, why:"Only the cold sore presents as vesicles at the lip and skin junction; the canker sore is an ulcer inside the mouth."}],
  teach:"Pair location with look. Canker sore: inside the mouth, non-keratinized mucosa, round or oval gray or yellow ulcer with a red halo. Cold sore: outside the mouth at the lip and skin junction, red fluid-filled vesicles, crusted when mature.",
  cite:"Lecture 13 (Lam_OralDisorders_slides.pdf) slides 27, 47; T@58338, T@73857 11/20"},
 
@@ -713,7 +713,7 @@ QUESTIONS.push(
 
 {id:"LOR-065", skill:"class", prof:'Lam', tier:'new', topic:"lr-dry", sub:"pharm", concept:"lr-dry-saliva-role",
  tags:["hard"], source:"both",
- stem:"Which statement about artificial saliva products is correct?",
+ stem:"What can a patient with dry mouth expect from an artificial saliva product?",
  options:[
   {t:"They treat the underlying cause of the dry mouth", correct:false, why:"The cause is addressed by removing the offending drug or condition, not by artificial saliva."},
   {t:"They replace saliva but are not a cure", correct:true, why:"She said they are a band-aid: they relieve discomfort but do not have the protective components that the mouth produces."},
@@ -771,7 +771,7 @@ QUESTIONS.push(
 {id:"LOR-070", skill:"counsel", prof:'Lam', tier:'new', topic:"lr-ras", sub:"prot", concept:"lr-ras-disc-adhere", lowYield:true,
  tags:["hard"], source:"both",
  note:"Held out of scored practice: slide 37 prints 'Disc placement - 10-20 seconds' while the handout (10-20 minutes to adhere) and her recording (T@65811, 'about 10 to 20 minutes') say minutes. She did not correct the slide aloud, so the key is not unambiguous.",
- stem:"Per her handout and her recording, how long is a protectant disc placed against a canker sore so that it adheres?",
+ stem:"How long is a protectant disc held against a canker sore so that it adheres?",
  options:[
   {t:"30 minutes", correct:false, why:"This is how long to avoid eating or drinking after placing the disc."},
   {t:"10 to 20 seconds", correct:false, why:"This is the time printed on slide 37, which differs from her handout and her spoken explanation."},
