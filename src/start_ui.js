@@ -36,11 +36,11 @@
   const CSS = `
 /* ---- tab strip and More menu ---- */
 #nav #xmore{display:inline-flex;align-items:center;gap:6px;min-height:44px;flex:0 0 auto}
-#nav #xmore .xm-cur{font-size:12px;color:#c9d6e6;max-width:8.5em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#nav #xmore .xm-cur{font-size:12px;color:#c9d6e6;white-space:nowrap}
 #nav #xmore[aria-selected="true"] .xm-cur{color:#fff}
 #nav #xmore .xm-car{font-size:11px;transition:transform .15s}
 #nav #xmore[aria-expanded="true"] .xm-car{transform:rotate(180deg)}
-@media (max-width:480px){#nav button{padding-left:8px;padding-right:8px;font-size:13.5px}#nav #xmore .xm-cur{max-width:5.5em}}
+@media (max-width:480px){#nav button{padding-left:8px;padding-right:8px;font-size:13.5px}#nav #xmore .xm-cur{font-size:11.5px}}
 #xmenu{display:none;position:fixed;z-index:60;background:var(--paper,#fff);color:var(--text,#1c2733);border:1px solid var(--line,#d5dde6);
   border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.22);padding:6px 6px 8px;overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box}
 #xmenu.open{display:block}
@@ -472,8 +472,10 @@
     const b = cur && menu.querySelector(`button[data-v="${cur}"]`);
     more.setAttribute('aria-selected', b ? 'true' : 'false');
     const c = more.querySelector('.xm-cur');
-    c.hidden = !b; c.textContent = b ? (b.dataset.xlabel || '') : '';
-    more.setAttribute('aria-label', b ? `More: ${b.dataset.xlabel} is open` : 'More');
+    // the label the menu shows now (Weak spots reads "Review next" in Learn mode), in full
+    const lab = b ? ((b.querySelector('.xm-l') || {}).textContent || b.dataset.xlabel || '').trim() : '';
+    c.hidden = !b; c.textContent = lab;
+    more.setAttribute('aria-label', b ? `More: ${lab} is open` : 'More');
     menu.querySelectorAll('button[data-v]').forEach(x => x.removeAttribute('aria-current'));
     if (b) b.setAttribute('aria-current', 'page');
     // when the strip scrolls sideways (a phone), keep More in view for a tab that lives in the menu

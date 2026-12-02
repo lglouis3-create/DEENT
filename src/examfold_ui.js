@@ -337,7 +337,7 @@ const EXAMFOLD_UI = (function examFoldUi(){
       const mine = runs.filter(r => r.exam === n);
       const exm = ((typeof COURSE !== 'undefined' && COURSE.exams) || []).find(x => x.id === 'exam' + n) || {};
       const lec = ((typeof COURSE !== 'undefined' && COURSE.lectures) || []).find(l => l.exam === n && l.module);
-      const title = lec ? String(lec.module).replace(/^(Exam \d+): /, '$1 · ') : 'Exam ' + n;
+      const title = 'Exam ' + n + (lec ? ' · ' + String(lec.module).replace(/^Exam \d+: /, '') : '');
       const f = document.createElement('details');
       f.className = 'rfold'; f.id = `rfold-${view}-${n}`; f.dataset.view = view; f.dataset.exam = String(n); f.dataset.title = title;
       // "Open" and "Close" are drawn by the stylesheet, so the header's own text is the same open or closed

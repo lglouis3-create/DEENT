@@ -7147,6 +7147,10 @@ Ciliary body epithelium (the cells that make aqueous humor): beta and alpha-2 re
 if (typeof GUIDE_EX4_LNA !== 'undefined') GUIDE_HTML += GUIDE_EX4_LNA;
 if (typeof GUIDE_EX4_LNB !== 'undefined') GUIDE_HTML += GUIDE_EX4_LNB;
 if (typeof GUIDE_EX4_LNC !== 'undefined') GUIDE_HTML += GUIDE_EX4_LNC;
+if (typeof GUIDE_EX4_SCA !== 'undefined') GUIDE_HTML += GUIDE_EX4_SCA;
+if (typeof GUIDE_EX4_SCB !== 'undefined') GUIDE_HTML += GUIDE_EX4_SCB;
+if (typeof GUIDE_EX4_SKA !== 'undefined') GUIDE_HTML += GUIDE_EX4_SKA;
+if (typeof GUIDE_EX4_SKB !== 'undefined') GUIDE_HTML += GUIDE_EX4_SKB;
 
 /* ==========================================================================
    TOPICS TAB, GROUPED BY SLIDE DECK (Louis, 2026-11-08)
@@ -7235,7 +7239,7 @@ if (typeof GUIDE_EX4_LNC !== 'undefined') GUIDE_HTML += GUIDE_EX4_LNC;
       if (!decks.length) return;
       const ex = (COURSE.exams || []).find(x => x.id === 'exam' + n) || {};
       const lec = (COURSE.lectures || []).find(l => l.exam === n && l.module);
-      const title = lec ? lec.module.replace(/^(Exam \d+): /, '$1 · ') : 'Exam ' + n;
+      const title = 'Exam ' + n + (lec ? ' · ' + lec.module.replace(/^Exam \d+: /, '') : '');   // course.js modules name the lectures only (2026-12-02)
       const tops = shown.filter(t => examOf(t) === n && !t.optional);
       const q = tops.reduce((s, t) => s + poolFor(t.id, null).length, 0);
       const isOpen = n in saved ? !!saved[n] : n === openN;

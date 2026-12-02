@@ -129,84 +129,84 @@ const COURSE = {
   lectures: [
     {id:'L01', deck:'Skin-Pathophys-Students-2026.pdf',
      label:'Lecture 1: Dermatitis, psoriasis and acne pathophysiology (Smith, 10/29)',
-     prof:'Smith', exam:1, module:'Exam 1: Lectures 1–4'},
+     prof:'Smith', exam:1, module:'Lectures 1–4'},
     {id:'L01b', deck:'Skin-PCol-Students-2026.pdf',
      label:'Lectures 1–3: Dermatitis, psoriasis and acne pharmacology (Smith, from 10/29)',
-     prof:'Smith', exam:1, module:'Exam 1: Lectures 1–4'},
+     prof:'Smith', exam:1, module:'Lectures 1–4'},
     // Exam 1: the syllabus puts sun exposure in Lecture 3, and Dr. Smith's Exam 1 study
     // hints (pasted by Louis 2026-11-07) list "From Sun Exposure lecture" among the Exam 1
     // material. This settles the 10/29 remark (T 583); see reviews/OPEN_QUESTIONS.md.
     {id:'L03c', deck:'DEENT_Sun_Exposure_2026.pdf',
      label:'Lecture 3: Psoralens and sun protection (Smith, recorded after 11/03)',
-     prof:'Smith', exam:1, module:'Exam 1: Lectures 1–4'},
+     prof:'Smith', exam:1, module:'Lectures 1–4'},
     {id:'L03b', deck:'f26-DEENT-DPAW-mc.pdf',
      label:'Lectures 3–4: Dermatitis, psoriasis and acne medicinal chemistry (Sikazwe, 11/03–11/04)',
-     prof:'Sikazwe', exam:1, module:'Exam 1: Lectures 1–4'},
+     prof:'Sikazwe', exam:1, module:'Lectures 1–4'},
     // Exam 2 (syllabus p. 6: Lectures 1-4 30%, Lectures 5-8 70%). Lectures 5-8 are Dr. Patel's
     // therapeutics lectures: 5 Dermatitis 11/06; 6 Acne and 7 Scaly Dermatoses/Psoriasis 11/10-11/11;
     // 8 Outdoor Exposure, Sun Exposure, Wound Care, WCC 11/12. Each new deck gets its own entry here
     // with exam:2 and this module. (Her slide 5 numbers them "Lectures 5-9"; the syllabus numbering is used.)
     {id:'L05', deck:'Patel_Dermatitis-Therapeutics-Student.pdf',
      label:'Lecture 5: Atopic and diaper dermatitis therapeutics (Patel, 11/06)',
-     prof:'Patel', exam:2, module:'Exam 2: Lectures 5–8'},
+     prof:'Patel', exam:2, module:'Lectures 5–8'},
     {id:'L06', deck:'Patel_Acne-Therapeutics-Student.pdf',
      label:'Lecture 6: Acne therapeutics (Patel, 11/10)',
-     prof:'Patel', exam:2, module:'Exam 2: Lectures 5–8'},
+     prof:'Patel', exam:2, module:'Lectures 5–8'},
     {id:'L07', deck:'Patel_Scaly-Dermatoses-Therapeutics-Student.pdf',
      label:'Lecture 7: Scaly dermatoses: dandruff, seborrheic dermatitis, psoriasis (Patel, 11/10–11/11)',
-     prof:'Patel', exam:2, module:'Exam 2: Lectures 5–8'},
+     prof:'Patel', exam:2, module:'Lectures 5–8'},
     // Lecture 8 (11/12) was taught from four decks; one entry per deck (the engine assigns by the deck a cite names).
     {id:'L08', deck:'Patel_Outdoor-Exposures-Student.pdf',
      label:'Lecture 8: Outdoor exposures: plant dermatitis, bites, stings, lice, scabies, snake bites, rabies (Patel, 11/12)',
-     prof:'Patel', exam:2, module:'Exam 2: Lectures 5–8'},
+     prof:'Patel', exam:2, module:'Lectures 5–8'},
     {id:'L08b', deck:'Patel_Sun-Exposure-Student.pdf',
      label:'Lecture 8: Sun exposure therapeutics (Patel, 11/12)',
-     prof:'Patel', exam:2, module:'Exam 2: Lectures 5–8'},
+     prof:'Patel', exam:2, module:'Lectures 5–8'},
     {id:'L08c', deck:'Patel_Wound-Care.pdf',
      label:'Lecture 8: Wound care (Patel, 11/12)',
-     prof:'Patel', exam:2, module:'Exam 2: Lectures 5–8'},
+     prof:'Patel', exam:2, module:'Lectures 5–8'},
     {id:'L08d', deck:'Patel_Warts-Corns-Calluses.pdf',
      label:'Lecture 8: Warts, corns and calluses (Patel, 11/12)',
-     prof:'Patel', exam:2, module:'Exam 2: Lectures 5–8'},
+     prof:'Patel', exam:2, module:'Lectures 5–8'},
     // Exam 3 (syllabus p. 6: Lectures 9-13, Mon 11/23). Lectures 9-10 are Dr. Smith's eye lectures, 11/13 (ophthalmic
     // physiology, 1.5 h) and 11/17 (ophthalmic and glaucoma pharmacology, 3 h), both taught from one deck. Dr. Sikazwe's
     // medicinal chemistry (11/18-11/19) and Dr. Lam's therapeutics join as their own entries with exam:3.
     {id:'L09', deck:'Smith_Eye_Glaucoma_AllergicConj_DryEye.pdf',
      label:'Lectures 9–10: Eye anatomy, glaucoma, allergic conjunctivitis and dry eye (Smith, 11/13 and 11/17)',
-     prof:'Smith', exam:3, module:'Exam 3: Lectures 9–13'},
+     prof:'Smith', exam:3, module:'Lectures 9–13'},
     // Dr. Sikazwe's medicinal chemistry of the ear, mouth and eye: 11/18 (slides 1-32) and 11/19 (the rest), one deck.
     {id:'L11', deck:'Sikazwe_OOO_mc.pdf',
      label:'Lectures 11–12: Ear, mouth and eye drug chemistry (Sikazwe, 11/18 and 11/19)',
-     prof:'Sikazwe', exam:3, module:'Exam 3: Lectures 9–13'},
+     prof:'Sikazwe', exam:3, module:'Lectures 9–13'},
     // Dr. Lam's glaucoma therapeutics (11/19, about two hours); her ophthalmic disorders lecture (11/20) joins as its own entry.
     {id:'L12', deck:'Lam_Glaucoma.pdf',
      label:'Lecture 12: Glaucoma drugs and counseling (Lam, 11/19)',
-     prof:'Lam', exam:3, module:'Exam 3: Lectures 9–13'},
+     prof:'Lam', exam:3, module:'Lectures 9–13'},
     {id:'L13a', deck:'Lam_OphthalmicDisorders.pdf',
      label:'Lecture 13: Dry eye, conjunctivitis and eye-drop use (Lam, 11/20)',
-     prof:'Lam', exam:3, module:'Exam 3: Lectures 9–13'},
+     prof:'Lam', exam:3, module:'Lectures 9–13'},
     {id:'L13b', deck:'Lam_OralDisorders_slides.pdf',
      label:'Lecture 13: Mouth conditions (Lam, 11/20)',
-     prof:'Lam', exam:3, module:'Exam 3: Lectures 9–13'},
+     prof:'Lam', exam:3, module:'Lectures 9–13'},
     {id:'L13c', deck:'Lam_OticDisorders_slides.pdf',
      label:'Lecture 13: Ear conditions (Lam, 11/20)',
-     prof:'Lam', exam:3, module:'Exam 3: Lectures 9–13'},
+     prof:'Lam', exam:3, module:'Lectures 9–13'},
     // Exam 4 (syllabus p. 6 and pp. 14-15: Lectures 14-18, Monday 12/7). Dates from the syllabus schedule; Lectures 17 and 18 (12/02, 12/03) were not yet taught when their decks were added.
     {id:'L14a', deck:'CoughColdAllergyFever2026Students.pdf',
      label:'Lecture 14: Cough, cold, allergy and fever drugs (Smith, 11/24)',
-     prof:'Smith', exam:4, module:'Exam 4: Lectures 14–18'},
+     prof:'Smith', exam:4, module:'Lectures 14–18'},
     {id:'L14b', deck:'AllergicRhinitis.pdf',
      label:'Lecture 16: Allergic rhinitis (Lam, 12/01)',
-     prof:'Lam', exam:4, module:'Exam 4: Lectures 14–18'},
+     prof:'Lam', exam:4, module:'Lectures 14–18'},
     {id:'L14c', deck:'Lam_AllergicReactions_MotionSickness.pdf',
      label:'Lecture 18: Allergic reactions and motion sickness (Lam, 12/03)',
-     prof:'Lam', exam:4, module:'Exam 4: Lectures 14–18'},
+     prof:'Lam', exam:4, module:'Lectures 14–18'},
     {id:'L14d', deck:'Cough_Cold_Fever.pdf',
      label:'Lectures 17–18: Cough, cold and fever (Lam, 12/02 and 12/03)',
-     prof:'Lam', exam:4, module:'Exam 4: Lectures 14–18'},
+     prof:'Lam', exam:4, module:'Lectures 14–18'},
     {id:'L14e', deck:'f26DEENTACCFlu-FPImc.pdf',
      label:'Lectures 15–16: Allergy, cough, cold, flu, fever and pain chemistry (Sikazwe, 11/30 and 12/01)',
-     prof:'Sikazwe', exam:4, module:'Exam 4: Lectures 14–18'},
+     prof:'Sikazwe', exam:4, module:'Lectures 14–18'},
   ],
 
   exams: [
@@ -464,7 +464,7 @@ const COURSE = {
           'tables_ui.js',
           // one sanitizer for every view: no transcript codes, file names or working notes on screen (2026-11-23)
           // a long paragraph in Guides, Reference and Tell apart shown one sentence to a line (Louis's layout rule, 2026-11-26)
-          'guide_ex4_lna.js', 'guide_ex4_lnb.js', 'guide_ex4_lnc.js', 'dd_ui.js',
+          'guide_ex4_lna.js', 'guide_ex4_lnb.js', 'guide_ex4_lnc.js', 'guide_ex4_sca.js', 'guide_ex4_scb.js', 'guide_ex4_ska.js', 'guide_ex4_skb.js', 'ref_ex4.js', 'tell_ex4.js', 'dd_ui.js',
           'prose_ui.js',
           'clean_ui.js',
           // Quiz: "One at a time | All on one page" (course-level, Louis 2026-11-08, after his
@@ -492,7 +492,7 @@ const COURSE = {
           'guide2_css.js',
           'g2nav_ui.js', 'guide_pl_css.js', 'guide_drill_ui.js',
           // Glossary tab, "Words in this question" under an answered question, My words (Louis, 2026-11-14)
-          'glossary_data.js', 'glossary_ui.js',
+          'glossary_data.js', 'glossary_ex4.js', 'glossary_ui.js',
           // Stars on the reading tabs: guide sections and blocks, reference sections, tell-apart rows, disease cards, drugs,
           // glossary terms (Louis, 2026-11-15; likely_map.js is written by likely_map.py from likely_map_source.json), and "Starred only"
           'likely_map.js', 'likely_marks_ui.js',
