@@ -48,55 +48,10 @@ mk('SB2-001','sb-dc-drugs','pse','counsel',['case','two-facts'],'cc2-hard-older-
  'Mr. Alvarez, 72, has hypertension and a stuffy nose from a cold. Which approach fits Dr. Smith\'s advice for an older patient with a cardiovascular concern?', 0, [
  ['A topical alpha-2 agonist, used for no more than 3 days','T@58091 11/24: keep older patients away from the oral decongestants and use a topical one; T@60711: no more than 3 days.'],
  ['Oral pseudoephedrine taken daily until the cold clears','Slide 36: pseudoephedrine raises blood pressure and heart rate and can cause hypertension and ischemia; she tries to limit it in older patients.'],
- ['Oral phenylephrine, because it has the least beta activity','T@55421 11/24: phenylephrine is no longer on the market as an oral decongestant.'],
+ ['Oral ephedrine, which is milder on the heart','Slide 34: ephedrine was banned in 2004 for cardiac problems; slide 35: pseudoephedrine is only 1/4 as potent on the cardiovascular system as ephedrine.'],
  ['An oral alpha-2 agonist at a low dose','Slide 37 lists the alpha-2 agonists as used topically.']],
  'Oral alpha-1 agonists raise blood pressure and heart rate (slide 36), so Dr. Smith limits them in older patients and points to the topical alpha-2 agonists (slide 37), with the 3-day limit that prevents rebound congestion (T@58091, T@60711 11/24).',
  'slides 36, 37; T@58091 11/24; T@60711 11/24'),
-
-mk('SB2-002','sb-dc-drugs','rm','adverse',['case','reasoning'],'cc2-hard-rebound-case','both',
- 'A woman used oxymetazoline spray every 12 hours for two weeks. When she stopped, her congestion came back worse than before. Which explanation fits?', 2, [
- ['Rhinitis medicamentosa, possibly from receptor desensitization and mucosal damage','Slide 37 and T@59640 11/24: rebound congestion after long use, with possible receptor desensitization and damage to the mucosa.'],
- ['CNS depression from systemic absorption of the spray','Slide 37 lists CNS depression as a separate effect; it does not cause rebound congestion.'],
- ['An alpha-1 mediated rise in blood pressure','Slide 36 lists hypertension for the oral alpha-1 agonists; it does not explain the return of congestion.'],
- ['Damage to the Eustachian tube from long-term use','Slide 37 lists damage to the nasal septum with long-term use, not to the Eustachian tube.']],
- 'Using a topical decongestant longer than about 3 days risks rebound congestion (rhinitis medicamentosa) after stopping; the cause is uncertain, possibly receptor desensitization and mucosal damage (slide 37; T@59640 11/24).',
- 'slide 37; T@59640 11/24; T@59809 11/24'),
-
-mk('SB2-003','sb-dc-drugs','a2','adverse',['reverse','two-facts'],'cc2-hard-two-patients','slide',
- 'One patient became nervous, could not sleep and had a racing heart after an oral decongestant. Another became sedated after a nasal spray. Which explanation fits both?', 1, [
- ['The first took an alpha-1 agonist; the second a topical alpha-2 agonist, which can depress the CNS','Slide 36: nervousness, insomnia and tachycardia with the alpha-1 agonists; slide 37: CNS depression with the topical alpha-2 agonists.'],
- ['The first took a topical alpha-2 agonist; the second an oral alpha-1 agonist','Slide 36 and slide 37 give the effects the other way round: stimulation with alpha-1, depression with alpha-2.'],
- ['Both took alpha-1 agonists, which stimulate the CNS','Slide 37 lists CNS depression for the alpha-2 agonists, so a sedated patient points away from an alpha-1 drug.'],
- ['Both took alpha-2 agonists, which depress the CNS','Slide 36 lists nervousness, irritability and insomnia, which are stimulation, for the alpha-1 agonists.']],
- 'The oral alpha-1 agonists stimulate the CNS and the heart (slide 36); the topical alpha-2 agonists can depress the CNS (slide 37).',
- 'slides 36, 37'),
-
-mk('SB2-004','sb-dc-nose','recep','mech',['reasoning','two-facts'],'cc2-hard-vessel-pairing','both',
- 'Which pairing of receptor and nasal vessel is correct?', 3, [
- ['Alpha-1 constricts venous vessels; alpha-2 constricts arterioles','Slide 31: alpha-1 agonism constricts venous vessels with erectile characteristics; alpha-2 agonism constricts the arterioles that supply the mucosa.'],
- ['Alpha-1 constricts arterioles; alpha-2 constricts venous vessels','Slide 31 gives the arterioles to alpha-2 and the venous vessels to alpha-1.'],
- ['Alpha-1 and alpha-2 both constrict the arterioles','Slide 31 gives alpha-1 the venous vessels.'],
- ['Alpha-1 dilates venous vessels; alpha-2 constricts arterioles','Slide 31: alpha-1 agonism constricts the venous vessels.']],
- 'Alpha-1 acts on the venous vessels and alpha-2 on the arterioles; either way the mucosa shrinks and airflow improves (slide 31; T@52154 11/24).',
- 'slide 31; T@52154 11/24'),
-
-mk('SB2-005','sb-dc-drugs','pse','pk',['numbers','two-facts'],'cc2-hard-pse-vs-eph','slide',
- 'Which statement compares pseudoephedrine with ephedrine correctly?', 0, [
- ['One quarter as potent on the cardiovascular system and one half as potent as a bronchodilator','Slide 35 gives 1/4 on the cardiovascular system and 1/2 as a bronchodilator.'],
- ['One half as potent on the cardiovascular system and one quarter as potent as a bronchodilator','Slide 35 gives the two fractions the other way round.'],
- ['One quarter as potent on both the cardiovascular system and as a bronchodilator','Slide 35 gives one half for the bronchodilator.'],
- ['Equally potent on the cardiovascular system and one half as potent as a bronchodilator','Slide 35 gives one quarter for the cardiovascular system.']],
- 'Pseudoephedrine is 1/4 as potent as ephedrine on the cardiovascular system and 1/2 as potent as a bronchodilator (slide 35), yet it still has cardiovascular and bronchodilator effects (T@56407 11/24).',
- 'slide 35; T@55999 11/24'),
-
-mk('SB2-006','sb-dc-drugs','hist','adverse',['two-facts','reverse'],'cc2-hard-drug-reason','slide',
- 'Which historical decongestant and reason for leaving the market are correctly paired?', 1, [
- ['Ephedrine: banned in 2004 as a weight loss aid that caused cardiac problems','Slide 34 gives this reason for ephedrine.'],
- ['Ephedrine: off the market because of hemorrhagic stroke','Slide 34 gives hemorrhagic stroke for phenylpropanolamine, not ephedrine.'],
- ['Epinephrine: banned in 2004 as a weight loss aid','Slide 34 gives the 2004 ban for ephedrine; epinephrine was used in surgery and asthma.'],
- ['Phenylephrine: off the market because of hemorrhagic stroke','Slide 34 gives hemorrhagic stroke for phenylpropanolamine; phenylephrine replaced pseudoephedrine in many products.']],
- 'Ephedrine: 2004 ban, weight loss aid with cardiac problems. Phenylpropanolamine: hemorrhagic stroke, a diet aid (slide 34).',
- 'slide 34'),
 
 mk('SB2-007','sb-dc-drugs','a2','mech',['reasoning'],'cc2-hard-oxy-selectivity','both',
  'Why may oxymetazoline cause some of the effects of an alpha-1 agonist as well as those of an alpha-2 agonist?', 3, [
@@ -116,19 +71,10 @@ mk('SB2-008','sb-dc-drugs','rm','counsel',['case','reasoning'],'cc2-hard-counsel
  'Counsel no more than 3 days in a row for the nasal decongestants: longer use and then stopping gives rebound congestion (T@59809 11/24; slide 37).',
  'slide 37; T@59809 11/24; T@60711 11/24'),
 
-mk('SB2-009','sb-dc-nose','use','counsel',['case'],'cc2-hard-flight','transcript',
- 'A traveler with a head cold will fly this afternoon and wants to avoid painful ear blockage. Which product fits Dr. Smith\'s example?', 0, [
- ['Medicated oxymetazoline spray, which constricts nasal vessels and opens the Eustachian tube','T@61026 11/24: the medicated spray with oxymetazoline, a couple of sniffs before take-off; slide 33: Eustachian tube congestion is an approved use.'],
- ['Saline nasal spray, which constricts the nasal vessels','T@61026 11/24: she meant the medicated spray, "not just the saline" one.'],
- ['Guaifenesin, which reduces the viscosity of mucus','Slide 47: guaifenesin is an expectorant; it is not used to open the Eustachian tube.'],
- ['Benzonatate, which blocks sodium channels in the airways','Slide 42: benzonatate is a cough drug; slide 33 does not list it for Eustachian tube congestion.']],
- 'The alpha agonist decongestants are approved for nasal and Eustachian tube congestion (slide 33); Dr. Smith\'s flight example is a topical alpha-2 agonist before take-off (T@61026 11/24).',
- 'slide 33; T@61026 11/24'),
-
 // ---------- cough reflex and antitussives ----------
 mk('SB2-010','sb-cough','mech','mech',['reasoning','two-facts'],'cc2-hard-fg-postnasal','both',
  'Why might a first generation antihistamine help a cough caused by postnasal drip beyond its action on the cough center?', 1, [
- ['Its anticholinergic drying effect may dry the postnasal drip','T@70581 11/24: the drying effects of the first generation antihistamines may help dry the postnasal drip; slide 43: anticholinergic effects.'],
+ ['Its anticholinergic effect may dry the drip','T@70581 11/24: the drying effects of the first generation antihistamines may help dry the postnasal drip; slide 43: anticholinergic effects.'],
  ['Its sodium channel blockade numbs the throat','Slide 42 gives sodium channel blockade for benzonatate.'],
  ['Its mu opioid agonism raises the cough threshold','Slide 41 gives mu opioid action for codeine and hydrocodone.'],
  ['Its alpha-2 agonism shrinks the nasal vessels','Slide 37 gives alpha-2 agonism for the topical decongestants.']],
@@ -173,7 +119,7 @@ mk('SB2-014','sb-cough','mech','mech',['reverse'],'cc2-hard-peripheral','both',
 
 mk('SB2-015','sb-topical','local','counsel',['case'],'cc2-hard-menthol-storage','both',
  'A parent keeps a menthol and camphor throat spray and lozenges in a low drawer, calling them harmless because they are OTC. Which counseling point is correct?', 3, [
- ['Keep them away from children, because menthol and camphor can be toxic or lethal','Slide 45 and T@72316 11/24: menthol 2 g can be fatal and camphor can be lethal in children; she asks that they be kept out of reach.'],
+ ['Store them out of reach; small amounts can be lethal to a child','Slide 45 and T@72316 11/24: menthol 2 g can be fatal and camphor can be lethal in children; she asks that they be kept out of reach.'],
  ['Risk is limited to skin irritation, so storage does not matter','Slide 45 lists irritation, redness or blistering and also fatal and seizure doses.'],
  ['They are safe in children when sprayed rather than swallowed','T@72705 11/24: when sprayed in the throat the person ingests it, which is why it is toxic.'],
  ['They are safe in any amount because they are local anesthetics','Slide 45 gives doses of menthol and camphor that are fatal or produce seizures.']],
@@ -191,7 +137,7 @@ mk('SB2-016','sb-topical','local','adverse',['numbers','two-facts'],'cc2-hard-ca
 
 mk('SB2-017','sb-topical','local','mech',['reasoning'],'cc2-hard-menthol-mech','slide',
  'How do menthol and camphor products suppress cough?', 2, [
- ['They block sodium channels, decreasing sodium permeability and nerve impulses','Slide 44: local anesthetic and Na+ channel blockers decrease sodium ion permeability and block initiation and conduction of nerve impulses.'],
+ ['They block sodium channels in sensory nerves','Slide 44: local anesthetic and Na+ channel blockers decrease sodium ion permeability and block initiation and conduction of nerve impulses.'],
  ['They act on mu opioid receptors in the medulla','Slide 41 gives mu opioid action for codeine and hydrocodone.'],
  ['They coat the throat with a film for several hours','Slide 46 gives a film that works no more than 30 minutes for demulcents.'],
  ['They add water to mucus and lower its viscosity','Slide 47 gives this as the proposed action of guaifenesin.']],
@@ -200,7 +146,7 @@ mk('SB2-017','sb-topical','local','mech',['reasoning'],'cc2-hard-menthol-mech','
 
 mk('SB2-018','sb-topical','vs','mech',['exam-style','reverse'],'cc2-hard-expect-vs-muco','transcript',
  'A student says guaifenesin breaks the mucus apart. Which correction is right?', 1, [
- ['It is thought to add water and lower viscosity; mucolytics are the drugs that break mucus down','T@78537 and T@78806 11/24: expectorants are thought to dilute mucus with more water; mucolytics "are lytics" that break it down.'],
+ ['It may thin mucus with water; mucolytics break mucus down','T@78537 and T@78806 11/24: expectorants are thought to dilute mucus with more water; mucolytics "are lytics" that break it down.'],
  ['It breaks disulfide bonds; acetylcysteine adds water to mucus','Slide 48: acetylcysteine is the one that may break disulfide bonds; the roles are the other way round.'],
  ['It cleaves DNA in mucus; dornase alfa adds water to mucus','Slide 48: dornase alfa cleaves DNA; guaifenesin is not described as an enzyme.'],
  ['It blocks the cough reflex; mucolytics add water to mucus','Slide 47: guaifenesin is an expectorant that helps remove secretions, not a true antitussive.']],
@@ -218,7 +164,7 @@ mk('SB2-019','sb-topical','muco','mech',['reverse'],'cc2-hard-dnase','both',
 
 mk('SB2-020','sb-topical','exp','mech',['reasoning','two-facts'],'cc2-hard-dm-guai','transcript',
  'Why can one product combine dextromethorphan with guaifenesin?', 0, [
- ['Each acts by its own mechanism: one suppresses cough, the other helps clear mucus','T@75030 and T@76151 11/24: dextromethorphan truly suppresses the cough, guaifenesin breaks up viscosity; each has its own mechanism and they do not compete.'],
+ ['One suppresses the cough, the other helps clear mucus','T@75030 and T@76151 11/24: dextromethorphan truly suppresses the cough, guaifenesin breaks up viscosity; each has its own mechanism and they do not compete.'],
  ['Both act as NMDA antagonists in the cough center','Slide 47 gives an unknown mechanism for guaifenesin; slide 41 gives NMDA antagonism only for dextromethorphan.'],
  ['Guaifenesin raises the bioavailability of dextromethorphan','T@76151 11/24: they are not competing on bioavailability and have no such interaction.'],
  ['Dextromethorphan breaks down the mucus that guaifenesin loosens','Slide 41 gives dextromethorphan a cough center action; slide 48 gives the mucolytics.']],
@@ -237,7 +183,7 @@ mk('SB2-021','sb-topical','vs','class',['reverse','reasoning'],'cc2-hard-true-an
 // ---------- NSAIDs and ibuprofen ----------
 mk('SB2-022','sb-nsaid','ibu','counsel',['case','reasoning'],'cc2-hard-asa-ibu','transcript',
  'A man takes daily aspirin for its antiplatelet effect and asks about ibuprofen for a fever. What should he be told?', 1, [
- ['Ibuprofen can reduce aspirin\'s antiplatelet effect, so he should not take it','T@89135 and T@89176 11/24: ibuprofen competes for the same enzyme and decreases aspirin\'s antiplatelet activity.'],
+ ['It can blunt aspirin\'s antiplatelet effect, so avoid it','T@89135 and T@89176 11/24: ibuprofen competes for the same enzyme and decreases aspirin\'s antiplatelet activity.'],
  ['Ibuprofen strengthens aspirin\'s antiplatelet effect','T@89176 11/24: ibuprofen decreases the effectiveness of aspirin\'s antiplatelet activity.'],
  ['There is no interaction, since aspirin binds COX irreversibly','T@89320 11/24: even though aspirin binds irreversibly, enough ibuprofen can still decrease its antiplatelet activity.'],
  ['Ibuprofen can replace aspirin for antiplatelet therapy','Slide 51: ibuprofen inhibits COX reversibly, aspirin irreversibly; aspirin is the antiplatelet drug.']],
@@ -282,7 +228,7 @@ mk('SB2-026','sb-nsaid','ibu','counsel',['case','numbers'],'cc2-hard-ibu-pregnan
 
 mk('SB2-027','sb-nsaid','ibu','adverse',['case','numbers'],'cc2-hard-ibu-gi','transcript',
  'A patient had stomach upset from aspirin and asks about ibuprofen. Which statement is correct?', 1, [
- ['Ibuprofen is better tolerated, but about 5 to 15% of patients still have GI effects','T@87937 and T@88425 11/24: better tolerated than aspirin, yet 5 to 15% of patients can have GI side effects.'],
+ ['It is better tolerated, but 5 to 15% still have GI effects','T@87937 and T@88425 11/24: better tolerated than aspirin, yet 5 to 15% of patients can have GI side effects.'],
  ['Ibuprofen has no GI risk, because it inhibits COX reversibly','T@88425 11/24: about 5 to 15% of patients still have GI effects.'],
  ['Ibuprofen is less well tolerated than aspirin, so it should be avoided','T@87937 11/24: it is better tolerated than aspirin.'],
  ['Ibuprofen causes GI effects in about half of patients','T@88425 11/24 gives 5 to 15%.']],
@@ -301,7 +247,7 @@ mk('SB2-028','sb-nsaid','mech','mech',['reasoning'],'cc2-hard-ibu-cox','transcri
 // ---------- acetaminophen ----------
 mk('SB2-029','sb-apap','mech','mech',['reasoning','two-facts'],'cc2-hard-apap-swelling','both',
  'A patient with a sprained ankle has pain and swelling. Why would acetaminophen relieve the swelling less than ibuprofen?', 2, [
- ['It has little anti-inflammatory effect, since peroxides reduce its COX inhibition','Slide 53: no significant anti-inflammatory effects; high peroxide concentrations with inflammation reduce COX-inhibitory activity.'],
+ ['Peroxides in inflamed tissue weaken its COX inhibition','Slide 53: no significant anti-inflammatory effects; high peroxide concentrations with inflammation reduce COX-inhibitory activity.'],
  ['It does not raise the threshold to painful stimuli','Slide 53: it raises the threshold to painful stimuli and is effective against various pains.'],
  ['It inhibits COX irreversibly, so the enzyme cannot recover','Slide 51 gives irreversible inhibition for aspirin.'],
  ['It is cleared too fast to reach the inflamed tissue','Slide 54 gives a half-life of 2 to 3 hours; no clearance explanation is given for the lack of anti-inflammatory effect.']],
@@ -310,7 +256,7 @@ mk('SB2-029','sb-apap','mech','mech',['reasoning','two-facts'],'cc2-hard-apap-sw
 
 mk('SB2-030','sb-apap','mech','mech',['reasoning'],'cc2-hard-apap-binding','both',
  'How does acetaminophen\'s binding to COX differ from the NSAIDs?', 1, [
- ['It binds the peroxide-binding site, which leaves peroxide free in the system','Slide 53 and T@91355 11/24: it binds the peroxide-binding site, a different place from the NSAIDs, leaving peroxide free.'],
+ ['It binds the peroxide-binding site of the enzyme','Slide 53 and T@91355 11/24: it binds the peroxide-binding site, a different place from the NSAIDs, leaving peroxide free.'],
  ['It acetylates the enzyme, as aspirin does','Slide 51 gives acetylation as the action of aspirin.'],
  ['It binds reversibly at the active site, as ibuprofen does','Slide 53 names the peroxide-binding site, not the NSAIDs\' site.'],
  ['It does not bind COX but blocks prostaglandin receptors','Slide 53: acetaminophen is a weak COX-1 and COX-2 inhibitor.']],
@@ -373,8 +319,8 @@ mk('SB2-036','sb-apod','phase','patho',['case','reasoning'],'cc2-hard-phase3-cas
  'slide 56; T@96827 11/24'),
 
 mk('SB2-037','sb-apod','phase','patho',['case'],'cc2-hard-phase4-case','both',
- 'A patient survived an acetaminophen overdose and is seen on day 7. What outcome does slide 56 describe for survivors?', 2, [
- ['Complete resolution of hepatic dysfunction, with healing and no fibrosis','Slide 56: phase IV (4 to 14 days): complete resolution of hepatic dysfunction occurs and the liver heals without evidence of fibrosis.'],
+ 'A patient survived an acetaminophen overdose and is seen on day 7. What outcome is expected for the liver?', 2, [
+ ['Complete resolution, with the liver healing without fibrosis','Slide 56: phase IV (4 to 14 days): complete resolution of hepatic dysfunction occurs and the liver heals without evidence of fibrosis.'],
  ['Chronic cirrhosis with persistent coagulation defects','Slide 56 gives healing without evidence of fibrosis.'],
  ['A second rise in transaminases from delayed necrosis','Slide 56 gives resolution in phase IV.'],
  ['Permanent renal failure that needs dialysis','Slide 56 places renal deterioration in phase II and gives resolution in phase IV.']],
@@ -383,7 +329,7 @@ mk('SB2-037','sb-apod','phase','patho',['case'],'cc2-hard-phase4-case','both',
 
 mk('SB2-038','sb-apod','phase','patho',['reasoning'],'cc2-hard-hepatorenal','transcript',
  'Why can kidney function decline during phase II of acetaminophen poisoning?', 1, [
- ['Damaged liver cells release contents and the liver no longer clears the blood, which burdens the kidneys','T@96493 11/24: released components and the failure to clear the blood reach the kidneys, which cannot handle them; she called it hepatorenal syndrome.'],
+ ['The failing liver no longer clears the blood, which burdens the kidneys','T@96493 11/24: released components and the failure to clear the blood reach the kidneys, which cannot handle them; she called it hepatorenal syndrome.'],
  ['Peroxides build up in the kidney and block COX there','Slide 53 ties peroxide to acetaminophen\'s COX effect, not to kidney injury.'],
  ['Acetaminophen is cleared by the kidney, so a failing liver sends more to it','Slide 54: the half-life is relatively unaffected by renal function.'],
  ['The kidney takes over the metabolism of acetaminophen','No such takeover is described in slides 54 to 56 or the lecture.']],
@@ -411,10 +357,10 @@ mk('SB2-040','sb-apod','nomo','patho',['case','reasoning'],'cc2-hard-nomo-8h-150
 
 mk('SB2-041','sb-apod','nomo','patho',['case','reasoning'],'cc2-hard-nomo-2h','transcript',
  'A patient arrives 2 hours after a suspected acetaminophen ingestion and acetaminophen is detected in the blood. What does Dr. Smith suggest?', 1, [
- ['Give NAC, because the nomogram does not start until 4 hours and no safe level is known','T@100694 and T@101273 11/24: the line starts at 4 hours; before that she would go ahead and give NAC.'],
- ['Wait for 24 hours and then plot the level on the nomogram','T@101273 11/24: within the first 4 hours NAC is given because the data do not tell what is safe.'],
- ['Plot the level on the nomogram at 2 hours and withhold NAC if low','T@100694 11/24: the line starts at 4 hours, so a 2 hour level cannot be placed on it.'],
- ['Give no NAC, because the level is not yet above 150 mcg/mL','T@101273 11/24: before 4 hours there is no line to compare with, so NAC is given.']],
+ ['Give NAC, since no line exists before 4 hours','T@100694 and T@101273 11/24: the line starts at 4 hours, and no safe level is known before that, so she would go ahead and give NAC.'],
+ ['Wait 24 hours, then plot the level','T@101273 11/24: within the first 4 hours NAC is given because the data do not tell what is safe.'],
+ ['Plot the 2 hour level and withhold NAC if low','T@100694 11/24: the line starts at 4 hours, so a 2 hour level cannot be placed on it.'],
+ ['Give no NAC unless the level tops 150 mcg/mL','T@101273 11/24: before 4 hours there is no line to compare with, so NAC is given.']],
  'The nomogram covers 4 to 24 hours; for an early detectable level there are no data on what is safe, so NAC is given (T@101273 11/24).',
  'slide 57; T@100694 11/24; T@101273 11/24'),
 
@@ -447,7 +393,7 @@ mk('SB2-044','sb-apod','nomo','epi',['reasoning'],'cc2-hard-nomo-line-moved','tr
 
 mk('SB2-045','sb-apod','nomo','epi',['reasoning'],'cc2-hard-nomo-source','transcript',
  'The nomogram was made from which patients?', 2, [
- ['Emergency room patients with acute overdoses who were treated and followed','T@98458 11/24: patients who came to the emergency room after an acute overdose; levels were drawn, they were treated with NAC and watched.'],
+ ['ER patients with acute overdoses who were treated and followed','T@98458 11/24: patients who came to the emergency room after an acute overdose; levels were drawn, they were treated with NAC and watched.'],
  ['Healthy volunteers given increasing doses of acetaminophen','T@98458 11/24 gives emergency room patients with overdoses.'],
  ['Patients with chronic liver disease on daily acetaminophen','T@106678 11/24: the data came from acute overdoses, not chronic ingestion.'],
  ['Children treated with acetaminophen for fever at home','T@98458 11/24 gives emergency room patients with overdoses.']],
@@ -464,55 +410,55 @@ mk('SB2-046','sb-apod','nomo','epi',['numbers'],'cc2-hard-nomo-200','both',
  'slide 57; T@99001 11/24'),
 
 // ---------- fill in the blank: mechanisms and targets ----------
-bl('SBB-001','mech','sb-cough','mech','b-cc2-codeine-mu','SB1-030',
+bl('SBB-001','mech','sb-cough','mech','b-cc2-codeine-mu','SB1-026',
  'Codeine and hydrocodone act on ___ opioid receptors in the medullary cough center.',
  ['mu', 'mu opioid', 'mu receptor', 'mu receptors', 'mu opioid receptor', 'mu opioid receptors', 'μ'],
  'Slide 41: central mechanism of action on mu opioid receptors in the medullary cough center; T@64803 11/24: "acting on the mu opioid receptors in that cough center".',
  'slide 41; T@64803 11/24'),
 
-bl('SBB-002','mech','sb-cough','mech','b-cc2-dxm-delta','SB1-031',
+bl('SBB-002','mech','sb-cough','mech','b-cc2-dxm-delta','SB1-027',
  'Dextromethorphan is an agonist at ___ opioid receptors.',
  ['delta', 'delta opioid', 'delta receptor', 'delta receptors', 'delta opioid receptor', 'delta opioid receptors'],
  'Slide 41: dextromethorphan is an agonist at delta opioid receptors (T@65446 11/24: "it may be working on the delta opioid receptors").',
  'slide 41; T@65446 11/24'),
 
-bl('SBB-003','mech','sb-cough','mech','b-cc2-dxm-nmda','SB1-032',
+bl('SBB-003','mech','sb-cough','mech','b-cc2-dxm-nmda','SB1-028',
  'Dextromethorphan is probably also an antagonist at the ___ receptor.',
  ['NMDA', 'NMDA receptor', 'NMDA receptors', 'N-methyl-D-aspartate', 'N-methyl-D-aspartate receptor'],
  'Slide 41: probably also NMDA receptor antagonist; T@65561 11/24: NMDA receptors are excitatory receptors in the cough center.',
  'slide 41; T@65561 11/24'),
 
-bl('SBB-004','mech','sb-cough','mech','b-cc2-benzonatate-na','SB1-034',
+bl('SBB-004','mech','sb-cough','mech','b-cc2-benzonatate-na','SB1-030',
  'Benzonatate is a local anesthetic that blocks ___ channels.',
  ['sodium', 'Na', 'sodium channel', 'sodium channels', 'voltage-gated sodium', 'sodium ion'],
  'Slide 42: local anesthetic and Na+ channel blocker; it decreases sodium ion permeability and inhibits depolarization (T@66932 11/24).',
  'slide 42; T@66932 11/24'),
 
-bl('SBB-005','class','sb-topical','vs','b-cc2-guaifenesin-expectorant','SB1-048',
+bl('SBB-005','class','sb-topical','vs','b-cc2-guaifenesin-expectorant','SB1-043',
  'Guaifenesin is classified as a(n) ___.',
  ['expectorant', 'an expectorant', 'expectorants'],
  'Slide 47 lists guaifenesin under Expectorants. The mucolytics are acetylcysteine and dornase alfa (slide 48); Dr. Smith said students often reverse these two (T@78581 11/24).',
  'slides 47, 48; T@78581 11/24'),
 
-bl('SBB-006','mech','sb-topical','muco','b-cc2-dornase-dna','SB1-053',
+bl('SBB-006','mech','sb-topical','muco','b-cc2-dornase-dna','SB1-048',
  'Dornase alfa is an enzyme that cleaves ___ in purulent mucus.',
  ['DNA', 'the DNA', 'polymerized DNA', 'DNA chains'],
  'Slide 48: dornase alfa is a DNAase, a DNA cleaving enzyme; purulent mucus is composed of highly polymerized DNA (T@78035 11/24).',
  'slide 48; T@78035 11/24'),
 
-bl('SBB-007','mech','sb-topical','muco','b-cc2-acetylcysteine-disulfide','SB1-052',
+bl('SBB-007','mech','sb-topical','muco','b-cc2-acetylcysteine-disulfide','SB1-047',
  'Acetylcysteine may break ___ bonds between mucopolysaccharide chains.',
  ['disulfide', 'disulphide', 'S-S', 'disulfide bonds', 'sulfur-sulfur', 'sulfhydryl disulfide'],
  'Slide 48: may break disulfide bonds between mucopolysaccharide chains or depolymerize DNA chains in purulent mucus (T@77400 11/24).',
  'slide 48; T@77400 11/24'),
 
-bl('SBB-008','mech','sb-apap','mech','b-cc2-apap-peroxide-site','SB1-062',
+bl('SBB-008','mech','sb-apap','mech','b-cc2-apap-peroxide-site','SB1-056',
  'Acetaminophen inhibits COX by binding to the ___-binding site of the enzyme.',
  ['peroxide', 'peroxide binding', 'peroxides'],
  'Slide 53: it inhibits COX by binding to the peroxide-binding site; T@91355 11/24: it binds a different place from the NSAIDs.',
  'slide 53; T@91355 11/24'),
 
-bl('SBB-009','mech','sb-dc-nose','recep','b-cc2-a1-venous','SB1-001',
+bl('SBB-009','mech','sb-dc-nose','recep','b-cc2-a1-venous','SA1-048',
  'Agonism of ___ receptors constricts the venous vessels with erectile characteristics in the nasal mucosa.',
  ['alpha 1', 'a1', 'α1', 'alpha 1 adrenergic', 'alpha 1 adrenoreceptor', 'alpha 1 receptor', 'alpha 1 receptors'],
  'Slide 31: agonism of alpha-1 receptors constricts venous vessels that have erectile characteristics; alpha-2 agonism constricts the arterioles (T@52154 11/24).',

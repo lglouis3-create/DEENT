@@ -5,7 +5,7 @@
    Slides 29-30 (decongestants title, nasal vasculature figure) are in the other writer's range; this file starts at slide 31, in the middle of
    the decongestant topic, so the decongestant topics here cite slides 31-37 only. */
 TOPIC_DECKS.push(
-  {id:'scb', exam:4, name:'Decongestants, cough, fever drugs, part 2 (Dr. Smith)', file:'CoughColdAllergyFever2026Students.pdf', when:'taught 11/24 (Exam 4)',
+  {id:'scb', exam:4, name:'Decongestants, cough, fever drugs, part 2 (Dr. Smith)', file:'Dr. Smith: cough, fever and pain drugs', when:'taught 11/24 (Exam 4)',
    topics:['sb-dc-nose', 'sb-dc-drugs', 'sb-cough', 'sb-topical', 'sb-nsaid', 'sb-apap', 'sb-apod']});
 
 TOPICS.push(

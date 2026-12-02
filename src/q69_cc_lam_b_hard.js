@@ -74,15 +74,15 @@ mk('LC2-004','lc-diff','table','tell',['reverse','hard'],'itch-split',
 
 mk('LC2-005','lc-collect','cls','epi',['case','hard'],'subacute-case',
  'Ms. Hall, 29, had a viral cold that resolved, but a dry cough has lasted 5 weeks. She has no fever or sinus symptoms. Which statement fits her cough?', [
- ['Subacute post-infectious cough; antibiotics are not needed','A cough of 3 to 8 weeks is subacute; with no fever or sinus symptoms, post-infectious cough does not need an antibiotic (slide 4).'],
+ ['Subacute post-infectious cough; no antibiotic is needed','A cough of 3 to 8 weeks is subacute; with no fever or sinus symptoms, post-infectious cough does not need an antibiotic (slide 4).'],
  ['Acute cough; an antibiotic is needed after 3 weeks','Acute means under 3 weeks, and slide 4 does not call for an antibiotic here.'],
- ['Chronic cough; ask about ACE inhibitors and GERD','Chronic means over 8 weeks (slide 4).'],
- ['Bacterial bronchitis; an antibiotic is needed','Slide 4 says subacute cough does not require an antibiotic unless bacterial sinusitis or whooping cough is a concern.']],
+ ['Chronic cough; ask about ACE inhibitors and reflux disease','Chronic means over 8 weeks (slide 4).'],
+ ['Acute bacterial bronchitis; an antibiotic is needed now','Slide 4 says subacute cough does not require an antibiotic unless bacterial sinusitis or whooping cough is a concern.']],
  'Subacute cough (3-8 weeks): 11-25% of patients develop post-infectious cough from inflammation and impaired mucous clearance; antibiotics are for concern of bacterial sinusitis (symptoms over 10 days, worsening after improvement) or whooping cough.', 'slide 4'),
 
 mk('LC2-006','lc-collect','flags','adverse',['case','reasoning'],'acei-case',
  'Mr. Bell, 58, has had a dry cough for 10 weeks. He does not smoke and has no reflux or asthma. His hypertension medicine, started 3 months ago, is lisinopril. Which should the pharmacist suspect first?', [
- ['His lisinopril (an ACE inhibitor)','Chronic cough (over 8 weeks) prompts a question about ACE inhibitor use, such as lisinopril (slide 4).'],
+ ['His lisinopril therapy','Chronic cough (over 8 weeks) prompts a question about ACE inhibitor use, such as lisinopril (slide 4).'],
  ['Pertussis (whooping cough)','Pertussis is listed under acute cough (slide 4).'],
  ['Acute bacterial sinusitis','Acute bacterial sinusitis is listed under acute cough (slide 4).'],
  ['Environmental irritants','Environmental irritants are listed under acute cough (slide 4).']],
@@ -99,10 +99,10 @@ mk('LC2-007','lc-collect','flags','tell',['case','hard'],'copd-flag',
 // ---------- self-care limits (slides 5-6) ----------
 mk('LC2-008','lc-diff','coldx','counsel',['case','hard'],'asthma-refer',
  'Mr. Wu, 45, has had a runny nose and sneezing for two days. His oral temperature is 98.9 F. He has asthma and wants an OTC product. What is the best action?', [
- ['Refer him, because underlying asthma excludes self-care of a cold','Concurrent chronic cardiopulmonary disease (asthma, COPD, HF) is an exclusion for self-care of a cold (slide 5).'],
+ ['Refer him; underlying asthma excludes self-care of a cold','Concurrent chronic cardiopulmonary disease (asthma, COPD, HF) is an exclusion for self-care of a cold (slide 5).'],
  ['Recommend a saline nasal spray and fluids as self-care','Self-care is not appropriate with underlying asthma (slide 5).'],
- ['Recommend oral pseudoephedrine for the congestion','Self-care is not appropriate here, and pseudoephedrine is a stimulant (slide 9).'],
- ['Recommend an antibiotic for the runny nose','Antibiotics are ineffective for the common cold (slide 8).']],
+ ['Recommend oral pseudoephedrine for the nasal congestion','Self-care is not appropriate here, and pseudoephedrine is a stimulant (slide 9).'],
+ ['Recommend an antibiotic to clear the runny nose','Antibiotics are ineffective for the common cold (slide 8).']],
  'Exclusions for self-care of a cold include breathing trouble, chronic cardiopulmonary disease, a high temperature, infants under 3 months, HIV or immunosuppression, worsening symptoms, frailty and hypersensitivity to the OTC medicine.', 'slides 5, 8'),
 
 mk('LC2-009','lc-diff','coughx','counsel',['case','hard'],'croup-case',
@@ -124,10 +124,10 @@ mk('LC2-010','lc-fever','measure','tell',['case','numbers','exam-style'],'poll-t
 // ---------- non-drug care (slides 6-7) ----------
 mk('LC2-011','lc-nondrug','rhin','counsel',['reverse','hard'],'rhinorrhea-only',
  'Which non-drug measure suits a runny nose but is not used for nasal congestion?', [
- ['Hard candy or lozenges','Slide 7 lists them under rhinorrhea, cough and sore throat; the congestion list does not include them (slides 6-7).'],
- ['Steam showers','Slide 6 lists steam showers for congestion only.'],
- ['Nasal strips','Slide 6 lists nasal strips for congestion only.'],
- ['Aromatic oils','Slide 7 lists aromatic oils for congestion only, in children over 2.']],
+ ['Hard candy lozenges','Slide 7 lists them under rhinorrhea, cough and sore throat; the congestion list does not include them (slides 6-7).'],
+ ['Hot steam showers','Slide 6 lists steam showers for congestion only.'],
+ ['Adhesive nasal strips','Slide 6 lists nasal strips for congestion only.'],
+ ['Aromatic menthol oils','Slide 7 lists aromatic oils for congestion only, in children over 2.']],
  'Congestion: rest, hydration, steam showers, saline sprays, nasal strips, aromatic oils, aspirator, upright position. Rhinorrhea: rest, hydration, lozenges, saline sprays, aspirator, upright position.', 'slides 6-7'),
 
 mk('LC2-012','lc-nondrug','cough','counsel',['case','hard'],'honey-infant',
@@ -147,14 +147,6 @@ mk('LC2-013','lc-decon','case','case',['case','exam-style','two-facts'],'poll-bp
  ['Chlorpheniramine','Contraindicated with symptomatic BPH, and avoided in the elderly (slide 11).']],
  'Pseudoephedrine worsens hypertension, BPH and glaucoma; first-generation antihistamines are contraindicated in symptomatic BPH and avoided in the elderly.', 'slides 9-11'),
 
-mk('LC2-014','lc-decon','intra','case',['case','two-facts'],'preg-decon',
- 'Ms. Ahmad, 28, is 8 weeks pregnant and has nasal congestion from a cold. Which product is the best choice?', [
- ['Intranasal oxymetazoline','Intranasal decongestants are safe in pregnancy within normal doses, and oxymetazoline is the preferred agent (slide 10).'],
- ['Oral pseudoephedrine','Must be avoided during the first trimester (slide 9).'],
- ['Chlorpheniramine','Generally not recommended in pregnancy (slide 11).'],
- ['Codeine with guaifenesin','Codeine products are avoided in pregnancy and lactation (slide 14).']],
- 'Pregnancy: intranasal oxymetazoline is preferred; avoid oral pseudoephedrine in the first trimester.', 'slides 9-11, 14'),
-
 mkm('LC2-015','lc-decon','pse','adverse',['case','two-facts'],'maoi-select',
  'Mr. Dalton takes phenelzine and has a cold with congestion and a nonproductive cough. Which products should be avoided? Select all that apply.', [
  ['Pseudoephedrine',true,'MAOIs raise the risk of hypertension; discontinue MAOIs 2 weeks before use (slide 9).'],
@@ -165,19 +157,11 @@ mkm('LC2-015','lc-decon','pse','adverse',['case','two-facts'],'maoi-select',
 
 mk('LC2-016','lc-decon','pse','dose',['case','numbers','two-facts'],'pse-limit',
  'A patient has already bought 8 grams of pseudoephedrine this month and asks for 1.5 grams more today. What should the pharmacist do?', [
- ['Decline, because the total would pass the 9 gram monthly limit','8 g plus 1.5 g is 9.5 g, over the limit of 9 grams per month (slide 9).'],
- ['Sell it, because it is under the 3.6 gram daily limit','The daily limit is met, but the monthly limit of 9 grams would be passed (slide 9).'],
- ['Sell it, because it is sold behind the counter','Behind-the-counter status does not remove the purchase limits (slide 9).'],
- ['Sell it, since the 9 gram limit is per week','The limit is 9 grams per month, not per week (slide 9).']],
+ ['Decline; the total would pass the 9 gram monthly limit','8 g plus 1.5 g is 9.5 g, over the limit of 9 grams per month (slide 9).'],
+ ['Sell it, because it is under the 3.6 gram daily limit','1.5 g is under the daily limit, but 8 g plus 1.5 g passes the monthly limit of 9 grams (slide 9).'],
+ ['Sell it, because it is sold behind the counter anyway','Behind-the-counter status does not remove the purchase limits (slide 9).'],
+ ['Sell it, since the 9 gram limit applies per week','The limit is 9 grams per month, not per week (slide 9).']],
  'Limits: 3.6 grams daily and 9 grams per month; short-term use of 3-5 days.', 'slide 9'),
-
-mk('LC2-017','lc-decon','intra','adverse',['case','hard'],'rm-case',
- 'Mr. Green, 50, has used oxymetazoline spray every few hours for 10 days and says his congestion is now worse. What best explains this?', [
- ['Rhinitis medicamentosa from long use; limit use to 3 to 5 days','Rebound congestion is associated with a long duration of therapy; counsel a limit of 3-5 days (slide 10).'],
- ['Bacterial sinusitis that needs an antibiotic','Antibiotics are ineffective for the common cold, and nothing in the case points to bacterial infection (slide 8).'],
- ['Allergic rhinitis that began after the spray','Nothing in the case suggests allergy, and rebound is the known effect of long use (slide 10).'],
- ['Systemic absorption of the spray','Systemic absorption is minimal and shows as other effects (slide 10).']],
- 'Rhinitis medicamentosa (rebound congestion) comes with long use of decongestants; the mechanism is unknown.', 'slide 10'),
 
 mk('LC2-018','lc-decon','intra','adverse',['hard','reasoning'],'insomnia-decon',
  'Ms. Pratt has congestion that keeps her awake at night. Oral pseudoephedrine would add insomnia. Which option suits a patient whose complaint is sleeplessness?', [
@@ -189,10 +173,10 @@ mk('LC2-018','lc-decon','intra','adverse',['hard','reasoning'],'insomnia-decon',
 
 mk('LC2-019','lc-decon','anti','counsel',['case','hard'],'elderly-dph',
  'Mrs. Kim, 78, has a cold and asks for diphenhydramine to help her sleep. What is the best response?', [
- ['Avoid it, because anticholinergic effects raise the risk of confusion and falls','Slide 11: avoid in the elderly because of anticholinergic side effects, confusion and falls.'],
- ['Allow it at 25 mg, since adult dosing applies','Slide 11 says to avoid use in the elderly.'],
- ['Allow it, since the sedation is helpful at night','Slide 11 lists sedation as part of why the elderly should avoid it.'],
- ['Allow it with a decongestant to offset the sedation','Slide 11 says to avoid it in the elderly and slide 9 limits pseudoephedrine.']],
+ ['Avoid it; it raises her risk of confusion and falls','Slide 11: avoid in the elderly because of anticholinergic side effects, confusion and falls.'],
+ ['Allow it at 25 mg at bedtime, since adult dosing applies','Slide 11 says to avoid use in the elderly.'],
+ ['Allow it, since its sedation helps her sleep at night','Slide 11 lists sedation as part of why the elderly should avoid it.'],
+ ['Allow it with a decongestant to offset the daytime sedation','Slide 11 says to avoid it in the elderly and slide 9 limits pseudoephedrine.']],
  'First-generation antihistamines: avoid in the elderly; contraindicated with symptomatic BPH; caution in narrow-angle glaucoma.', 'slide 11'),
 
 mk('LC2-020','lc-decon','anti','adverse',['case','two-facts'],'phenytoin-cpm',
@@ -206,9 +190,9 @@ mk('LC2-020','lc-decon','anti','adverse',['case','two-facts'],'phenytoin-cpm',
 mk('LC2-021','lc-decon','anti','counsel',['case','two-facts'],'breastfeeding-ah',
  'A breastfeeding mother with a cold needs a first-generation antihistamine. Which is the best choice?', [
  ['Chlorpheniramine at bedtime after the last feeding','The class is technically contraindicated in breastfeeding; chlorpheniramine is acceptable if needed, short-acting, ideally at bedtime after the last feeding (slide 11).'],
- ['Diphenhydramine every 4 to 6 hours','The class passes into breast milk and is technically contraindicated (slide 11).'],
- ['Clemastine at any time of day','The class passes into breast milk and is technically contraindicated (slide 11).'],
- ['Brompheniramine in a combination product','The class passes into breast milk and is technically contraindicated (slide 11).']],
+ ['Diphenhydramine at bedtime after the last feeding','The class passes into breast milk and is technically contraindicated (slide 11).'],
+ ['Clemastine at bedtime after the last feeding','The class passes into breast milk and is technically contraindicated (slide 11).'],
+ ['Brompheniramine in a nighttime combination product','The class passes into breast milk and is technically contraindicated (slide 11).']],
  'Chlorpheniramine is the exception: short-acting, ideally taken at bedtime after the last feeding of the day.', 'slide 11'),
 
 mk('LC2-022','lc-decon','anti','counsel',['case','hard'],'peds-5-ah',
@@ -221,10 +205,10 @@ mk('LC2-022','lc-decon','anti','counsel',['case','hard'],'peds-5-ah',
 
 mk('LC2-023','lc-collect','pres','tell',['reverse','hard'],'fgah-role',
  'A patient has an acute cough that comes from rhinorrhea and post-nasal drip. Which class is used for this cough?', [
- ['A first-generation (sedating) antihistamine','Slide 10: role is acute cough due to rhinorrhea and post-nasal drip.'],
+ ['A first-generation antihistamine','Slide 10: role is acute cough due to rhinorrhea and post-nasal drip.'],
  ['An oral antitussive such as benzonatate','Oral antitussives are not recommended for acute cough of a cold (slide 12).'],
  ['An expectorant such as guaifenesin','Guaifenesin lacks evidence for acute cough due to a cold (slide 14).'],
- ['An opioid such as codeine','Codeine is not OTC in Texas and carries a black box warning (slides 13-14).']],
+ ['An opioid such as codeine syrup','Codeine is not OTC in Texas and carries a black box warning (slides 13-14).']],
  'Cough regimen: an oral decongestant with a first-generation antihistamine, or local antitussives.', 'slides 8, 10'),
 
 mk('LC2-024','lc-decon','pse','class',['case','hard'],'mucinexd',
@@ -246,34 +230,34 @@ mk('LC2-025','lc-cough-rx','anes','adverse',['case','hard'],'phenol-preg',
 
 mk('LC2-026','lc-cough-rx','anes','adverse',['case','hard'],'lido-allergy',
  'A patient who had an allergic reaction to lidocaine asks for Cepacol lozenges for a sore throat. What should the pharmacist advise?', [
- ['Avoid it, because of her lidocaine hypersensitivity','Slide 11: avoid benzocaine in patients with hypersensitivities to other anesthetics (for example lidocaine).'],
- ['Use it, because the two are unrelated','Slide 11 says to avoid benzocaine in this situation.'],
- ['Switch to phenol spray, a safe alternative','Phenol is also a local anesthetic active agent, and slide 11 gives no basis for it as a safe switch.'],
- ['Use it after meals instead','Slide 11 counsels not to eat or drink until numbness goes away and says to avoid benzocaine here.']],
+ ['Avoid it, given her lidocaine hypersensitivity','Slide 11: avoid benzocaine in patients with hypersensitivities to other anesthetics (for example lidocaine).'],
+ ['Use it, because benzocaine and lidocaine are unrelated','Slide 11 says to avoid benzocaine in this situation.'],
+ ['Switch to phenol spray, which is a safe alternative','Phenol is also a local anesthetic active agent, and slide 11 gives no basis for it as a safe switch.'],
+ ['Use it, but only after meals instead of before','Slide 11 counsels not to eat or drink until numbness goes away and says to avoid benzocaine here.']],
  'Benzocaine (Cepacol): avoid with hypersensitivity to other anesthetics; counsel not to eat or drink until numbness goes away.', 'slide 11'),
 
 mk('LC2-027','lc-cough-rx','menthol','adverse',['case','hard'],'vaporub-toddler',
  'A mother wants to use Vicks VapoRub on her 18-month-old with a cold. What is the correct reply?', [
- ['Do not use it; camphor risks CNS toxicity under 2 years','Slide 12: topical antitussives (menthol and camphor), under 2 years old: avoid, risk of side effects (CNS toxicity).'],
+ ['Do not use it; camphor can cause CNS toxicity','Slide 12: topical antitussives (menthol and camphor), under 2 years old: avoid, risk of side effects (CNS toxicity).'],
  ['Do not use it; the risk is methemoglobinemia','Methemoglobinemia is the risk of topical analgesics under 2 years (slide 12).'],
- ['Do not use it; the risk is Reye syndrome','Reye syndrome is the aspirin risk in children under 16 (slide 22).'],
+ ['Do not use it; camphor can cause Reye syndrome','Reye syndrome is the aspirin risk in children under 16 (slide 22).'],
  ['Use it on the chest; it is safe at any age','Slide 12 says to avoid it under 2 years.']],
  'Camphor and menthol: avoid under 2 years (CNS toxicity); elderly, pregnancy and lactation are safe; evidence for cough is not strong.', 'slide 12'),
 
 mk('LC2-028','lc-cough-rx','oral','class',['case','reasoning'],'benzonatate-cold',
  'Ms. Lee, 32, has a productive cough from a cold and asks for benzonatate. What is the best response?', [
  ['Not recommended; it could impair clearing secretions','Slide 12: oral antitussives are not recommended for acute cough due to the common cold, because retaining secretions could impair ventilation.'],
- ['Recommend it for a productive cough','Slide 12 says oral antitussives are for nonproductive cough and are not recommended for a cold cough.'],
- ['Recommend it for nighttime use','Slide 12 does not recommend oral antitussives for acute cough of a cold.'],
- ['Recommend it because adults can take it','The age of 10 applies to benzonatate in children (slide 12), and does not make it suitable here.']],
+ ['Recommend it, since it suppresses a productive cough','Slide 12 says oral antitussives are for nonproductive cough and are not recommended for a cold cough.'],
+ ['Recommend it for nighttime use to help her sleep','Slide 12 does not recommend oral antitussives for acute cough of a cold.'],
+ ['Recommend it, because adults can take it safely','The age of 10 applies to benzonatate in children (slide 12), and does not make it suitable here.']],
  'Oral antitussives suppress nonproductive cough; benzonatate is for children 10 and older.', 'slide 12'),
 
 mk('LC2-029','lc-cough-rx','dm','pk',['case','two-facts'],'dm-2d6',
  'A patient who takes bupropion asks about dextromethorphan. Which is the reason for caution?', [
- ['Bupropion is a strong 2D6 inhibitor that decreases dextromethorphan metabolism','Slide 13: strong 2D6 inhibitors (bupropion, fluoxetine, paroxetine) decrease dextromethorphan metabolism and increase its psychoactive effects.'],
+ ['Bupropion is a strong 2D6 inhibitor that slows its metabolism','Slide 13: strong 2D6 inhibitors (bupropion, fluoxetine, paroxetine) decrease dextromethorphan metabolism and increase its psychoactive effects.'],
  ['Bupropion is an MAOI that can cause serotonin syndrome','Slide 13 lists MAOIs such as rasagiline and phenelzine, not bupropion.'],
  ['Bupropion is an SSRI that raises serotonergic effects','Slide 13 lists SSRIs such as citalopram and sertraline, not bupropion.'],
- ['Bupropion raises the dextromethorphan dose needed','Slide 13 says it increases the effects.']],
+ ['Bupropion raises the dextromethorphan dose that is needed','Slide 13 says it increases the effects.']],
  'Dextromethorphan: avoid with MAOIs (serotonin syndrome) and SSRIs (more serotonergic effects); strong 2D6 inhibitors decrease its metabolism.', 'slide 13'),
 
 mk('LC2-030','lc-cough-rx','codeine','pk',['case','reasoning'],'codeine-2d6',
@@ -295,34 +279,34 @@ mk('LC2-031','lc-cough-rx','guai','class',['case','reasoning'],'robafen',
 // ---------- counseling and follow up (slides 16-17) ----------
 mk('LC2-032','lc-counsel','nasal','counsel',['hard','reverse'],'pump-spray',
  'Which instruction is correct for a pump nasal spray?', [
- ['Prime it, tilt the head forward and press the pump once while sniffing deeply','Slide 16: prime, hold between first two fingers, tilt the head forward, insert the nozzle and sniff deeply while depressing the pump once.'],
+ ['Prime it, tilt the head forward, and sniff while pressing once','Slide 16: prime, hold between first two fingers, tilt the head forward, insert the nozzle and sniff deeply while depressing the pump once.'],
  ['Keep the head upright and sniff deeply while squeezing the bottle','That is the instruction for a regular nasal spray bottle (slide 16).'],
- ['Tilt the head back and lie down for 1 to 2 minutes','That is the instruction for nasal drops (slide 16).'],
- ['Warm it in the hand and wipe the tip after each use','That is the instruction for nasal inhalers (slide 16).']],
+ ['Tilt the head back over the bed and lie down for 1 to 2 minutes','That is the instruction for nasal drops (slide 16).'],
+ ['Warm it in the hand first and wipe the tip after each use','That is the instruction for nasal inhalers (slide 16).']],
  'Four nasal products have four techniques: spray bottle (head upright), pump spray (prime, head forward), inhaler (warm in hand, wipe), drops (head back, lie 1-2 minutes).', 'slide 16'),
 
 mk('LC2-033','lc-counsel','nasal','counsel',['hard','reverse'],'bottle-spray',
  'Which instruction is correct for a regular nasal spray bottle?', [
  ['Keep the head upright; sniff while squeezing the bottle','Slide 16: insert the bottle tip into one nostril, keep the head upright, sniff deeply while squeezing.'],
- ['Prime it and tilt the head forward','That is the instruction for a pump nasal spray (slide 16).'],
+ ['Prime it, then tilt the head forward before spraying','That is the instruction for a pump nasal spray (slide 16).'],
  ['Tilt the head from side to side after the dose','That is the step after nasal drops (slide 16).'],
- ['Wipe the tip after each use of the bottle','Wiping is listed for nasal inhalers (slide 16).']],
+ ['Wipe the tip after each use and warm it in the hand','Wiping is listed for nasal inhalers (slide 16).']],
  'Slide 16 separates nasal spray bottles, pump sprays, inhalers and drops.', 'slide 16'),
 
 mk('LC2-034','lc-counsel','follow','epi',['case','hard'],'cough-3wk',
  'Ms. Ford, 35, had a cold 3 weeks ago. The other symptoms are gone but a cough remains. She feels well otherwise. What should the pharmacist do?', [
- ['Refer her to a provider, because a cough not resolved by 3 weeks needs referral','Slide 17: if a patient’s cough has not been resolved by 3 weeks, refer to a provider.'],
+ ['Refer her, because a cough unresolved at 3 weeks is referred','Slide 17: if a patient’s cough has not been resolved by 3 weeks, refer to a provider.'],
  ['Recommend an antibiotic, since a cough over 2 weeks is bacterial','Slide 4: post-infectious cough does not require an antibiotic unless bacterial sinusitis or whooping cough is a concern.'],
- ['Recommend codeine for the remaining cough','Codeine is not OTC in Texas and has a black box warning (slides 13-14).'],
- ['Give no follow up because cough can last up to 8 weeks','Slide 17 says the cough may last up to 8 weeks but also says to refer at 3 weeks.']],
+ ['Recommend codeine syrup for the cough that remains','Codeine is not OTC in Texas and has a black box warning (slides 13-14).'],
+ ['Give no follow up, since a cough can last up to 8 weeks','Slide 17 says the cough may last up to 8 weeks but also says to refer at 3 weeks.']],
  'Cold symptoms other than cough improve in 7-14 days; cough may last up to 8 weeks; a cough not resolved by 3 weeks is referred.', 'slides 4, 17'),
 
 mk('LC2-035','lc-counsel','case','case',['case','exam-style','two-facts'],'copd-self-care',
  'A 52-year-old woman with COPD and type 2 diabetes has a productive cough with yellow-green mucus that has worsened over 2 weeks despite guaifenesin. She also has shortness of breath playing with her grandchildren. Which statement about self-care is correct?', [
- ['Not eligible: shortness of breath and chronic illness are exclusions','Slide 6 lists difficulty breathing or dyspnea, and chronic illness (asthma, COPD, CHF, diabetes), as exclusions.'],
+ ['Not eligible, because of her dyspnea and COPD','Slide 6 lists difficulty breathing or dyspnea, and chronic illness (asthma, COPD, CHF, diabetes), as exclusions.'],
  ['Eligible if the guaifenesin dose is raised','Slide 6 excludes her, and slide 14 notes a lack of evidence for guaifenesin in acute cough.'],
  ['Eligible, because the sore throat and fever resolved','The resolved cold symptoms do not remove the exclusions on slide 6.'],
- ['Eligible if dextromethorphan is added','Slide 6 excludes her, and slide 14 advises against guaifenesin with dextromethorphan.']],
+ ['Eligible, if dextromethorphan is added at night','Slide 6 excludes her, and slide 14 advises against guaifenesin with dextromethorphan.']],
  'Her exclusions: dyspnea, chronic illness (COPD, diabetes), and a cough that is worsening; her next step is referral.', 'slides 6, 14, 17'),
 
 mk('LC2-036','lc-counsel','case','class',['case','hard'],'copd-guai',
@@ -336,7 +320,7 @@ mk('LC2-036','lc-counsel','case','class',['case','hard'],'copd-guai',
 // ---------- fever (slides 18-21) ----------
 mk('LC2-037','lc-fever','patho','patho',['reasoning','hard'],'chills-setpoint',
  'At the start of a fever a patient has cold hands and shivers, although her core temperature is rising. Which explanation fits?', [
- ['The set point has risen, so the body raises its temperature by vasoconstriction and shivering','Slide 18: PGE2 raises the set point; vasoconstriction, shivering, piloerection and increased metabolism raise the temperature.'],
+ ['The set point has risen; vasoconstriction and shivering add heat','Slide 18: PGE2 raises the set point; vasoconstriction, shivering, piloerection and increased metabolism raise the temperature.'],
  ['The set point has fallen, so the body cools by vasodilation','Vasodilation, sweating and increased ventilation are the temperature-reducing responses (slide 18).'],
  ['The set point is unchanged and the shivering is from dehydration','Slide 18 attributes shivering to the raised set point.'],
  ['Skin temperature has risen and the core temperature follows it','Slide 18: core temperature is tightly regulated, while skin temperature fluctuates with the environment.']],
@@ -377,18 +361,18 @@ mk('LC2-041','lc-fever','refer','counsel',['case','two-facts'],'infant-refer',
 // ---------- the 20-month-old case (slides 23-24) ----------
 mk('LC2-042','lc-fever','measure','case',['case','hard'],'peds-wait',
  'A 20-month-old with a warm forehead has just finished a bottle 10 minutes ago, and an oral reading is 101.2 F. What should the pharmacist do?', [
- ['Wait 20 to 30 minutes, then repeat with the same thermometer','Slide 19: wait 20-30 minutes after eating or drinking before an oral temperature; use the same thermometer at the same site.'],
+ ['Wait 20 to 30 minutes, then retake it the same way','Slide 19: wait 20-30 minutes after eating or drinking before an oral temperature; use the same thermometer at the same site.'],
  ['Accept the reading, since drinking does not affect it','Slide 19 says to wait after eating or drinking.'],
  ['Repeat in 2 minutes with a different thermometer','Slide 19: use the same thermometer at the same site, and wait 20-30 minutes.'],
- ['Take a rectal reading now instead of oral','Rectal is the standard of care typically used on infants, but slide 19 gives waiting as the step for oral readings.']],
+ ['Take a rectal reading now instead of the oral one','Rectal is the standard of care typically used on infants, but slide 19 gives waiting as the step for oral readings.']],
  'An oral reading of 101.2 F is above the oral fever cutoff of 99.5 F once the reading is valid.', 'slides 19-20, 23'),
 
 mk('LC2-043','lc-fever','refer','counsel',['case','two-facts'],'toddler-exclusion',
  'A 20-month-old, 26.3 lb, has a fever of 101.2 F and was born at term. She had one febrile seizure at 10 months. Which finding makes self-care inappropriate?', [
  ['Her history of a febrile seizure','Slide 20: children with a history of febrile seizures or seizure disorders are referred (irritability is also listed).'],
- ['Her weight of 26.3 pounds','Weight is not a referral criterion; it is needed for dosing (slide 22).'],
- ['Her temperature of 101.2 F','Referral temperatures are a rectal 104 F or more over 3 months (slide 20).'],
- ['Her age of 20 months','Ibuprofen is approved over 6 months and acetaminophen is safe in pediatrics (slide 23).']],
+ ['Her weight of 26.3 pounds (12 kg)','Weight is not a referral criterion; it is needed for dosing (slide 22).'],
+ ['Her oral temperature of 101.2 F','Referral temperatures are a rectal 104 F or more over 3 months (slide 20).'],
+ ['Her age of 20 months at this visit','Ibuprofen is approved over 6 months and acetaminophen is safe in pediatrics (slide 23).']],
  'Children who are referred: history of febrile seizures or seizure disorder, spots or rash, refusing to drink, lethargy or irritability, vomiting that prevents fluids, stiff neck.', 'slides 20, 23'),
 
 mk('LC2-044','lc-fever','goals','epi',['case','hard'],'recur-risk',
@@ -434,26 +418,26 @@ mk('LC2-048','lc-fever-rx','meds','dose',['numbers','hard'],'apap-daily-max',
 mk('LC2-049','lc-fever-rx','follow','epi',['case','numbers'],'toddler-recheck',
  'The caregiver of a 20-month-old with a fever asks when to seek medical attention if the fever continues. Which timeframe is correct?', [
  ['If the fever does not resolve within 24 hours','Slide 23: within 24 hours for children under 2 years.'],
- ['If the fever does not resolve in 3 days','Slide 23: 3 days is for adults.'],
- ['If the fever does not resolve in 7 days','Slide 23 gives 24 hours for children under 2 years.'],
- ['If the fever passes 104 F rectally','Slide 23 gives 24 hours, and 104 F is a referral temperature over 3 months (slide 20).']],
+ ['If the fever does not resolve within 3 days','Slide 23: 3 days is for adults.'],
+ ['If the fever does not resolve within 7 days','Slide 23 gives 24 hours for children under 2 years.'],
+ ['Only if the fever passes 104 F rectally','Slide 23 gives 24 hours, and 104 F is a referral temperature over 3 months (slide 20).']],
  'Also seek care for severe infection, rash or spots, stiff neck, refusing fluids or vomiting that prevents hydration.', 'slides 20, 23'),
 
 // ---------- fever treatment (slides 21-23) ----------
 mk('LC2-050','lc-fever-rx','nondrug','counsel',['case','hard'],'nondrug-advice',
  'Which advice is correct for a febrile adult?', [
  ['Dress lightly, remove blankets, keep the room at 68 F','Slide 21 lists lightweight clothing, no blankets, a 68 F room and adequate fluids.'],
- ['Sponge with a cold hydroalcoholic solution','Slide 21: not recommended; there is a risk of cutaneous absorption.'],
- ['Take a long ice bath at once','Slide 21: not recommended; it induces shivering and could raise body temperature.'],
- ['Wrap in extra blankets to sweat it out','Slide 21 says to remove blankets.']],
+ ['Sponge the skin with a cold hydroalcoholic solution','Slide 21: not recommended; there is a risk of cutaneous absorption.'],
+ ['Take a long ice bath right away to cool down','Slide 21: not recommended; it induces shivering and could raise body temperature.'],
+ ['Wrap up in extra blankets to sweat the fever out','Slide 21 says to remove blankets.']],
  'Nondrug measures are used first; sponging and baths have limited utility under 104 F.', 'slide 21'),
 
 mk('LC2-051','lc-fever-rx','meds','case',['case','two-facts'],'five-month',
  'The parent of a 5-month-old with a fever and no other symptoms asks which antipyretic to give. Which is the better choice?', [
  ['Acetaminophen, dosed by weight','Acetaminophen is safe in pediatrics (slide 23).'],
- ['Ibuprofen, dosed by weight','Ibuprofen is only approved for fever in patients over 6 months (slide 22).'],
- ['Aspirin, dosed by weight','Aspirin is not used under 16 because of Reye syndrome (slide 22).'],
- ['Alternating the two drugs','The AAP does not endorse alternating antipyretics (slide 22).']],
+ ['Ibuprofen, dosed by body weight','Ibuprofen is only approved for fever in patients over 6 months (slide 22).'],
+ ['Low-dose aspirin, dosed by weight','Aspirin is not used under 16 because of Reye syndrome (slide 22).'],
+ ['Alternating ibuprofen and acetaminophen','The AAP does not endorse alternating antipyretics (slide 22).']],
  'Ibuprofen: over 6 months; acetaminophen: safe in pediatrics; aspirin: not for children under 16.', 'slides 22-23'),
 
 mk('LC2-052','lc-fever-rx','special','counsel',['case','two-facts'],'elderly-antipyretic',
@@ -474,7 +458,7 @@ mk('LC2-053','lc-fever-rx','special','counsel',['case','two-facts'],'preg-24wk',
 
 mk('LC2-054','lc-fever-rx','alt','counsel',['case','hard'],'alternating',
  'A mother plans to alternate acetaminophen and ibuprofen every 3 hours for her child’s fever. What is the best reply?', [
- ['The AAP does not endorse it because of overdose and error risk','Slide 22 gives these reasons for the AAP position.'],
+ ['The AAP does not endorse it; overdose and error risk','Slide 22 gives these reasons for the AAP position.'],
  ['It is the recommended approach for a fever above 102 F','Slide 22: the AAP does not endorse alternating.'],
  ['It is acceptable if each dose is given with food','Slide 22 gives the AAP position regardless of food.'],
  ['It is fine because the two drugs share no side effects','Slide 22 gives the risk of overdose and adverse reactions as the reason against it.']],
@@ -506,10 +490,10 @@ mk('LC2-057','lc-fever-rx','meds','dose',['numbers','hard'],'apap-doses',
 
 mk('LC2-058','lc-fever-rx','follow','epi',['case','hard'],'adult-3days',
  'An adult has had a fever for 3 days despite acetaminophen. What is the best action?', [
- ['Refer, because the fever has not resolved in 3 days','Slide 23: if the fever does not resolve in 3 days for adults.'],
- ['Increase acetaminophen above 4 g/day','The maximum is 4 g/day (slide 22).'],
- ['Add aspirin, since it works better','Aspirin is not preferred for fever reduction (slide 22).'],
- ['Wait another week with non-drug care','Slide 23 gives 3 days for adults.']],
+ ['Refer, since an adult fever has lasted 3 days','Slide 23: if the fever does not resolve in 3 days for adults.'],
+ ['Increase acetaminophen above 4 g per day for now','The maximum is 4 g/day (slide 22).'],
+ ['Add aspirin, since it reduces fever better','Aspirin is not preferred for fever reduction (slide 22).'],
+ ['Wait another week with non-drug measures only','Slide 23 gives 3 days for adults.']],
  'Follow up for fever: not resolved in 3 days for adults, within 24 hours for children under 2, signs of severe infection, rash, spots or stiff neck, refusing fluids.', 'slide 23'),
 );
 })();

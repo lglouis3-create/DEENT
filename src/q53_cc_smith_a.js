@@ -396,9 +396,9 @@ mk('SA1-040','sa-lt','path','patho','fact','sa-f-ltc4-ltd4',
 mk('SA1-041','sa-lt','mont','mech','mechanism','sa-f-mont-target',
  'Which receptor does montelukast inhibit?', 0, [
  ['Cysteinyl leukotriene receptor','Slide 28: montelukast "inhibits the cysteinyl leukotriene receptor (CysLT)" (T@46970 11/24).'],
- ['Histamine H1 receptor','Slide 28 names the CysLT receptor; H1 is the antihistamine target.'],
- ['Muscarinic receptor','Slide 28 names the CysLT receptor.'],
- ['Alpha-1 adrenoceptor','Slide 28 names the CysLT receptor; alpha-1 is the decongestant target.']],
+ ['Histamine type 1 receptor','Slide 28 names the CysLT receptor; H1 is the antihistamine target.'],
+ ['Muscarinic acetylcholine receptor','Slide 28 names the CysLT receptor.'],
+ ['Alpha-1 adrenergic receptor','Slide 28 names the CysLT receptor; alpha-1 is the decongestant target.']],
  'Montelukast is a leukotriene receptor antagonist that inhibits the CysLT receptor (slide 28; T@46970 11/24).',
  'slide 28; T@46970 11/24'),
 
@@ -484,15 +484,6 @@ mk('SA1-050','sa-dec','nose','adverse','adverse','sa-f-dec-damage',
  'Very intense vasoconstriction can structurally damage the nasal mucosa (slide 31; T@52751 11/24).',
  'slide 31; T@52751 11/24'),
 
-mk('SA1-051','sa-dec','nose','mech','mechanism','sa-f-dec-mucus',
- 'How do alpha receptor agonists reduce mucus secretions?', 1, [
- ['By decreasing blood flow to mucus glands','Slide 32: they "reduce mucus secretions by decreasing blood flow to mucus glands" (T@53919 11/24).'],
- ['By blocking histamine at H1','Slide 32 gives reduced blood flow to the glands; H1 blocking is the antihistamine action.'],
- ['By inhibiting leukotriene synthesis','Slide 32 gives reduced blood flow to the glands; leukotriene effects are blocked by montelukast.'],
- ['By stabilizing mast cell granules','Slide 32 gives reduced blood flow to the glands; stabilization is cromolyn\'s action.']],
- 'Alpha agonists constrict the vessels, so less blood reaches the mucus glands and secretions fall (slide 32; T@53919 11/24).',
- 'slide 32; T@53919 11/24'),
-
 mk('SA1-052','sa-dec','uses','class','fact','sa-f-dec-fda',
  'Which condition is an FDA-approved use of decongestants?', 2, [
  ['Eustachian tube congestion','Slide 33: "Nasal and Eustachian tube congestion"; she linked it to ear pressure on a flight (T@54434 11/24).'],
@@ -534,18 +525,9 @@ mk('SA1-056','sa-dec','a1','pk','fact','sa-f-pseudo-cv',
  ['One quarter','Slide 35: pseudoephedrine is "1/4 as potent on the cardiovascular system" and half as potent as a bronchodilator compared with ephedrine (T@55999 11/24).'],
  ['One half','Slide 35 gives one half for the bronchodilator comparison, not the cardiovascular one.'],
  ['The same','Slide 35 gives one quarter for the cardiovascular comparison.'],
- ['Twice as','Slide 35 gives one quarter for the cardiovascular comparison.']],
+ ['Three quarters','Slide 35 gives one quarter for the cardiovascular comparison.']],
  'Compared with ephedrine, pseudoephedrine is 1/4 as potent on the cardiovascular system and 1/2 as potent as a bronchodilator (slide 35; T@55999 11/24).',
  'slide 35; T@55999 11/24'),
-
-mk('SA1-057','sa-dec','a1','counsel','fact','sa-f-pseudo-btc',
- 'What sales status does oral pseudoephedrine have?', 0, [
- ['Behind the counter','Slide 35: "Behind the counter status"; she said buyers show a driver license because it is used to make methamphetamine (T@56407 11/24).'],
- ['On the open shelf','Slide 35 gives behind-the-counter status.'],
- ['By prescription','Slide 35 gives behind-the-counter status, not prescription-only.'],
- ['Inpatient pharmacy','Slide 35 gives behind-the-counter status.']],
- 'Pseudoephedrine is sold behind the counter (slide 35; T@56407 11/24).',
- 'slide 35; T@56407 11/24'),
 
 mk('SA1-058','sa-dec','a1','adverse','adverse','sa-f-pseudo-gi',
  'Which GI effect do alpha-1 agonist decongestants cause?', 3, [
@@ -584,7 +566,7 @@ mk('SA1-061','sa-dec','a2','adverse','adverse','sa-f-rm',
  'slide 37; T@59640 11/24'),
 
 mk('SA1-062','sa-dec','a2','counsel','fact','sa-f-rm-days',
- 'For how many days in a row can a patient use a nasal decongestant spray?', 3, [
+ 'Patients should not use a nasal decongestant spray for more than how many days in a row?', 3, [
  ['No more than 3','She cautioned against use for more than 3 days in a row because of rebound congestion (T@59819 11/24).'],
  ['No more than 7','T@59819 11/24: the limit she gave is 3 days.'],
  ['No more than 10','T@59819 11/24: the limit she gave is 3 days.'],

@@ -2,7 +2,7 @@
    Slides only: no transcript of her lecture exists. Objectives: Collect, Assess, Plan, Implement, Follow up (page 1).
    Ids lc-*. Items: q68_cc_lam_b.js (foundation, LC1-*) and q69_cc_lam_b_hard.js (harder, LC2-*). */
 TOPIC_DECKS.push(
-  {id:'lnc', exam:4, name:'Cold, cough and fever (Dr. Lam)', file:'Cough_Cold_Fever.pdf', when:'Exam 4 (Dr. Lam)',
+  {id:'lnc', exam:4, name:'Cold, cough and fever (Dr. Lam)', file:'Dr. Lam: cold, cough and fever', when:'scheduled 12/02 and 12/03 (Exam 4)',
    topics:['lc-collect', 'lc-diff', 'lc-nondrug', 'lc-decon', 'lc-cough-rx', 'lc-counsel', 'lc-fever', 'lc-fever-rx']});
 
 TOPICS.push(

@@ -40,24 +40,6 @@ function mk(id, topic, sub, skill, kind, concept, source, stem, k, opts, teach, 
 QUESTIONS.push(
 
 // ---------- decongestants: how they work (slides 31-33) ----------
-mk('SB1-001','sb-dc-nose','recep','mech','mechanism','cc2-found-a1-venous','both',
- 'Agonism of which receptor constricts the venous vessels with erectile characteristics in the nasal mucosa?', 0, [
- ['Alpha-1','Slide 31: agonism of alpha-1 receptors constricts the venous vessels that have erectile characteristics (T@52154 11/24).'],
- ['Alpha-2','Slide 31: alpha-2 agonism constricts the arterioles that supply the mucosa, not the venous vessels.'],
- ['Beta-1','Slide 31 gives alpha receptors, not beta receptors, as the decongestant targets.'],
- ['Beta-2','Slide 31 gives alpha receptors, not beta receptors, as the decongestant targets.']],
- 'Alpha-1 agonism constricts the venous vessels of the nasal mucosa, and alpha-2 agonism constricts the arterioles (slide 31).',
- 'slide 31; T@52154 11/24'),
-
-mk('SB1-002','sb-dc-nose','recep','mech','mechanism','cc2-found-a2-arteriole','both',
- 'Agonism of alpha-2 receptors constricts which vessels in the nasal mucosa?', 2, [
- ['Arterioles','Slide 31: alpha-2 agonism constricts the arterioles that supply nutrition to the nasal mucosa.'],
- ['Venous vessels','Slide 31: the venous vessels with erectile characteristics are constricted by alpha-1 agonism.'],
- ['Lymphatic vessels','Slide 31 names arterioles and venous vessels, not lymphatic vessels.'],
- ['Bronchioles','Slide 31 is about the vessels of the nasal mucosa, not the airways of the lungs.']],
- 'Alpha-2 agonism constricts the arterioles that supply the nasal mucosa (slide 31; T@52154 11/24).',
- 'slide 31; T@52154 11/24'),
-
 mk('SB1-003','sb-dc-nose','recep','mech','mechanism','cc2-found-airflow','slide',
  'Alpha receptor agonists improve nasal airflow by doing what to the nasal mucosa?', 1, [
  ['Decreasing its volume','Slide 31: airflow improves by decreasing the volume of the nasal mucosa.'],
@@ -66,15 +48,6 @@ mk('SB1-003','sb-dc-nose','recep','mech','mechanism','cc2-found-airflow','slide'
  ['Dilating its vessels','Slide 31: the agonists constrict the vessels; dilation is what swells the mucosa.']],
  'Alpha agonists shrink the nasal mucosa by constricting its vessels, and airflow improves (slide 31).',
  'slide 31'),
-
-mk('SB1-004','sb-dc-nose','recep','adverse','adverse','cc2-found-structural-damage','both',
- 'Intense constriction of the nasal vessels by an alpha agonist may cause what?', 3, [
- ['Structural damage to the mucosa','Slide 31: intense constriction of these vessels may cause structural damage to the mucosa (T@52751 11/24).'],
- ['Increased mucus secretion','Slide 32: the agonists reduce mucus secretions by decreasing blood flow to mucus glands.'],
- ['Overgrowth of the mucosa','Slide 31 names structural damage, not overgrowth.'],
- ['Constriction of the airways','Slide 31 describes the nasal vessels, not the airways of the lungs.']],
- 'Too much vasoconstriction can damage the mucosa itself (slide 31; T@52751 11/24: "you could cause structural damage to your mucosal tissues").',
- 'slide 31; T@52751 11/24'),
 
 mk('SB1-005','sb-dc-nose','effect','mech','mechanism','cc2-found-mucus-glands','slide',
  'How do alpha agonists reduce mucus secretions?', 0, [
@@ -89,28 +62,10 @@ mk('SB1-006','sb-dc-nose','use','class','fact','cc2-found-fda-cough','both',
  'Which cough is an approved use of the alpha agonist decongestants?', 2, [
  ['Cough with postnasal drip','Slide 33 and T@54424 11/24: the approved uses are nasal and Eustachian tube congestion and cough associated with postnasal drip.'],
  ['Cough with cystic fibrosis','Slide 48: cystic fibrosis congestion is the use of acetylcysteine and dornase alfa.'],
- ['Cough that wakes a patient at night','Slide 33 lists postnasal drip; a cough that disturbs sleep is the use the lecture gave for benzonatate (T@67760 11/24).'],
+ ['Cough with asthma','Slide 33 lists postnasal drip; asthma is not an approved decongestant use.'],
  ['Cough with chest tightness','Slide 33 lists postnasal drip, not chest tightness.']],
  'The alpha agonists are approved for nasal and Eustachian tube congestion and for cough associated with postnasal drip (slide 33).',
  'slide 33; T@54424 11/24'),
-
-mk('SB1-007','sb-dc-drugs','hist','adverse','fact','cc2-found-ephedrine-ban','slide',
- 'Why was oral ephedrine banned in 2004?', 1, [
- ['It was a weight-loss aid that caused cardiac problems','Slide 34: ephedrine was banned in 2004 because it was used as a weight loss aid that caused cardiac problems.'],
- ['It caused hemorrhagic stroke','Slide 34 gives hemorrhagic stroke as the reason phenylpropanolamine left the market.'],
- ['It was an ingredient in making methamphetamine','T@56665 11/24 gives this as the reason pseudoephedrine is behind the counter; slide 34 does not give it for ephedrine.'],
- ['It was less potent than the other agents','Slide 34 gives potency as no reason for the ban; phenylephrine is the least active.']],
- 'Ephedrine was banned in 2004 as a weight loss aid that caused cardiac problems (slide 34).',
- 'slide 34'),
-
-mk('SB1-008','sb-dc-drugs','hist','adverse','fact','cc2-found-ppa-stroke','slide',
- 'Which historical decongestant left the market because of hemorrhagic stroke?', 2, [
- ['Phenylpropanolamine','Slide 34: phenylpropanolamine is off the market because of hemorrhagic stroke; it was used as a diet aid and appetite suppressant.'],
- ['Oral ephedrine','Slide 34: ephedrine was banned in 2004 as a weight loss aid that caused cardiac problems.'],
- ['Epinephrine','Slide 34: epinephrine was used in surgical procedures to decrease blood flow and in asthma.'],
- ['Oral phenylephrine','Slide 34: phenylephrine has the least beta activity of the phenylethylamines and replaced pseudoephedrine in many products.']],
- 'Phenylpropanolamine is off the market because of hemorrhagic stroke (slide 34).',
- 'slide 34'),
 
 mk('SB1-009','sb-dc-drugs','hist','class','fact','cc2-found-epi-asthma','slide',
  'Which historical agent was used in asthma as Primatene mist and Bronkaid Mist?', 0, [
@@ -120,24 +75,6 @@ mk('SB1-009','sb-dc-drugs','hist','class','fact','cc2-found-epi-asthma','slide',
  ['Oxymetazoline','Slide 37: oxymetazoline is a topical alpha-2 agonist, not a historical agent.']],
  'Epinephrine was used in surgery to decrease blood flow and in asthma as Primatene mist and Bronkaid Mist (slide 34).',
  'slide 34'),
-
-mk('SB1-010','sb-dc-drugs','hist','class','fact','cc2-found-pe-replaced-pse','both',
- 'Which oral decongestant replaced pseudoephedrine in many products to maintain OTC status?', 1, [
- ['Phenylephrine','Slide 34: phenylephrine replaced pseudoephedrine in many products to maintain OTC status; T@55421 11/24: it was the most prevalent OTC decongestant.'],
- ['Phenylpropanolamine','Slide 34: phenylpropanolamine is off the market because of hemorrhagic stroke.'],
- ['Oxymetazoline','Slide 37: oxymetazoline is a topical alpha-2 agonist, not an oral agent.'],
- ['Oral ephedrine','Slide 34: ephedrine was banned in 2004.']],
- 'Phenylephrine replaced pseudoephedrine in many products to keep them OTC (slide 34). It has since come off the market as an oral decongestant (T@55421 11/24).',
- 'slide 34; T@55421 11/24'),
-
-mk('SB1-011','sb-dc-drugs','pse','pk','fact','cc2-found-pse-cv-quarter','slide',
- 'Compared with ephedrine, pseudoephedrine is what fraction as potent on the cardiovascular system?', 0, [
- ['One quarter','Slide 35: pseudoephedrine is 1/4 as potent on the cardiovascular system as ephedrine.'],
- ['One half','Slide 35: one half is its bronchodilator potency compared with ephedrine.'],
- ['Three quarters','Slide 35 gives 1/4 for the cardiovascular system.'],
- ['The same','Slide 35 gives 1/4 for the cardiovascular system, not equal potency.']],
- 'Pseudoephedrine is one quarter as potent as ephedrine on the cardiovascular system and one half as potent as a bronchodilator (slide 35).',
- 'slide 35; T@55999 11/24'),
 
 mk('SB1-012','sb-dc-drugs','pse','class','fact','cc2-found-pse-btc','both',
  'What is the dispensing status of oral pseudoephedrine?', 2, [
@@ -157,33 +94,6 @@ mk('SB1-013','sb-dc-drugs','a1se','adverse','adverse','cc2-found-a1-cns','both',
  'The alpha-1 agonists stimulate the CNS: nervousness, irritability, insomnia (slide 36).',
  'slide 36; T@57340 11/24'),
 
-mk('SB1-014','sb-dc-drugs','a1se','adverse','adverse','cc2-found-a1-gi','both',
- 'Which GI effect can the alpha-1 agonist decongestants cause?', 0, [
- ['Decreased appetite','Slide 36 lists a decrease in appetite under GI effects.'],
- ['Increased appetite','Slide 36 lists a decrease in appetite, not an increase.'],
- ['Constipation','Slide 43 lists constipation for the opioid antitussives and dextromethorphan.'],
- ['Nausea and vomiting','Slide 47 lists nausea and vomiting for guaifenesin.']],
- 'GI effect of the alpha-1 agonists: decreased appetite (slide 36).',
- 'slide 36; T@57655 11/24'),
-
-mk('SB1-015','sb-dc-drugs','a2','class','fact','cc2-found-a2-drug','slide',
- 'Which drug is a topical alpha-2 agonist decongestant?', 2, [
- ['Oxymetazoline','Slide 37: oxymetazoline, xylometazoline and tetrahydrozoline are used topically.'],
- ['Pseudoephedrine','Slide 35: pseudoephedrine is an oral alpha-1 agonist.'],
- ['Guaifenesin','Slide 47: guaifenesin is an expectorant.'],
- ['Benzonatate','Slide 42: benzonatate is a local anesthetic and sodium channel blocker.']],
- 'The topical alpha-2 agonists are oxymetazoline, xylometazoline and tetrahydrozoline (slide 37).',
- 'slide 37'),
-
-mk('SB1-016','sb-dc-drugs','a2','tell','fact','cc2-found-oxy-a1a','both',
- 'Which topical decongestant may not be very selective and may agonize alpha-1A receptors?', 3, [
- ['Oxymetazoline','Slide 37: oxymetazoline may not be very selective and may agonize the alpha-1A adrenoreceptors; T@58495 11/24.'],
- ['Xylometazoline','Slide 37 gives the lack of selectivity to oxymetazoline.'],
- ['Tetrahydrozoline','Slide 37 gives the lack of selectivity to oxymetazoline.'],
- ['Pseudoephedrine','Slide 35: pseudoephedrine is an alpha-1 agonist already, and it is oral.']],
- 'Oxymetazoline may not be very selective and may agonize alpha-1A receptors as well as alpha-2 (slide 37).',
- 'slide 37; T@58495 11/24'),
-
 mk('SB1-017','sb-dc-drugs','a2','adverse','adverse','cc2-found-a2-cns-dep','both',
  'Which CNS effect can the topical alpha-2 agonist decongestants cause?', 0, [
  ['CNS depression','Slide 37 lists CNS depression, possibly through alpha-2 receptors; T@59532 11/24.'],
@@ -196,29 +106,11 @@ mk('SB1-017','sb-dc-drugs','a2','adverse','adverse','cc2-found-a2-cns-dep','both
 mk('SB1-018','sb-dc-drugs','a2','adverse','adverse','cc2-found-septum','both',
  'Long-term use of the topical decongestants can damage which structure?', 1, [
  ['The nasal septum','Slide 37: damage to the nasal septum with long-term use (T@59369 11/24).'],
- ['The eardrum','Slide 37 does not list damage to the eardrum.'],
- ['The cornea','Slide 37 does not list damage to the eye.'],
- ['The trachea','Slide 37 does not list damage to the trachea.']],
+ ['The tympanic membrane','Slide 37 does not list damage to the eardrum.'],
+ ['The cornea of the eye','Slide 37 does not list damage to the eye.'],
+ ['The tracheal lining','Slide 37 does not list damage to the trachea.']],
  'Long-term use can damage the nasal septum (slide 37).',
  'slide 37; T@59369 11/24'),
-
-mk('SB1-019','sb-dc-drugs','rm','adverse','adverse','cc2-found-rm-name','both',
- 'What is the rebound congestion after prolonged topical decongestant use called?', 2, [
- ['Rhinitis medicamentosa','Slide 37 and T@59640 11/24: rhinitis medicamentosa is medication-induced rhinitis, the rebound stuffiness after stopping a long course.'],
- ['Allergic rhinitis','The lecture treats allergic rhinitis as the condition the decongestants are used in, not as a rebound effect.'],
- ['Postnasal drip','Slide 33: cough from postnasal drip is an approved use, not the rebound effect.'],
- ['Eustachian tube dysfunction','Slide 33: Eustachian tube congestion is an approved use, not the rebound effect.']],
- 'Rhinitis medicamentosa is rebound congestion from using a topical decongestant too long (slide 37; T@59640 11/24).',
- 'slide 37; T@59640 11/24'),
-
-mk('SB1-020','sb-dc-drugs','rm','counsel','fact','cc2-found-rm-3days','transcript',
- 'For no more than how many days in a row may patients use the nasal decongestants?', 1, [
- ['3 days','T@59809 and T@60711 11/24: do not use these nasal decongestants for more than 3 days in a row.'],
- ['5 days','T@59809 11/24 gives 3 days, not 5.'],
- ['7 days','T@59809 11/24 gives 3 days, not 7.'],
- ['10 days','T@59809 11/24 gives 3 days, not 10.']],
- 'Dr. Smith said to caution patients to use the nasal decongestants no more than 3 days in a row (T@59809 11/24).',
- 'T@59809 11/24; T@60711 11/24'),
 
 mk('SB1-021','sb-dc-drugs','rm','mech','mechanism','cc2-found-rm-mech','both',
  'Which is a possible cause of rhinitis medicamentosa?', 3, [
@@ -228,15 +120,6 @@ mk('SB1-021','sb-dc-drugs','rm','mech','mechanism','cc2-found-rm-mech','both',
  ['Sodium channel blockade in the nasal nerves','Slide 42 gives sodium channel blockade as the action of benzonatate.']],
  'The mechanism of rhinitis medicamentosa is uncertain: possible receptor desensitization and mucosal damage (slide 37).',
  'slide 37; T@59920 11/24'),
-
-mk('SB1-022','sb-dc-drugs','rm','mech','fact','cc2-found-a1-selective-less-damage','both',
- 'Agonists selective for which receptor may be less likely to induce mucosal damage?', 0, [
- ['Alpha-1','Slide 37: agonists that are selective for alpha-1 receptors may be less likely to induce mucosal damage (T@60305 11/24).'],
- ['Alpha-2','Slide 37 ties the mucosal damage to the alpha-2 agonists and gives alpha-1 selectivity as possibly safer.'],
- ['Beta-1','Slide 37 gives alpha-1 selectivity, not a beta receptor.'],
- ['Beta-2','Slide 37 gives alpha-1 selectivity, not a beta receptor.']],
- 'Alpha-1-selective agonists may be less likely to damage the mucosa (slide 37).',
- 'slide 37; T@60305 11/24'),
 
 // ---------- cough reflex and oral antitussives (slides 39-43) ----------
 mk('SB1-023','sb-cough','reflex','patho','fact','cc2-found-vagal','both',
@@ -313,7 +196,7 @@ mk('SB1-030','sb-cough','mech','mech','mechanism','cc2-found-benzonatate-class',
 
 mk('SB1-031','sb-cough','mech','mech','mechanism','cc2-found-benzonatate-stretch','both',
  'Benzonatate anesthetizes which receptors to reduce the cough reflex?', 3, [
- ['Stretch receptors in the respiratory passages','Slide 42: it anesthetizes stretch receptors in the respiratory passages and lungs; T@67197 11/24.'],
+ ['Stretch receptors in the lungs','Slide 42: it anesthetizes stretch receptors in the respiratory passages and lungs; T@67197 11/24.'],
  ['Mu receptors in the medulla','Slide 41 gives mu receptors in the medulla for codeine and hydrocodone.'],
  ['H1 receptors in the cough center','Slide 41 gives H1 receptors for the first generation antihistamines.'],
  ['NMDA receptors in the cough center','Slide 41 gives NMDA receptors for dextromethorphan.']],
@@ -369,9 +252,9 @@ mk('SB1-036','sb-topical','local','mech','mechanism','cc2-found-topical-class','
 mk('SB1-037','sb-topical','local','adverse','adverse','cc2-found-topical-skin','slide',
  'Which skin effects can the topical local anesthetic antitussives cause?', 1, [
  ['Irritation, redness or blistering','Slide 45: irritation, redness or blistering of skin.'],
- ['Photosensitivity and hives','Slide 45 lists irritation, redness or blistering.'],
- ['Pigment loss and thinning','Slide 45 lists irritation, redness or blistering.'],
- ['Dryness and scaling','Slide 45 lists irritation, redness or blistering.']],
+ ['Hives and photosensitivity rash','Slide 45 lists irritation, redness or blistering.'],
+ ['Pigment loss and skin thinning','Slide 45 lists irritation, redness or blistering.'],
+ ['Dryness, scaling and peeling','Slide 45 lists irritation, redness or blistering.']],
  'Side effects of the topical local anesthetics: irritation, redness or blistering of skin (slide 45; T@72047 11/24).',
  'slide 45; T@72047 11/24'),
 
@@ -404,7 +287,7 @@ mk('SB1-040','sb-topical','local','adverse','fact','cc2-found-camphor-tsp','both
 
 mk('SB1-041','sb-topical','dem','mech','mechanism','cc2-found-demulcent','both',
  'How does a demulcent act?', 1, [
- ['It forms a soothing film over a mucous membrane','Slide 46: a demulcent forms a soothing film over a mucous membrane, relieving minor pain and inflammation.'],
+ ['It coats the mucous membrane with a film','Slide 46: a demulcent forms a soothing film over a mucous membrane, relieving minor pain and inflammation.'],
  ['It blocks sodium channels in the airways','Slide 44 gives sodium channel blockade for menthol and camphor.'],
  ['It thins mucus with water','Slide 47 gives this as the proposed action of guaifenesin.'],
  ['It blocks mu receptors in the medulla','Slide 41 gives mu receptors as the site of the opioid antitussives, which are agonists.']],
@@ -414,9 +297,9 @@ mk('SB1-041','sb-topical','dem','mech','mechanism','cc2-found-demulcent','both',
 mk('SB1-042','sb-topical','dem','pk','fact','cc2-found-demulcent-30','both',
  'How long are demulcents usually effective?', 2, [
  ['No more than 30 minutes','Slide 46: effective for no more than 30 minutes usually; T@73762 11/24.'],
- ['About 2 hours','Slide 46 gives no more than 30 minutes.'],
- ['About 4 hours','Slide 46 gives no more than 30 minutes.'],
- ['About 8 hours','Slide 46 gives no more than 30 minutes.']],
+ ['Up to about 2 hours','Slide 46 gives no more than 30 minutes.'],
+ ['Up to about 4 hours','Slide 46 gives no more than 30 minutes.'],
+ ['Up to about 8 hours','Slide 46 gives no more than 30 minutes.']],
  'Demulcents usually work for no more than 30 minutes (slide 46).',
  'slide 46; T@73762 11/24'),
 
@@ -434,16 +317,16 @@ mk('SB1-044','sb-topical','exp','mech','mechanism','cc2-found-guaifenesin-mech',
  ['Reduce viscosity','Slide 47: it may increase volume and reduce the viscosity of secretions in the trachea and bronchi (T@74350 11/24).'],
  ['Increase viscosity','Slide 47 gives a reduction in viscosity.'],
  ['No change in viscosity','Slide 47 gives a reduction in viscosity.'],
- ['Briefly raise viscosity','Slide 47 names the trachea and bronchi.']],
+ ['Dry the secretions','Slide 47 gives a reduction in viscosity with more volume; drying of secretions is the antimuscarinic effect of first generation antihistamines (T@30223 11/24).']],
  'Guaifenesin may increase the volume and reduce the viscosity of secretions; its mechanism is unknown (slide 47).',
  'slide 47; T@74350 11/24'),
 
 mk('SB1-045','sb-topical','exp','adverse','adverse','cc2-found-guaifenesin-se','slide',
  'Which side effects can guaifenesin cause?', 1, [
- ['Nausea, vomiting, dizziness, headache, rash','Slide 47: N/V, dizziness, headache, rash.'],
- ['Drowsiness, dizziness, chilly feeling','Slide 43 lists a chilly feeling for benzonatate.'],
+ ['Nausea, vomiting, headache, rash','Slide 47: N/V, dizziness, headache, rash.'],
+ ['Drowsiness, chilly feeling, nasal congestion','Slide 43 lists these for benzonatate.'],
  ['Nervousness, insomnia, tachycardia','Slide 36 lists these for the alpha-1 agonist decongestants.'],
- ['Nausea, constipation, hallucinations','Slide 43 lists constipation for the opioids and hallucinations for large dextromethorphan doses.']],
+ ['Constipation, sedation, hallucinations','Slide 43 lists constipation for the opioids, sedation for diphenhydramine and hallucinations for large dextromethorphan doses.']],
  'Guaifenesin side effects: nausea, vomiting, dizziness, headache, rash (slide 47).',
  'slide 47; T@76425 11/24'),
 
@@ -514,9 +397,9 @@ mk('SB1-052','sb-nsaid','ae','adverse','adverse','cc2-found-nsaid-renal-k','slid
 mk('SB1-053','sb-nsaid','ibu','adverse','adverse','cc2-found-ibu-ocular','transcript',
  'What should a patient taking ibuprofen do if vision changes?', 2, [
  ['Stop it and see an ophthalmologist','T@88632 11/24: with any change in vision, stop taking the drug immediately and be seen by an ophthalmologist.'],
- ['Lower the dose by half','T@88744 11/24 says to stop the drug, not to lower the dose.'],
- ['Take it with food','T@88744 11/24 says to stop the drug, not to change how it is taken.'],
- ['Switch to aspirin','T@88147 11/24: aspirin is not used for fever and is less well tolerated.']],
+ ['Lower the dose and recheck in a week','T@88632 11/24 says to stop the drug at once, not to lower the dose.'],
+ ['Take it with food and keep going','T@88632 11/24 says to stop the drug, not to change how it is taken.'],
+ ['Switch to aspirin for the fever','T@88147 11/24: aspirin is not used for fever and is less well tolerated.']],
  'Ocular disturbances are a reason to stop ibuprofen at once and get an eye examination (T@88632 11/24).',
  'T@88632 11/24'),
 
@@ -625,7 +508,7 @@ mk('SB1-065','sb-apod','phase','adverse','fact','cc2-found-phase1','both',
  ['Clinically normal','Slide 56: patients may appear normal in phase I (0.5 to 24 hours); T@94602 11/24.'],
  ['Deeply jaundiced','Slide 56 gives jaundice in phase III.'],
  ['Encephalopathic','Slide 56 gives hepatic encephalopathy in phase III.'],
- ['In renal failure','Slide 56 gives renal function that may deteriorate in phase II.']],
+ ['In renal failure','Slide 56: renal function may deteriorate in phase II, and renal failure is a phase III sequela.']],
  'Phase I (0.5 to 24 hours): anorexia, nausea, vomiting, malaise and diaphoresis, with transaminases that may be elevated, and the patient may appear normal (slide 56).',
  'slide 56; T@94602 11/24'),
 
@@ -650,9 +533,9 @@ mk('SB1-067','sb-apod','phase','adverse','fact','cc2-found-phase4','both',
 mk('SB1-068','sb-apod','nomo','patho','fact','cc2-found-nomogram-name','both',
  'Which tool is used for diagnosis of the risk of liver toxicity after a single acute acetaminophen ingestion?', 2, [
  ['The Rumack-Matthew nomogram','Slide 57: Rumack-Matthew nomogram for the risk of APAP-induced hepatotoxicity after a single acute ingestion.'],
- ['The Child-Pugh score','Slide 57 gives the Rumack-Matthew nomogram.'],
- ['A urine drug screen','Slide 57 gives the Rumack-Matthew nomogram.'],
- ['A liver biopsy','Slide 56 mentions liver biopsy findings in phase III; slide 57 gives the nomogram for risk.']],
+ ['The Child-Pugh liver score','Slide 57 gives the Rumack-Matthew nomogram.'],
+ ['A urine acetaminophen screen','Slide 57 gives the Rumack-Matthew nomogram.'],
+ ['A percutaneous liver biopsy','Slide 56 mentions liver biopsy findings in phase III; slide 57 gives the nomogram for risk.']],
  'The Rumack-Matthew nomogram plots serum acetaminophen concentration against hours after a single acute ingestion (slide 57).',
  'slide 57; T@98145 11/24'),
 

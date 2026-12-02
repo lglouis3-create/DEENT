@@ -402,3 +402,26 @@ body.srchfab-on main{padding-bottom:88px}
 
   return {open: openDialog, close, search: q => { try { return search(q); } catch (e) { return null; } }, size: () => { if (!IDX) build(); return IDX.length; }, expand, hit};
 })();
+
+/* The floating Search button slides away while the reader scrolls down and comes back on a scroll up or at the page's top or end
+   (2026-12-02 review: on a phone it covered the 1.5x speed button, Replay step and the lower-right text of the practice cases). */
+(function srchFabAway() {
+  'use strict';
+  if (typeof document === 'undefined' || !document.head || typeof window.addEventListener !== 'function') return;
+  const s = document.createElement('style'); s.id = 'srchfabaway';
+  s.textContent = '#srchfab{transition:transform .2s ease,opacity .2s ease}body.fabaway #srchfab{transform:translateY(140%);opacity:0;pointer-events:none}@media (prefers-reduced-motion:reduce){#srchfab{transition:none}}';
+  document.head.appendChild(s);
+  let last = window.scrollY || 0, ticking = false;
+  window.addEventListener('scroll', () => {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(() => {
+      ticking = false;
+      const y = window.scrollY || 0, max = document.documentElement.scrollHeight - window.innerHeight;
+      const away = y > 120 && y < max - 40 && y > last + 4;
+      if (away) document.body.classList.add('fabaway');
+      else if (y < last - 4 || y <= 120 || y >= max - 40) document.body.classList.remove('fabaway');
+      last = y;
+    });
+  }, {passive: true});
+  document.addEventListener('focusin', ev => { if (ev.target && ev.target.id === 'srchfab') document.body.classList.remove('fabaway'); });
+})();

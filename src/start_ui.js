@@ -302,7 +302,10 @@
 
   function openTopic(id) {
     const hub = (typeof window !== 'undefined' && window.HUB_UI !== undefined) ? window.HUB_UI : (typeof HUB_UI !== 'undefined' ? HUB_UI : null);
-    if (hub && typeof hub.open === 'function') return hub.open(id);
+    // the topic page when it opens; otherwise (no page, or a running exam) the quiz of the topic
+    // a running exam paper keeps the screen: nothing opens until it is submitted
+    try { if (typeof EX !== 'undefined' && EX && EX.running && !EX.done) { alert('An exam paper is in progress. Submit it in Exam sim first, then open a topic.'); return false; } } catch (e) {}
+    if (hub && typeof hub.open === 'function' && hub.open(id)) return true;
     // the professor and format chips of the topic list stay as the student left them; they are set aside for this call
     const saved = {}; let f = null;
     try { f = FILTER; ['prof', 'tier', 'tag'].forEach(k => { saved[k] = f[k]; f[k] = 'all'; }); } catch (e) { f = null; }
@@ -344,6 +347,8 @@
   function paint() {
     const root = document.getElementById('v-topics'); if (!root) return;
     const old = root.querySelector('#startflow'); if (old) old.remove();
+    // a topic page is open in this tab: it is the whole screen; the Start block comes back with "All topics"
+    if (root.querySelector('.hub')) return;
     const h = html(); if (!h) return;
     const bt = byTopic(); LAST_NB = nextBest(bt);
     const h2 = root.querySelector(':scope > h2');
@@ -366,7 +371,10 @@
     if (tb) { openTopic(tb.dataset.sfTopic); return; }
     if (ev.target.closest('[data-sf-review]') && LAST_NB && LAST_NB.qs && typeof drillList === 'function') drillList(LAST_NB.qs, LAST_NB.name);
   });
-  document.addEventListener('toggle', ev => { const d = ev.target; if (d && d.matches && d.matches('details.sf-grp') && d.dataset.sfG) GOPEN.set(d.dataset.sfG, d.open); }, true);
+  // only a reader's own tap on a group heading is remembered (a group drawn open fires toggle too)
+  let GTAP = null;
+  document.addEventListener('click', ev => { const sm = ev.target && ev.target.closest ? ev.target.closest('details.sf-grp > summary') : null; GTAP = sm ? sm.parentElement : null; }, true);
+  document.addEventListener('toggle', ev => { const d = ev.target; if (d && d === GTAP && d.dataset.sfG) { GOPEN.set(d.dataset.sfG, d.open); GTAP = null; } }, true);
   const CSS_ESC = s => (window.CSS && window.CSS.escape) ? window.CSS.escape(s) : String(s).replace(/["\\]/g, '\\$&');
 
   const ort = renderTopics;

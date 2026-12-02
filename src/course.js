@@ -387,6 +387,8 @@ const COURSE = {
           'q70_found_sik_ex3_a.js', 'q71_found_sik_ex3_b.js',
           // Exam 4: questions from the 12/01 lecture transcript (Dr. Sikazwe, Dr. Lam), added 2026-12-02
           'q72_cc_sik_1201.js', 'q73_cc_lam_1201.js',
+          // Dr. Lam's case questions that go with the drop-down cases in her Guides (2026-12-02)
+          'q74_cc_lam_ccf_cases.js', 'q75_cc_lam_ar_cases.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)
@@ -417,7 +419,7 @@ const COURSE = {
           // Drug List feature): its data, then the tab itself (Louis, 2026-11-08)
           // (chart_boxes.js: the rows of the original chart pages in chart/, from render_chart.py;
           // drugfacts.js: bank questions mapped to Drug list facts, read-only, Phase 1 of the plan)
-          'chart_boxes.js', 'chart_boxes_eye.js', 'druglist_data.js', 'druglist_eye.js', 'druglist_dose.js', 'drugfacts.js', 'druglist_ui.js',
+          'chart_boxes.js', 'chart_boxes_eye.js', 'druglist_data.js', 'druglist_eye.js', 'druglist_dose.js', 'drugfacts.js', 'druglist_ui.js', 'druglist_cards_css.js',
           // the Diseases tab (Louis, 2026-11-13): cards per condition, drug panels, tell-apart sets (dz_build.py, dz_check.js)
           'dz_data.js', 'dz_ui.js',
           // the FTU tab (Louis, 2026-11-14): typed fingertip-unit practice with a body diagram and a record (ftu_test.js)
@@ -462,13 +464,14 @@ const COURSE = {
           'tables_ui.js',
           // one sanitizer for every view: no transcript codes, file names or working notes on screen (2026-11-23)
           // a long paragraph in Guides, Reference and Tell apart shown one sentence to a line (Louis's layout rule, 2026-11-26)
+          'guide_ex4_lna.js', 'guide_ex4_lnb.js', 'guide_ex4_lnc.js', 'dd_ui.js',
           'prose_ui.js',
           'clean_ui.js',
           // Quiz: "One at a time | All on one page" (course-level, Louis 2026-11-08, after his
           // Intro to Pharmacology drill's layout toggle; temporary until the kit has it)
           'topic_list_ui.js', 'topicbar_ui.js',
           // Topic hub (course-level, 2026-11-25): one page to study one topic (Learn, Check yourself, Challenge); data first, then the page; after topicbar_ui.js
-          'hub_data.js', 'video_data.js', 'video_ui.js', 'hub_ui.js',
+          'hub_data.js', 'hub_data_ex4.js', 'video_data.js', 'video_ui.js', 'hub_ui.js',
           'gloss_ui.js',   // glossary.js entries marked cs:true (RARE) are glossed in their own case only (wraps the core's glossify)
           // "See it on the structure": annotated structure figures in the explanations of
           // Dr. Sikazwe's structure/SAR questions, shown after an answer (course-level, Louis

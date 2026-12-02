@@ -34,10 +34,10 @@ QUESTIONS.push(
 // ---------- cold: cause, spread, mediators, risk factors (slides 2-3) ----------
 mk('LC1-001','lc-collect','virus','patho','fact','virus-count',
  'How many different viruses can cause the common cold?', [
- ['More than 200','Slide 2: more than 200 viruses can cause the infection.'],
- ['About 20','Slide 2 says more than 200 viruses, not about 20.'],
- ['About 50','Slide 2 says more than 200 viruses, not about 50.'],
- ['About 100','Slide 2 says more than 200 viruses, not about 100.']],
+ ['Over 200 viruses','Slide 2: more than 200 viruses can cause the infection.'],
+ ['About 25 viruses','Slide 2 says more than 200 viruses, not about 25.'],
+ ['About 50 viruses','Slide 2 says more than 200 viruses, not about 50.'],
+ ['About 100 viruses','Slide 2 says more than 200 viruses, not about 100.']],
  'More than 200 viruses can cause a cold, among them rhinovirus, adenovirus, parainfluenza and coronaviruses.', 'slide 2'),
 
 mk('LC1-004','lc-collect','virus','patho','fact','upper-tract',
@@ -51,9 +51,9 @@ mk('LC1-004','lc-collect','virus','patho','fact','upper-tract',
 mk('LC1-010','lc-collect','pres','tell','fact','secretion-course',
  'How do nasal secretions change over the course of a cold?', [
  ['Clear and thin, then thicker and colored, then clear','Slide 3: they start clear, thin and watery, progress to thicker yellow or green, then revert to clear as the cold resolves.'],
- ['Thick and green at first, then clear and thin','Slide 3 starts with clear, thin and watery secretions.'],
- ['Clear and thin throughout the illness','Slide 3 says they progress to thicker and colored.'],
- ['Yellow and thick at first, then bloody','Slide 3 describes clear, then colored, then clear again.']],
+ ['Thick and green at first, then clear and thin by the end','Slide 3 starts with clear, thin and watery secretions.'],
+ ['Clear and thin from start to finish of the illness','Slide 3 says they progress to thicker and colored.'],
+ ['Yellow and thick at first, then thin and bloody','Slide 3 describes clear, then colored, then clear again.']],
  'Cold secretions go from clear and watery to thick and yellow or green and back to clear as the cold resolves.', 'slide 3'),
 
 mk('LC1-011','lc-collect','pres','epi','fact','cough-share',
@@ -89,22 +89,6 @@ mk('LC1-018','lc-collect','flags','tell','fact','flag-weightloss',
  'Red flags in chronic cough: weight loss and hemoptysis (lung cancer, TB); smoking with chronic mucus (COPD); cardiac history, dyspnea, edema (heart failure); dyspnea (interstitial lung disease).', 'slide 4'),
 
 // ---------- differentiating cold, allergy, flu, COVID (slides 4-5) ----------
-mk('LC1-019','lc-diff','table','tell','fact','onset-abrupt',
- 'Which two illnesses begin abruptly?', [
- ['Allergic rhinitis and influenza','Slides 4-5: onset is abrupt for allergic rhinitis and influenza.'],
- ['Common cold and COVID-19','Slides 4-5: both begin gradually.'],
- ['Common cold and influenza','The cold begins gradually.'],
- ['Allergic rhinitis and COVID-19','COVID-19 begins gradually.']],
- 'Onset is gradual for the common cold and COVID-19 and abrupt for allergic rhinitis and influenza.', 'slides 4-5'),
-
-mk('LC1-020','lc-diff','table','tell','fact','itchy-eyes',
- 'Which illness has itchy eyes as a prominent symptom?', [
- ['Allergic rhinitis','Slide 5: itchy eyes are ++ only in allergic rhinitis.'],
- ['Common cold','Slide 5: itchy eyes are absent in the common cold.'],
- ['Influenza (flu)','Slide 5: itchy eyes are absent in influenza.'],
- ['COVID-19 infection','Slide 5: itchy eyes are absent in COVID-19.']],
- 'Itchy eyes point to allergic rhinitis.', 'slide 5'),
-
 mk('LC1-021','lc-diff','table','tell','fact','no-aches',
  'Which illness has no muscle aches and no tiredness?', [
  ['Allergic rhinitis','Slides 4-5: muscle aches and tiredness are absent in allergic rhinitis.'],
@@ -154,14 +138,6 @@ mk('LC1-027','lc-diff','coldx','counsel','fact','cold-infant-age',
  ['12 months','Slide 5 gives 3 months.']],
  'Infants under 3 months are referred, as are patients with trouble breathing or chest pain, chronic cardiopulmonary disease, a high temperature or immunosuppression.', 'slide 5'),
 
-mk('LC1-029','lc-diff','coughx','counsel','fact','cough-peds-age',
- 'OTC cough medications are not indicated in children younger than what age?', [
- ['4 years','Slide 6: children under 4 years old are excluded.'],
- ['1 year','Slide 6 gives under 4 years.'],
- ['2 years','Slide 6 gives under 4 years.'],
- ['6 years','Slide 6 gives under 4 years.']],
- 'Children under 4 are excluded from OTC cough medicines.', 'slide 6'),
-
 mk('LC1-030','lc-diff','coughx','counsel','fact','cough-worsens',
  'A cough that worsens after how many days excludes a patient from self-care?', [
  ['3 to 5 days','Slide 6: cough that worsens after 3-5 days.'],
@@ -173,9 +149,9 @@ mk('LC1-030','lc-diff','coughx','counsel','fact','cough-worsens',
 mk('LC1-033','lc-diff','goals','counsel','fact','cold-complication',
  'Which of these is a complication of the common cold that treatment aims to prevent?', [
  ['Middle ear infection','Slide 6: sinusitis, middle ear infections, bronchitis, pneumonia, asthma or COPD exacerbation.'],
- ['Meningitis','Not among the complications on slide 6.'],
- ['Endocarditis','Not among the complications on slide 6.'],
- ['Pyelonephritis','Not among the complications on slide 6.']],
+ ['Bacterial meningitis','Not among the complications on slide 6.'],
+ ['Infective endocarditis','Not among the complications on slide 6.'],
+ ['Acute pyelonephritis','Not among the complications on slide 6.']],
  'Cold treatment goals: reduce bothersome symptoms, reduce cough episodes, prevent transmission and prevent complications.', 'slide 6'),
 
 // ---------- non-drug care (slides 6-7) ----------
@@ -206,9 +182,9 @@ mk('LC1-037','lc-nondrug','cough','adverse','fact','honey-age',
 mk('LC1-039','lc-nondrug','cough','dose','fact','salt-gargle',
  'A salt gargle uses how much salt per 8 oz of water?', [
  ['1/2 to 1 teaspoon','Slide 7: 1/2-1 teaspoon salt per 8 oz water.'],
- ['1/4 teaspoon','Slide 7 gives 1/2-1 teaspoon.'],
- ['2 teaspoons','Slide 7 gives 1/2-1 teaspoon.'],
- ['1 tablespoon','Slide 7 gives 1/2-1 teaspoon.']],
+ ['1/8 to 1/4 teaspoon','Slide 7 gives 1/2-1 teaspoon.'],
+ ['2 to 3 teaspoons','Slide 7 gives 1/2-1 teaspoon.'],
+ ['1 to 2 tablespoons','Slide 7 gives 1/2-1 teaspoon.']],
  'Salt gargles are 1/2 to 1 teaspoon of salt in 8 oz of water, listed for sore throat.', 'slide 7'),
 
 // ---------- decongestants and antihistamines (slides 8-11) ----------
@@ -231,9 +207,9 @@ mk('LC1-042','lc-decon','regimen','counsel','fact','label-age',
 mk('LC1-043','lc-decon','pse','dose','fact','pse-dose',
  'What is the usual oral pseudoephedrine dose?', [
  ['60 mg every 4 to 6 hours','Slide 9: pseudoephedrine 60 mg PO every 4-6 hours.'],
- ['30 mg every 12 hours','Slide 9 gives 60 mg every 4-6 hours.'],
- ['120 mg every 4 hours','Slide 9 gives 60 mg every 4-6 hours.'],
- ['240 mg once daily','Slide 9 gives 60 mg every 4-6 hours.']],
+ ['30 mg every 8 to 12 hours','Slide 9 gives 60 mg every 4-6 hours.'],
+ ['120 mg every 2 to 4 hours','Slide 9 gives 60 mg every 4-6 hours.'],
+ ['240 mg once every 24 hours','Slide 9 gives 60 mg every 4-6 hours.']],
  'Pseudoephedrine is 60 mg PO every 4-6 hours for short-term use of 3-5 days.', 'slide 9'),
 
 mk('LC1-044','lc-decon','pse','class','fact','pse-btc',
@@ -244,14 +220,6 @@ mk('LC1-044','lc-decon','pse','class','fact','pse-btc',
  ['In a locked drug cabinet','Slide 9: it is behind the counter.']],
  'Pseudoephedrine is behind the counter, with purchase limits of 3.6 grams daily and 9 grams per month.', 'slide 9'),
 
-mk('LC1-045','lc-decon','pse','dose','fact','pse-monthly',
- 'What is the monthly pseudoephedrine purchase limit per patient?', [
- ['9 grams','Slide 9: 3.6 grams daily and 9 grams per month.'],
- ['3.6 grams','Slide 9: 3.6 grams is the daily limit.'],
- ['7.2 grams','Slide 9 gives 9 grams per month.'],
- ['30 grams','Slide 9 gives 9 grams per month.']],
- 'Purchase limits are 3.6 grams daily and 9 grams monthly.', 'slide 9'),
-
 mk('LC1-046','lc-decon','pse','counsel','fact','pse-morning',
  'To avoid insomnia, when should pseudoephedrine be taken?', [
  ['In the morning','Slide 9: CNS stimulation includes insomnia, so take it in the morning.'],
@@ -259,14 +227,6 @@ mk('LC1-046','lc-decon','pse','counsel','fact','pse-morning',
  ['With the evening meal','Slide 9: it causes insomnia, so it is taken in the morning.'],
  ['After waking at night','Slide 9: it is taken in the morning.']],
  'Pseudoephedrine can cause restlessness, insomnia, anxiety and tremors; take it in the morning.', 'slide 9'),
-
-mk('LC1-048','lc-decon','pse','adverse','fact','maoi-wait',
- 'How long before using pseudoephedrine should an MAOI be discontinued?', [
- ['2 weeks','Slide 9: D/C MAOIs 2 weeks before use.'],
- ['24 hours','Slide 9 gives 2 weeks.'],
- ['3 days','Slide 9 gives 2 weeks.'],
- ['6 weeks','Slide 9 gives 2 weeks.']],
- 'MAOIs and ergot derivatives raise the risk of hypertension and vasoconstriction with pseudoephedrine.', 'slide 9'),
 
 mk('LC1-049','lc-decon','pse','counsel','fact','pse-pregnancy',
  'In which part of pregnancy must pseudoephedrine be avoided?', [
@@ -489,10 +449,10 @@ mk('LC1-085','lc-fever','refer','counsel','fact','refer-rectal',
 
 mk('LC1-086','lc-fever','goals','epi','fact','febrile-seizure-def',
  'What is a febrile seizure?', [
- ['A seizure with fever in an infant or child without intracranial infection','Slide 21: seizure accompanied by fever in infants or children who do not have an intracranial infection.'],
- ['A seizure caused by meningitis in a child','Slide 21: febrile seizures occur in children without an intracranial infection.'],
- ['A fever that follows a seizure in an adult','Slide 21 defines it in infants or children.'],
- ['Shivering that accompanies a high fever','Slide 21 defines it as a seizure.']],
+ ['Seizure with fever in a child without intracranial infection','Slide 21: seizure accompanied by fever in infants or children who do not have an intracranial infection.'],
+ ['A seizure caused by bacterial meningitis in a feverish child','Slide 21: febrile seizures occur in children without an intracranial infection.'],
+ ['A fever that follows an unprovoked seizure in an adult','Slide 21 defines it in infants or children.'],
+ ['Shivering and rigors that come with a very high fever','Slide 21 defines it as a seizure.']],
  'Febrile seizure is a rare, potentially serious complication of fever, along with dehydration and changes in mental status.', 'slide 21'),
 
 mk('LC1-087','lc-fever','goals','epi','fact','febrile-recur',
@@ -514,9 +474,9 @@ mk('LC1-088','lc-fever','goals','class','fact','antipyretic-seizure',
 // ---------- fever: treatment (slides 21-23) ----------
 mk('LC1-089','lc-fever-rx','nondrug','counsel','fact','pedialyte',
  'Which fluid is preferred to prevent dehydration in a fever?', [
- ['Pedialyte-type solution','Slide 21: balanced electrolyte formulations (Pedialyte) are preferred.'],
- ['Sugary fruit juice','Slide 21 prefers balanced electrolyte formulations over sugary juices.'],
- ['Sports drinks','Slide 21 prefers balanced electrolyte formulations over sports drinks.'],
+ ['Pedialyte','Slide 21: balanced electrolyte formulations (Pedialyte) are preferred.'],
+ ['Fruit juice','Slide 21 prefers balanced electrolyte formulations over sugary juices.'],
+ ['Sports drink','Slide 21 prefers balanced electrolyte formulations over sports drinks.'],
  ['Regular soda','Slide 21 prefers balanced electrolyte formulations over soda.']],
  'Fever non-drug measures: adequate fluids, lightweight clothing, no blankets, room temperature of 68 F.', 'slide 21'),
 
@@ -587,9 +547,9 @@ mk('LC1-099','lc-fever-rx','special','counsel','fact','ibu-pregnancy',
 mk('LC1-100','lc-fever-rx','follow','epi','fact','fever-followup',
  'A fever that does not resolve within 24 hours calls for follow up in which patients?', [
  ['Children under 2 years','Slide 23: 3 days for adults, within 24 hours for children under 2 years.'],
- ['Adult patients','Slide 23 gives 3 days for adults.'],
- ['Pregnant patients','Slide 23 gives 24 hours for children under 2 years.'],
- ['Patients over 65','Slide 23 gives 24 hours for children under 2 years.']],
+ ['Adults with a viral cold','Slide 23 gives 3 days for adults.'],
+ ['Patients who are pregnant','Slide 23 gives 24 hours for children under 2 years.'],
+ ['Adults over 65 years old','Slide 23 gives 24 hours for children under 2 years.']],
  'Also follow up for signs of severe infection, rash, spots, stiff neck, refusing fluids or vomiting that prevents hydration.', 'slide 23'),
 );
 })();

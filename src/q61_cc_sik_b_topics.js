@@ -4,7 +4,7 @@
    Slide 43 (cough/cold study aid), 44 (section title), 63 (fever/pain study aid), 64 (Self Assessment title) and 65-68 (antihistamine self-assessment, part 1's drugs) carry no new facts for this part.
    Slides 47, 49 and 69-72 are his self-assessment/poll questions with no answer printed; they are used as question shapes, not keyed from a printed answer. */
 TOPIC_DECKS.push(
-  {id:'skb', exam:4, name:'Flu antivirals, pain and fever chemistry (Dr. Sikazwe)', file:'f26DEENTACCFlu-FPImc.pdf', when:'Exam 4 (Dr. Sikazwe)',
+  {id:'skb', exam:4, name:'Flu antivirals, pain and fever chemistry (Dr. Sikazwe)', file:'Dr. Sikazwe: flu, fever and pain chemistry', when:'taught 12/01 (Exam 4)',
    topics:['kb-ada', 'kb-nai', 'kb-xof', 'kb-pg', 'kb-apap', 'kb-nsaid', 'kb-sal', 'kb-aaa']});
 
 TOPICS.push(

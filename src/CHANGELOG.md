@@ -8,6 +8,17 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-02 (Exam 4 study pages and fixes)
+
+- Tapping an Exam 4 topic on the Start tab now opens it; before, nothing happened.
+- Exam 4 (Mon 12/7) is set up: 50 questions, half Lectures 14–18 and half earlier material.
+- Guides for Dr. Lam's allergic rhinitis, cough/cold/fever, and allergic reactions with motion sickness.
+- Practice cases in Dr. Lam's format: choose each blank from a menu, then Check; also in her Exam 3 pages.
+- Questions from the 12/01 lectures of Dr. Sikazwe and Dr. Lam; topics they said are not tested are marked.
+- Every Exam 4 question was checked again against the slides; one dose key was corrected and duplicates removed.
+- Exam folders run 1, 2, 3, 4; Guides and Diagrams open on Exam 3 while Exam 4 has none of its own.
+- Dr. Sikazwe's recordings keep the chosen speed after a jump to a slide.
+
 ## 2026-11-27
 
 - Topic names on the Start tab are shorter, so each fits on one or two lines.
