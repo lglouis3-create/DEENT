@@ -8,7 +8,10 @@
    Since 2026-12-02 also: the ring and the short label with an arrow at the site of each drug and of each condition's problem (and no label
    over a part label or another label); the three flow bars move the right way for each drug and condition; "What is wrong" / "What this
    drug changes" sit under the drawing and the bars, above the buttons; the step-by-step tour steps, rings its part, announces each step,
-   keeps the animation running and closes; 390 and 1376 px wide. */
+   keeps the animation running and closes; 390 and 1376 px wide.
+   Also: with a drug chosen, each flow bar and the pressure bar carry a faint "without the drug" bar and line, and the words say what the drug
+   changes (open-angle + M3: meshwork "up, below normal"; + beta blocker: made "down"); the status line says rising or falling until the
+   pressure bar is near where it settles, then names the level. */
 const path = require('path'), fs = require('fs');
 const {chromium} = require('playwright');
 const PAGE = 'file://' + path.resolve(__dirname, process.env.DRILL_PAGE || '../preview/index.html');
@@ -37,6 +40,13 @@ const overlaps = pg => pg.evaluate(() => { const f = document.querySelector('fig
   return {n, labels: cl.length}; });
 const meters = pg => pg.evaluate(() => { const o = {}; document.querySelectorAll('figure.efl .efl-mb').forEach(b => { o[b.getAttribute('data-m')] = parseFloat(b.querySelector('.efl-mf').style.width); });
   document.querySelectorAll('figure.efl .efl-mw').forEach(w => { o[w.getAttribute('data-m') + 'W'] = w.textContent; }); return o; });
+const statusWait = async (pg, re, ms) => { const t0 = Date.now(); let t = ''; while (Date.now() - t0 < ms) { t = await pg.evaluate(() => document.querySelector('figure.efl .efl-status').textContent); if (re.test(t)) return {ok: true, t, s: (Date.now() - t0) / 1000}; await pg.waitForTimeout(500); } return {ok: false, t}; };
+const marks = pg => pg.evaluate(() => { const f = document.querySelector('figure.efl'), o = {};
+  const vis = e => e && getComputedStyle(e).display !== 'none' && e.getBoundingClientRect().height > 0;
+  f.querySelectorAll('.efl-mb').forEach(b => { const k = b.getAttribute('data-m'); o[k] = {fill: parseFloat(b.querySelector('.efl-mf').style.width), wo: parseFloat(b.querySelector('.efl-mo').style.left), woVis: vis(b.querySelector('.efl-mo')), ghostVis: vis(b.querySelector('.efl-mg')),
+    word: f.querySelector(`.efl-mw[data-m="${k}"]`).textContent}; });
+  o.p = {fill: parseFloat(f.querySelector('.efl-fill').style.width), wo: parseFloat(f.querySelector('.efl-wo').style.left), woVis: vis(f.querySelector('.efl-wo')), word: f.querySelector('.efl-pw').textContent};
+  o.legend = vis(f.querySelector('.efl-mlg')); return o; });
 const moving = pg => pg.evaluate(async () => { const g = () => [...document.querySelectorAll('figure.efl .efl-parts circle')].filter(c => +c.getAttribute('r') > 0).map(c => c.getAttribute('cx') + ',' + c.getAttribute('cy'));
   const a = g(); await new Promise(r => setTimeout(r, 400)); const b = g(); return {n: b.length, changed: b.filter((v, i) => v !== a[i]).length}; });
 (async () => {
@@ -53,7 +63,11 @@ const moving = pg => pg.evaluate(async () => { const g = () => [...document.quer
     const m = await moving(pg); ck(m.n > 8 && m.changed > 3, w + ': droplets move (' + m.n + ' drawn, ' + m.changed + ' changed in 0.4 s)');
     const normal = await crowd(pg);
     for (const mode of ['normal', 'poag', 'pacg']) {
-      await pg.click(`[data-efl-mode=${mode}]`); await wait(pg, mode === 'normal' ? 14000 : 9000);
+      await pg.click(`[data-efl-mode=${mode}]`);
+      if (mode === 'pacg') { await wait(pg, 600); const r = await pg.evaluate(() => document.querySelector('.efl-status').textContent); ck(/rising/.test(r), w + ' angle closure: right after the change the status says rising, not a level (' + r + ')'); }
+      await wait(pg, mode === 'normal' ? 14000 : 9000);
+      const sw0 = await statusWait(pg, mode === 'pacg' ? /: higher\.$/ : mode === 'poag' ? /: higher\.$/ : /: normal\.$/, 60000);
+      ck(sw0.ok, w + ' ' + mode + ': the status names the level once the bar settles (' + sw0.t + (sw0.ok ? ', ' + sw0.s + ' s more' : '') + ')');
       const st = await pg.evaluate(() => ({p: [...document.querySelectorAll('[data-efl-mode]')].map(x => x.getAttribute('aria-pressed')), s: document.querySelector('.efl-status').textContent, t: document.querySelector('.efl-mt').textContent, n: [...document.querySelectorAll('.efl-parts circle')].filter(c => +c.getAttribute('r') > 0).length}));
       ck(st.p.filter(x => x === 'true').length === 1, w + ' ' + mode + ': one condition pressed');
       ck(st.n <= 118, w + ' ' + mode + ': at most 118 droplets (' + st.n + ')');
@@ -99,6 +113,23 @@ const moving = pg => pg.evaluate(async () => { const g = () => [...document.quer
     { const ss = await sitesNow(pg); ck(ss.labels.join('|') === 'Drains a little more|Drains more|Meshwork drains poorly', w + ' open-angle + prostaglandins: problem and drug labels together (' + ss.labels + ')');
       const ov = await overlaps(pg); ck(ov.n === 0, w + ' open-angle + prostaglandins: no overlap (' + ov.n + ')');
       if (SHOTS) await f.screenshot({path: path.join(SHOTS, `eye_${w}_poag_pg.png`)}); }
+    /* "without the drug" marks and the change words (open-angle + M3, + beta blocker) */
+    { await pg.click('[data-efl-drug=none]'); await wait(pg, 300); let m = await marks(pg);
+      ck(!m.in.woVis && !m.tm.ghostVis && !m.p.woVis && !m.legend && m.tm.word === 'slow', w + ' open-angle, no drug: no "without the drug" mark (' + JSON.stringify(m.tm) + ')');
+      await pg.click('[data-efl-drug=m3]'); await wait(pg, 700); m = await marks(pg);
+      ck(m.tm.woVis && m.tm.ghostVis && m.legend && m.tm.fill > m.tm.wo + 5 && m.tm.fill < 50 && m.tm.word === 'up, below normal', w + ' open-angle + M3: meshwork bar above its "without the drug" line, word "up, below normal" (' + JSON.stringify(m.tm) + ')');
+      ck(m.in.word === 'no change' && m.uv.word === 'no change' && Math.abs(m.in.fill - m.in.wo) < 0.5, w + ' open-angle + M3: made and uveoscleral "no change" (' + m.in.word + ', ' + m.uv.word + ')');
+      ck(m.p.woVis && m.p.wo > 75, w + ' open-angle + M3: the pressure bar shows where it would be without the drug (' + JSON.stringify(m.p) + ')');
+      const sw = await statusWait(pg, /: down, still high\.$/, 60000); ck(sw.ok, w + ' open-angle + M3: status settles on "down, still high" (' + sw.t + ')');
+      m = await marks(pg); ck(m.p.fill < m.p.wo - 5 && m.p.word === 'down, still high', w + ' open-angle + M3: pressure fill below the without-drug line (' + JSON.stringify(m.p) + ')');
+      if (SHOTS) await f.screenshot({path: path.join(SHOTS, `v2_${w}_poag_m3.png`)});
+      await pg.click('[data-efl-drug=beta]'); await wait(pg, 700); m = await marks(pg);
+      ck(m.in.word === 'down' && m.in.fill < m.in.wo - 5 && m.in.woVis && m.tm.word === 'no change', w + ' open-angle + beta blocker: made "down" below its without-drug line (' + JSON.stringify(m.in) + ')');
+      const sw2 = await statusWait(pg, /: down to normal\.$/, 60000); ck(sw2.ok, w + ' open-angle + beta blocker: status settles on "down to normal" (' + sw2.t + ')');
+      if (SHOTS) await f.screenshot({path: path.join(SHOTS, `v2_${w}_poag_beta.png`)});
+      await pg.click('[data-efl-mode=pacg]'); await pg.click('[data-efl-drug=m3]'); await wait(pg, 500); m = await marks(pg);
+      ck(m.tm.word === 'still blocked', w + ' angle closure + M3: meshwork "still blocked" (' + m.tm.word + ')'); 
+      await pg.click('[data-efl-mode=poag]'); await pg.click('[data-efl-drug=pg]'); await wait(pg, 500); }
     /* the tour */
     { await pg.click('[data-efl-tour=start]'); await wait(pg, 300);
       const t1 = await pg.evaluate(() => { const f = document.querySelector('figure.efl'), p = f.querySelector('.efl-tour'); return {hid: p.hidden, h: p.getBoundingClientRect().height, live: f.querySelector('.efl-tl').getAttribute('aria-live'), t: f.querySelector('.efl-tl').textContent, start: getComputedStyle(f.querySelector('[data-efl-tour=start]')).display, focus: document.activeElement && document.activeElement.getAttribute('data-efl-tour')}; });

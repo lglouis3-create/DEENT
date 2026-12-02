@@ -156,14 +156,15 @@ async function nsOf(browser) {
           };
         }, v);
         const f1 = r.folds.find(f => f.id === `rfold-${v}-1`), f2 = r.folds.find(f => f.id === `rfold-${v}-2`), f3 = r.folds.find(f => f.id === `rfold-${v}-3`);
-        check(r.folds.length === 3 && f1 && f2 && f3, `${w} px, ${NAMES[v]}: an Exam 1, an Exam 2 and an Exam 3 folder`, r.folds.map(f => f.id));
+        const f4 = r.folds.find(f => f.id === `rfold-${v}-4`);   // Guides has an Exam 4 folder since Dr. Lam's Exam 4 pages (2026-12-02)
+        check(r.folds.length === (f4 ? 4 : 3) && f1 && f2 && f3, `${w} px, ${NAMES[v]}: an Exam 1, an Exam 2 and an Exam 3 folder${f4 ? ' and an Exam 4 folder' : ''}`, r.folds.map(f => f.id));
         if (!f1 || !f2 || !f3) continue;
         // with Exam 4 active (no folder of its own) the latest exam before it, Exam 3, is the one open
-        check(!f1.open && !f2.open && f3.open && (r.active === 'exam3' || r.active === 'exam4'), `${w} px, ${NAMES[v]}: Exam 1 and Exam 2 start closed and Exam 3 (the active exam, or the latest before it) open`, {exam1: f1.open, exam2: f2.open, exam3: f3.open, active: r.active});
+        check(!f1.open && !f2.open && (f4 ? f4.open && !f3.open : f3.open) && (r.active === 'exam3' || r.active === 'exam4'), `${w} px, ${NAMES[v]}: Exam 1 and Exam 2 start closed and the active exam's folder (or the latest before it) open`, {exam1: f1.open, exam2: f2.open, exam3: f3.open, active: r.active});
         check(/^Exam 1 · /.test(f1.name) && /^Exam 2 · /.test(f2.name) && /^Exam 3 · /.test(f3.name) && f1.meta.indexOf(r.dates[0]) === 0 && f2.meta.indexOf(r.dates[1]) === 0 && f3.meta.indexOf(r.dates[2]) === 0,
           `${w} px, ${NAMES[v]}: the headers read "${f1.name}", "${f2.name}" and "${f3.name}", each with its exam date`, [f1.meta, f2.meta, f3.meta]);
         const allowed = ['h2', 'p.sub', 'div.lkbar', 'details.wkindex', 'details.refnav-wrap', 'details.rfold'];   // div.lkbar: the stars' legend and "Starred only" (likely_marks_ui.js)
-        check(r.top.every(t => allowed.includes(t)) && r.top.filter(t => t === 'details.rfold').length === 3,
+        check(r.top.every(t => allowed.includes(t)) && r.top.filter(t => t === 'details.rfold').length === r.folds.length,
           `${w} px, ${NAMES[v]}: nothing but the title, the intro, the lists and the three folders at the top level`, r.top.filter(t => !allowed.includes(t)));
         const off = Object.entries(r.counts).filter(([, [a, b]]) => a !== b);
         check(!off.length && !r.lost.length, `${w} px, ${NAMES[v]}: nothing dropped (${Object.entries(r.counts).map(([k, [a]]) => a + ' ' + k).join(', ')} in the folders, as in the tab's HTML)`, {off, lost: r.lost.slice(0, 8)});
