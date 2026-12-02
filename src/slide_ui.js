@@ -267,6 +267,9 @@ const SLIDE_UI = (() => {
           if (!prof) prof = (PROF_AFTER.exec(text.slice(c.e)) || [])[1] || null;
           const adjacent = !!prof;
           if (c.page && !printed && (ctx.chart || NOT_DECK.test(before) || (!adjacent && otherSource(c.s)))) why = 'a page of the chart, the syllabus, a reading or a textbook, not of a slide deck';
+          // "(…slides.pdf slide 90; the handout, slide 22)": a bare number right after the word "handout" is a page of one
+          // of Dr. Lam's handouts, not of a deck (2026-12-02)
+          else if (!adjacent && /\bhandouts?,?\s*$/i.test(before)) { why = 'a page of a handout, not of a slide deck'; c.deck = 'handout'; }
           else {
             // where the place declares several decks: the one professor named in this sentence, else the block's own
             if (!prof && ctxDecks.length > 1) {

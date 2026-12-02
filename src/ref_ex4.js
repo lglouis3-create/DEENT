@@ -37,7 +37,7 @@ const REF_EX4 = `
 <tr><td>Second</td><td><b>Piperidines</b></td><td>Fexofenadine</td><td>Active metabolite of terfenadine</td><td>Sikazwe ACC slide 16, 17</td></tr>
 <tr><td>Second</td><td><b>Tricyclics</b></td><td>Loratadine, desloratadine</td><td>Desloratadine is the active metabolite of loratadine</td><td>Sikazwe ACC slide 16, 18</td></tr>
 <tr><td>Second</td><td><b>Piperazines</b></td><td>Cetirizine, levocetirizine</td><td>Cetirizine is the active metabolite of hydroxyzine</td><td>Sikazwe ACC slide 16, 19</td></tr>
-<tr><td>Second</td><td><b>Multicyclics</b></td><td>Acrivastine, levocabastine, emedastine</td><td></td><td>Sikazwe ACC slide 16, 20</td></tr>
+<tr><td>Second</td><td><b>Multicyclics</b></td><td>Acrivastine, levocabastine, emedastine</td><td></td><td>slides 16, 20</td></tr>
 <tr><td>Mast cell degranulation inhibitors</td><td><b>Chromones</b></td><td>Cromolyn (bis-chromone), nedocromil (fused chromone)</td><td>Poorly absorbed (ionization); locally acting</td><td>Sikazwe ACC slide 22</td></tr>
 <tr><td>Dual acting</td><td><b>Antihistamine plus mast cell stabilizer</b></td><td>In eye drop formulations</td><td>SAR: multicyclic structures; ionizable -CO2H and amines</td><td>Sikazwe ACC slide 23</td></tr>
 </tbody></table>
