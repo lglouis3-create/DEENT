@@ -158,7 +158,8 @@ async function nsOf(browser) {
         const f1 = r.folds.find(f => f.id === `rfold-${v}-1`), f2 = r.folds.find(f => f.id === `rfold-${v}-2`), f3 = r.folds.find(f => f.id === `rfold-${v}-3`);
         check(r.folds.length === 3 && f1 && f2 && f3, `${w} px, ${NAMES[v]}: an Exam 1, an Exam 2 and an Exam 3 folder`, r.folds.map(f => f.id));
         if (!f1 || !f2 || !f3) continue;
-        check(!f1.open && !f2.open && f3.open && r.active === 'exam3', `${w} px, ${NAMES[v]}: Exam 1 and Exam 2 start closed and Exam 3 (the active exam) open`, {exam1: f1.open, exam2: f2.open, exam3: f3.open, active: r.active});
+        // with Exam 4 active (no folder of its own) the latest exam before it, Exam 3, is the one open
+        check(!f1.open && !f2.open && f3.open && (r.active === 'exam3' || r.active === 'exam4'), `${w} px, ${NAMES[v]}: Exam 1 and Exam 2 start closed and Exam 3 (the active exam, or the latest before it) open`, {exam1: f1.open, exam2: f2.open, exam3: f3.open, active: r.active});
         check(/^Exam 1 · /.test(f1.name) && /^Exam 2 · /.test(f2.name) && /^Exam 3 · /.test(f3.name) && f1.meta.indexOf(r.dates[0]) === 0 && f2.meta.indexOf(r.dates[1]) === 0 && f3.meta.indexOf(r.dates[2]) === 0,
           `${w} px, ${NAMES[v]}: the headers read "${f1.name}", "${f2.name}" and "${f3.name}", each with its exam date`, [f1.meta, f2.meta, f3.meta]);
         const allowed = ['h2', 'p.sub', 'div.lkbar', 'details.wkindex', 'details.refnav-wrap', 'details.rfold'];   // div.lkbar: the stars' legend and "Starred only" (likely_marks_ui.js)
@@ -951,7 +952,7 @@ async function nsOf(browser) {
       par.insertBefore(b, nx); show('topics'); show('tell');
       out.withIt = fs(); out.listBack = document.querySelectorAll('#v-tell .rfdz').length;
       return out; });
-    check(z.without === '1:false 3:true' && z.list === 0 && z.sections === z.mapN && z.seen && z.active === 'exam3' && z.eyeFold === '3',
+    check(z.without === '1:false 3:true' && z.list === 0 && z.sections === z.mapN && z.seen && (z.active === 'exam3' || z.active === 'exam4') && z.eyeFold === '3',
       `390 px: without the Diseases tab, Tell apart has an Exam 1 and an Exam 3 folder (no Exam 2), with its ${z.sections} sections and no list of comparisons; Exam 3, the active exam (${z.active}), is open`, z);
     check(z.noActiveFolder === '1:true 3:false' && z.exam1Active === '1:true 3:false',
       `390 px: without the Diseases tab and with an active exam that has no folder there (Exam 2), the latest folder before it (Exam 1) is the open one, Exam 3 closed; with Exam 1 active the same`, z);
