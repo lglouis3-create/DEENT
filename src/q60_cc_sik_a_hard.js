@@ -32,8 +32,8 @@ mk('KA2-001','ka-hist','bios','mech',['hard','two-facts'],'ka-h-histidine-hdc',
  'Slide 5: L-histidine → histamine by L-histidine decarboxylase (HDC); histamine is stored in mast cells, basophils and neurons.', 'slide 5'),
 
 mk('KA2-002','ka-hist','bios','mech',['hard','reasoning'],'ka-h-cromolyn-step',
- 'Cromolyn prevents mast cell degranulation. Which step of IgE-mediated mast cell activation does it block?', [
- ['Release of histamine and other mediators','Slide 5 step 6 is degranulation; slide 22: cromolyn is a mast cell degranulation inhibitor.'],
+ 'Cromolyn is a chromone. Which step of IgE-mediated mast cell activation does it block?', [
+ ['Degranulation and mediator release','Slide 5 step 6 is degranulation; slide 22: cromolyn is a mast cell degranulation inhibitor.'],
  ['Class-switching to IgE','Step 3, before IgE is on the mast cell; the chromones act later (slides 5, 22).'],
  ['Antigen presentation by APCs','Step 1; the chromones act later (slides 5, 22).'],
  ['Differentiation into TH2 cells','Step 2; the chromones act later (slides 5, 22).']],
@@ -162,7 +162,7 @@ mk('KA2-017','ka-mast','chro','pk',['hard','reasoning'],'ka-h-chromone-local',
  'Slide 22: cromolyn (bis-chromone, CLogP -7) and nedocromil (fused chromone, CLogP -6) are poorly absorbed because of ionization and are locally acting.', 'slides 8, 22'),
 
 mk('KA2-018','ka-mast','chro','chem',['hard','numbers'],'ka-h-chromone-clogp',
- 'Which CLogP values does slide 22 give for cromolyn sodium and nedocromil sodium?', [
+ 'Which CLogP values belong to cromolyn sodium and nedocromil sodium?', [
  ['-7 and -6','Slide 22: cromolyn CLogP = -7, nedocromil CLogP = -6.'],
  ['7 and 6','Ionized salts are very hydrophilic, so their CLogP is negative.'],
  ['-6 and -7','Reversed: cromolyn is -7 and nedocromil is -6.'],
@@ -211,7 +211,7 @@ mk('KA2-023','ka-cough','chlo','class',['hard','reverse'],'ka-h-reverse-chlophed
  'Slide 29: chlophedianol has 1/3 of codeine\'s activity, weak antihistamine and local anesthetic properties, and a slow onset with prolonged antitussive activity.', 'slides 26, 28, 29, 30'),
 
 mk('KA2-024','ka-cough','benz','pk',['hard','numbers'],'ka-h-benz-onset',
- 'What onset does slide 28 give for benzonatate?', [
+ 'What is the onset of action of benzonatate?', [
  ['15 to 20 minutes','Slide 28: 15 to 20 min onset.'],
  ['1 to 2 hours','Slide 28 gives 15 to 20 minutes.'],
  ['3 to 4 hours','Slide 28 gives 3 h as the half-life, not the onset.'],
@@ -219,7 +219,7 @@ mk('KA2-024','ka-cough','benz','pk',['hard','numbers'],'ka-h-benz-onset',
  'Slide 28: benzonatate onset is 15 to 20 minutes and its half-life is 3 hours.', 'slide 28'),
 
 mk('KA2-025','ka-cough','benz','pk',['hard','numbers'],'ka-h-benz-half',
- 'What half-life does slide 28 give for benzonatate?', [
+ 'What is the half-life of benzonatate?', [
  ['3 hours','Slide 28: T1/2 = 3 h.'],
  ['15 to 20 hours','Slide 28 gives 15 to 20 min as the onset.'],
  ['30 minutes','Slide 28 gives T1/2 = 3 h.'],
@@ -227,7 +227,7 @@ mk('KA2-025','ka-cough','benz','pk',['hard','numbers'],'ka-h-benz-half',
  'Slide 28: benzonatate T1/2 = 3 h; onset 15 to 20 minutes.', 'slide 28'),
 
 mk('KA2-026','ka-cough','opi','chem',['hard','reasoning'],'ka-h-opioid-ether',
- 'Which group, marked in red on slide 26, do codeine, hydrocodone and dextromethorphan share?', [
+ 'Which ring substituent do codeine, hydrocodone and dextromethorphan all carry?', [
  ['A methyl ether on the ring','Slide 26: H3C-O on the ring in all three.'],
  ['A phenol OH on the ring','Slide 26: morphine has the phenol OH; the three antitussives have the methyl ether.'],
  ['A ketone in the ring system','Slide 26: only hydrocodone has the ketone.'],
@@ -235,23 +235,15 @@ mk('KA2-026','ka-cough','opi','chem',['hard','reasoning'],'ka-h-opioid-ether',
  'Slide 26: each antitussive carries a red H3C-O on the aromatic ring where morphine has HO; hydrocodone alone has the ketone.', 'slide 26'),
 
 mk('KA2-027','ka-cough','adme','chem',['hard','reasoning'],'ka-h-2d6-inhibit',
- 'A patient takes codeine with a drug that blocks 2D6. Which metabolite formation on slide 27 is reduced?', [
+ 'A patient takes codeine with a drug that blocks 2D6. Which metabolite would form less?', [
  ['Morphine, formed by O-demethylation','Slide 27: 2D6 converts codeine to morphine.'],
  ['The glucuronide, formed by UGTs','Slide 27: UGTs and STs make the conjugates, not 2D6.'],
  ['The sulfate, formed by STs','Slide 27: STs make the sulfate, not 2D6.'],
  ['Codeine itself, formed from morphine','Slide 27 shows morphine as the product, not the source.']],
  'Slide 27: 2D6 O-demethylates codeine to morphine; UGTs and STs form the glucuronide and sulfate conjugates.', 'slide 27'),
 
-mk('KA2-028','ka-cough','adme','chem',['hard','two-facts'],'ka-h-codeine-enzymes',
- 'Which pairing of enzymes with the codeine products on slide 27 is correct?', [
- ['2D6: morphine; UGTs and STs: conjugates','Slide 27.'],
- ['UGTs: morphine; 2D6 and STs: conjugates','Slide 27 labels the arrow to morphine 2D6.'],
- ['STs: morphine; 2D6 and UGTs: conjugates','Slide 27 labels the arrow to morphine 2D6.'],
- ['2D6: conjugates; UGTs and STs: morphine','Slide 27 has the roles reversed.']],
- 'Slide 27: 2D6 forms morphine; UGTs and STs form the glucuronide and sulfate.', 'slide 27'),
-
 mk('KA2-029','ka-cough','adme','pk',['hard','reasoning'],'ka-h-breastmilk',
- 'A nursing mother takes codeine. Which codeine property on slide 27 explains how it can reach her infant?', [
+ 'A nursing mother takes codeine. Which codeine property explains how it can reach her infant?', [
  ['Wide distribution, including into breast milk','Slide 27: well-distributed (CLogP = 1.4), including into breast milk.'],
  ['Poor distribution because it is ionized','Slide 27 gives well distributed; ionization and poor absorption is the chromone story (slide 22).'],
  ['Conversion to conjugates secreted in milk','Slide 27 does not state this; the stated reason is distribution.'],
@@ -260,7 +252,7 @@ mk('KA2-029','ka-cough','adme','pk',['hard','reasoning'],'ka-h-breastmilk',
 
 // ---------- local anesthetics ----------
 mk('KA2-030','ka-la','sar','chem',['hard','two-facts'],'ka-h-la-roles',
- 'A throat local anesthetic has a basic amine, an amide and an aromatic ring. Which roles does the SAR on slide 30 give?', [
+ 'A throat local anesthetic has a basic amine, an amide and an aromatic ring. Which roles does the local anesthetic SAR give the amine and the ring?', [
  ['Amine hydrophilic; aromatic ring hydrophobic','Slide 30 SAR: basic amine (hydrophilic grp.); aromatic FG (hydrophobic grp.).'],
  ['Amine hydrophobic; aromatic ring hydrophilic','Slide 30 has these reversed.'],
  ['Amide hydrophilic; amine hydrophobic','Slide 30 gives the basic amine as the hydrophilic group.'],
@@ -268,7 +260,7 @@ mk('KA2-030','ka-la','sar','chem',['hard','two-facts'],'ka-h-la-roles',
  'Slide 30 SAR: basic amine (hydrophilic); ester, amide or phenol; aromatic functional group (hydrophobic).', 'slide 30'),
 
 mk('KA2-031','ka-la','sar','chem',['hard','numbers'],'ka-h-la-clogp-high',
- 'Which throat local anesthetic on slide 30 has the highest CLogP?', [
+ 'Which throat local anesthetic has the highest CLogP?', [
  ['Dyclonine','Slide 30: CLogP = 4.8.'],
  ['Lidocaine','Slide 30: CLogP = 2.0.'],
  ['Benzocaine','Slide 30: CLogP = 1.9.'],
@@ -276,7 +268,7 @@ mk('KA2-031','ka-la','sar','chem',['hard','numbers'],'ka-h-la-clogp-high',
  'Slide 30 CLogP: benzocaine 1.9, lidocaine 2.0, dyclonine 4.8, phenol 1.4.', 'slide 30'),
 
 mk('KA2-032','ka-la','sar','chem',['hard','numbers'],'ka-h-la-clogp-low',
- 'Which agent on slide 30 has the lowest CLogP?', [
+ 'Which of these throat agents has the lowest CLogP?', [
  ['Phenol','Slide 30: CLogP = 1.4.'],
  ['Benzocaine','Slide 30: CLogP = 1.9.'],
  ['Lidocaine','Slide 30: CLogP = 2.0.'],
@@ -300,7 +292,7 @@ mk('KA2-034','ka-la','met','chem',['hard','two-facts'],'ka-h-lidocaine-hydrolysi
  'Slide 31, lidocaine: hydrolysis gives xylidine; P450 N-dealkylation gives monoethylglycinexylidide; P450 acts on xylidine to give xylidine hydroxylamine or 4-hydroxyxylidine.', 'slide 31'),
 
 mk('KA2-035','ka-la','met','chem',['hard','two-facts'],'ka-h-lidocaine-ndealk',
- 'On slide 31, which reaction converts lidocaine to monoethylglycinexylidide?', [
+ 'Which reaction converts lidocaine to monoethylglycinexylidide?', [
  ['P450 N-dealkylation','Slide 31: P450 removes an ethyl group from the nitrogen.'],
  ['Hydrolysis of the amide','Slide 31: hydrolysis of lidocaine gives xylidine.'],
  ['Esterase cleavage','Lidocaine has no ester; esterase acts on benzocaine (slide 31).'],
@@ -308,7 +300,7 @@ mk('KA2-035','ka-la','met','chem',['hard','two-facts'],'ka-h-lidocaine-ndealk',
  'Slide 31 metabolism: ester and amide hydrolysis; N-dealkylation; N-OH.', 'slide 31'),
 
 mk('KA2-036','ka-la','tox','adverse',['hard','case'],'ka-h-methb-case',
- 'A patient develops methemoglobinemia after using a benzocaine throat product. Which metabolite on slide 31 is linked to it?', [
+ 'A patient develops methemoglobinemia after using a benzocaine throat product. Which metabolite is linked to it?', [
  ['The hydroxylamine formed by P450','Slide 31: methemoglobinemia (benzocaine\'s hydroxylamine metabolite).'],
  ['4-Aminobenzoic acid formed by esterase','Slide 31 shows it as the hydrolysis product, not the toxic metabolite.'],
  ['Acetylbenzocaine formed by N-acetyltransferase','Slide 31 shows it as an acetylation product, not the toxic metabolite.'],
@@ -316,7 +308,7 @@ mk('KA2-036','ka-la','tox','adverse',['hard','case'],'ka-h-methb-case',
  'Slide 31: P450 converts benzocaine to benzocaine hydroxylamine, the metabolite linked to methemoglobinemia.', 'slide 31'),
 
 mk('KA2-037','ka-la','tox','adverse',['hard','two-facts'],'ka-h-la-tox-pair',
- 'Which pairing of local anesthetic and toxicity does slide 31 give?', [
+ 'Which pairing of local anesthetic and toxicity is correct?', [
  ['Benzocaine: methemoglobinemia; amide anesthetics: CV effects in overdose','Slide 31 toxicity line.'],
  ['Benzocaine: CV effects; amide anesthetics: methemoglobinemia','Slide 31 has these reversed.'],
  ['Benzocaine: ototoxicity; amide anesthetics: liver damage','Not on slide 31.'],
@@ -325,7 +317,7 @@ mk('KA2-037','ka-la','tox','adverse',['hard','two-facts'],'ka-h-la-tox-pair',
 
 // ---------- decongestants and scope ----------
 mk('KA2-038','ka-decon','scope','class',['hard','two-facts'],'ka-h-cf-groups',
- 'Which pair of drug groups does slide 25 list under colds and flu pharmacotherapy?', [
+ 'Which pair of drug groups treats colds and flu?', [
  ['Decongestants and antivirals','Slide 25: Colds/Flu (CF): decongestants; antivirals (anti-influenza agents).'],
  ['Mucolytics and expectorants','Slide 25 lists these under cough and sore throat.'],
  ['Demulcents and local anesthetics','Slide 25 lists these under cough and sore throat.'],
@@ -343,9 +335,9 @@ mk('KA2-039','ka-decon','route','class',['hard','two-facts'],'ka-h-nasal-nonarom
 mk('KA2-040','ka-decon','route','chem',['hard','reasoning'],'ka-h-pse-vs-phe',
  'Which structural difference separates pseudoephedrine from phenylephrine?', [
  ['Pseudoephedrine has a CH3 next to the nitrogen and no ring OH','Slide 34: pseudoephedrine has the CH3 and no ring OH; phenylephrine has a ring OH and no CH3.'],
- ['Pseudoephedrine has a ring OH and no CH3','Slide 34: this describes phenylephrine.'],
- ['Pseudoephedrine has a saturated ring','Slide 34: only propylhexedrine has a saturated ring.'],
- ['Pseudoephedrine has no side-chain OH','Slide 34: pseudoephedrine has the side-chain OH.']],
+ ['Pseudoephedrine has a ring OH and no CH3 next to the nitrogen','Slide 34: this describes phenylephrine.'],
+ ['Pseudoephedrine has a saturated ring in place of the benzene','Slide 34: only propylhexedrine has a saturated ring.'],
+ ['Pseudoephedrine lacks the side-chain OH that phenylephrine has','Slide 34: pseudoephedrine has the side-chain OH.']],
  'Slide 34: phenylephrine has a ring OH, a side-chain OH and no CH3; pseudoephedrine has a side-chain OH and the CH3, with no ring OH.', 'slide 34'),
 
 mk('KA2-041','ka-decon','mao','pk',['hard','reasoning'],'ka-h-pse-ch3-mao',

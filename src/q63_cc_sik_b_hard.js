@@ -104,7 +104,7 @@ mk('KB2-011','kb-ada','prop','chem',['hard','two-facts'],'kb2-ch3-effect',
   ['Less lipophilic and less potent','Slide 38: rimantadine has the higher CLogP and is more potent.']],
  'Slide 38: the CH3 analog has CLogP 4 (amantadine 2) and greater potency.','slide 38'),
 mk('KB2-012','kb-ada','prop','pk',['hard','numbers'],'kb2-aman-thalf',
- 'What is the half-life range printed for amantadine?', 3,
+ 'What is the half-life of amantadine?', 3,
  [['15 to 20 h','Slide 38: amantadine t1/2 = 15 to 20 h.'],
   ['20 to 35 h','Slide 38: this is the rimantadine range.'],
   ['12 to 17 h','Slide 61: this is the naproxen range.'],
@@ -300,14 +300,14 @@ mk('KB2-039','kb-aaa','nap','pk',['hard','numbers'],'kb2-nap-potency',
   ['The same potency','Slide 61 gives 10X.']],
  'Slide 61: naproxen is 10X more potent than aspirin.','slide 61'),
 mk('KB2-040','kb-aaa','nap','pk',['hard','numbers'],'kb2-nap-thalf',
- 'What is the half-life range printed for naproxen?', 2,
+ 'What is the half-life of naproxen?', 2,
  [['12 to 17 h','Slide 61: t1/2 about 12 to 17 h.'],
   ['About 2 h','Slide 60: ibuprofen.'],
   ['15 to 20 h','Slide 38: amantadine.'],
   ['20 to 35 h','Slide 38: rimantadine.']],
  'Slide 61: naproxen t1/2 12 to 17 h due to high protein binding.','slides 38, 60, 61'),
 mk('KB2-041','kb-aaa','ibu','pk',['hard','numbers'],'kb2-ibu-set',
- 'Which set of values is printed for ibuprofen?', 1,
+ 'Which set of values describes ibuprofen?', 1,
  [['pKa 4.4; t1/2 about 2 h; 90% oxidized by 2C9','Slide 60: pKa = 4.4, t1/2 about 2 h, oxidation via 2C9 (90%).'],
   ['pKa 4.4; t1/2 12 to 17 h; 90% oxidized by 2C9','Slide 61: 12 to 17 h is the naproxen half-life.'],
   ['pKa 2.4; t1/2 about 2 h; 90% oxidized by 2C9','Slide 60 gives pKa = 4.4.'],
@@ -351,9 +351,9 @@ mk('KB2-046','kb-aaa','count','chem',['hard','reasoning'],'kb2-x-acid-type',
 mk('KB2-047','kb-aaa','nap','pk',['hard','two-facts'],'kb2-ibu-nap-both',
  'Which statement is true of both ibuprofen and naproxen?', 0,
  [['Both are propionic acids whose S-isomer is more potent','Slides 60 and 61: propionic acids, S-isomer more potent.'],
-  ['Both have a half-life of about 2 h','Slide 61: naproxen t1/2 is 12 to 17 h.'],
-  ['Both are mostly eliminated unchanged','Slide 60: ibuprofen is rapidly metabolized; slide 61: naproxen is 60% unchanged.'],
-  ['Both are acetic acids with X = H','Slides 60, 61: both are propionic acids.']],
+  ['Both have a half-life of about 2 h from rapid metabolism','Slide 61: naproxen t1/2 is 12 to 17 h.'],
+  ['Both are mostly eliminated unchanged, without metabolism','Slide 60: ibuprofen is rapidly metabolized; slide 61: naproxen is 60% unchanged.'],
+  ['Both are acetic acids whose R-isomer is more potent','Slides 60, 61: both are propionic acids, and the S-isomer is the more potent.']],
  'Slides 60 and 61: ibuprofen and naproxen are propionic acids; the S-isomer is more potent for both.','slides 60, 61'),
 mk('KB2-048','kb-aaa','cls','tell',['hard','exam-style'],'kb2-not-aaa',
  'Which drug is not an arylalkanoic acid?', 2,
@@ -394,5 +394,9 @@ mk('KB2-052','kb-aaa','sar','case',['hard','case'],'kb2-joint-case',
 // 12/01: "don't worry about this SAR" for the arylalkanoic acids (T@48795)
 QUESTIONS.filter(q => q.id === 'KB2-045').forEach(q => {
   q.lowYield = true; q.note = 'Not tested: in the 12/01 lecture he said of the arylalkanoic acid SAR "don\'t worry about this SAR". Kept for optional practice.';
+});
+// 12/01: LOX and leukotrienes, "we won't stress this" (T@22415, T@23339)
+QUESTIONS.filter(q => q.id === 'KB2-017').forEach(q => {
+  q.lowYield = true; q.note = 'Not tested: in the 12/01 lecture he said he would not stress LOX and the leukotrienes. Kept for optional practice.';
 });
 })();

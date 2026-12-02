@@ -101,7 +101,7 @@ mk('KA1-008','ka-hist','bios','patho','mechanism','ka-f-degran',
 mk('KA1-009','ka-hist','bios','patho','fact','ka-f-release',
  'Which mediators are released on mast cell degranulation, besides histamine?', [
  ['Lipid mediators and cytokines','Slide 5 scheme, step 6: release of histamine, lipid mediators, chemokines and cytokines.'],
- ['Clotting factors','Not released in the step 6 box on slide 5.'],
+ ['Clotting factors and fibrinogen','Not released in the step 6 box on slide 5.'],
  ['Insulin and glucagon','Not released in the step 6 box on slide 5.'],
  ['Bile salts and lipases','Not released in the step 6 box on slide 5.']],
  'Degranulation releases histamine, lipid mediators, chemokines and cytokines (slide 5).', 'slide 5'),
@@ -128,7 +128,7 @@ mk('KA1-012','ka-h1','gens','class','class','ka-f-g1classes',
  ['Ethylenediamines','Slide 7 lists ethanolamines, ethylenediamines, piperazines, propylamines and tricyclics.'],
  ['Piperidines','Piperidine is a second-generation class (slide 17).'],
  ['Multicyclics','Multicyclics is a second-generation class (slide 20).'],
- ['Chromones','Chromones are mast cell degranulation inhibitors (slide 22).']],
+ ['Dibenzothiepines','Dibenzothiepines are anti-influenza agents (slide 37), not antihistamines.']],
  'Slide 7: first-generation classes are ethanolamines (ethanolamine ethers), ethylenediamines, piperazines, propylamines and tricyclics.', 'slides 7, 17, 20, 22'),
 
 mk('KA1-013','ka-h1','gens','class','class','ka-f-g2random',
@@ -221,7 +221,7 @@ mk('KA1-023','ka-g1','edi','class','class','ka-f-tripel-class',
  'Slide 11: ethylenediamines are tripelennamine, pyrilamine and antazoline.', 'slide 11'),
 
 mk('KA1-024','ka-g1','edi','class','fact','ka-f-edi-potency',
- 'Which description does slide 11 give of the ethylenediamines?', [
+ 'Which description fits the first-generation ethylenediamines?', [
  ['Less potent, fewer side effects','Slide 11: ethylenediamines, less potent, fewer SEs.'],
  ['More potent, more side effects','Slide 11 says the reverse.'],
  ['Slow onset, long duration','That is the piperazine note (slide 12).'],
@@ -335,7 +335,7 @@ mk('KA1-037','ka-mast','chro','class','class','ka-f-chromone',
  'Slide 22: the mast cell degranulation inhibitors are the chromones, cromolyn and nedocromil.', 'slide 22'),
 
 mk('KA1-038','ka-mast','chro','chem','chem','ka-f-nedo-fused',
- 'How does slide 22 describe the structure of nedocromil?', [
+ 'Which structural description fits nedocromil?', [
  ['Fused chromone','Slide 22: nedocromil, fused chromone.'],
  ['Bis-chromone','Slide 22 gives bis-chromone for cromolyn.'],
  ['Chromone with an ester','Slide 22 gives fused chromone for nedocromil.'],
@@ -408,7 +408,7 @@ mk('KA1-046','ka-cough','opi','chem','chem','ka-f-hydrocodone-ketone',
  'Slide 26: codeine has an alcohol (OH), hydrocodone a ketone (pink C=O) at the same position.', 'slide 26'),
 
 mk('KA1-047','ka-cough','adme','chem','metabolism','ka-f-2d6',
- 'Which enzyme converts codeine to morphine on slide 27?', [
+ 'Which enzyme converts codeine to morphine?', [
  ['CYP2D6','Slide 27 arrow from codeine to morphine is labeled 2D6.'],
  ['CYP3A4','Not on the slide 27 arrow; the arrow is labeled 2D6.'],
  ['CYP2C9','Not on the slide 27 arrow; the arrow is labeled 2D6.'],
@@ -423,24 +423,16 @@ mk('KA1-048','ka-cough','adme','chem','metabolism','ka-f-odemethyl',
  ['O-sulfation','That makes the sulfate conjugate on the other arrow of slide 27.']],
  'Slide 27: codeine metabolism includes O- and N-demethylations, O-glucuronidation and O-sulfation; the 2D6 arrow to morphine is an O-demethylation.', 'slide 27'),
 
-mk('KA1-049','ka-cough','adme','pk','fact','ka-f-breastmilk',
- 'Which statement about codeine distribution is on slide 27?', [
- ['Well distributed, including into breast milk','Slide 27: well-distributed (CLogP = 1.4), including into breast milk.'],
- ['Confined to the bloodstream','Slide 27 says well-distributed.'],
- ['Excluded from breast milk','Slide 27 says it distributes into breast milk.'],
- ['Concentrated in the throat after swallowing','Not stated on slide 27.']],
- 'Slide 27: codeine is well distributed (CLogP = 1.4), including into breast milk.', 'slide 27'),
-
 mk('KA1-050','ka-cough','benz','chem','chem','ka-f-benz-paba',
  'Benzonatate is a derivative of which acid?', [
  ['p-Aminobenzoic acid','Slide 28: a p-aminobenzoic acid (PABA) derivative.'],
  ['Salicylic acid','Not stated on slide 28; PABA is the parent.'],
  ['Nicotinic acid','Not stated on slide 28; PABA is the parent.'],
- ['Acetic acid','Not stated on slide 28; PABA is the parent.']],
+ ['Phenylacetic acid','Not stated on slide 28; PABA is the parent.']],
  'Slide 28: benzonatate is a PABA derivative and a very lipophilic ester with peripheral antitussive effects.', 'slide 28'),
 
 mk('KA1-051','ka-cough','benz','class','class','ka-f-benz-ester',
- 'Which functional group class is benzonatate called on slide 28?', [
+ 'Which description fits the chemistry of benzonatate?', [
  ['A very lipophilic ester','Slide 28: a very lipophilic ester.'],
  ['A very lipophilic amide','Slide 28 gives an ester, not an amide.'],
  ['A very hydrophilic ester','Slide 28 gives very lipophilic.'],
@@ -471,14 +463,6 @@ mk('KA1-054','ka-la','sar','pk','fact','ka-f-la-topical',
  ['They are fully ionized and excreted','Slide 30 gives topical application as the reason.'],
  ['They are destroyed in the stomach','Slide 30 gives topical application as the reason.']],
  'Slide 30: local anesthetics applied topically to the throat have no absorption or distribution problem.', 'slide 30'),
-
-mk('KA1-055','ka-la','sar','chem','chem','ka-f-la-hydrophilic',
- 'In the local anesthetic SAR, which group is the hydrophilic group?', [
- ['Basic amine','Slide 30 SAR: basic amine (hydrophilic grp.).'],
- ['Aromatic ring','Slide 30: the aromatic FG is the hydrophobic group.'],
- ['Ester linker','Slide 30 lists the ester, amide and phenol as the linking groups, not the hydrophilic group.'],
- ['Amide linker','Slide 30 lists the amide among esters, amides and phenols, not as the hydrophilic group.']],
- 'Slide 30 SAR: basic amine (hydrophilic group); esters, amides or phenols; aromatic functional group (hydrophobic group).', 'slide 30'),
 
 mk('KA1-056','ka-la','sar','chem','chem','ka-f-benzocaine-ester',
  'Which functional group class does benzocaine contain?', [
@@ -513,7 +497,7 @@ mk('KA1-059','ka-la','tox','adverse','adverse','ka-f-la-cv',
  'Slide 31: CV effects from overdoses of amide anesthetics; methemoglobinemia from benzocaine.', 'slide 31'),
 
 mk('KA1-060','ka-la','met','chem','metabolism','ka-f-la-metab',
- 'Which pair of reactions does slide 31 list for local anesthetic metabolism?', [
+ 'Which pair of reactions metabolizes the local anesthetics?', [
  ['Ester and amide hydrolysis','Slide 31: metabolism with ester and amide hydrolysis; N-dealkylation; N-OH.'],
  ['O-demethylation and glucuronidation','That is codeine metabolism (slide 27).'],
  ['Decarboxylation and sulfation','Not the local anesthetic reactions of slide 31.'],
@@ -522,7 +506,7 @@ mk('KA1-060','ka-la','met','chem','metabolism','ka-f-la-metab',
 
 // ---------- ka-decon: decongestants (slides 33-36) ----------
 mk('KA1-061','ka-decon','scope','class','fact','ka-f-vaccines',
- 'Which topic does slide 33 say is NOT covered?', [
+ 'Which topic of the cold and flu block is left for a later lecture?', [
  ['Antiviral vaccines','Slide 33: antiviral vaccines, NOT covered.'],
  ['Anti-influenza agents','Slide 33 lists anti-influenza agents under antivirals as covered.'],
  ['Decongestants','Slide 33 lists decongestants as covered.'],
@@ -544,14 +528,6 @@ mk('KA1-063','ka-decon','route','class','class','ka-f-oral-decon',
  ['Propylhexedrine','Slide 34: an inhaled (nasal) agent.'],
  ['Benzonatate','A non-opioid antitussive (slide 28), not a decongestant.']],
  'Pseudoephedrine is the one decongestant used orally as well as intranasally: it resists MAO metabolism, so its oral bioavailability is good (slide 35; 12/01 T@8237).', 'slides 28, 34, 35; T@8237 12/01'),
-
-mk('KA1-064','ka-decon','route','chem','chem','ka-f-propylhex-ring',
- 'Which decongestant has a saturated six-membered ring instead of a benzene ring?', [
- ['Propylhexedrine','Slide 34: propylhexedrine is drawn with a cyclohexane ring.'],
- ['Levmetamfetamine','Slide 34: levmetamfetamine is drawn with a benzene ring.'],
- ['Phenylephrine','Slide 34: phenylephrine is drawn with a benzene ring carrying an OH.'],
- ['Pseudoephedrine','Slide 34: pseudoephedrine is drawn with a benzene ring.']],
- 'Slide 34 shows propylhexedrine with a cyclohexane ring; the other three decongestants carry a benzene ring.', 'slide 34'),
 
 mk('KA1-065','ka-decon','route','chem','chem','ka-f-phenyleph-oh',
  'Which decongestant carries an OH on its aromatic ring?', [
@@ -604,4 +580,8 @@ mk('KA1-070','ka-decon','sar','chem','chem','ka-f-sar-spacer',
 );
 // 12/01 lecture added to these items (source both)
 QUESTIONS.filter(q => ['KA1-062', 'KA1-063'].includes(q.id)).forEach(q => { q.source = 'both'; });
+// 12/01: antiviral vaccines are "covered at a later stage" (T@1412)
+QUESTIONS.filter(q => q.id === 'KA1-061').forEach(q => {
+  q.lowYield = true; q.note = 'Not tested: in the 12/01 lecture he said antiviral vaccines are covered at a later stage. Kept for optional practice.';
+});
 })();

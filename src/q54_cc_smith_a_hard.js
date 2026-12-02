@@ -89,7 +89,7 @@ mk('SA2-006','sa-mc','crom','counsel',['hard','case'],'sa-h-cromolyn-late',
 
 mk('SA2-007','sa-ah','inv','mech',['hard','two-facts'],'sa-h-inverse-def',
  'Which statement describes an H1 inverse agonist?', 1, [
- ['It lowers constitutive activity of the receptor and competes with histamine binding','Slide 13: H1 inverse agonists "reduce constitutive activity of receptor and compete with histamine binding".'],
+ ['It lowers the receptor\'s constitutive activity and competes with histamine','Slide 13: H1 inverse agonists "reduce constitutive activity of receptor and compete with histamine binding".'],
  ['It blocks the receptor without changing its constitutive activity','This describes a neutral antagonist; slide 13 says inverse agonists reduce constitutive activity.'],
  ['It stabilizes the active state of the receptor','Slide 12: inverse agonists stabilize the inactive state; histamine tips the balance toward active.'],
  ['It binds IgE on the mast cell surface and blocks degranulation','Slide 13 lists mast cell stabilization as a separate action from inverse agonism.']],
@@ -224,7 +224,7 @@ mk('SA2-021','sa-gen','gen2','counsel',['hard','case'],'sa-h-drowsy-sensitive',
  'slide 20; T@39616 11/24', 'transcript'),
 
 mk('SA2-022','sa-gen','gen2','adverse',['hard','reasoning'],'sa-h-sedation-highest',
- 'Which drug has the highest sedation rating in DiPiro\'s table of relative adverse effects?', 0, [
+ 'Which of these antihistamines is the most sedating?', 0, [
  ['Diphenhydramine','She read diphenhydramine and promethazine as high for sedation (T@39797 11/24).'],
  ['Cetirizine','She read cetirizine as low to moderate (T@39616 11/24).'],
  ['Loratadine','She read loratadine as low to none (T@39616 11/24).'],
@@ -328,7 +328,7 @@ mk('SA2-032','sa-dec','nose','mech',['hard','two-facts'],'sa-h-a1-a2-vessels',
 mk('SA2-033','sa-dec','nose','mech',['hard','reasoning'],'sa-h-dec-two-effects',
  'Which two effects does constricting nasal vessels have?', 1, [
  ['Less tissue swelling and less mucus secretion','Slide 32: constriction reduces tissue swelling, and reduces mucus secretions by decreasing blood flow to mucus glands (T@53919 11/24).'],
- ['Less tissue swelling and more mucus drainage by thickening it','Slide 32 lists increased nasal drainage through opened passages, not thicker mucus.'],
+ ['Less tissue swelling and more mucus secretion','Slide 32: less blood flow to the mucus glands reduces, not increases, mucus secretions.'],
  ['More tissue swelling and less mucus secretion','Slide 32 lists reduced, not increased, tissue swelling.'],
  ['More blood flow to the glands and less airflow','Slide 32 lists decreased blood flow to mucus glands and improved airflow.']],
  'Constricting the nasal vessels reduces swelling, improves drainage and airflow, and cuts mucus secretion (slide 32).',
@@ -387,15 +387,6 @@ mk('SA2-039','sa-dec','a2','adverse',['hard','case'],'sa-h-rm-case',
  ['Septal perforation','Slide 37 lists damage to the nasal septum with long-term use, which is not rebound congestion.']],
  'Rebound congestion after prolonged use of a topical decongestant is rhinitis medicamentosa (slide 37; T@59920 11/24).',
  'slide 37; T@59920 11/24'),
-
-mk('SA2-040','sa-dec','a2','mech',['hard','reasoning'],'sa-h-rm-mech',
- 'Which cause is proposed for rhinitis medicamentosa?', 0, [
- ['Receptor desensitization and mucosal damage','Slide 37: "Mechanism uncertain; possible receptor desensitization and damage to the mucosa" (T@60086 11/24).'],
- ['IgE-mediated sensitization to the preservative','Slide 37 does not propose an IgE-mediated cause.'],
- ['Upregulated H1 receptors in the nasal mucosa','Slide 37 does not propose H1 receptor changes.'],
- ['Leukotriene overproduction after stopping the spray','Slide 37 does not propose leukotriene overproduction.']],
- 'The mechanism is uncertain; receptor desensitization and mucosal damage are the proposed contributors (slide 37; T@60086 11/24).',
- 'slide 37; T@60086 11/24'),
 
 mk('SA2-041','sa-dec','a2','tell',['hard','two-facts'],'sa-h-a2-vs-a1-effects',
  'Which adverse effect can topical alpha-2 agonists cause but oral pseudoephedrine does not?', 3, [
