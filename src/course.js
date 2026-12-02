@@ -385,6 +385,8 @@ const COURSE = {
           'q65_cc_lam_a.js', 'q66_cc_lam_a_hard.js', 'q68_cc_lam_b.js', 'q69_cc_lam_b_hard.js',
           // Dr. Sikazwe's Exam 3 coverage audit (2026-11-30): one-fact items for facts that had none
           'q70_found_sik_ex3_a.js', 'q71_found_sik_ex3_b.js',
+          // Exam 4: questions from the 12/01 lecture transcript (Dr. Sikazwe, Dr. Lam), added 2026-12-02
+          'q72_cc_sik_1201.js', 'q73_cc_lam_1201.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)
