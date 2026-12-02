@@ -63,6 +63,14 @@ DECKS = [
     ('lo',  'Lam',     3, 'Lam_OphthalmicDisorders.pdf', 'Lam_OphthalmicDisorders_clean.pdf', 'Dr. Lam, Ophthalmic disorders', 'Slide'),
     ('lr',  'Lam',     3, 'Lam_OralDisorders_slides.pdf', 'Lam_OralDisorders_clean.pdf', 'Dr. Lam, Oral disorders', 'Slide'),
     ('lt',  'Lam',     3, 'Lam_OticDisorders_slides.pdf', 'Lam_OticDisorders_clean.pdf', 'Dr. Lam, Otic disorders', 'Slide'),
+    # Exam 4 (2026-12-02). Dr. Lam's handouts (AllergicRhinitis.pdf, Cough_Cold_Fever.pdf,
+    # Lam_AllergicReactions_MotionSickness.pdf, Lam_AR_InitialRegimen_updated.pdf) are not decks here, as her
+    # Exam 3 handouts were not: a citation of a handout page stays text (slide_tables.json `handouts`).
+    ('cs',  'Smith',   4, 'CoughColdAllergyFever2026Students.pdf', 'CoughColdAllergyFever2026Students_clean.pdf', 'Dr. Smith, Cough, Cold, Allergy, Fever', 'Slide'),
+    ('ck',  'Sikazwe', 4, 'f26DEENTACCFlu-FPImc.pdf', 'f26DEENTACCFlu-FPImc_clean.pdf', 'Dr. Sikazwe, Allergy, Cough, Cold, Flu, Fever, Pain Medicinal Chemistry', 'Slide'),
+    ('la',  'Lam',     4, 'Lam_AllergicRhinitis_slides.pdf', 'Lam_AllergicRhinitis_clean.pdf', 'Dr. Lam, Allergic rhinitis (slide deck)', 'Slide'),
+    ('lb',  'Lam',     4, 'Lam_AllergicReaction_MotionSickness_slides.pdf', 'Lam_AllergicReaction_MotionSickness_clean.pdf', 'Dr. Lam, Allergic reactions and motion sickness (slide deck)', 'Slide'),
+    ('lcf', 'Lam',     4, 'Lam_CoughColdFever_slides.pdf', 'Lam_CoughColdFever_clean.pdf', 'Dr. Lam, Cough, cold and fever (slide deck)', 'Slide'),
 ]
 
 # ---- hand-kept tables: src/slide_tables.json (slide_ui.js and slide_check.js read them from

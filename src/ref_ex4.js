@@ -27,7 +27,7 @@ const REF_EX4 = `
 </tbody></table>
 
 <h3 id="ref-ex4-ah-chem">Allergy (Dr. Sikazwe): antihistamines and mast cell inhibitors by chemical class, slides 4&ndash;23</h3>
-<p class="prose">Slides 4&ndash;32 were taught on 11/30, which has no transcript. On 12/01 he said that he had called several drugs &ldquo;Allegra&rdquo; that day and meant fexofenadine (Sikazwe lecture 12/01).</p>
+<p class="prose">Allegra is fexofenadine: on 12/01 he said that where he said &ldquo;Allegra&rdquo; on 11/30 he meant fexofenadine (Sikazwe lecture 12/01).</p>
 <table class="reftab"><thead><tr><th style="width:15%">Generation</th><th style="width:20%">Chemical class</th><th>Drugs on the slide</th><th>Notes on the slide</th><th style="width:15%">Slide</th></tr></thead><tbody>
 <tr><td>First</td><td><b>Ethanolamines</b> (ethanolamine ethers)</td><td>Diphenhydramine, dimenhydrinate, doxylamine, carbinoxamine, clemastine</td><td></td><td>Sikazwe ACC slide 10</td></tr>
 <tr><td>First</td><td><b>Ethylenediamines</b></td><td>Tripelennamine, pyrilamine, antazoline</td><td>Less potent, fewer side effects</td><td>Sikazwe ACC slide 11</td></tr>
@@ -64,7 +64,7 @@ const REF_EX4 = `
 <table class="reftab"><thead><tr><th style="width:16%">Drug</th><th>Mechanism and effect</th><th>Side effects and approvals</th><th style="width:16%">Slide</th></tr></thead><tbody>
 <tr><td><b>Cromolyn sodium</b> (nasal mast cell stabilizer)</td><td><span class="ln">Mast cell stabilization: prevents release of histamine, leukotrienes, cytokines and degradative enzymes.</span><span class="ln">Prevents the allergic event rather than alleviating symptoms.</span></td><td>Not listed on her slides</td><td>Smith Cough Cold Allergy slide 22, 23</td></tr>
 <tr><td><b>Corticosteroids</b></td><td>Used in allergic rhinitis, conjunctivitis and type I hypersensitivity to decrease inflammation; the mechanism is on her earlier corticosteroid slides</td><td>See the earlier lectures</td><td>Smith Cough Cold Allergy slide 25</td></tr>
-<tr><td><b>Montelukast</b> (leukotriene receptor antagonist)</td><td><span class="ln">Inhibits the cysteinyl leukotriene receptor (CysLT).</span><span class="ln">LTC4 and LTD4 cause bronchoconstriction, bronchial reactivity, mucosal edema and mucus hypersecretion; they come from mast cells and eosinophils.</span><span class="ln">Oral, once a day.</span></td><td><span class="ln">Smith slide 28: PAR from 6 months, SAR from 2 years. Lam slide 11 (FYI): SAR over 2 years, PAR over 6 years. The two decks differ on the PAR age; no question keys an age.</span><span class="ln">Common: abdominal pain, diarrhea, headache, otitis, cough, pharyngitis, sinusitis, upper respiratory infection, fever.</span><span class="ln">Serious: eosinophilic granulomatosis with polyangiitis; neuropsychiatric (nightmares, dream disorder, depression, aggression, hallucinations, suicidal thoughts and behavior).</span></td><td>Smith Cough Cold Allergy slide 27, 28; Lam Allergic Rhinitis slide 11</td></tr>
+<tr><td><b>Montelukast</b> (leukotriene receptor antagonist)</td><td><span class="ln">Inhibits the cysteinyl leukotriene receptor (CysLT).</span><span class="ln">LTC4 and LTD4 cause bronchoconstriction, bronchial reactivity, mucosal edema and mucus hypersecretion; they come from mast cells and eosinophils.</span><span class="ln">Oral, once a day.</span></td><td><span class="ln">Smith slide 28: PAR from 6 months, SAR from 2 years. Lam slide 11 (FYI): SAR over 2 years, PAR over 6 years. The two decks differ on the PAR age; know both.</span><span class="ln">Common: abdominal pain, diarrhea, headache, otitis, cough, pharyngitis, sinusitis, upper respiratory infection, fever.</span><span class="ln">Serious: eosinophilic granulomatosis with polyangiitis; neuropsychiatric (nightmares, dream disorder, depression, aggression, hallucinations, suicidal thoughts and behavior).</span></td><td>Smith Cough Cold Allergy slide 27, 28; Lam Allergic Rhinitis slide 11</td></tr>
 </tbody></table>
 
 <h3 id="ref-ex4-decon">Decongestants: receptors (Dr. Smith), chemistry (Dr. Sikazwe), products and limits (Dr. Lam)</h3>
@@ -247,7 +247,7 @@ const REF_EX4 = `
 <tr><td>Type 3</td><td>Immune complex</td><td>Serum sickness</td><td>Delayed, over 1 week</td></tr>
 <tr><td>Type 4</td><td>T-cell mediated</td><td>Stevens-Johnson syndrome</td><td>Delayed, 48 hours to weeks</td></tr>
 </tbody></table>
-<p class="prose">Source: Lam Allergic Reactions page 2. The delay times are printed this way on the page; no question uses them.</p>
+<p class="prose">Source: Lam Allergic Reactions page 2. The delay times are as printed on the page.</p>
 
 <h3 id="ref-ex4-motion">Motion sickness (Dr. Lam): products, doses and counseling, pages 7&ndash;10</h3>
 <p class="prose">Cause: conflict between vestibular, visual and proprioceptive input. Risk factors: female, children, earlier episodes, pregnancy and hormonal contraceptives, inner ear inflammation, migraine, stress and anxiety. Nausea is the hallmark (Lam Allergic Reactions page 7, 8). Dr. Smith&rsquo;s deck lists motion sickness among the uses of first generation antihistamines (Smith Cough Cold Allergy slide 6).</p>
