@@ -142,7 +142,7 @@ QUESTIONS.push(
 
 {id:"LAN-011", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insae", concept:"lan-011-ins-longterm-child",
  tags:["hard", "case"], source:'slide',
- stem:"An 8-year-old diagnosed with allergic rhinitis uses a pediatrician-approved intranasal steroid. His mother asks what long-term use could cause in a child. Which effect is listed?",
+ stem:"An 8-year-old diagnosed with allergic rhinitis uses a pediatrician-approved intranasal steroid. His mother asks about effects of long-term use. Which effect can long-term use cause in a child?",
  options:[
   {t:"Growth inhibition", correct:true, why:"Slide 6 lists growth inhibition in children under long-term use, with vision effects, glaucoma, cataract and infection risk."},
   {t:"Rebound congestion", correct:false, why:"Rebound congestion follows long use of decongestants (slide 9)."},

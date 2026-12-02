@@ -192,7 +192,7 @@ QUESTIONS.push(
 
 {id:"LAS-016", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"las-016-episodic-first",
  tags:["case"], source:'both',
- stem:"A college student sneezes and has an itchy, runny nose only when she studies at a friend's apartment with two rabbits. Which product is listed first for her in the updated regimen?",
+ stem:"A college student sneezes and has an itchy, runny nose only when she studies at a friend's apartment with two rabbits. Which product should be recommended first for her?",
  options:[
   {t:"Oral or intranasal antihistamine", correct:true, why:"Episodic AR: the updated regimen lists an oral or intranasal antihistamine first and the intranasal steroid after it."},
   {t:"Intranasal steroid started that day", correct:false, why:"The steroid is listed second for episodic AR and takes 1 to 2 weeks."},
