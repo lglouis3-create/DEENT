@@ -713,7 +713,7 @@ QUESTIONS.push(
 
 {id:"LA1-059", skill:"patho", prof:'Lam', tier:'new', topic:"la-ms-patho", sub:"risk", concept:"la1-059-risk",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which patient group is listed as at higher risk of motion sickness?",
+ stem:"Which patient group has a higher risk of motion sickness?",
  options:[
   {t:"Men over 65 years", correct:false, why:"Slide 7 lists females and children, not older men."},
   {t:"Adults with no past episodes", correct:false, why:"Slide 8 lists previous episodes as a risk factor."},

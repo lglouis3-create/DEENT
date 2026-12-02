@@ -328,7 +328,7 @@ QUESTIONS.push(
  options:[
   {t:"5 days", correct:false, why:"She has already waited 5 days; 14 minus 5 leaves 9."},
   {t:"14 days", correct:false, why:"The 14 days started when she stopped the MAOI, so 5 have passed."},
-  {t:"21 days", correct:false, why:"The slide gives 2 weeks, not 3."},
+  {t:"21 days", correct:false, why:"The required gap is 2 weeks (14 days), so 21 days is longer than needed."},
   {t:"9 days", correct:true, why:"MAOIs must be discontinued 2 weeks (14 days) before use; 14 minus 5 is 9."},
  ],
  teach:"MAOIs with decongestants raise the risk of hypertension; discontinue the MAOI 2 weeks before use.",
