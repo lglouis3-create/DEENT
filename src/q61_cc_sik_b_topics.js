@@ -11,7 +11,8 @@ TOPICS.push(
  {id:'kb-ada', name:'Adamantanes (amantadine, rimantadine)', prof:'Sikazwe',
   cite:'slides 37–38', subs:[
    {id:'cls',  name:'Where the adamantanes sit among anti-influenza agents', cite:'slide 37'},
-   {id:'prop', name:'Lipophilic cage, potency and metabolism', cite:'slide 38'}]},
+   {id:'prop', name:'Lipophilic cage, potency and metabolism', cite:'slide 38'},
+   {id:'res',  name:'CNS effects and cross-resistance', cite:'slide 38'}]},
  {id:'kb-nai', name:'Neuraminidase inhibitors', prof:'Sikazwe',
   cite:'slides 37, 39–41', subs:[
    {id:'cls',  name:'The three neuraminidase inhibitors', cite:'slide 37'},
@@ -42,11 +43,14 @@ TOPICS.push(
    {id:'cls',  name:'The salicylate drugs', cite:'slide 54'},
    {id:'pro',  name:'Salicylate prodrugs and mesalamine', cite:'slide 55'},
    {id:'met',  name:'Salicylate metabolism', cite:'slide 56'},
-   {id:'sar',  name:'Salicylate SAR', cite:'slide 57'}]},
+   {id:'sar',  name:'Salicylate SAR', cite:'slide 57'},
+   {id:'asa',  name:'Aspirin: irreversible COX inhibition', cite:'slide 54'},
+   {id:'why',  name:'Why there are many salicylates', cite:'slide 54'}]},
  {id:'kb-aaa', name:'Arylalkanoic acids (ibuprofen, naproxen)', prof:'Sikazwe',
   cite:'slides 58–62', subs:[
    {id:'cls',  name:'The largest NSAID class', cite:'slides 58–59'},
    {id:'ibu',  name:'Ibuprofen', cite:'slide 60'},
    {id:'nap',  name:'Naproxen', cite:'slide 61'},
-   {id:'sar',  name:'SAR of acetic and propionic acids', cite:'slide 62'}]}
+   {id:'sar',  name:'SAR of acetic and propionic acids', cite:'slide 62'},
+   {id:'count', name:'Acetic or propionic: count the side-chain carbons', cite:'slides 58–59'}]}
 );

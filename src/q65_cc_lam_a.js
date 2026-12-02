@@ -9,12 +9,13 @@
    - Hypersensitivity delays on slide 2 (type 2 "5-6 days", type 3 "over 1 week", type 4 "48 hours to weeks"): printed that way but unlike the usual teaching; only the mediator and example of each type are asked.
    - Budesonide (Rhinocort Allergy) is printed "Rx" on slide 6; Dymista is printed "OTC ... Rx-Dysmista" on slide 8; the OTC or Rx status of both is not asked.
    - Slide 9 pseudoephedrine pregnancy cell ("must avoid during the 1st trimester; not recommended for congestion treatment") and oxymetazoline "2-3 drops": only the first trimester avoidance is asked.
-   - Slides 11-12 print "Persistent Mild AR" twice; the second block (intranasal steroid plus intranasal antihistamine) is read as moderate-severe (see q66 header). Slide 15 fluticasone case: the slide gives no keyed problem, only the timing is asked.
+   - Slides 11-12 print "Persistent Mild AR" twice; her 12/01 lecture settles it: persistent moderate-severe is an intranasal steroid plus an intranasal antihistamine (T@90967 12/01). Slide 15 fluticasone case: the slide gives no keyed problem and she did not discuss it on 12/01, so only the timing is asked.
+   - 12/01 lecture (src/decks/DEENT_Lecture_12.01_transcript.txt): she said she will not test pathophysiology (T@52310), the intranasal steroid age cutoffs (T@69406), the HIV drug interaction (T@70567) and the itching after stopping an antihistamine (T@72964); LA1-001..004, 022, 023 and 028 are lowYield. Montelukast ages versus Dr. Smith were not addressed (she called it a last line agent, T@87388): still not keyed.
    - Slide 16 is a link to an algorithm and holds no content; slide 10 practice question 2 (scopolamine counseling) has no option that matches slide 9, so it is not used.
    Facts not asked: skin eruption with antihistamines, lactation and elderly comments, the sneezing, cough and loss of taste rows of the symptom table, immunotherapy details (FYI), the MTP category rows other than the domains and duplicate therapy. */
 
 QUESTIONS.push(
-{id:"LA1-001", skill:"patho", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-001-sens-ab",
+{id:"LA1-001", skill:"patho", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-001-sens-ab",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"Which antibody does the allergen stimulate during the sensitization phase of allergic rhinitis?",
  options:[
@@ -26,7 +27,7 @@ QUESTIONS.push(
  teach:"Sensitization is the first exposure; the allergen stimulates IgE production, and symptoms come with later exposures.",
  cite:"AllergicRhinitis.pdf slide 1"},
 
-{id:"LA1-002", skill:"patho", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-002-early-timing",
+{id:"LA1-002", skill:"patho", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-002-early-timing",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"How soon after a repeat allergen exposure does the early phase of allergic rhinitis occur?",
  options:[
@@ -38,7 +39,7 @@ QUESTIONS.push(
  teach:"Early phase: minutes after re-exposure, preformed mast cell mediators (histamine, proteases) are released. Late phase: 2 to 4 hours after.",
  cite:"AllergicRhinitis.pdf slide 2"},
 
-{id:"LA1-003", skill:"patho", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-003-recruit-cell",
+{id:"LA1-003", skill:"patho", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-003-recruit-cell",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"Which circulating leukocyte is attracted to the nasal mucosa during the cellular recruitment phase?",
  options:[
@@ -50,7 +51,7 @@ QUESTIONS.push(
  teach:"In phase 3, circulating leukocytes, especially eosinophils, move into the nasal mucosa and release more mediators.",
  cite:"AllergicRhinitis.pdf slide 2"},
 
-{id:"LA1-004", skill:"patho", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-004-late-phase",
+{id:"LA1-004", skill:"patho", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-004-late-phase",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"Which phase of allergic rhinitis begins 2 to 4 hours after exposure and brings mucus hypersecretion and congestion?",
  options:[
@@ -124,7 +125,7 @@ QUESTIONS.push(
 
 {id:"LA1-010", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-assess", sub:"excl", concept:"la1-010-child-age",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Under which age should a child with allergic rhinitis symptoms be referred instead of self-treated, unless already diagnosed and approved by a provider?",
+ stem:"Below which age should a child with allergic rhinitis symptoms be referred instead of self-treated, unless already diagnosed and approved by a provider?",
  options:[
   {t:"12 years", correct:true, why:"Slide 3 lists children under 12 years as an exclusion to self-treatment."},
   {t:"2 years", correct:false, why:"Slide 6 gives 2 years as a minimum age for some nasal steroids, not the self-treatment exclusion."},
@@ -266,7 +267,7 @@ QUESTIONS.push(
  teach:"Budesonide is preferred in pregnancy; INS in general are generally safe in pregnancy and lactation.",
  cite:"AllergicRhinitis.pdf slides 6–7"},
 
-{id:"LA1-022", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la1-022-ins-ddi",
+{id:"LA1-022", skill:"adverse", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la1-022-ins-ddi",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"Which intranasal corticosteroid should be avoided with a protease inhibitor because serum concentration rises?",
  options:[
@@ -278,7 +279,7 @@ QUESTIONS.push(
  teach:"Protease inhibitor interaction (avoid): budesonide, fluticasone furoate, fluticasone propionate.",
  cite:"AllergicRhinitis.pdf slide 6"},
 
-{id:"LA1-023", skill:"dose", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la1-023-ins-age2",
+{id:"LA1-023", skill:"dose", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la1-023-ins-age2",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"Which intranasal corticosteroid listed can be used from age 2 years?",
  options:[
@@ -338,7 +339,7 @@ QUESTIONS.push(
  teach:"Fexofenadine 180 mg daily; do not take with fruit juice.",
  cite:"AllergicRhinitis.pdf slide 7"},
 
-{id:"LA1-028", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"orae", concept:"la1-028-cetirizine-stop",
+{id:"LA1-028", skill:"adverse", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-ins", sub:"orae", concept:"la1-028-cetirizine-stop",
  tags:["foundation", "recall", "adverse"], source:'slide',
  stem:"Which two oral antihistamines can cause severe itching after months to years of use are stopped?",
  options:[
@@ -592,7 +593,7 @@ QUESTIONS.push(
 
 {id:"LA1-049", skill:"mech", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"epi", concept:"la1-049-epi-only",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which benefit is established for epinephrine and no other drug in anaphylaxis?",
+ stem:"Which benefit has been shown with epinephrine and no other drug in anaphylaxis?",
  options:[
   {t:"Faster relief of itching", correct:false, why:"Slide 3 says antihistamines are especially useful for cutaneous symptoms."},
   {t:"Fewer biphasic reactions", correct:false, why:"Slide 4 gives corticosteroids the role of reducing biphasic reactions after epinephrine."},
@@ -712,7 +713,7 @@ QUESTIONS.push(
 
 {id:"LA1-059", skill:"patho", prof:'Lam', tier:'new', topic:"la-ms-patho", sub:"risk", concept:"la1-059-risk",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which patient group has a higher risk of motion sickness?",
+ stem:"Which patient group is listed as at higher risk of motion sickness?",
  options:[
   {t:"Men over 65 years", correct:false, why:"Slide 7 lists females and children, not older men."},
   {t:"Adults with no past episodes", correct:false, why:"Slide 8 lists previous episodes as a risk factor."},

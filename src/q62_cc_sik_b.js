@@ -7,7 +7,8 @@
    50: APAP class, actions, salicylate sensitivity, BBB, name (043-047). 51: normal dose metabolites, NAPQI, GST/GSH, adducts, NAC (048-052). 52-53: NSAID classes, organic acids, -COOH rule, CNS, competitive inhibition, lower PG (053-058).
    54-57: ASA, salicylamide, salts, mesalamine prodrugs, salicyluric acid, ortho-OH, -COOH (059-065). 58-62: largest class, subclasses, COX 1 and 2, ibuprofen, naproxen, SAR (066-081).
    Facts left out on purpose:
-   (1) Slide 41 template "5-6 membered heterocyclic ring": oseltamivir and peramivir are drawn on slide 37 with a carbocyclic ring (no ring oxygen or nitrogen), zanamivir with a ring oxygen; the slide's wording and the drawings differ, so no item keys the ring type.
+   (1) Slide 41 template "5-6 membered heterocyclic ring": oseltamivir and peramivir are drawn on slide 37 with a carbocyclic ring (no ring oxygen or nitrogen), zanamivir with a ring oxygen; the slide's wording and the drawings differ. He says "heterocyclic" in the 12/01 lecture (T@16740), so q72 asks the SAR wording only.
+   12/01 check (DEENT_Lecture_12.01_transcript.txt, STYLE.md "Dr. Sikazwe: Exam 4 (12/01 lecture)"): all of slides 37-62 were taught. Excluded by him: the arylalkanoic acid SAR (slide 62, "don't worry about this SAR", T@48795): KB1-077 to 081 and KB2-045 are lowYield. Changed: KB1-028, KB1-057 (aspirin is irreversible), KB2-042 teach, KB2-046 (rewritten to his side-chain carbon count). Recorded, not keyed: ibuprofen pKa 4.4 (slide 60) against his spoken "pKa 3 to 4" for the NSAID acids (T@45816); naproxen first step "hydroxylation" (T@47543) against the O-demethylation the slide draws; LOX and leukotrienes "we are not interested in that for now" (T@23339), so KB1-030 and KB2-016, 017 are low priority but not excluded.
    (2) Slide 47 poll (PGY9) and slide 49 poll (role of ARA): no answer printed. Slide 69 (Q5) is the same question as 49 with options; the keyed fact (ARA is the precursor of the PGs) is on slides 45-46.
    (3) Slide 50 asks "Why??" twice (no anti-inflammatory effect, no GI toxicity): the reason is not printed. KB2 items reason from slide 52 (agents without -COOH lack anti-inflammatory effects; organic acids can irritate the GI); no foundation item keys the "why".
    (4) Slide 72 (Q8, number of enzymes in ibuprofen to carboxyibuprofen): not printed, not keyed. Slide 71 (Q7) structures of cromolyn and diphenhydramine belong to part 1; amantadine, aspirin and APAP are used in q63.
@@ -219,7 +220,7 @@ mk('KB1-027','kb-pg','term','mech','fact','kb-pg-cox1',
   ['Lipoxygenase','Lipoxygenase (LOX) is a different enzyme family (slide 45).']],
  'Slide 45: three COX isoforms (COX-1, COX-2, COX-3); COX-1 is constitutively expressed.','slide 45'),
 mk('KB1-028','kb-pg','term','mech','fact','kb-pg-cox-n',
- 'How many COX isoforms exist?', 2,
+ 'How many COX isoforms are currently recognized?', 2,
  [['Three','Slide 45: 3 isoforms, COX-1, COX-2 and COX-3.'],
   ['One','Slide 45 lists more than one isoform.'],
   ['Two','Slide 46 draws COX-1 and 2, but slide 45 also lists COX-3.'],
@@ -424,12 +425,12 @@ mk('KB1-056','kb-nsaid','gen','mech','fact','kb-nsaid-cns',
   ['Decongestant effects','Decongestants are a different drug group (slides 34 to 36).']],
  'Slide 52: agents which enter the CNS have antipyretic effects.','slide 52'),
 mk('KB1-057','kb-nsaid','moa','mech','mechanism','kb-nsaid-moa',
- 'How do NSAIDs inhibit COX?', 3,
+ 'How do most NSAIDs inhibit COX?', 3,
  [['They compete with ARA for the active site','Slide 53: competitively inhibit ARA binding to the COX active site.'],
   ['They bind phospholipase A2','Slide 46 puts the NSAID block at COX.'],
   ['They destroy PGs after synthesis','Slide 53 shows less PG biosynthesis, not PG destruction.'],
   ['They block PG receptors','Slide 53 shows inhibition at the enzyme, which lowers PG levels.']],
- 'Slide 53: NSAIDs competitively inhibit ARA binding to the COX-1 and COX-2 active sites, giving less PG biosynthesis.','slide 53'),
+ 'Slide 53: NSAIDs competitively inhibit ARA binding to the COX-1 and COX-2 active sites, giving less PG biosynthesis. Aspirin is the exception among the salicylates: it inhibits COX irreversibly (12/01 T@37341).','slide 53'),
 mk('KB1-058','kb-nsaid','moa','mech','mechanism','kb-nsaid-lowpg',
  'Inhibiting COX ultimately changes PG levels in which direction?', 1,
  [['They decrease','Slide 52: inhibit COX, ultimately decreasing PG levels and actions.'],
@@ -601,4 +602,8 @@ mk('KB1-081','kb-aaa','sar','chem','structure','kb-aaa-x',
   ['Cl or Br','Slide 62 gives X as H or CH3.']],
  'Slide 62: X = H or CH3; Ar = aryl or heteroaryl.','slide 62')
 );
+// 12/01: he said "don't worry about this SAR" for the arylalkanoic acids (T@48795)
+QUESTIONS.filter(q => ['KB1-077', 'KB1-078', 'KB1-079', 'KB1-080', 'KB1-081'].includes(q.id)).forEach(q => {
+  q.lowYield = true; q.note = 'Not tested: in the 12/01 lecture he said of the arylalkanoic acid SAR "don\'t worry about this SAR". Kept for optional practice.';
+});
 })();

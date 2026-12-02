@@ -6,7 +6,8 @@
    Left out on purpose: (1) brand names (not asked); (2) olopatadine's class and generation (listed with the first-generation tricyclics on slide 14 and as a dual acting
    agent on slide 23); (3) any inference about clinical effects the slides do not state (for example dry mouth or drowsiness from a named drug); (4) which decongestant lasts
    longer in practice: slide 36 gives only the CH3 and MAO statement, so items ask that statement and not a duration comparison of two named drugs; (5) the slide 24 hope for
-   selective H1 agents and H3/H4 roles. */
+   selective H1 agents and H3/H4 roles.
+   12/01 check: slides 34-36 were taught on 12/01 (see STYLE.md "Dr. Sikazwe: Exam 4 (12/01 lecture)"); KA2-044 now asks the half-life and the MAO reason; KA2-039, 040, 041, 042, 043 agree with his lecture. */
 (() => {
 const D = 'Allergy/Cough/Cold & Flu (f26DEENTACCFlu-FPImc.pdf)';
 let n = 0;
@@ -335,8 +336,8 @@ mk('KA2-039','ka-decon','route','class',['hard','two-facts'],'ka-h-nasal-nonarom
  'Which decongestant is given by inhalation and has a saturated six-membered ring?', [
  ['Propylhexedrine','Slide 34: an inhaled (nasal) agent with a cyclohexane ring.'],
  ['Levmetamfetamine','Slide 34: inhaled, but drawn with a benzene ring.'],
- ['Phenylephrine','Slide 34: a benzene ring, and an oral agent.'],
- ['Pseudoephedrine','Slide 34: a benzene ring, and an oral agent.']],
+ ['Phenylephrine','Slide 34: drawn with a benzene ring.'],
+ ['Pseudoephedrine','Slide 34: drawn with a benzene ring.']],
  'Slide 34: propylhexedrine is the cyclohexane analog among the decongestants and is an inhaled agent.', 'slide 34'),
 
 mk('KA2-040','ka-decon','route','chem',['hard','reasoning'],'ka-h-pse-vs-phe',
@@ -371,13 +372,15 @@ mk('KA2-043','ka-decon','sar','chem',['hard','reasoning'],'ka-h-spacer-three',
  ['Three carbons increases MAO resistance','Slide 36 ties MAO resistance to the CH3, not the spacer.']],
  'Slide 36 SAR: phenethylamine for alpha-receptor activity; OH raises activity (R more potent); CH3 raises DOA through MAO resistance; two-carbon spacer optimal.', 'slide 36'),
 
-mk('KA2-044','ka-decon','route','pk',['hard','two-facts'],'ka-h-pse-route-bio',
- 'Which pairing of route and oral bioavailability is given for pseudoephedrine on slides 34 and 35?', [
- ['Oral, systemic; good bioavailability','Slide 34 lists it as oral (systemic); slide 35: PO bioavailability is good.'],
- ['Inhaled, nasal; good bioavailability','Slide 34 lists pseudoephedrine with the oral agents.'],
- ['Oral, systemic; poor bioavailability','Slide 35 gives good.'],
- ['Inhaled, nasal; poor bioavailability','Slide 34 lists it as oral, and slide 35 gives good.']],
- 'Slides 34, 35: pseudoephedrine is an oral (systemic) decongestant with good PO bioavailability and slow MAO metabolism at N.', 'slides 34, 35')
+mk('KA2-044','ka-decon','mao','pk',['hard','two-facts'],'ka-h-pse-thalf',
+ 'Which pairing of half-life and reason fits pseudoephedrine?', [
+ ['About 6 hours, because the alpha-methyl group resists MAO','12/01 T@9037: half-life about 6 h; slide 35: slow MAO metabolism at N, from the alpha-methyl group.'],
+ ['About 2 hours, because MAO metabolizes it rapidly','Slide 35: slow, not rapid, MAO metabolism at N.'],
+ ['About 6 hours, because it binds plasma proteins strongly','High protein binding is the reason given for naproxen, not pseudoephedrine (slide 61).'],
+ ['About 80 hours, because the carbonate is cleaved slowly','About 80 h is the half-life of baloxavir acid (slide 42; 12/01 T@18582).']],
+ 'Slides 34, 35 and 12/01 T@9037: pseudoephedrine is stable to MAO (alpha-methyl steric hindrance), so oral bioavailability is good and the half-life is about 6 h.', 'slides 34, 35; T@9037 12/01')
 
 );
+// 12/01 lecture added to these items (source both)
+QUESTIONS.filter(q => ['KA2-044'].includes(q.id)).forEach(q => { q.source = 'both'; });
 })();

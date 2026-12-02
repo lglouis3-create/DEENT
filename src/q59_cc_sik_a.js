@@ -17,7 +17,8 @@
        or not at all; the chlophedianol fraction is asked here once.
    (7) The Gen 1 list on slide 9 repeats slides 10-14; each drug is asked once through its class slide.
    (8) Slide 31 reaction scheme (benzocaine and lidocaine metabolites): asked only as printed in the slide text (hydrolysis, N-dealkylation, N-OH) and in q60.
-   (9) Cromolyn and nedocromil CLogP values (-7, -6): q60. */
+   (9) Cromolyn and nedocromil CLogP values (-7, -6): q60.
+   12/01 check (his lecture, DEENT_Lecture_12.01_transcript.txt): slides 34-36 were taught on 12/01; KA1-062, 063, 065 and KA2-039, 044 changed (he treats phenylephrine as a locally applied nasal drug that is MAO-vulnerable, and pseudoephedrine as the one used orally and intranasally, while slide 34 colours phenylephrine oral). Slides 4-32 were taught 11/30 (no transcript); he said he called several drugs "Allegra" that day when he meant fexofenadine (12/01 T@1043); no item here uses the brand. Antiviral vaccines (slide 33) are for a later lecture. */
 (() => {
 const D = 'Allergy/Cough/Cold & Flu (f26DEENTACCFlu-FPImc.pdf)';
 let n = 0;
@@ -528,21 +529,21 @@ mk('KA1-061','ka-decon','scope','class','fact','ka-f-vaccines',
  ['Local anesthetics','Local anesthetics were covered with the sore throat (slide 30).']],
  'Slide 33: cold and flu drugs are decongestants and antivirals (anti-influenza agents); antiviral vaccines are not covered.', 'slides 30, 33'),
 
-mk('KA1-062','ka-decon','route','class','class','ka-f-nasal-decon',
- 'Which drug is an inhaled (nasal) decongestant on slide 34?', [
- ['Propylhexedrine','Slide 34: levmetamfetamine and propylhexedrine are the inhaled (nasal) decongestants.'],
- ['Pseudoephedrine','Slide 34: pseudoephedrine is an oral (systemic) decongestant.'],
- ['Phenylephrine','Slide 34: phenylephrine is an oral (systemic) decongestant.'],
- ['Dextromethorphan','An opioid antitussive (slide 26), not a decongestant.']],
- 'Slide 34: inhaled (nasal): levmetamfetamine and propylhexedrine (green). Oral (systemic): phenylephrine and pseudoephedrine (red).', 'slides 26, 34'),
+mk('KA1-062','ka-decon','route','pk','metabolism','ka-f-phe-mao',
+ 'Which of these decongestants lacks the alpha-methyl group and so is vulnerable to MAO?', [
+ ['Phenylephrine','Slide 34 draws phenylephrine with no alpha-methyl group; 12/01 T@9960: unprotected, vulnerable to MAO, and its OH prepares it for phase 2 metabolism.'],
+ ['Pseudoephedrine','Slides 34, 35: the alpha-methyl group gives slow MAO metabolism at N (12/01 T@6187: steric hindrance).'],
+ ['Levmetamfetamine','Slide 34 draws the alpha-methyl group; 12/01 T@6187: a non-MAO substrate.'],
+ ['Propylhexedrine','Slide 34 draws the alpha-methyl group; 12/01 T@6187: a non-MAO substrate.']],
+ 'Slide 34: levmetamfetamine, propylhexedrine and pseudoephedrine carry the alpha-methyl group, which blocks MAO by steric hindrance; phenylephrine does not, so it is vulnerable to MAO and, with its OH, to phase 2 metabolism (12/01 T@6187, T@9960).', 'slides 34, 35; T@6187, T@9960 12/01'),
 
 mk('KA1-063','ka-decon','route','class','class','ka-f-oral-decon',
- 'Which drug is an oral (systemic) decongestant on slide 34?', [
- ['Pseudoephedrine','Slide 34: pseudoephedrine HCl is listed with the oral decongestants.'],
- ['Levmetamfetamine','Slide 34: levmetamfetamine is an inhaled (nasal) decongestant.'],
- ['Propylhexedrine','Slide 34: propylhexedrine is an inhaled (nasal) decongestant.'],
+ 'Which decongestant is now used both orally and intranasally?', [
+ ['Pseudoephedrine','12/01 T@8237: the list was drawn down to one molecule used orally and intranasally, pseudoephedrine; slide 34 lists it with the oral (systemic) agents.'],
+ ['Levmetamfetamine','Slide 34: an inhaled (nasal) agent; 12/01 T@4714: the L isomer is ordered for nasal use.'],
+ ['Propylhexedrine','Slide 34: an inhaled (nasal) agent.'],
  ['Benzonatate','A non-opioid antitussive (slide 28), not a decongestant.']],
- 'Slide 34: oral (systemic) decongestants are phenylephrine and pseudoephedrine.', 'slides 28, 34'),
+ 'Pseudoephedrine is the one decongestant used orally as well as intranasally: it resists MAO metabolism, so its oral bioavailability is good (slide 35; 12/01 T@8237).', 'slides 28, 34, 35; T@8237 12/01'),
 
 mk('KA1-064','ka-decon','route','chem','chem','ka-f-propylhex-ring',
  'Which decongestant has a saturated six-membered ring instead of a benzene ring?', [
@@ -553,12 +554,12 @@ mk('KA1-064','ka-decon','route','chem','chem','ka-f-propylhex-ring',
  'Slide 34 shows propylhexedrine with a cyclohexane ring; the other three decongestants carry a benzene ring.', 'slide 34'),
 
 mk('KA1-065','ka-decon','route','chem','chem','ka-f-phenyleph-oh',
- 'Which oral decongestant carries an OH on its aromatic ring?', [
+ 'Which decongestant carries an OH on its aromatic ring?', [
  ['Phenylephrine','Slide 34: phenylephrine HCl has the ring OH (phenol).'],
  ['Pseudoephedrine','Slide 34: pseudoephedrine has a ring with no OH; its OH is on the side chain.'],
- ['Levmetamfetamine','Slide 34: levmetamfetamine is an inhaled agent with no OH.'],
- ['Propylhexedrine','Slide 34: propylhexedrine is an inhaled agent with no OH.']],
- 'Slide 34: phenylephrine has an OH on the aromatic ring (and one on the side chain); pseudoephedrine only the side-chain OH.', 'slide 34'),
+ ['Levmetamfetamine','Slide 34: levmetamfetamine has no OH on its ring.'],
+ ['Propylhexedrine','Slide 34: propylhexedrine has no OH and no benzene ring.']],
+ 'Slide 34: phenylephrine has an OH on the aromatic ring (and one on the side chain); pseudoephedrine only the side-chain OH (12/01 T@9960: the OH prepares phenylephrine for phase 2).', 'slide 34'),
 
 mk('KA1-066','ka-decon','mao','pk','metabolism','ka-f-pse-mao',
  'Pseudoephedrine is slowly metabolized by which enzyme, and at which atom?', [
@@ -601,4 +602,6 @@ mk('KA1-070','ka-decon','sar','chem','chem','ka-f-sar-spacer',
  'Slide 36: two carbons between the aromatic ring and the nitrogen is optimal; the R-isomers of the OH compounds are more potent.', 'slide 36')
 
 );
+// 12/01 lecture added to these items (source both)
+QUESTIONS.filter(q => ['KA1-062', 'KA1-063'].includes(q.id)).forEach(q => { q.source = 'both'; });
 })();

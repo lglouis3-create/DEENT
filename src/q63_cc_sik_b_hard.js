@@ -7,6 +7,7 @@
    KB2-046 derives acetic (X = H) and propionic (X = CH3) from the slide 62 template and the propionic acids named on slides 60 and 61.
    Left out on purpose: (1) slide 71 Q7 (amantadine, aspirin, cromolyn, APAP, diphenhydramine drawn): cromolyn and diphenhydramine belong to part 1; the other three are asked as class pairs (KB2-013 to 015) without a drawing, because no figure is attached.
    (2) slide 72 Q8 (number of enzymes ibuprofen to carboxyibuprofen): no answer printed. (3) slide 47 poll PGY9: no answer printed. (4) the slide 41 ring wording (see q62 header).
+   12/01 check (see q62 header and STYLE.md): KB2-042 teach adds his wording; KB2-046 now rests on his side-chain carbon count; KB2-045 is lowYield (slide 62 SAR excluded). KB2-027 and 028 are confirmed by him (T@29688-30287). Not changed: KB2-001 to 044, 047 to 052 agree with the lecture.
    (5) any comparison of potency between acetic acids (X = H) and larger X groups: slide 62 says larger X groups decrease activity without naming the comparison compound, so KB2-045 asks only for the most potent. */
 (() => {
 const D = 'Allergy/Cough/Cold & Flu/Fever/Pain/Inflammation (f26DEENTACCFlu-FPImc.pdf)';
@@ -318,7 +319,7 @@ mk('KB2-042','kb-aaa','nap','pk',['hard','reasoning'],'kb2-nap-demeth',
   ['O-demethylation, then sulfation','Slide 61 labels the second product Gluc, a glucuronide.'],
   ['Ester hydrolysis, then glucuronidation','Naproxen has a methoxy group on the ring, not an ester (slide 61).'],
   ['Hydroxylation of the ring, then acetylation','Slide 61 shows a methoxy converted to OH and then Gluc.']],
- 'Slide 61: S-naproxen, 2C9/1A2 (slow), gives the phenol HO-naproxen, which is conjugated to a glucuronide (Gluc-O).','slide 61'),
+ 'Slide 61: S-naproxen, 2C9/1A2 (slow), gives the phenol HO-naproxen, which is conjugated to a glucuronide (Gluc-O). In the 12/01 lecture he called the first step hydroxylation, then UGTs (T@47543); the drawing shows the methoxy converted to a phenol.','slide 61'),
 mk('KB2-043','kb-aaa','ibu','pk',['hard','reasoning'],'kb2-carboxy-ox',
  'Which reaction type converts ibuprofen to carboxyibuprofen?', 0,
  [['Oxidation','Slide 60: oxidation via 2C9; carboxyibuprofen has a second COOH.'],
@@ -340,13 +341,13 @@ mk('KB2-045','kb-aaa','sar','chem',['hard','reasoning'],'kb2-most-potent',
   ['A larger group at X, with the -COOH intact','Slide 62: larger X-groups decrease activity.'],
   ['CH3 at X, as the R-isomer','Slide 62: S-isomers are more active.']],
  'Slide 62: -COOH is required, X = CH3 raises potency, larger X groups lower activity, S-isomers are more active.','slide 62'),
-mk('KB2-046','kb-aaa','sar','chem',['hard','reasoning'],'kb2-x-acid-type',
+mk('KB2-046','kb-aaa','count','chem',['hard','reasoning'],'kb2-x-acid-type',
  'In an aryl-CH(X)-COOH NSAID, which X makes a propionic acid and which an acetic acid?', 3,
- [['CH3 gives propionic; H gives acetic','Slide 62: X = H or CH3; ibuprofen and naproxen (propionic acids, slides 60, 61) carry CH3 at that carbon.'],
+ [['CH3 gives propionic; H gives acetic','Ibuprofen and naproxen (propionic acids, slides 60, 61) carry CH3 at that carbon.'],
   ['H gives propionic; CH3 gives acetic','With X = H the chain is -CH2-COOH (acetic); with CH3 it is propionic.'],
   ['CH3 gives both classes','X = H gives the acetic acid.'],
   ['Aryl gives propionic; H gives acetic','Slide 62 gives X as H or CH3 and Ar as the ring.']],
- 'The template Ar-CH(X)-COOH: X = H makes an acetic acid, X = CH3 a propionic acid.','slides 60, 61, 62'),
+ 'Counting the side-chain carbons including the carboxylic acid carbon (12/01 T@44808): Ar-CH2-COOH has 2 (acetic), Ar-CH(CH3)-COOH has 3 (propionic).','slides 58, 59, 60, 61; T@44808 12/01'),
 mk('KB2-047','kb-aaa','nap','pk',['hard','two-facts'],'kb2-ibu-nap-both',
  'Which statement is true of both ibuprofen and naproxen?', 0,
  [['Both are propionic acids whose S-isomer is more potent','Slides 60 and 61: propionic acids, S-isomer more potent.'],
@@ -390,4 +391,8 @@ mk('KB2-052','kb-aaa','sar','case',['hard','case'],'kb2-joint-case',
   ['Rimantadine, with its amine','Rimantadine is an anti-influenza adamantane (slide 38).']],
  'Slide 52: agents without -COOH lack anti-inflammatory effects. Ibuprofen has the -COOH (slide 60); APAP and salicylamide do not.','slides 50, 52, 54, 60')
 );
+// 12/01: "don't worry about this SAR" for the arylalkanoic acids (T@48795)
+QUESTIONS.filter(q => q.id === 'KB2-045').forEach(q => {
+  q.lowYield = true; q.note = 'Not tested: in the 12/01 lecture he said of the arylalkanoic acid SAR "don\'t worry about this SAR". Kept for optional practice.';
+});
 })();

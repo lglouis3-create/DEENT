@@ -31,7 +31,8 @@ TOPICS.push(
    {id:'insae',   name:'Intranasal steroid adverse effects', cite:'slide 6'},
    {id:'oral',    name:'Oral second-generation antihistamines', cite:'slide 7'},
    {id:'orae',    name:'Oral antihistamine adverse effects', cite:'slide 7'},
-   {id:'oralpop', name:'Antihistamines in special groups', cite:'slide 7'}]},
+   {id:'oralpop', name:'Antihistamines in special groups', cite:'slide 7'},
+   {id:'nonsed',  name:'Sedating and non-sedating choices', cite:'slide 7'}]},
  {id:'la-ar-other', name:'Nasal antihistamines, decongestants and others', prof:'Lam',
   cite:'slides 8–11 · Dr. Lam, Exam 4', subs:[
    {id:'inah',   name:'Intranasal antihistamines', cite:'slide 8'},
@@ -47,7 +48,9 @@ TOPICS.push(
   cite:'slides 11–13 · Dr. Lam, Exam 4', subs:[
    {id:'reg1',  name:'Regimens by duration and severity', cite:'slides 11–12'},
    {id:'conj',  name:'Allergic conjunctivitis alone and congestion add-ons', cite:'slide 12'},
-   {id:'cases', name:'Her two practice cases', cite:'slide 13'}]},
+   {id:'cases', name:'Her two practice cases', cite:'slide 13'},
+   {id:'bridge', name:'Bridging while the nasal steroid starts', cite:'slides 11–12'},
+   {id:'spray', name:'Nasal spray technique', cite:'slide 12'}]},
  {id:'la-ar-follow', name:'Allergic rhinitis: drug problems and follow up', prof:'Lam',
   cite:'slides 14–15 · Dr. Lam, Exam 4', subs:[
    {id:'mtp',    name:'Medication therapy problem framework', cite:'slide 14'},
