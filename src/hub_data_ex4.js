@@ -1,5 +1,5 @@
 /* hub_data_ex4.js: the Guides sections each Exam 4 topic page shows in its Learn step (2026-12-02). Same shape as hub_data.js;
-   added to HUB_DATA, which loads first. Dr. Smith's and Dr. Sikazwe's Exam 4 topics have no Guides pages yet. */
+   added to HUB_DATA, which loads first. All Exam 4 topics link their Guides sections. */
 (function () {
   if (typeof HUB_DATA === 'undefined') return;
   Object.assign(HUB_DATA, {
@@ -10,6 +10,16 @@
     'la-ms-patho': {guide: ['gobj-lnb-5']}, 'la-ms-plan': {guide: ['gobj-lnb-6', 'gobj-lnb-7']},
     'lc-collect': {guide: ['gobj-lnc-1']}, 'lc-diff': {guide: ['gobj-lnc-2']}, 'lc-nondrug': {guide: ['gobj-lnc-3']},
     'lc-decon': {guide: ['gobj-lnc-3']}, 'lc-cough-rx': {guide: ['gobj-lnc-4']}, 'lc-counsel': {guide: ['gobj-lnc-4']},
-    'lc-fever': {guide: ['gobj-lnc-5']}, 'lc-fever-rx': {guide: ['gobj-lnc-6']}
+    'lc-fever': {guide: ['gobj-lnc-5']}, 'lc-fever-rx': {guide: ['gobj-lnc-6']},
+    // Dr. Smith (11/24) and Dr. Sikazwe (11/30, 12/01) Exam 4 Guides
+    'sa-hist': {guide: ['gobj-sca-1']}, 'sa-ah': {guide: ['gobj-sca-2', 'gobj-sca-3']}, 'sa-gen': {guide: ['gobj-sca-3', 'gobj-sca-4']},
+    'sa-mc': {guide: ['gobj-sca-5', 'gobj-sca-6']}, 'sa-lt': {guide: ['gobj-sca-7']}, 'sa-dec': {guide: ['gobj-sca-8', 'gobj-sca-9']},
+    'sb-dc-nose': {guide: ['gobj-scb-1']}, 'sb-dc-drugs': {guide: ['gobj-scb-1']}, 'sb-cough': {guide: ['gobj-scb-2', 'gobj-scb-3']},
+    'sb-topical': {guide: ['gobj-scb-3', 'gobj-scb-4']}, 'sb-nsaid': {guide: ['gobj-scb-5']}, 'sb-apap': {guide: ['gobj-scb-6']},
+    'sb-apod': {guide: ['gobj-scb-7']},
+    'ka-hist': {guide: ['gobj-ska-1']}, 'ka-h1': {guide: ['gobj-ska-2']}, 'ka-g1': {guide: ['gobj-ska-3']}, 'ka-g2': {guide: ['gobj-ska-4']},
+    'ka-mast': {guide: ['gobj-ska-5']}, 'ka-cough': {guide: ['gobj-ska-6']}, 'ka-la': {guide: ['gobj-ska-7']}, 'ka-decon': {guide: ['gobj-ska-8']},
+    'kb-ada': {guide: ['gobj-skb-1']}, 'kb-nai': {guide: ['gobj-skb-2']}, 'kb-xof': {guide: ['gobj-skb-3']}, 'kb-pg': {guide: ['gobj-skb-4']},
+    'kb-apap': {guide: ['gobj-skb-5']}, 'kb-nsaid': {guide: ['gobj-skb-6']}, 'kb-sal': {guide: ['gobj-skb-7']}, 'kb-aaa': {guide: ['gobj-skb-8']}
   });
 })();
