@@ -43,6 +43,8 @@ const keys = p => p.evaluate(() => JSON.stringify([Object.keys(localStorage).fil
     const act = await p.evaluate(() => COURSE.activeExam);
     check(s.folders.every(f => f.open === (f.title.split(' · ')[0].replace(/\s/g, '').toLowerCase() === act)), `${tag}: only the active exam's folder (${act}) is open`, JSON.stringify(s.folders.map(f => [f.id, f.open])));
     check(s.boards.every(x => !x.open) && s.tilesOn === 0, `${tag}: every board is closed and no tile is on screen`, s.tilesOn);
+    // with Exam 4 active (no boards of its own) no folder starts open: open the last one (Exam 3) for the measurements that follow
+    if (!s.folders.some(f => f.open)) { await p.evaluate(() => { const d = document.querySelector('#v-atlas details.atfold:last-of-type'); if (d) d.open = true; }); await p.waitForTimeout(150); s = await state(); }
     check(s.folders.every(f => f.h >= 44) && s.boards.filter(x => x.h !== null).every(x => x.h >= 44) && s.boards.some(x => x.h !== null), `${tag}: every summary is at least 44 px tall`, JSON.stringify([s.folders.map(f => f.h), s.boards.map(x => x.h)]));
     check(s.boards.every(x => /^\d+ structures?$/.test(x.n)), `${tag}: each board shows its count of structures`, s.boards.map(x => x.n).join(', '));
     check(/structures/.test(s.count) && !/^0 of/.test(s.count), `${tag}: the toolbar count does not depend on what is open`, s.count);

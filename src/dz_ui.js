@@ -27,7 +27,10 @@ const DZ_UI = (() => {
   const ID = 'dz';
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const PROF = {sm: 'Dr. Smith', sk: 'Dr. Sikazwe', la: 'Dr. Lam', pa: 'Dr. Patel'};
-  const examNow = (() => { try { const m = /(\d)/.exec(String(COURSE.activeExam || '')); return m ? +m[1] : 0; } catch (e) { return 0; } })();
+  const examNow = (() => { try { const m = /(\d)/.exec(String(COURSE.activeExam || '')), a = m ? +m[1] : 0;
+    // the latest exam up to the active one that has cards (Exam 4 has none of its own yet)
+    const have = [...new Set((DZ.cards || []).reduce((s, c) => s.concat(c.exams || []), []))].sort((p, q) => p - q);
+    return !a || have.includes(a) ? a : (have.filter(x => x < a).pop() || 0); } catch (e) { return 0; } })();
   const st = {view: 'cards', exam: examNow, card: (DZ.cards.find(x => !examNow || (x.exams || []).includes(examNow)) || DZ.cards[0] || {}).id, recall: false, filter: '', q: '', pt: {}, rate: {}, open: {}};
   const isOpen = (c, i) => { if (st.recall) return true; const v = st.open[c.id + ':' + i]; return v === undefined ? i === 0 : !!v; };
   /* the colour of a step follows what the step is for (Collect, Assess, Refer, Plan, Implement) */

@@ -7205,6 +7205,8 @@ Ciliary body epithelium (the cells that make aqueous humor): beta and alpha-2 re
     const nums = [...new Set(shown.map(examOf).filter(n => n != null))].sort((a, b) => a - b);
     if (nums.length < 1) return;
     const saved = readEx();
+    // the folder that starts open: the active exam's, or the latest exam before it when it has no folder (Exam 4 has no reading pages of its own yet)
+    const aN = activeN(), openN = aN == null ? nums[nums.length - 1] : (nums.includes(aN) ? aN : (nums.filter(x => x < aN).pop() || nums[nums.length - 1]));
     nums.forEach(n => {
       const decks = [...el.querySelectorAll('section.deckfold')].filter(s => (TOPIC_DECKS.find(x => x.id === s.dataset.deck) || {}).exam === n);
       if (!decks.length) return;
@@ -7213,7 +7215,7 @@ Ciliary body epithelium (the cells that make aqueous humor): beta and alpha-2 re
       const title = lec ? lec.module.replace(/^(Exam \d+): /, '$1 · ') : 'Exam ' + n;
       const tops = shown.filter(t => examOf(t) === n && !t.optional);
       const q = tops.reduce((s, t) => s + poolFor(t.id, null).length, 0);
-      const isOpen = n in saved ? !!saved[n] : n === activeN();
+      const isOpen = n in saved ? !!saved[n] : n === openN;
       const sec = document.createElement('section');
       sec.className = 'examfold'; sec.dataset.exam = String(n);
       sec.innerHTML = `<h3><button type="button" class="deckbtn exambtn" id="exambtn-${n}" aria-expanded="${isOpen}" aria-controls="exambody-${n}">` +
