@@ -269,7 +269,7 @@ QUESTIONS.push(
   {t:"An antihistamine, because it works quickly", correct:true, why:"She said to start with an antihistamine (oral or intranasal) because of its fast effect."},
   {t:"Cromolyn, because it prevents symptoms", correct:false, why:"She called cromolyn slow, so it is not first line."},
  ],
- teach:"If there is no benefit, add an intranasal steroid; add a decongestant for congestion.",
+ teach:"If there is no benefit, add an intranasal steroid; add a decongestant for congestion. Her updated regimen lists an oral antihistamine, an intranasal antihistamine or an intranasal steroid for mild intermittent AR, and an oral or intranasal antihistamine, then an intranasal steroid, for episodic AR.",
  cite:"AllergicRhinitis.pdf slides 11–12; T@88767, T@88912 12/01"},
 
 {id:"LT-024", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"bridge", concept:"lt-024-bridge",
@@ -281,7 +281,7 @@ QUESTIONS.push(
   {t:"To bridge the 1 to 2 weeks the steroid needs", correct:true, why:"She said it bridges until the steroid reaches full effect and can be stopped after about 2 weeks."},
   {t:"To prevent nosebleeds from the steroid spray", correct:false, why:"She gave bridging as the reason."},
  ],
- teach:"The antihistamine can be oral or intranasal.",
+ teach:"She said the bridge can be oral or intranasal; her updated regimen prints the pair as an intranasal antihistamine plus an intranasal steroid.",
  cite:"AllergicRhinitis.pdf slides 11–12; T@89461, T@89728 12/01"},
 
 {id:"LT-025", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"spray", concept:"lt-025-spray-tilt",
@@ -300,13 +300,13 @@ QUESTIONS.push(
  tags:["hard", "case", "two-facts"], source:"both",
  stem:"A patient has sneezing and a runny nose 3 days a week for 2 weeks. It is waking her at night. Which plan fits best?",
  options:[
-  {t:"Intranasal steroid plus an antihistamine for 2 weeks", correct:true, why:"Impaired sleep makes it moderate-severe; she starts the steroid and bridges with an antihistamine until it works."},
+  {t:"Intranasal steroid plus an intranasal antihistamine", correct:true, why:"Impaired sleep makes it moderate-severe; her updated regimen lists an intranasal antihistamine plus an intranasal steroid, and she said the antihistamine bridges until the steroid works."},
   {t:"An oral antihistamine alone for 2 weeks, then reassess", correct:false, why:"That is the plan for mild disease; her sleep is affected."},
   {t:"Oxymetazoline spray every day for 2 weeks", correct:false, why:"Decongestants are for congestion and limited to a few days."},
   {t:"Cromolyn spray used when symptoms start", correct:false, why:"She said cromolyn is slow and not a PRN drug."},
  ],
  teach:"Three days a week for 2 weeks is intermittent (4 days a week or less, or 4 weeks or less).",
- cite:"AllergicRhinitis.pdf slides 4, 11–12; T@58100, T@89461, T@89728 12/01"},
+ cite:"AllergicRhinitis.pdf slides 4, 11–12; Lam_AR_InitialRegimen_updated.pdf page 3; T@58100, T@89461, T@89728 12/01"},
 
 {id:"LT-027", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"lt-027-interm-mild-noeffect",
  tags:["hard", "case"], source:"both",
@@ -329,7 +329,7 @@ QUESTIONS.push(
   {t:"Montelukast tablets once daily", correct:false, why:"She called montelukast usually a last line agent."},
   {t:"An oral or intranasal antihistamine", correct:true, why:"For mild persistent AR she starts the steroid and adds an antihistamine if the patient still has complaints."},
  ],
- teach:"Persistent mild: intranasal steroid first.",
+ teach:"Persistent mild: intranasal steroid 1st; oral or intranasal antihistamine 2nd (her updated regimen).",
  cite:"AllergicRhinitis.pdf slides 11–12; T@90774 12/01"},
 
 {id:"LT-029", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"lt-029-persist-ms-why",

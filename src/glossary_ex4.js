@@ -101,7 +101,7 @@ GLOSSARY_TERMS.push(
  "also": [
   "basophils"
  ],
- "def": "Dr. Smith: A blood cell that carries histamine in granules through the blood; mast cells, in almost all tissues, are the other store. Dr. Lam: Epinephrine inhibits mediator release from mast cells and basophils in anaphylaxis.",
+ "def": "Dr. Smith: A blood cell that carries histamine in granules through the blood; mast cells, in almost all tissues, also store it. Dr. Lam: Epinephrine inhibits their mediator release in anaphylaxis.",
  "cite": "Smith Cough Cold Allergy Fever slide 7; Lam Allergic Reactions and Motion Sickness slide 3",
  "src": "slide",
  "deck": "cc",
@@ -111,13 +111,13 @@ GLOSSARY_TERMS.push(
  "parts": [
   {
    "prof": "Smith",
-   "def": "A blood cell that carries histamine in granules through the blood; mast cells, in almost all tissues, are the other store.",
+   "def": "A blood cell that carries histamine in granules through the blood; mast cells, in almost all tissues, also store it.",
    "cite": "Smith Cough Cold Allergy Fever slide 7",
    "src": "slide"
   },
   {
    "prof": "Lam",
-   "def": "Epinephrine inhibits mediator release from mast cells and basophils in anaphylaxis.",
+   "def": "Epinephrine inhibits their mediator release in anaphylaxis.",
    "cite": "Lam Allergic Reactions and Motion Sickness slide 3",
    "src": "slide"
   }
@@ -351,9 +351,7 @@ GLOSSARY_TERMS.push(
   "cysteinyl leukotriene",
   "CysLT",
   "LTC4",
-  "LTD4",
-  "leukotrienes",
-  "leukotriene"
+  "LTD4"
  ],
  "def": "Inflammatory products of arachidonic acid released from mast cells and eosinophils in allergy. LTC4 and LTD4 cause bronchoconstriction, bronchial reactivity, mucosal edema and mucus hypersecretion.",
  "cite": "Smith Cough Cold Allergy Fever slide 27; Smith Cough Cold Allergy Fever slide 28",
@@ -411,7 +409,7 @@ GLOSSARY_TERMS.push(
   "ARA",
   "AA"
  ],
- "def": "Dr. Smith: The fatty acid released from membranes and turned into prostaglandins and leukotrienes; H1 activation increases its release. Dr. Sikazwe: ARA: the precursor of the prostaglandins and other eicosanoids. NSAIDs keep it from binding to COX (slides 46, 53, self-assessment question 5).",
+ "def": "Dr. Smith: Its release and metabolism lead to the leukotrienes and prostaglandins; H1 activation increases its release and prostaglandin synthesis. Dr. Sikazwe: ARA: the precursor of the prostaglandins and other eicosanoids. NSAIDs keep it from binding to COX (slides 46, 53, self-assessment question 5).",
  "cite": "Smith Cough Cold Allergy Fever slide 11; Smith Cough Cold Allergy Fever slide 27; Sikazwe Allergy Cough Cold Flu slide 45; Sikazwe Allergy Cough Cold Flu slide 46; Sikazwe Allergy Cough Cold Flu slide 53; Sikazwe Allergy Cough Cold Flu slide 69",
  "src": "slide",
  "deck": "cc",
@@ -421,7 +419,7 @@ GLOSSARY_TERMS.push(
  "parts": [
   {
    "prof": "Smith",
-   "def": "The fatty acid released from membranes and turned into prostaglandins and leukotrienes; H1 activation increases its release.",
+   "def": "Its release and metabolism lead to the leukotrienes and prostaglandins; H1 activation increases its release and prostaglandin synthesis.",
    "cite": "Smith Cough Cold Allergy Fever slide 11; Smith Cough Cold Allergy Fever slide 27",
    "src": "slide"
   },
@@ -545,8 +543,8 @@ GLOSSARY_TERMS.push(
   "lipoxygenases",
   "LOX enzymes"
  ],
- "def": "LOX: the enzymes of the other arachidonic acid branch; slide 27 of Dr. Smith shows it leading to the leukotrienes.",
- "cite": "Sikazwe Allergy Cough Cold Flu slide 45; Smith Cough Cold Allergy Fever slide 27",
+ "def": "LOX: the lipoxygenase enzymes, named beside the COX enzymes in his background slide.",
+ "cite": "Sikazwe Allergy Cough Cold Flu slide 45",
  "src": "slide",
  "deck": "af",
  "prof": "Sikazwe",
@@ -651,7 +649,7 @@ GLOSSARY_TERMS.push(
   "arylalkanoic acid",
   "aryl alkanoic acids"
  ],
- "def": "The largest chemical class of NSAIDs (acetic and propionic acids), inhibiting COX-1 and COX-2. SAR: -COOH required, an α-CH3 raises potency, larger groups lower activity, S isomers are more active.",
+ "def": "The largest chemical class of NSAIDs (acetic and propionic acids), inhibiting COX-1 and COX-2. SAR: -COOH required, CH3 at X raises potency, larger X groups lower activity, S isomers are more active.",
  "cite": "Sikazwe Allergy Cough Cold Flu slide 58; Sikazwe Allergy Cough Cold Flu slide 62",
  "src": "slide",
  "deck": "af",
@@ -663,7 +661,6 @@ GLOSSARY_TERMS.push(
  "id": "sk4-propionic-acids",
  "term": "propionic acids",
  "also": [
-  "propionic acid",
   "propionic acid NSAIDs"
  ],
  "def": "Arylalkanoic acid NSAIDs such as ibuprofen and naproxen; the S isomer is the more potent.",
@@ -1092,14 +1089,14 @@ GLOSSARY_TERMS.push(
 },
 {
  "id": "sm4-local-anesthetics",
- "term": "local anesthetics",
+ "term": "Na+ channel blockers",
  "also": [
-  "local anesthetic",
-  "Na+ channel blockers",
   "Na+ channel blocker",
-  "sodium channel blockers"
+  "sodium channel blockers",
+  "sodium channel blocker",
+  "local anesthetic/Na+ channel blockers"
  ],
- "def": "Dr. Smith: Reduce sodium permeability by stabilizing the neuronal membrane, which blocks initiation and conduction of nerve impulses. Menthol (2 g) and camphor (over 10%) can be toxic. Dr. Sikazwe: SAR: basic amine, ester, amide or phenol link, aromatic group. Metabolism: ester and amide hydrolysis, N-dealkylation, N-OH. Toxicity: cardiovascular effects, methemoglobinemia (benzocaine).",
+ "def": "Dr. Smith: Local anesthetics: they reduce sodium permeability by stabilizing the neuronal membrane, which blocks initiation and conduction of nerve impulses. Menthol (2 g) and camphor (over 10%) can be toxic. Dr. Sikazwe: SAR: basic amine, ester, amide or phenol link, aromatic group. Metabolism: ester and amide hydrolysis, N-dealkylation, N-OH. Toxicity: cardiovascular effects, methemoglobinemia (benzocaine).",
  "cite": "Smith Cough Cold Allergy Fever slide 42; Smith Cough Cold Allergy Fever slide 44; Smith Cough Cold Allergy Fever slide 45; Sikazwe Allergy Cough Cold Flu slide 30; Sikazwe Allergy Cough Cold Flu slide 31",
  "src": "slide",
  "deck": "cc",
@@ -1109,7 +1106,7 @@ GLOSSARY_TERMS.push(
  "parts": [
   {
    "prof": "Smith",
-   "def": "Reduce sodium permeability by stabilizing the neuronal membrane, which blocks initiation and conduction of nerve impulses. Menthol (2 g) and camphor (over 10%) can be toxic.",
+   "def": "Local anesthetics: they reduce sodium permeability by stabilizing the neuronal membrane, which blocks initiation and conduction of nerve impulses. Menthol (2 g) and camphor (over 10%) can be toxic.",
    "cite": "Smith Cough Cold Allergy Fever slide 42; Smith Cough Cold Allergy Fever slide 44; Smith Cough Cold Allergy Fever slide 45",
    "src": "slide"
   },
@@ -1219,7 +1216,7 @@ GLOSSARY_TERMS.push(
   "phenethylamines",
   "phenethylamine"
  ],
- "def": "Dr. Smith: The sympathomimetic decongestant class of the oral α1 agonists (phenylephrine, pseudoephedrine), compared with the imidazolines. Dr. Sikazwe: Decongestant SAR: the phenethylamine gives α-receptor activity, a β-OH raises activity (R isomers more potent), an α-CH3 lengthens action by resisting MAO, and a two-carbon spacer is optimal.",
+ "def": "Dr. Smith: The sympathomimetic decongestant class of the oral α1 agonists (phenylephrine, pseudoephedrine), compared with the imidazolines. Dr. Sikazwe: Decongestant SAR: the phenethylamine gives α-receptor activity, an OH raises activity (R isomers more potent), a CH3 lengthens action by resisting MAO, and a two-carbon spacer is optimal.",
  "cite": "Smith Cough Cold Allergy Fever slide 3; Smith Cough Cold Allergy Fever slide 34; Sikazwe Allergy Cough Cold Flu slide 36",
  "src": "slide",
  "deck": "cc",
@@ -1235,7 +1232,7 @@ GLOSSARY_TERMS.push(
   },
   {
    "prof": "Sikazwe",
-   "def": "Decongestant SAR: the phenethylamine gives α-receptor activity, a β-OH raises activity (R isomers more potent), an α-CH3 lengthens action by resisting MAO, and a two-carbon spacer is optimal.",
+   "def": "Decongestant SAR: the phenethylamine gives α-receptor activity, an OH raises activity (R isomers more potent), a CH3 lengthens action by resisting MAO, and a two-carbon spacer is optimal.",
    "cite": "Sikazwe Allergy Cough Cold Flu slide 36",
    "src": "slide"
   }
@@ -1923,7 +1920,7 @@ GLOSSARY_TERMS.push(
 {
  "id": "am-motion-sickness",
  "term": "motion sickness",
- "def": "Dr. Lam: A syndrome on exposure to certain motion, thought to come from conflict between vestibular, visual and proprioceptive input. Nausea is the hallmark. First line: scopolamine patch. Dr. Smith: First generation antihistamines and anticholinergics treat it.",
+ "def": "Dr. Lam: A syndrome on certain motion, probably from conflicting vestibular, visual and proprioceptive input. Nausea is the hallmark; scopolamine patch is first line. Dr. Smith: Anticholinergics and first generation antihistamines treat it.",
  "cite": "Lam Allergic Reactions and Motion Sickness slide 7; Lam Allergic Reactions and Motion Sickness slide 8; Smith Cough Cold Allergy Fever slide 3; Smith Cough Cold Allergy Fever slide 6",
  "src": "slide",
  "deck": "am",
@@ -1933,13 +1930,13 @@ GLOSSARY_TERMS.push(
  "parts": [
   {
    "prof": "Lam",
-   "def": "A syndrome on exposure to certain motion, thought to come from conflict between vestibular, visual and proprioceptive input. Nausea is the hallmark. First line: scopolamine patch.",
+   "def": "A syndrome on certain motion, probably from conflicting vestibular, visual and proprioceptive input. Nausea is the hallmark; scopolamine patch is first line.",
    "cite": "Lam Allergic Reactions and Motion Sickness slide 7; Lam Allergic Reactions and Motion Sickness slide 8",
    "src": "slide"
   },
   {
    "prof": "Smith",
-   "def": "First generation antihistamines and anticholinergics treat it.",
+   "def": "Anticholinergics and first generation antihistamines treat it.",
    "cite": "Smith Cough Cold Allergy Fever slide 3; Smith Cough Cold Allergy Fever slide 6",
    "src": "slide"
   }
@@ -2383,5 +2380,17 @@ GLOSSARY_TERMS.push(
    'dz-methemoglobinemia', 'sk-cyp', 'sk-prodrug', 'sk-logp', 'sk-substrate'].forEach(function (id) {
     const t = GLOSSARY_TERMS.find(function (x) { return x.id === id; });
     if (t && [].concat(t.exam).indexOf(4) === -1) t.exam = [].concat(t.exam, 4);
+  });
+})();
+
+// An entry taught by more than one professor carries its text as the joined parts ("Dr. X: ..."), and its citation as the
+// joined set of the parts' citations, as the entries of glossary_data.js do (glossary_test.js checks it).
+(function () {
+  GLOSSARY_TERMS.forEach(t => {
+    if (!Array.isArray(t.parts) || t.parts.length < 2 || !/^(sm4|sk4|ar|am|cf)-/.test(t.id)) return;
+    t.def = t.parts.map(x => 'Dr. ' + x.prof + ': ' + x.def).join(' ');
+    const cites = [];
+    t.parts.forEach(x => String(x.cite).split('; ').forEach(c => { if (c && !cites.includes(c)) cites.push(c); }));
+    t.cite = cites.join('; ');
   });
 })();
