@@ -346,6 +346,25 @@ const SLIDE_UI = (() => {
 
   /* Reference, Tell apart, Guides, Atlas: an enclosing element with a row in SLIDES.sections (a
      guide section, an Atlas board), else the heading above */
+  /* a structure strip's cell: which deck its structure is from. The cell carries the Atlas drawing, whose
+     aria-label is the item's name; the item's meta.deck (DPAW, OOO, ACCF) is a name in SLIDES.names. A name
+     drawn on boards of two decks (salicylic acid: DPAW and ACCF) takes the question's own deck when it is one
+     of them. */
+  let stripMap = null;
+  function stripDeck(cell, own){
+    if (!cell || typeof ATLAS === 'undefined' || !ATLAS.boards || !ATLAS.FG) return null;
+    if (!stripMap) {
+      stripMap = {};
+      const idOf = s => { const n = (SLIDES.names || []).find(r => r[0] === s); return n && D[n[1]] ? n[1] : null; };
+      ATLAS.boards.forEach(b => (b.sections || []).forEach(sec => (sec.items || []).forEach(it => {
+        const m = /aria-label="([^"]*)"/.exec(ATLAS.FG[it.plain] || ''), d = it.meta && idOf(it.meta.deck);
+        if (m && d) (stripMap[m[1]] = stripMap[m[1]] || []).indexOf(d) < 0 && stripMap[m[1]].push(d);
+      })));
+    }
+    const svg = cell.querySelector('.cmpfig svg[aria-label]'), c = svg ? stripMap[svg.getAttribute('aria-label')] : null;
+    if (!c || !c.length) return null;
+    return c.length === 1 ? c[0] : (c.find(d => (own || []).indexOf(d) >= 0) || c[0]);
+  }
   function sectionCtx(el, view){
     let r;
     for (let a = el; a && a !== view && !r; a = a.parentElement) if (a.id) r = P.sectionDeck(a.id);
@@ -483,7 +502,11 @@ const SLIDE_UI = (() => {
     // a structure strip in an explanation ("The structures side by side"): its captions are the Atlas notes, which
     // cite Dr. Sikazwe's deck whatever deck the question is filed under (the row "at-", as on the Atlas tab)
     const strip = !!unit.closest('.cmpcell');
-    if (strip) { const at = P.sectionDeck('at-') || {decks: []}; ctx.decks = at.decks; ctx.sun = at.sun || null; ctx.prof = null; }
+    if (strip) {
+      // the deck of the structure in this cell (the Atlas item's deck: DPAW, OOO or ACCF), else the row "at-"
+      const at = P.sectionDeck('at-') || {decks: []}, d = stripDeck(unit.closest('.cmpcell'), ctx.decks);
+      ctx.decks = d ? [d] : at.decks; ctx.sun = at.sun || null; ctx.prof = null;
+    }
     // a figure caption: the one deck it names; a table cell: the one deck its column heading names
     const cap = strip ? null : unit.closest('figcaption');
     if (cap) { const d = P.decksNamed(txt(cap)); if (d.length === 1) ctx.decks = d; }

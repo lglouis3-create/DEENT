@@ -218,8 +218,12 @@ const cmpNames = q => {
 const fgTell = k => { const it = ATLAS && ATLAS.item ? ATLAS.item(k) : null; if (!it) return ''; const plain = String(it.t).replace(/<[^>]+>/g, ''), stop = plain.search(/[.!?]/); return decode(stop > 0 ? plain.slice(0, stop + 1) : plain); };
 const fgName = k => { const it = ATLAS && ATLAS.item ? ATLAS.item(k) : null; return it ? decode(String(it.n).replace(/<[^>]+>/g, '')) : ''; };
 // a caption is the group's name (<b>, may cite a slide: "distractor on slide 68") and the note: both are read
-const stripOf = q => { const names = cmpNames(q); return names.length < 2 ? [] : names.reduce((a, k) => a.concat([fgName(k), fgTell(k)]), []); };
 const atlasRow = P.sectionDeck('at-') || {decks: []}, atlasCtx = {decks: atlasRow.decks, sun: atlasRow.sun || null};
+// a strip cell's deck is its structure's deck: the Atlas item's meta.deck (DPAW, OOO, ACCF), a name in SLIDES.names;
+// slide_ui.js stripDeck finds the item from the cell (its drawing's name and its note)
+const atlasIdOf = s => { const n = S.names.find(r => r[0] === s); return n && D[n[1]] ? n[1] : null; };
+const stripCtx = k => { const it = ATLAS && ATLAS.item ? ATLAS.item(k) : null, d = it && it.meta && atlasIdOf(it.meta.deck);
+  return d ? {decks: [d], sun: atlasCtx.sun} : atlasCtx; };
 
 /* questions: the source line, then what the page shows with it after the answer; the place is
    the deck the source line names first */
@@ -233,7 +237,8 @@ for (const q of QUESTIONS) {
   (q.pairs || []).forEach((p, i) => add('Question explanation', q.id + ' pair ' + (i + 1), p.why, ctx, {kind: 'pair', key: q.id}));
   // the structure strip of an answered multiple-choice question ("The structures side by side"): its captions
   // are the Atlas notes, so their place is the Atlas's (the row "at-"), whatever deck the question is filed under
-  if (!q.type && q.teach) stripOf(q).forEach((t, i) => add('Question explanation', q.id + ' structure ' + (i + 1), t, atlasCtx, {kind: 'strip', key: q.id}));
+  if (!q.type && q.teach) { const ks = cmpNames(q); if (ks.length >= 2) ks.forEach((k, j) => [fgName(k), fgTell(k)].forEach((t, h) =>
+    add('Question explanation', q.id + ' structure ' + (2 * j + h + 1), t, stripCtx(k), {kind: 'strip', key: q.id}))); }
 }
 // a source line that cites one of Dr. Lam's handouts declares no deck (a bare number could be either); counted, not a failure
 const qNoDeck = QUESTIONS.filter(q => !ctxOfQ[q.id].decks.length && !ctxOfQ[q.id].handout);
@@ -396,17 +401,18 @@ if (DL) {
   // the targets it reads from Reference "Drug targets": their chips carry the row's cite
   try { const T = DL.parseTargets(g('REFERENCE_HTML')); Object.entries(T).forEach(([id, t]) => (t.parts || []).forEach(p => add('Drug list', id + ' source chip', chip(p), {decks: [], chart: true}))); } catch (e) {}
 }
-/* Atlas: every board is Dr. Sikazwe's deck (the row "at-"); the page builds the tile lines from
+/* Atlas: every board is one of Dr. Sikazwe's decks (rows "at-c-" OOO, "at-k-" ACCF, "at-" DPAW); the page builds the tile lines from
    these fields, so this pass reads the fields and slide_test.js reads the tiles themselves */
 if (ATLAS) {
-  const at = P.sectionDeck('at-x') || {decks: []}, ctx = {decks: at.decks, sun: at.sun};
+  // each board takes its own row: at-c- (OOO), at-k- (ACCF), else at- (DPAW)
+  const ctxOfBoard = b => { const at = P.sectionDeck('at-' + (b.id || 'x')) || {decks: []}; return {decks: at.decks, sun: at.sun}; };
   const skipKey = /^(svg|smiles|mol|path|d|img|key|id|k)$/i;
-  const walk = (v, w) => {
+  const walk = (v, w, ctx) => {
     if (typeof v === 'string') { if (!/<svg|<path|^M[\d .,-]+/.test(v)) add('Atlas', w, v, ctx); }
-    else if (Array.isArray(v)) v.forEach(x => walk(x, w));
-    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (!skipKey.test(k) && typeof x !== 'function') walk(x, w);
+    else if (Array.isArray(v)) v.forEach(x => walk(x, w, ctx));
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (!skipKey.test(k) && typeof x !== 'function') walk(x, w, ctx);
   };
-  (ATLAS.boards || []).forEach(b => walk(b, 'board ' + (b.id || b.title || '')));
+  (ATLAS.boards || []).forEach(b => walk(b, 'board ' + (b.id || b.title || ''), ctxOfBoard(b)));
 }
 /* walkthroughs: the player's text is spoken and shown as it is; it is not one of the linked
    places, so this only reports whether any of it cites a slide */

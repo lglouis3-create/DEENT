@@ -498,7 +498,7 @@ QUESTIONS.push(
  stem:"Which error is the most common cause of death in anaphylaxis?",
  options:[
   {t:"Giving epinephrine IM instead of IV in the hospital", correct:false, why:"Epinephrine is given IM, not IV, so IM is correct, not the fatal error; the error is delaying the right dose (slide 3)."},
-  {t:"Not giving epinephrine at the right time and dose", correct:true, why:"Slide 3 gives this as the most common cause of death."},
+  {t:"Not giving epinephrine at the right time and dose", correct:true, why:"Failing to give epinephrine at the right time and dose is the most common cause of death in anaphylaxis (slide 3)."},
   {t:"Giving diphenhydramine before famotidine in the hospital", correct:false, why:"The order of the antihistamines is not ranked; the most common fatal error is not giving epinephrine at the right time and dose (slide 3)."},
   {t:"Giving a corticosteroid after the epinephrine dose", correct:false, why:"A corticosteroid after epinephrine reduces biphasic reactions and is not the fatal error; the error is delaying epinephrine (slides 3-4)."},
  ],
@@ -642,7 +642,7 @@ QUESTIONS.push(
  tags:["hard", "two-facts"], source:'slide',
  stem:"Which dosing schedule matches meclizine for motion sickness?",
  options:[
-  {t:"25 to 50 mg 1 hour before travel, then daily as needed", correct:true, why:"Slide 9 gives this schedule for meclizine."},
+  {t:"25 to 50 mg 1 hour before travel, then daily as needed", correct:true, why:"Meclizine is 25 to 50 mg about 1 hour before travel, then once daily as needed (slide 9)."},
   {t:"25 mg 30 to 60 minutes before travel, then every 12 hours as needed", correct:false, why:"Dosing 25 mg before travel then every 12 hours is promethazine's schedule; meclizine is 25 to 50 mg once daily (slide 9)."},
   {t:"50 to 100 mg 30 to 60 minutes before travel, then every 4 to 6 hours as needed", correct:false, why:"Dosing 50 to 100 mg every 4 to 6 hours is dimenhydrinate's schedule; meclizine is 25 to 50 mg once daily (slide 9)."},
   {t:"25 to 50 mg 30 to 60 minutes before travel, then every 4 to 6 hours as needed", correct:false, why:"Dosing 25 to 50 mg every 4 to 6 hours is diphenhydramine's schedule; meclizine is 25 to 50 mg once daily (slide 9)."},
@@ -657,7 +657,7 @@ QUESTIONS.push(
   {t:"25 to 50 mg 1 hour before travel, then daily as needed", correct:false, why:"Dosing 25 to 50 mg once daily is meclizine's schedule; promethazine is 25 mg before travel then every 12 hours (slide 9)."},
   {t:"50 to 100 mg 30 to 60 minutes before travel, then every 4 to 6 hours as needed", correct:false, why:"Dosing 50 to 100 mg every 4 to 6 hours is dimenhydrinate's schedule; promethazine is 25 mg every 12 hours (slide 9)."},
   {t:"25 to 50 mg 30 to 60 minutes before travel, then every 4 to 6 hours as needed", correct:false, why:"Dosing 25 to 50 mg every 4 to 6 hours is diphenhydramine's schedule; promethazine is 25 mg every 12 hours (slide 9)."},
-  {t:"25 mg 30 to 60 minutes before travel, then every 12 hours as needed", correct:true, why:"Slide 9 gives this schedule for promethazine."},
+  {t:"25 mg 30 to 60 minutes before travel, then every 12 hours as needed", correct:true, why:"Promethazine is 25 mg 30 to 60 minutes before travel, then every 12 hours as needed (slide 9)."},
  ],
  teach:"Promethazine is Rx and indicated from 2 years.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 9"},

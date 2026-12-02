@@ -178,7 +178,7 @@ QUESTIONS.push(
  stem:"Which duration class describes symptoms that occur only on exposure to an allergen that is not part of the person's environment, such as a cat at a friend's house?",
  options:[
   {t:"Intermittent", correct:false, why:"Intermittent AR is defined by days per week or weeks of symptoms, not by exposure away from home (slide 4)."},
-  {t:"Episodic", correct:true, why:"Slide 4 defines episodic AR this way."},
+  {t:"Episodic", correct:true, why:"Episodic AR is symptoms on exposure to an allergen outside the person's environment, such as a cat at a friend's house (slide 4)."},
   {t:"Persistent", correct:false, why:"Persistent AR is more than 4 days a week and more than 4 weeks, not exposure away from home (slide 4)."},
   {t:"Perennial", correct:false, why:"Perennial AR is defined by year-round environmental allergens, not by a single away-from-home exposure (slide 3)."},
  ],
@@ -227,7 +227,7 @@ QUESTIONS.push(
  options:[
   {t:"They block H1 receptors on nasal mucosal cells", correct:false, why:"H1 blockade on mucosal cells is the antihistamine mechanism; the steroids act by inhibiting many cell types and mediators (slide 5)."},
   {t:"They stabilize mast cells before allergen exposure", correct:false, why:"Mast cell stabilization before exposure is cromolyn's mechanism; the steroids inhibit many cell types and mediators (slide 5)."},
-  {t:"They inhibit multiple cell types and mediators", correct:true, why:"Slide 5 gives this as the reason."},
+  {t:"They inhibit multiple cell types and mediators", correct:true, why:"Intranasal corticosteroids inhibit many cell types and mediators, which makes them the most effective class for nasal symptoms (slide 5)."},
   {t:"They constrict the swollen nasal blood vessels", correct:false, why:"Vasoconstriction of swollen vessels is the decongestant effect; the steroids inhibit many cell types and mediators (slides 5 and 8)."},
  ],
  teach:"INS are the most effective for itching, rhinitis, sneezing and congestion because they inhibit multiple cell types and mediators.",
@@ -587,7 +587,7 @@ QUESTIONS.push(
  options:[
   {t:"Blockade of H1 and H2 receptors on blood vessels and skin", correct:false, why:"H1 and H2 blockade is the mechanism of diphenhydramine and famotidine; epinephrine stimulates alpha and beta receptors and curbs mast cell mediator release (slide 3)."},
   {t:"Beta-2 stimulation alone, relaxing bronchial smooth muscle", correct:false, why:"Beta-2 stimulation alone is incomplete; epinephrine stimulates both beta and alpha receptors and reduces mast cell mediator release (slide 3)."},
-  {t:"Alpha and beta stimulation; less mast cell mediator release", correct:true, why:"Slide 3 gives this mechanism."},
+  {t:"Alpha and beta stimulation; less mast cell mediator release", correct:true, why:"Epinephrine stimulates both alpha and beta receptors and reduces mast cell mediator release (slide 3)."},
   {t:"Alpha vasoconstriction alone with no effect on mast cells", correct:false, why:"Alpha vasoconstriction alone is incomplete; epinephrine acts at both receptor types and inhibits mediator release (slide 3)."},
  ],
  teach:"Epinephrine: alpha and beta receptor stimulation plus inhibition of mast cell and basophil mediator release.",
@@ -681,7 +681,7 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"What conflict is thought to cause motion sickness?",
  options:[
-  {t:"A conflict among vestibular, visual and other proprioceptive systems", correct:true, why:"Slide 7 gives this as the thought cause; the pathogenesis is poorly understood."},
+  {t:"A conflict among vestibular, visual and other proprioceptive systems", correct:true, why:"Motion sickness is thought to arise from a conflict among the vestibular, visual and other proprioceptive systems; the pathogenesis is poorly understood (slide 7)."},
   {t:"A conflict between the inner ear and the heart rate during motion", correct:false, why:"A conflict involves the vestibular, visual and other proprioceptive systems, not the inner ear and heart rate (slide 7)."},
   {t:"A conflict between the nausea and vomiting centers of the brain", correct:false, why:"A conflict involves the vestibular, visual and proprioceptive systems, not the nausea and vomiting centers (slide 7)."},
   {t:"A conflict between hearing and balance in the inner ear", correct:false, why:"A conflict involves the vestibular, visual and proprioceptive systems, not just hearing and balance in the inner ear (slide 7)."},
@@ -741,7 +741,7 @@ QUESTIONS.push(
  tags:["foundation", "recall", "dose"], source:'slide',
  stem:"When should a scopolamine patch be applied before travel, and how often changed?",
  options:[
-  {t:"At least 4 hours before travel, then every 72 hours as needed", correct:true, why:"Slide 9 gives this schedule."},
+  {t:"At least 4 hours before travel, then every 72 hours as needed", correct:true, why:"The scopolamine patch is applied at least 4 hours before travel and changed every 72 hours as needed (slide 9)."},
   {t:"At least 1 hour before travel, then every 24 hours as needed", correct:false, why:"The patch goes on at least 4 hours before travel and is changed every 72 hours, not 1 hour before and every 24 hours (slide 9)."},
   {t:"At least 4 hours before travel, then every 12 hours as needed", correct:false, why:"The patch is changed every 72 hours, not every 12 hours, applied at least 4 hours before travel (slide 9)."},
   {t:"At least 30 minutes before travel, then every 48 hours as needed", correct:false, why:"The patch goes on at least 4 hours before travel and is changed every 72 hours, not 30 minutes before and every 48 hours (slide 9)."},
