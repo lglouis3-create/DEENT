@@ -92,7 +92,8 @@ const ready = p => p.waitForFunction(() => typeof show === 'function' && typeof 
 const TABS = ['guide', 'tell', 'ref'];
 const NAMES = {guide: 'Guides', tell: 'Tell apart', ref: 'Reference'};
 // "1:false 2:false 3:true": the folders of a tab and whether each is open
-const st = (p, v) => p.evaluate(v => [...document.querySelectorAll(`#v-${v} > .rfold`)].map(f => f.dataset.exam + ':' + f.open).join(' '), v);
+// the Exam 4 folder (Guides, since 2026-12-02) is outside these checks, which follow Exams 1 to 3
+const st = (p, v) => p.evaluate(v => [...document.querySelectorAll(`#v-${v} > .rfold`)].filter(f => f.dataset.exam !== '4').map(f => f.dataset.exam + ':' + f.open).join(' '), v);
 const stored = p => p.evaluate(() => localStorage.getItem(EXAMFOLD_UI.key()));
 // a tap on a tab of the strip. wide_ui.js slides the strip away while the page rests scrolled down; at the top of the
 // page it is always shown, so the page goes there first (opening a tab does the same).
