@@ -540,7 +540,7 @@ const DRUGLIST_UI = (() => {
     calc: 'Calcineurin inhibitor', lube: 'Ocular lubricant', steroid: 'Steroid', lfa: 'LFA-1 antagonist', nach: 'Nicotinic ACh receptor agonist'};
   const SHORT_ID = {'ey-timolol-dorz': 'CAI / beta-blocker', 'ey-timolol-brim': 'Alpha-2 agonist / beta-blocker', 'ey-brinz-brim': 'CAI / alpha-2 agonist', 'ey-lat-netars': 'ROCK inhibitor + prostaglandin analog'};
   const SUBS_EYE = {comb: 'Combination eye prescriptions'};
-  const defaultExam = () => { try { return COURSE.activeExam === 'exam3' ? '3' : '12'; } catch (e) { return '3'; } };
+  const defaultExam = () => { try { return COURSE.activeExam === 'exam3' ? '3' : COURSE.activeExam === 'exam4' ? 'all' : '12'; } catch (e) { return '3'; } };   // Exam 4 is cumulative: every drug
   const dermArea = d => (CATS_DERM.find(c => c.pages.includes(d.page)) || CATS_DERM[CATS_DERM.length - 1]).id;
   const oneLine = t => String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
   let ITEMS = null;
