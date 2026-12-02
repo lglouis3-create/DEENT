@@ -36,7 +36,7 @@ QUESTIONS.push(
  tags:["hard", "case", "two-facts"], source:'both',
  stem:"A pregnant woman was diagnosed with allergic rhinitis years ago, and her obstetrician has approved a nonprescription product. Can she be treated at the pharmacy?",
  options:[
-  {t:"Yes, since she is diagnosed and her provider approved it", correct:true, why:"Slide 3: pregnant or lactating women are excluded unless already diagnosed with AR and the provider approved a nonprescription product."},
+  {t:"Yes, as she is diagnosed and her provider agreed", correct:true, why:"Slide 3: pregnant or lactating women are excluded unless already diagnosed with AR and the provider approved a nonprescription product."},
   {t:"No, since pregnancy excludes self-care in every case", correct:false, why:"Slide 3 makes an exception for a diagnosed patient whose provider approved a nonprescription product."},
   {t:"Only once the first trimester has ended", correct:false, why:"The first-trimester limit is for pseudoephedrine (slide 9), not for self-care as a whole."},
   {t:"Only with saline, since no drug is allowed", correct:false, why:"Saline is safe in pregnancy (slide 5), but slides 6 and 7 also list drugs that are safe or preferred, such as budesonide and loratadine."},
@@ -82,7 +82,7 @@ QUESTIONS.push(
 
 {id:"LAN-006", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"follow", concept:"lan-006-seek-sata", multi:true,
  tags:["hard", "case"], source:'slide',
- stem:"At follow up, a patient treating allergic rhinitis with nonprescription products reports the findings below. Which call for medical attention? Select all that apply.",
+ stem:"At follow up, a patient treating allergic rhinitis with nonprescription products reports these findings. Which call for medical attention? Select all that apply.",
  options:[
   {t:"New wheezing and shortness of breath", correct:true, why:"Slide 15 lists symptoms of asthma, wheezing or shortness of breath."},
   {t:"Coughing up phlegm, short of breath", correct:true, why:"Slide 15 lists symptoms of COPD: coughing up phlegm and shortness of breath."},
@@ -123,7 +123,7 @@ QUESTIONS.push(
   {t:"A woman with hyperthyroidism", correct:true, why:"Slide 10: hyperthyroidism, raised blood pressure; use with caution."},
   {t:"A man with diabetes mellitus", correct:true, why:"Slide 10: diabetes, raised blood pressure and blood sugar; use with caution."},
   {t:"A woman with glaucoma", correct:true, why:"Slide 10: elevated intraocular pressure or glaucoma, raised eye pressure; use with caution."},
-  {t:"A man whose blood pressure is 124/78 on treatment", correct:false, why:"She said guidelines allow it if hypertension is controlled; slide 10 lists uncontrolled hypertension, above 140/90 (12/01 lecture)."},
+  {t:"A man with controlled BP of 124/78", correct:false, why:"She said guidelines allow it if hypertension is controlled; slide 10 lists uncontrolled hypertension, above 140/90 (12/01 lecture)."},
  ],
  teach:"Caution: uncontrolled hypertension (>140/90), heart disease, diabetes, hyperthyroidism, glaucoma, BPH.",
  cite:"AllergicRhinitis.pdf slide 10; T@83412 12/01"},
@@ -132,7 +132,7 @@ QUESTIONS.push(
  tags:["hard", "case", "two-facts"], source:'both',
  stem:"A 50-year-old with hyperthyroidism and diabetes has a blocked nose from allergic rhinitis and wants a decongestant. Which choice fits best?",
  options:[
-  {t:"Oxymetazoline for no more than a few days", correct:true, why:"She said these cautions are mainly for the oral product and to use an intranasal one, which is minimally absorbed (12/01 lecture); keep it short to avoid rebound (slide 9)."},
+  {t:"Oxymetazoline, for a few days only", correct:true, why:"She said these cautions are mainly for the oral product and to use an intranasal one, which is minimally absorbed (12/01 lecture); keep it short to avoid rebound (slide 9)."},
   {t:"Pseudoephedrine 60 mg every 4–6 hours", correct:false, why:"Slide 10: oral pseudoephedrine needs caution in hyperthyroidism and diabetes, raising blood pressure and blood sugar."},
   {t:"Oxymetazoline twice daily for 2 weeks", correct:false, why:"Two weeks is past the 3–5 day limit and risks rhinitis medicamentosa (slides 8–9)."},
   {t:"Cetirizine, since it clears congestion", correct:false, why:"Oral antihistamines are less effective for congestion (slide 7); she said they do not help it (12/01 lecture)."},
@@ -166,9 +166,9 @@ QUESTIONS.push(
 
 {id:"LAN-013", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"crom", concept:"lan-013-crom-groups",
  tags:["recall", "fact"], source:'both',
- stem:"Which statement about cromolyn sodium nasal spray is correct?",
+ stem:"A mother asks about cromolyn nasal spray for her 3-year-old, whose allergic rhinitis the pediatrician diagnosed. Which counseling point fits?",
  options:[
-  {t:"It can be used in children 2 years and older", correct:true, why:"Slide 10 lists children 2 years and older and pregnancy as safe; she said it is used in pregnant women and children (12/01 lecture)."},
+  {t:"It is used in children aged 2 and up", correct:true, why:"Slide 10 lists children 2 years and older and pregnancy as safe; she said it is used in pregnant women and children (12/01 lecture)."},
   {t:"It is taken as needed when symptoms flare", correct:false, why:"Slide 10: 1 spray in each nostril 3–6 times a day, no PRN."},
   {t:"It relieves symptoms within 15 minutes", correct:false, why:"Fifteen minutes is the intranasal antihistamine onset (slide 8); cromolyn takes days to weeks (slide 10)."},
   {t:"It is avoided throughout pregnancy", correct:false, why:"Slide 10 lists cromolyn as safe in pregnancy."},
