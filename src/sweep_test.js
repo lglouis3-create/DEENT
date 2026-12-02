@@ -43,6 +43,9 @@ const check = (ok, name, info) => { if (ok) { pass++; } else { fail++; console.l
             if (!hub && !inQuiz) { out.bad.push(id + ' (nothing opened, view ' + VIEW + ')'); continue; }
             out.opened++;
             if (hub) {
+              // the page must be what the reader sees: no Start block above it, its title near the top of the window
+              const top = hub.getBoundingClientRect().top;
+              if (document.querySelector('#v-topics #startflow') || top > 400 || top < -50) out.vis = (out.vis || []).concat(id + ' (top ' + Math.round(top) + (document.querySelector('#v-topics #startflow') ? ', Start block still shown' : '') + ')');
               const go = hub.querySelector('[data-hub-start="check"], [data-hub-start="challenge"], #hub-check button, #hub-challenge button');
               const btns = [...hub.querySelectorAll('#hub-check button, #hub-challenge button')].filter(x => !x.disabled);
               if (!btns.length) { out.qbad.push(id + ' (no start button)'); continue; }
@@ -57,6 +60,7 @@ const check = (ok, name, info) => { if (ok) { pass++; } else { fail++; console.l
     });
     check(r.chips >= 4 && r.profs >= 8, `${w} px: the sweep covered every Study-for chip and professor`, {chips: r.chips, profs: r.profs});
     check(r.opened > 150 && !r.bad.length, `${w} px: every topic row opens its page or quiz (${r.opened} opened)`, r.bad);
+    check(!(r.vis || []).length, `${w} px: every topic page is on screen at the top, with the Start block gone`, (r.vis || []).slice(0, 5));
     check(!r.qbad.length, `${w} px: every topic page starts its questions`, r.qbad);
     check(!errs.length, `${w} px: no page error`, errs.slice(0, 3));
     await ctx.close();

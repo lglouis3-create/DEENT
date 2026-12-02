@@ -4,7 +4,7 @@
    Slide 36 (the decongestant SAR) is the last slide of part 1; slides 34-36 are the first three slides of the decongestant block, so the
    second writer should start at slide 37 and may ask about the decongestant SAR only as a build on KA items. */
 TOPIC_DECKS.push(
-  {id:'ska', exam:4, name:'Allergy, cough, cold and fever chemistry, part 1 (Dr. Sikazwe)', file:'f26DEENTACCFlu-FPImc.pdf', when:'Exam 4 (Dr. Sikazwe)',
+  {id:'ska', exam:4, name:'Allergy, cough, cold and fever chemistry, part 1 (Dr. Sikazwe)', file:'Dr. Sikazwe: allergy, cough and cold chemistry', when:'taught 11/30 and 12/01 (Exam 4)',
    topics:['ka-hist', 'ka-h1', 'ka-g1', 'ka-g2', 'ka-mast', 'ka-cough', 'ka-la', 'ka-decon']});
 
 TOPICS.push(

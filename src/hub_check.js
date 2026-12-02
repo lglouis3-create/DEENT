@@ -70,7 +70,8 @@ TOPICS.forEach(t => { const e = examOf(t.id) || '?'; (per[e] = per[e] || {topics
 Object.keys(per).sort().forEach(e => console.log(`  Exam ${e}: ${per[e].mapped} of ${per[e].topics} topics have a hub`));
 const noHub = TOPICS.filter(t => !HUB_DATA[t.id]).map(t => t.id);
 console.log('  no hub: ' + (noHub.join(', ') || 'none'));
-check(noHub.every(id => OPTIONAL.has(id)), 'every topic has a hub except optional topics', noHub.filter(id => !OPTIONAL.has(id)).join(', '));
+// Exam 4 topics with no Guides pages yet open a page with only the question steps (hub_ui.js has(), 2026-12-02)
+check(noHub.every(id => OPTIONAL.has(id) || examOf(id) === 4), 'every topic of Exams 1-3 has a hub except optional topics (Exam 4 topics without reading open with their questions)', noHub.filter(id => !OPTIONAL.has(id) && examOf(id) !== 4).join(', '));
 // documented exceptions (topic -> reason)
 const NO_LEARN = {};   // none: every Exam 3 topic has a Learn piece
 const FEW_CHECK = 'every question of the topic carries a challenge tag (case, two-facts, reasoning, reverse, exam-style or numbers), so the single-fact set is smaller than 4 under the level rule of the brief';

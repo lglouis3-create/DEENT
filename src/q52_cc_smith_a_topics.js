@@ -3,7 +3,7 @@
    Deck: CoughColdAllergyFever2026Students.pdf slides 1-37 (slide N = PDF page); the antitussives, expectorants, mucolytics and the fever and pain drugs start at slide 38 and belong to the second Smith writer.
    Transcript: DEENT_Lecture_11.24_transcript.txt, characters 0 to about 61,800 (T@n = character offset). */
 TOPIC_DECKS.push(
-  {id:'sca', exam:4, name:'Allergy and decongestant drugs, part 1 (Dr. Smith)', file:'CoughColdAllergyFever2026Students.pdf', when:'taught 11/24 (Exam 4)',
+  {id:'sca', exam:4, name:'Allergy and decongestant drugs, part 1 (Dr. Smith)', file:'Dr. Smith: allergy and decongestant drugs', when:'taught 11/24 (Exam 4)',
    topics:['sa-hist', 'sa-ah', 'sa-gen', 'sa-mc', 'sa-lt', 'sa-dec']});
 
 TOPICS.push(

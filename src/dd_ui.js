@@ -30,9 +30,11 @@
       if (empty) { blank++; lines.push(`<p>Blank ${i + 1}: choose an answer first.</p>`); return; }
       const ok = v === norm(s.dataset.ans); if (ok) right++;
       s.classList.add(ok ? 'ok' : 'bad');
-      lines.push(`<p><span class="${ok ? 'ok' : 'bad'}">Blank ${i + 1}: ${ok ? 'right' : 'not quite'}.</span> ${ok || reveal ? 'Answer: ' + s.dataset.ans + '. ' : ''}${s.dataset.why ? s.dataset.why : ''}</p>`);
+      // a wrong choice gets no reason (the reason names the answer); Show answers gives every answer with its reason
+      if (reveal) lines.push(`<p><b>Blank ${i + 1}: ${s.dataset.ans}.</b> ${s.dataset.why || ''}</p>`);
+      else lines.push(ok ? `<p><span class="ok">Blank ${i + 1}: right.</span> ${s.dataset.why || ''}</p>` : `<p><span class="bad">Blank ${i + 1}: not quite.</span> Choose again, or use Show answers.</p>`);
     });
-    if (out) out.innerHTML = (blank === sels.length ? '' : `<p><b>${right} of ${sels.length} right.</b></p>`) + lines.join('');
+    if (out) out.innerHTML = (reveal ? '<p><b>The answers:</b></p>' : (blank === sels.length ? '' : `<p><b>${right} of ${sels.length} right.</b></p>`)) + lines.join('');
   }
   document.addEventListener('click', ev => {
     const b = ev.target && ev.target.closest ? ev.target.closest('.g2-dd-go,.g2-dd-show') : null; if (!b) return;

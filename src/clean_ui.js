@@ -50,7 +50,7 @@
     // tidy: repeated words from a date and a code that both named the lecture
     v = v.replace(/\b(lectures?)\s+lecture\b/gi, '$1')
          .replace(/\blecture(?:\s*[;,]\s*|\s+and\s+)lecture\b(?!\s+\d)/gi, 'lecture')
-         .replace(/(\blecture \d{1,2}\/\d{1,2})(?:\s*(?:[;,]|and)\s*\1)+/g, '$1')
+         .replace(/(\blecture \d{1,2}\/\d{1,2})(?:\s*(?:[;,]|and)?\s*\1)+/g, '$1')   // also 'lecture 11/18 lecture 11/18'
          .replace(/\blecture\s+lecture\b/gi, 'lecture')
          .replace(/\blecture\s*\((?:recording ends|end of recording)\)/gi, 'lecture')
          .replace(/,\s*lecture\s*(?=,)/g, '')

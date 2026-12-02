@@ -3,9 +3,9 @@
    Lam_AllergicReactions_MotionSickness.pdf (10 pages; handout-style with her learning objectives; page 5 is two epinephrine device pictures, page 11 does not exist).
    No transcript exists for these lectures, so every question is from the slides alone (source 'slide'). The date she taught them is not known to the writer. */
 TOPIC_DECKS.push(
-  {id:'lna', exam:4, name:'Allergic rhinitis (Dr. Lam)', file:'AllergicRhinitis.pdf', when:'taught 11/24 (Exam 4)',
+  {id:'lna', exam:4, name:'Allergic rhinitis (Dr. Lam)', file:'Dr. Lam: allergic rhinitis', when:'taught 12/01 (Exam 4)',
    topics:['la-ar-patho', 'la-ar-assess', 'la-ar-nondrug', 'la-ar-ins', 'la-ar-other', 'la-ar-plan', 'la-ar-follow']},
-  {id:'lnb', exam:4, name:'Allergic reactions and motion sickness (Dr. Lam)', file:'Lam_AllergicReactions_MotionSickness.pdf', when:'taught 11/24 (Exam 4)',
+  {id:'lnb', exam:4, name:'Allergic reactions and motion sickness (Dr. Lam)', file:'Dr. Lam: allergic reactions and motion sickness', when:'scheduled 12/03 (Exam 4)',
    topics:['la-ah-present', 'la-ah-treat', 'la-ah-couns', 'la-ms-patho', 'la-ms-plan']});
 
 TOPICS.push(
