@@ -10,7 +10,8 @@
    - Budesonide (Rhinocort Allergy) is printed "Rx" on slide 6; Dymista is printed "OTC ... Rx-Dysmista" on slide 8; the OTC or Rx status of both is not asked.
    - Slide 9 pseudoephedrine pregnancy cell ("must avoid during the 1st trimester; not recommended for congestion treatment") and oxymetazoline "2-3 drops": only the first trimester avoidance is asked.
    - Slides 11-12 print "Persistent Mild AR" twice; her 12/01 lecture settles it: persistent moderate-severe is an intranasal steroid plus an intranasal antihistamine (T@90967 12/01). Slide 15 fluticasone case: the slide gives no keyed problem and she did not discuss it on 12/01, so only the timing is asked.
-   - 12/01 lecture (src/decks/DEENT_Lecture_12.01_transcript.txt): she said she will not test pathophysiology (T@52310), the intranasal steroid age cutoffs (T@69406), the HIV drug interaction (T@70567) and the itching after stopping an antihistamine (T@72964); LA1-001..004, 022, 023 and 028 are lowYield. Montelukast ages versus Dr. Smith were not addressed (she called it a last line agent, T@87388): still not keyed.
+   - 12/01 lecture (src/decks/DEENT_Lecture_12.01_transcript.txt): she said she will not test pathophysiology (T@52310), the intranasal steroid age cutoffs (T@69406), the HIV drug interaction (T@70567) and the itching after stopping an antihistamine (T@72964); LA1-001..004, 022, 023 and 028 are lowYield, and LA1-033 (eye drops: she is not focusing on them, T@77307 12/01).
+   Second review 2026-12-02: LA1-037 and LA1-041 removed as duplicates (kept: LC1-050, LT-023); LA1-022 key is now budesonide; options rebalanced so the key does not stand out. Montelukast ages versus Dr. Smith were not addressed (she called it a last line agent, T@87388): still not keyed.
    - Slide 16 is a link to an algorithm and holds no content; slide 10 practice question 2 (scopolamine counseling) has no option that matches slide 9, so it is not used.
    Facts not asked: skin eruption with antihistamines, lactation and elderly comments, the sneezing, cough and loss of taste rows of the symptom table, immunotherapy details (FYI), the MTP category rows other than the domains and duplicate therapy. */
 
@@ -68,9 +69,9 @@ QUESTIONS.push(
  stem:"What is the allergic salute?",
  options:[
   {t:"An upward swipe of the nose tip with the palm", correct:true, why:"Slide 2 defines the allergic salute as an upward swipe of the tip of the nose with the palm of the hand."},
-  {t:"A horizontal crease just above the nose", correct:false, why:"Slide 2 calls this the allergic crease, a result of the salute."},
-  {t:"Darkening of the skin around the eyes", correct:false, why:"Slide 2 calls this allergic shiners."},
-  {t:"Rubbing the eyes with a closed fist", correct:false, why:"Slide 2 does not list this sign; the salute is a swipe of the nose tip."},
+  {t:"A horizontal crease just above the bulb of the nose", correct:false, why:"Slide 2 calls this the allergic crease, a result of the salute."},
+  {t:"Darkening of the skin around both of the eyes", correct:false, why:"Slide 2 calls this allergic shiners."},
+  {t:"Rubbing both eyes upward with a closed fist", correct:false, why:"Slide 2 does not list this sign; the salute is a swipe of the nose tip."},
  ],
  teach:"Three signs: allergic salute (upward swipe of the nose tip), allergic crease (horizontal crease above the nose), allergic shiners (darkening around the eyes).",
  cite:"AllergicRhinitis.pdf slide 2"},
@@ -223,10 +224,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"Why are intranasal corticosteroids the most effective drug class for nasal symptoms of allergic rhinitis?",
  options:[
-  {t:"They block H1 receptors on nasal cells", correct:false, why:"Slide 5 attributes their effect to many cell types and mediators, not H1 blockade; H1 blockade is the antihistamine mechanism."},
-  {t:"They stabilize mast cells before exposure", correct:false, why:"Slide 5 attributes their effect to many cell types and mediators; mast cell stabilization is cromolyn."},
+  {t:"They block H1 receptors on nasal mucosal cells", correct:false, why:"Slide 5 attributes their effect to many cell types and mediators, not H1 blockade; H1 blockade is the antihistamine mechanism."},
+  {t:"They stabilize mast cells before allergen exposure", correct:false, why:"Slide 5 attributes their effect to many cell types and mediators; mast cell stabilization is cromolyn."},
   {t:"They inhibit multiple cell types and mediators", correct:true, why:"Slide 5 gives this as the reason."},
-  {t:"They constrict nasal blood vessels", correct:false, why:"Slide 8 gives vasoconstriction as the decongestant effect."},
+  {t:"They constrict the swollen nasal blood vessels", correct:false, why:"Slide 8 gives vasoconstriction as the decongestant effect."},
  ],
  teach:"INS are the most effective for itching, rhinitis, sneezing and congestion because they inhibit multiple cell types and mediators.",
  cite:"AllergicRhinitis.pdf slide 5"},
@@ -355,10 +356,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "counsel"], source:'slide',
  stem:"Why are children under 12 excluded from self-treatment with oral antihistamines?",
  options:[
-  {t:"Risk of Reye syndrome", correct:false, why:"Slide 7 does not give this reason."},
-  {t:"Risk of QT prolongation", correct:false, why:"Slide 7 ties QT prolongation to loratadine with amiodarone, not to children."},
+  {t:"Risk of Reye syndrome with a virus", correct:false, why:"Slide 7 does not give this reason."},
+  {t:"Risk of QT interval prolongation", correct:false, why:"Slide 7 ties QT prolongation to loratadine with amiodarone, not to children."},
   {t:"Concern for undiagnosed asthma", correct:true, why:"Slide 7 gives concern for undiagnosed asthma as the reason."},
-  {t:"Risk of growth inhibition", correct:false, why:"Slide 6 lists growth inhibition with long-term nasal steroids."},
+  {t:"Risk of slowed growth over time", correct:false, why:"Slide 6 lists growth inhibition with long-term nasal steroids."},
  ],
  teach:"Oral antihistamines can be used down to 2 years old if a physician recommends them. They are much safer than first-generation antihistamines in the elderly.",
  cite:"AllergicRhinitis.pdf slide 7"},
@@ -368,7 +369,7 @@ QUESTIONS.push(
  stem:"When is an intranasal antihistamine used with an intranasal steroid?",
  options:[
   {t:"When the patient is a child under 2 years old", correct:false, why:"Slide 8 gives no age rule for adding it."},
-  {t:"When symptoms are not controlled with the steroid alone", correct:true, why:"Slide 8: used in combination with INS if symptoms are not controlled with an INS alone."},
+  {t:"When the steroid alone does not control symptoms", correct:true, why:"Slide 8: used in combination with INS if symptoms are not controlled with an INS alone."},
   {t:"When nasal congestion is the main complaint today", correct:false, why:"Slide 11 sends congestion to a decongestant."},
   {t:"When the patient is pregnant or breast-feeding", correct:false, why:"Slide 8 gives no pregnancy rule for adding it."},
  ],
@@ -488,9 +489,9 @@ QUESTIONS.push(
  stem:"What is first line for allergic conjunctivitis alone?",
  options:[
   {t:"Artificial tears plus an eye antihistamine", correct:true, why:"Slide 12 lists artificial tear solution plus an ocular antihistamine/mast cell stabilizer."},
-  {t:"An oral antihistamine tablet by itself", correct:false, why:"Slide 12 lists an oral antihistamine as second line or add-on."},
-  {t:"An intranasal steroid spray", correct:false, why:"Slide 12 does not list a nasal steroid for conjunctivitis alone."},
-  {t:"An ophthalmic decongestant drop daily", correct:false, why:"Slide 12 does not list an ophthalmic decongestant."},
+  {t:"An oral antihistamine tablet used by itself", correct:false, why:"Slide 12 lists an oral antihistamine as second line or add-on."},
+  {t:"An intranasal steroid spray each morning", correct:false, why:"Slide 12 does not list a nasal steroid for conjunctivitis alone."},
+  {t:"An ophthalmic decongestant drop twice daily", correct:false, why:"Slide 12 does not list an ophthalmic decongestant."},
  ],
  teach:"Allergic conjunctivitis only (itchy eyes): artificial tears plus ocular antihistamine/mast cell stabilizer; second line or add-on oral antihistamine.",
  cite:"AllergicRhinitis.pdf slide 12"},
@@ -583,9 +584,9 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"What is the mechanism of epinephrine in anaphylaxis?",
  options:[
-  {t:"H1 and H2 receptor blockade on blood vessels", correct:false, why:"Slide 3 assigns H1 and H2 blocking to diphenhydramine and famotidine."},
-  {t:"Beta stimulation alone with bronchial relaxation", correct:false, why:"Slide 3 gives stimulation of both beta and alpha receptors."},
-  {t:"Alpha and beta stimulation plus less mast cell mediator release", correct:true, why:"Slide 3 gives this mechanism."},
+  {t:"Blockade of H1 and H2 receptors on blood vessels and skin", correct:false, why:"Slide 3 assigns H1 and H2 blocking to diphenhydramine and famotidine."},
+  {t:"Beta-2 stimulation alone, relaxing bronchial smooth muscle", correct:false, why:"Slide 3 gives stimulation of both beta and alpha receptors."},
+  {t:"Alpha and beta stimulation; less mast cell mediator release", correct:true, why:"Slide 3 gives this mechanism."},
   {t:"Alpha vasoconstriction alone with no effect on mast cells", correct:false, why:"Slide 3 gives both receptor types and inhibition of mediator release."},
  ],
  teach:"Epinephrine: alpha and beta receptor stimulation plus inhibition of mast cell and basophil mediator release.",
@@ -631,9 +632,9 @@ QUESTIONS.push(
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"When may a corticosteroid be used in anaphylaxis?",
  options:[
-  {t:"As the first drug given at the first signs", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
-  {t:"In place of epinephrine for low blood pressure", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
-  {t:"To relieve hives before giving epinephrine", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
+  {t:"As the first drug given at the first signs of a reaction", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
+  {t:"In place of epinephrine when blood pressure is low", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
+  {t:"To relieve hives and itching before giving epinephrine", correct:false, why:"Slide 4: no benefit for acute anaphylaxis."},
   {t:"After epinephrine, to reduce biphasic reaction risk", correct:true, why:"Slide 4 lists this and anaphylaxis in poorly controlled asthma; no benefit for acute anaphylaxis."},
  ],
  teach:"Methylprednisolone 1 to 2 mg/kg/dose (up to 125 mg) or equivalent; prednisone 20 mg for mild cases.",
@@ -715,10 +716,10 @@ QUESTIONS.push(
  tags:["foundation", "recall", "counsel"], source:'slide',
  stem:"Which seating position helps prevent motion sickness in a car?",
  options:[
-  {t:"Facing backward in the back seat", correct:false, why:"Slide 8 lists facing forward at the front of the car."},
-  {t:"Looking down at a screen", correct:false, why:"Slide 7 lists visual perception of motion, such as video games, as a trigger."},
+  {t:"Facing backward in the rear of the car", correct:false, why:"Slide 8 lists facing forward at the front of the car."},
+  {t:"Looking down at a phone or tablet screen", correct:false, why:"Slide 7 lists visual perception of motion, such as video games, as a trigger."},
   {t:"Facing forward at the front of the car", correct:true, why:"Slide 8 lists facing forward at the front of the car."},
-  {t:"Lying across the back seat", correct:false, why:"Slide 8 lists facing forward at the front of the car."},
+  {t:"Lying down across the back seat of the car", correct:false, why:"Slide 8 lists facing forward at the front of the car."},
  ],
  teach:"Plane: over the wing. Boat: stay on deck in the middle, facing waves, near the surface of the water. Steer the vehicle and tilt the head into turns.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 8"},
@@ -740,9 +741,9 @@ QUESTIONS.push(
  stem:"When should a scopolamine patch be applied before travel, and how often changed?",
  options:[
   {t:"At least 4 hours before travel, then every 72 hours as needed", correct:true, why:"Slide 9 gives this schedule."},
-  {t:"1 hour before travel, then every 24 hours", correct:false, why:"Slide 9 gives at least 4 hours before and every 72 hours."},
-  {t:"At least 4 hours before travel, then every 12 hours", correct:false, why:"Slide 9 gives every 72 hours."},
-  {t:"30 minutes before travel, then every 48 hours", correct:false, why:"Slide 9 gives at least 4 hours before and every 72 hours."},
+  {t:"At least 1 hour before travel, then every 24 hours as needed", correct:false, why:"Slide 9 gives at least 4 hours before and every 72 hours."},
+  {t:"At least 4 hours before travel, then every 12 hours as needed", correct:false, why:"Slide 9 gives every 72 hours."},
+  {t:"At least 30 minutes before travel, then every 48 hours as needed", correct:false, why:"Slide 9 gives at least 4 hours before and every 72 hours."},
  ],
  teach:"Apply behind the ear on clean, dry, hairless skin and press firmly for 30 seconds.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 9"},
