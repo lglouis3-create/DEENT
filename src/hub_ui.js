@@ -191,7 +191,7 @@ const HUB_UI = (() => {
         <button type="button" data-hub-go="check"><b>2</b> Check yourself</button>
         <button type="button" data-hub-go="challenge"><b>3</b> Challenge</button>
       </div>
-      <section class="hub-step" id="hub-learn" data-step="learn"><h3>1. Learn</h3>${learnHTML(id)}</section>
+      <section class="hub-step" id="hub-learn" data-step="learn"><h3>1. Learn</h3><div class="hub-slides" hidden></div><p class="hub-jump"><button type="button" class="btn ghost" data-hub-go="check">Skip to the questions</button></p>${learnHTML(id)}</section>
       ${qBlock(id, 'check', '2. Check yourself', 'Single-fact questions: one idea each. Answer them to see what you remember from step 1.', 'Start easy questions')}
       ${qBlock(id, 'challenge', '3. Challenge', 'Exam-level questions: cases, two facts together, reasons and numbers.', 'Start challenge questions')}
     </div>`;
@@ -221,7 +221,63 @@ const HUB_UI = (() => {
     try { if (typeof armFigs === 'function') armFigs(root); } catch (e) {}
     try { if (window.CLEAN && window.CLEAN.run) window.CLEAN.run(root); } catch (e) {}
     try { if (typeof SLIDE_UI !== 'undefined' && SLIDE_UI && SLIDE_UI.relink) SLIDE_UI.relink(); } catch (e) {}
+    try { slideStrip(root); } catch (e) { console.error('hub_ui: slides strip', e); }
     try { if (typeof WALK_UI !== 'undefined' && WALK_UI) ((HUB_DATA[CUR] || {}).walk || []).forEach(w => { for (let i = 0; i < 3 && document.querySelector(`.wkpanel[data-wkp="${w}"]`); i++) WALK_UI.close(w); }); } catch (e) {}
+  }
+
+
+  /* the slides of this topic: every slide the topic's reading links to and its questions cite, in order, as a strip of
+     small pictures at the top of Learn; a picture opens the slide viewer (its Previous/Next page through the deck) */
+  function slideStrip(root) {
+    if (typeof SLIDE_UI === 'undefined' || !SLIDE_UI || !SLIDE_UI.parser) return;
+    const P = SLIDE_UI.parser, id = root.dataset.hub, box = root.querySelector('.hub-slides'); if (!box) return;
+    const base = (() => { try { return BUILD.preview ? '../' : ''; } catch (e) { return ''; } })();
+    const fromQs = () => {
+      const out = [];
+      try {
+        qsOf(id).forEach(q => {
+          const ctx = P.questionCtx(q.cite || '');
+          (P.scan(q.cite || '', ctx).links || []).forEach(l => out.push(l));
+          // Dr. Lam's typed handouts: "slide N" is handout page N; HANDOUT_SLIDES gives the slides with the same text
+          if (ctx.handout && typeof HANDOUT_SLIDES !== 'undefined') Object.keys(HANDOUT_SLIDES).forEach(h => {
+            const c = q.cite || '', at = c.indexOf(h); if (at < 0) return;
+            const H = HANDOUT_SLIDES[h], seg = c.slice(at + h.length).split(/[;(]|\.pdf/)[0];
+            (seg.match(/\d+(?:\s*[-–]\s*\d+)?/g) || []).forEach(r => {
+              const [a, b] = r.split(/\s*[-–]\s*/).map(Number);
+              for (let pg = a; pg <= Math.min(b || a, a + 4); pg++) (H.pages[pg] || []).forEach(n => out.push({deck: H.deck, n, printed: false}));
+            });
+          });
+        });
+      } catch (e) {}
+      return out;
+    };
+    let tries = 0;
+    const fill = () => {
+      if (!root.isConnected) return;
+      const seen = new Set(), items = [];
+      const add = (deck, n, printed) => {
+        const r = P.resolve(deck, n, printed); if (!r) return;
+        const k = r.deck + ':' + r.page; if (seen.has(k)) return; seen.add(k);
+        items.push({deck, n, printed, r});
+      };
+      root.querySelectorAll('#hub-learn .slk[data-deck]').forEach(b => {
+        const n = +b.getAttribute('data-n'), to = +b.getAttribute('data-to') || n, pr = b.hasAttribute('data-printed');
+        for (let i = n; i <= Math.min(to, n + 5); i++) add(b.getAttribute('data-deck'), i, pr);
+      });
+      const qs = fromQs().sort((a, b) => a.deck === b.deck ? a.n - b.n : 0);
+      qs.forEach(l => { const to = l.to || l.n; for (let i = l.n; i <= Math.min(to, l.n + 5); i++) add(l.deck, i, !!l.printed); });
+      if (!items.length) { if (++tries < 12) setTimeout(fill, 350); return; }
+      const order = [...new Set(items.map(x => x.r.deck))];
+      items.sort((a, b) => order.indexOf(a.r.deck) - order.indexOf(b.r.deck) || a.r.page - b.r.page);
+      const shown = items.slice(0, 30);
+      box.innerHTML = `<div class="hub-slh">Slides of this topic <small>${shown.length}${items.length > shown.length ? ' of ' + items.length : ''} · tap one to open it; Previous and Next page through the deck</small></div>` +
+        `<div class="hub-slrow">${shown.map(x => `<button type="button" class="hub-sl" data-sl-deck="${esc2(x.deck)}" data-sl-n="${x.n}"${x.printed ? ' data-sl-printed="1"' : ''} aria-label="${esc2('Open slide ' + x.n)}">` +
+          `<img loading="lazy" alt="" src="${esc2(base + P.file(x.r.deck, x.r.page))}"><span>${x.n}</span></button>`).join('')}</div>`;
+      box.hidden = false;
+      // a page whose reading is still being linked: look once more for slides that appear later
+      if (tries < 3) { tries = 3; setTimeout(fill, 1500); }
+    };
+    fill();
   }
 
   function draw(id, focus) {
@@ -311,6 +367,13 @@ details.hub-piece>summary small{flex:1 1 100%;margin-left:23px;font-weight:400;c
 .hub-walk{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:8px 12px 4px;margin:0 0 10px}
 .hub-walk .hub-wt{font-weight:600;font-size:15px;margin:0 0 4px}
 .hub-walk .wkbars{margin:0 0 6px}
+.hub-slides{margin:0 0 10px}
+.hub-slh{font-weight:600;margin:0 0 6px}.hub-slh small{display:block;font-weight:400;color:var(--text-dim);font-size:13px}
+.hub-slrow{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+.hub-sl{flex:0 0 auto;width:132px;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface,#fff);cursor:pointer;scroll-snap-align:start;display:flex;flex-direction:column;overflow:hidden;font:inherit;color:var(--text)}
+.hub-sl img{width:132px;height:99px;object-fit:contain;background:#fff;display:block}
+.hub-sl span{font-size:12px;padding:2px 6px;text-align:left;color:var(--text-dim)}
+.hub-jump{margin:0 0 10px}.hub-jump .btn{min-height:40px}
 .hub-sts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
 .hub-st{margin:0;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff);display:flex;flex-direction:column;gap:6px}
 .hub-stsvg svg{width:100%;height:auto;max-height:200px;color:var(--text)}
@@ -356,6 +419,7 @@ details.hub-piece>summary small{flex:1 1 100%;margin-left:23px;font-weight:400;c
     const o = t.closest('[data-hub-open]');
     if (o) { e.preventDefault(); e.stopPropagation(); open(o.dataset.hubOpen, o.dataset.hubFocus || null); return; }
     const hub = t.closest('.hub'); if (!hub) return;
+    const sl = t.closest('[data-sl-deck]'); if (sl) { try { SLIDE_UI.open(sl.dataset.slDeck, +sl.dataset.slN, 0, !!sl.dataset.slPrinted, sl); } catch (e) {} return; }
     const g = t.closest('[data-hub-go]'); if (g) { land(g.dataset.hubGo); return; }
     if (t.closest('[data-hub-back]')) { toList(); return; }
     const s = t.closest('[data-hub-start]'); if (s) { startSet(hub.dataset.hub, s.dataset.hubStart); return; }

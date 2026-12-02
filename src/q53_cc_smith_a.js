@@ -587,7 +587,7 @@ mk('SA1-064','sa-dec','a2','mech','fact','sa-f-a1-selective-damage',
  'Which agonists may be less likely to induce mucosal damage?', 2, [
  ['Those selective for alpha-1 receptors','Slide 37: "Agonists that are selective for α1 receptors may be less likely to induce mucosal damage" (T@60305 11/24).'],
  ['Those selective for alpha-2 receptors','Alpha-2 agonists such as oxymetazoline are the ones linked to mucosal damage and rhinitis medicamentosa; agonists selective for alpha-1 may be less likely to damage the mucosa (slide 37).'],
- ['Those selective for beta-2 receptors','Beta-2 agonists are not decongestants; the slide gives alpha-1 selective agonists as less likely to damage the mucosa (slide 37).'],
+ ['Those selective for beta-2 receptors','Beta-2 agonists are not decongestants; alpha-1 selective agonists are the ones less likely to damage the mucosa (slide 37).'],
  ['Those that also block H1 receptors','Adding H1 blockade is not the point made; agonists selective for alpha-1 receptors may be less likely to induce mucosal damage (slide 37).']],
  'Alpha-1 selective agonists may be less likely to damage the mucosa (slide 37; T@60305 11/24).',
  'slide 37; T@60305 11/24')

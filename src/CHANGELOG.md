@@ -13,6 +13,11 @@ Every update adds its bullets here in the same commit that makes the change.
 - Dr. Lam's 12/02 lecture: updated allergy algorithm, follow-up, cold and cough.
 - Questions from her full slide decks for allergic rhinitis, allergic reactions and cough, cold and fever.
 - Questions now ask about the patient or drug, not what a slide says; 50 reworded.
+- Each topic page opens with a strip of its slides; tap one and page through with Previous and Next.
+- "Skip to the questions" button at the top of each topic page.
+- Exam 4 topics show the drug structures from Dr. Sikazwe's slides.
+- Wrong answers now say why that option is wrong, not only which slide to read.
+- Removed the "How these pages are built" notes from the Exam 4 guides.
 
 ## 2026-12-02 (Exam 4 study pages and fixes)
 

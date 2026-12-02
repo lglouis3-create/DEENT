@@ -320,7 +320,7 @@ mk('LC2-035','lc-counsel','case','case',['case','exam-style','two-facts'],'copd-
 mk('LC2-036','lc-counsel','case','class',['case','hard'],'copd-guai',
  'The same patient takes Diabetic Tussin (guaifenesin) every 6 hours for her productive cough. Which assessment of this therapy is supported?', [
  ['Evidence for guaifenesin in a cold cough is lacking','Slide 14: lack of evidence supporting the use of guaifenesin in the treatment of acute cough due to the common cold; her case answer adds that it is likely not helping much but is safe (Lam_CoughColdFever_slides.pdf slide 66).'],
- ['It is the first-line expectorant with strong evidence','Guaifenesin is not a strong-evidence first-line expectorant; the slide states a lack of evidence in acute cough (slide 14).'],
+ ['It is the first-line expectorant with strong evidence','Guaifenesin is not a strong-evidence first-line expectorant; evidence for it in acute cough is lacking (slide 14).'],
  ['It should be replaced with codeine','Codeine is not OTC in Texas and has a black box warning (slides 13-14).'],
  ['It needs dextromethorphan added to work','Guaifenesin does not need dextromethorphan to work; the two are avoided together because their mechanisms oppose each other (slide 14).']],
  'Guaifenesin: counsel a full glass of water; adverse effects are nausea (dose-related), vomiting, dizziness and headache.', 'slide 14'),
