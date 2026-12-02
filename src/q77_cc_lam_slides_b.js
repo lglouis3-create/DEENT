@@ -14,7 +14,7 @@
    against 6 months and older (slide 92). Her poll on slide 15 shows 100% for COVID-19 with no class answers recorded; the slide 13 table supports the
    common cold, which LC2-001 keys. No transcript exists, so every item is source:'slide'. */
 (() => {
-const D = 'Lectures 17–18 (Lam_CoughColdFever_slides.pdf)';
+const D = 'Lectures 17–18 (Cough_Cold_Fever.pdf; slides in Lam_CoughColdFever_slides.pdf)';
 const POS = [2, 0, 3, 1, 1, 3, 0, 2, 0, 1, 3, 2, 1, 0, 2, 3];
 let n = 0;
 // opts: [text, why]; the keyed option is first. tags: array of level tags (and kind).
@@ -69,7 +69,7 @@ mk('LCS-004','lc-counsel','case','case',['case','exam-style'],'chesty-class',
 
 mkm('LCS-005','lc-counsel','case','case',['case','two-facts'],'chesty-flu',
  'The same 52-year-old has COPD and type 2 diabetes, smokes, and reports shortness of breath on exertion with her productive cough. Which of her current symptoms raise concern for influenza or COVID-19? Select all that apply.', [
- ['Her cough',true,'Slide 64: cough is more commonly seen with influenza and COVID-19, although it can occur with a cold in up to 30% of patients.'],
+ ['Her productive cough',true,'Slide 64: cough is more commonly seen with influenza and COVID-19, although it can occur with a cold in up to 30% of patients.'],
  ['Her shortness of breath',true,'Slide 64: shortness of breath is never seen with the common cold.'],
  ['Her type 2 diabetes',false,'A chronic illness is an exclusion for self-care (slide 66), not a symptom of influenza or COVID-19.'],
  ['Her smoking history',false,'Slide 64 names cough and shortness of breath; smoking is not given as a sign of influenza or COVID-19.']],
@@ -94,7 +94,7 @@ mk('LCS-007','lc-cough-rx','guai','counsel',['case','reasoning'],'chesty-guai',
 // ---------- her 20-month-old case (slides 95-101) ----------
 mk('LCS-008','lc-fever','measure','counsel',['case','exam-style'],'febrile-ask',
  'A mother brings her fussy 20-month-old daughter, whose forehead feels warm. You take an oral temperature of 101.2 F. Which question should you ask before assessing this reading?', [
- ['When did she last eat or drink anything?','Slide 97: ask when the child last ate or drank; an oral reading needs a 20-30 minute wait after eating or drinking (slide 79).'],
+ ['When did she last eat or drink?','Slide 97: ask when the child last ate or drank; an oral reading needs a 20-30 minute wait after eating or drinking (slide 79).'],
  ['Did she receive a flu shot this year?','Not the question on slide 97; the reading depends on recent food or drink (slide 79).'],
  ['How much does she weigh this week?','Weight is needed for a dose (slide 101), not to judge the reading (slide 97).'],
  ['Did her forehead feel warm last night?','A warm forehead brought her in (slide 95); slide 97 asks about eating or drinking.']],
@@ -163,7 +163,7 @@ mkm('LCS-016','lc-decon','anti','counsel',['two-facts','hard'],'bf-safe',
  'A breastfeeding mother has a cold. Which products are safe while she breastfeeds? Select all that apply.', [
  ['Pseudoephedrine',true,'Slide 68: phenylephrine and pseudoephedrine are safe in breastfeeding, but decrease milk supply.'],
  ['Phenol spray',true,'Slide 68 lists phenol as safe in breastfeeding (it is avoided in pregnancy).'],
- ['Codeine',false,'Slide 68 lists codeine under avoid in breastfeeding.'],
+ ['Codeine syrup',false,'Slide 68 lists codeine under avoid in breastfeeding.'],
  ['Benzonatate',false,'Slide 68 lists benzonatate under avoid in breastfeeding.']],
  'Avoid in breastfeeding (slide 68): benzonatate, 1st-generation antihistamines (used on rare occasions; chlorpheniramine is ok if needed, slide 39) and codeine.', 'slides 39, 68'),
 

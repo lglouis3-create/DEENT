@@ -5,6 +5,9 @@
    LC2-013 the 68-year-old with BPH, hypertension and glaucoma, page 11); the others are new patients built on the same facts. Her slide cases (page 17-18 chesty cough, page 23-24
    20-month-old) are built on, with her seven questions as the pattern.
    Left out on purpose (conflicts and gaps; none is keyed):
+   Checked 2026-12-02 against her full deck Lam_CoughColdFever_slides.pdf (101 slides): (1), (4) and (8) are settled there and keyed in q77_cc_lam_slides_b.js
+   (oral fever over 99.5 F, self-care exclusion over 100.4 F: deck 16, 79, 97; dextromethorphan from 2 years: deck 46, 67; case question 2, cough and shortness of breath: deck 64).
+   New open conflict: adult acetaminophen 325-650 mg (deck 90) vs 325-1000 mg (handout); LC2-057 now uses 650 mg, which is in both. LC2-013 stem follows deck slide 40 ("uncontrolled BPH").
    (1) Temperature thresholds inside her deck: cold exclusion oral >100.4 F (slide 5) against oral fever >99.5 F (slide 20); no case uses an oral reading from 99.6 to 100.4 F.
    (2) Slide 10 prints oxymetazoline "max 2 doses/24 hours" and also "dose every 4-6 hours" for intranasal decongestants; no item asks the number of doses.
    (3) Slide 17 says always give pediatric doses in mg, not mL; her case question 6 (slide 24) asks for a dose in mg and mL. The dose items here give the volume only as the way
@@ -140,7 +143,7 @@ mk('LC2-012','lc-nondrug','cough','counsel',['case','hard'],'honey-infant',
 
 // ---------- decongestants and antihistamines (slides 8-11) ----------
 mk('LC2-013','lc-decon','case','case',['case','exam-style','two-facts'],'poll-bph',
- 'A 68-year-old elderly male presents to the pharmacy complaining of nasal congestion and rhinorrhea that started two days ago due to a cold. He denies any symptoms of shortness of breath, chest pain, or sweating. Past Medical History: BPH, uncontrolled hypertension (current BP: 153/98), open-angle glaucoma. Medications: lisinopril 20 mg po daily, tamsulosin 0.4 mg po daily, latanoprost 0.005% 1 drop in each eye daily. What is the safest and most appropriate recommendation for this patient?', [
+ 'A 68-year-old elderly male presents to the pharmacy complaining of nasal congestion and rhinorrhea that started two days ago due to a cold. He denies any symptoms of shortness of breath, chest pain, or sweating. Past Medical History: uncontrolled BPH, uncontrolled hypertension (current BP: 153/98), open-angle glaucoma. Medications: lisinopril 20 mg po daily, tamsulosin 0.4 mg po daily, latanoprost 0.005% 1 drop in each eye daily. What is the safest and most appropriate recommendation for this patient?', [
  ['Intranasal oxymetazoline','Intranasal decongestants are safe in the elderly (slide 10), unlike the oral agents his BPH and blood pressure rule out.'],
  ['Pseudoephedrine','Uncontrolled hypertension (>140/90), BPH and glaucoma all worsen with pseudoephedrine (slide 9).'],
  ['Diphenhydramine','Contraindicated with symptomatic BPH, and avoided in the elderly (slide 11).'],
@@ -161,7 +164,7 @@ mk('LC2-016','lc-decon','pse','dose',['case','numbers','two-facts'],'pse-limit',
  ['Sell it, because it is under the 3.6 gram daily limit','1.5 g is under the daily limit, but 8 g plus 1.5 g passes the monthly limit of 9 grams (slide 9).'],
  ['Sell it, because it is sold behind the counter anyway','Behind-the-counter status does not remove the purchase limits (slide 9).'],
  ['Sell it, since the 9 gram limit applies per week','The limit is 9 grams per month, not per week (slide 9).']],
- 'Limits: 3.6 grams daily and 9 grams per month; short-term use of 3-5 days.', 'slide 9'),
+ 'Limits: 3.6 grams daily and 9 grams per month; short-term use of 3-5 days (her slide deck: max 5 days, Lam_CoughColdFever_slides.pdf slide 30).', 'slide 9'),
 
 mk('LC2-018','lc-decon','intra','adverse',['hard','reasoning'],'insomnia-decon',
  'Ms. Pratt has congestion that keeps her awake at night. Oral pseudoephedrine would add insomnia. Which option suits a patient whose complaint is sleeplessness?', [
@@ -311,7 +314,7 @@ mk('LC2-035','lc-counsel','case','case',['case','exam-style','two-facts'],'copd-
 
 mk('LC2-036','lc-counsel','case','class',['case','hard'],'copd-guai',
  'The same patient takes Diabetic Tussin (guaifenesin) every 6 hours for her productive cough. Which assessment of this therapy is supported?', [
- ['The evidence for guaifenesin in a cold cough is lacking','Slide 14: lack of evidence supporting the use of guaifenesin in the treatment of acute cough due to the common cold.'],
+ ['Evidence for guaifenesin in a cold cough is lacking','Slide 14: lack of evidence supporting the use of guaifenesin in the treatment of acute cough due to the common cold; her case answer adds that it is likely not helping much but is safe (Lam_CoughColdFever_slides.pdf slide 66).'],
  ['It is the first-line expectorant with strong evidence','Slide 14 states a lack of evidence.'],
  ['It should be replaced with codeine','Codeine is not OTC in Texas and has a black box warning (slides 13-14).'],
  ['It needs dextromethorphan added to work','Slide 14 says to avoid combining them because their mechanisms oppose each other.']],
@@ -397,7 +400,7 @@ mk('LC2-046','lc-fever-rx','meds','dose',['numbers','two-facts','case'],'apap-ml
  ['2.5 mL','2.5 mL is 80 mg, about 7 mg/kg, below the range (slide 22).'],
  ['7.5 mL','7.5 mL is 240 mg, about 20 mg/kg, above the range (slide 22).'],
  ['10 mL','10 mL is 320 mg, about 27 mg/kg, above the range (slide 22).']],
- 'Acetaminophen: 10-15 mg/kg every 4-6 hours is 120-180 mg for 12 kg, or 3.75-5.6 mL of the 160 mg/5 mL liquid; slide 17 says to state the dose in mg.', 'slides 17, 22, 24'),
+ 'Acetaminophen: 10-15 mg/kg every 4-6 hours is 120-180 mg for 12 kg, or 3.8-5.6 mL of the 160 mg/5 mL liquid; her worked answer recommends 4 or 5 mL every 4-6 hours (Lam_CoughColdFever_slides.pdf slide 101); slide 17 says to state the dose in mg.', 'slides 17, 22, 24'),
 
 mk('LC2-047','lc-fever-rx','meds','dose',['numbers','two-facts','case'],'ibu-ml',
  'A 20-month-old weighs about 12 kg, has no seizure history and needs ibuprofen. The liquid is 100 mg/5 mL. Which volume gives a dose within 5 to 10 mg/kg?', [
@@ -481,12 +484,12 @@ mk('LC2-056','lc-fever-rx','meds','dose',['case','numbers'],'ibu-1600',
  'Ibuprofen in adults: 200-400 mg every 6-8 hours; OTC maximum 1.2 g/day, Rx 3.2 g/day.', 'slide 22'),
 
 mk('LC2-057','lc-fever-rx','meds','dose',['numbers','hard'],'apap-doses',
- 'An adult takes acetaminophen 1,000 mg per dose. At most how many doses can be taken in 24 hours (maximum 4 g/day)?', [
- ['4 doses','4 g divided by 1,000 mg is 4 doses; doses are spaced every 4-6 hours (slide 22).'],
- ['3 doses','3 doses is 3 g, under the 4 g/day maximum (slide 22).'],
- ['6 doses','6 doses is 6 g, which is above the 4 g/day maximum (slide 22).'],
- ['8 doses','8 doses is 8 g, double the 4 g/day maximum (slide 22).']],
- 'Adult acetaminophen: 325-1000 mg every 4-6 hours, at most 4 g/day.', 'slide 22'),
+ 'An adult takes acetaminophen 650 mg every 4 hours. At most how many doses fit in 24 hours (maximum 4 g/day)?', [
+ ['6 doses','Every 4 hours allows 6 doses in 24 hours; 6 x 650 mg is 3.9 g, within 4 g/day (slide 22).'],
+ ['4 doses','4 doses is 2.6 g; every 4 hours allows 6 doses within 4 g/day (slide 22).'],
+ ['5 doses','5 doses is 3.25 g; a sixth dose still keeps the total under 4 g/day (slide 22).'],
+ ['10 doses','10 doses is 6.5 g, above 4 g/day, and more often than every 4 hours (slide 22).']],
+ 'Adult acetaminophen: every 4-6 hours, at most 4 g/day. The single dose is 325-650 mg on her slide deck (Lam_CoughColdFever_slides.pdf slide 90) and 325-1000 mg in the handout; 650 mg is in both.', 'slide 22'),
 
 mk('LC2-058','lc-fever-rx','follow','epi',['case','hard'],'adult-3days',
  'An adult has had a fever for 3 days despite acetaminophen. What is the best action?', [
