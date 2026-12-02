@@ -389,7 +389,7 @@ const COURSE = {
           'q72_cc_sik_1201.js', 'q73_cc_lam_1201.js',
           // Dr. Lam's case questions that go with the drop-down cases in her Guides (2026-12-02)
           'q74_cc_lam_ccf_cases.js', 'q75_cc_lam_ar_cases.js',
-          'q76_cc_lam_slides_a.js', 'q77_cc_lam_slides_b.js',
+          'q76_cc_lam_slides_a.js', 'q77_cc_lam_slides_b.js', 'q78_cc_lam_ar_notes.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)
