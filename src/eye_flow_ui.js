@@ -14,7 +14,17 @@
        anhydrase inhibitors make fewer droplets; M3 agonists with echothiophate, and netarsudil, speed the drainage through
        the meshwork; prostaglandin agonists speed the uveoscleral drainage (and the meshwork a little); brimonidine
        adds a little uveoscleral flow. The effects are qualitative; no number is shown (the slides give none for this picture);
-     * a level bar "Pressure in the eye: lower / normal / higher" follows how crowded the anterior chamber is.
+     * a level bar "Pressure in the eye: lower / normal / higher" follows how crowded the anterior chamber is;
+     * three flow bars under it (made at the ciliary body, out through the meshwork, out by the uveoscleral route) follow the
+       chosen condition and drug (flows(): the drug's factors f.in/f.tm/f.uv and the condition's meshwork factor), no numbers;
+     * on the drawing (2026-12-02, Louis: the figure did not show what is being done): a pulsing ring and a short labelled
+       arrow mark where the chosen drug acts (SITES on DRUGS, CALLS) and where the condition's problem is (MODE_SITES);
+     * "What is wrong" / "What this drug changes" sit directly under the drawing and the bars, above the buttons;
+     * "Explain it step by step": a five-step tour (TOUR) that rings one part at a time with one sentence each, the last step
+       saying what the chosen condition and drug change; the animation keeps running behind it;
+     * droplets waiting to drain line up along the iris from the drain back toward the pupil (a queue at the drain, slotsFor),
+       pass the meshwork slowly in open-angle glaucoma, and in angle closure the few that leave by the uveoscleral route seep
+       away at the iris root instead of crossing the bowed iris.
    The model is a drawing aid, not a measurement: rates are chosen to make each change visible within seconds.
 
    Technical notes. SVG, drawn in vector units, so it is as sharp as the screen allows at any device pixel ratio; at most 118
@@ -78,6 +88,9 @@ const EYE_FLOW = (() => {
 <radialGradient id="${L('drop')}" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#7cc3ee"/><stop offset="1" stop-color="#2573b3"/></radialGradient>
 <linearGradient id="${L('fade')}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--paper);stop-opacity:0"/><stop offset="1" style="stop-color:var(--paper);stop-opacity:1"/></linearGradient>
 <pattern id="${L('mesh')}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="5" height="5" fill="#d7a5ba"/><line x1="0" y1="0" x2="0" y2="5" stroke="#9b5a77" stroke-width="1.5"/></pattern>
+<marker id="${L('ad')}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8a5a00"/></marker>
+<marker id="${L('ap')}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b3261e"/></marker>
+<marker id="${L('at')}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7a2ea0"/></marker>
 <filter id="${L('shadow')}" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.6" flood-color="#3b2a1c" flood-opacity=".28"/></filter>
 </defs>`;
 
@@ -98,7 +111,7 @@ const EYE_FLOW = (() => {
     {id: 'lens', n: 10, t: ['Lens'], txt: [400, 344, 'middle'], tgt: null, tgtN: () => [400, 344]},
     {id: 'cb', n: 11, t: ['Ciliary body'], txt: [884, 356, 'end'], tgt: () => [638, 340], tgtN: () => [168, 338]},
     {id: 'cp', n: 12, t: ['Ciliary', 'processes'], txt: [884, 410, 'end'], tgt: () => [2 * CX - 240, 318], tgtN: () => [234, 312]},
-    {id: 'vit', n: 13, t: ['Vitreous humor'], txt: [400, 412, 'middle'], tgt: null, tgtN: () => [330, 408]},
+    {id: 'vit', n: 13, t: ['Vitreous humor'], txt: [470, 424, 'middle'], tgt: null, tgtN: () => [432, 418]},
   ];
   const labelsSvg = () => {
     let s = '<g class="efl-lt" font-size="17">', n = '<g class="efl-ln">';
@@ -113,6 +126,35 @@ const EYE_FLOW = (() => {
     });
     return s + '</g>' + n + '</g>';
   };
+
+  /* rings on the drawing (both sides): h-* where a drug acts, p-* where the condition's problem is */
+  const RINGS = [
+    {k: 'h-cp', x: 232, y: 312, rx: 44, ry: 32, rot: 42},     /* ciliary processes of the ciliary body: production */
+    {k: 'h-tm', x: 146, y: 242, rx: 22, ry: 26},              /* trabecular meshwork */
+    {k: 'h-sc', x: 127, y: 246, rx: 14, ry: 19},              /* Schlemm's canal */
+    {k: 'h-uv', x: 160, y: 340, rx: 18, ry: 46, rot: 14},     /* the uveoscleral route */
+    {k: 'p-tm', x: 146, y: 242, rx: 27, ry: 31},              /* open angle: the meshwork drains poorly */
+    {k: 'p-angle', x: 158, y: 232, rx: 28, ry: 15, rot: -28}, /* angle closure: the iris over the angle */
+  ];
+  /* short labels with an arrow (left side only; the narrow view shows the left half): place x, y of the pill, arrow from, bend, to */
+  const CALLS = {
+    'd-cp': {kind: 'd', t: 'Makes less fluid', x: 200, y: 392, a: [232, 393, 232, 370, 232, 349]},
+    'd-tm': {kind: 'd', t: 'Drains more', x: 192, y: 166, a: [204, 186, 176, 196, 159, 231]},
+    'd-tm2': {kind: 'd', t: 'Drains a little more', x: 192, y: 166, a: [204, 186, 176, 196, 159, 231]},
+    'd-uv': {kind: 'd', t: 'Drains more', x: 134, y: 418, a: [154, 419, 152, 404, 155, 390]},
+    'd-uv2': {kind: 'd', t: 'Drains some more', x: 134, y: 418, a: [154, 419, 152, 404, 155, 390]},
+    'p-poag': {kind: 'p', t: 'Meshwork drains poorly', x: 184, y: 196, a: [194, 216, 176, 226, 161, 245]},
+    'p-pacg': {kind: 'p', t: 'Iris blocks the angle', x: 184, y: 196, a: [194, 214, 176, 214, 160, 226]},
+  };
+  const callSvg = () => Object.keys(CALLS).map(k => { const c = CALLS[k], a = c.a, w = Math.round(c.t.length * 7.6 + 18);
+    return `<g class="efl-cl efl-cl-${c.kind}" data-efls="${k}"><path class="efl-ca" d="M${a[0]} ${a[1]} Q${a[2]} ${a[3]} ${a[4]} ${a[5]}" marker-end="url(#${L(c.kind === 'p' ? 'ap' : 'ad')})"/>` +
+      `<rect x="${c.x}" y="${c.y}" width="${w}" height="22" rx="11"/><text x="${c.x + 9}" y="${c.y + 15.5}">${esc(c.t)}</text></g>`; }).join('');
+  /* the tour's highlights (left side): t1 the ciliary processes, t2 the way in through the pupil, t3 meshwork and canal, t4 the uveoscleral route */
+  const tourSvg = () =>
+    `<ellipse class="efl-tr" data-efls="t1" cx="232" cy="312" rx="50" ry="36" transform="rotate(42 232 312)"/>` +
+    `<path class="efl-tr" data-efls="t2" d="M250 318 C296 304 350 290 372 266 C330 240 240 226 182 236" marker-end="url(#${L('at')})"/>` +
+    `<ellipse class="efl-tr" data-efls="t3" cx="138" cy="246" rx="30" ry="30"/>` +
+    `<path class="efl-tr" data-efls="t4" d="M178 262 C176 292 164 332 150 372 C142 400 138 420 136 436" marker-end="url(#${L('at')})"/>`;
 
   /* the dynamic, hydrated scene is in one function so the static markup (bow 0, no droplets) and the page use the same drawing */
   const sceneSvg = () => {
@@ -154,13 +196,14 @@ const EYE_FLOW = (() => {
     /* the two routes, as faint guides under the droplets */
     s += both(m => { const t = 'M168 242 C156 240 144 242 128 246 C112 258 92 284 82 324', u = 'M178 262 C176 292 164 332 150 372 C142 400 138 420 136 436';
       return `<path class="efl-route efl-route-tm" d="${m ? mirrorPath(t) : t}"/><path class="efl-route efl-route-uv" d="${m ? mirrorPath(u) : u}"/>`; });
-    /* where the chosen drug acts: soft rings, shown by the drug button */
-    s += both(m => { const o = (x, y, rx, ry, c, rot) => `<ellipse class="efl-h ${c}" cx="${m ? 2 * CX - x : x}" cy="${y}" rx="${rx}" ry="${ry}"${rot ? ` transform="rotate(${m ? -rot : rot} ${m ? 2 * CX - x : x} ${y})"` : ''}/>`;
-      return o(232, 312, 42, 30, 'efl-h-cp', 42) + o(146, 242, 22, 26, 'efl-h-tm') + o(128, 246, 15, 19, 'efl-h-sc') + o(170, 322, 40, 52, 'efl-h-cm', 20); });
+    /* where the chosen drug acts (amber) and where the condition's problem is (red): pulsing rings, switched on by the script */
+    s += both(m => RINGS.map(r => { const x = m ? 2 * CX - r.x : r.x, rot = r.rot ? (m ? -r.rot : r.rot) : 0;
+      return `<ellipse class="${r.k[0] === 'p' ? 'efl-p' : 'efl-h'}" data-efls="${r.k}" cx="${x}" cy="${r.y}" rx="${r.rx}" ry="${r.ry}"${rot ? ` transform="rotate(${rot} ${x} ${r.y})"` : ''}/>`; }).join(''));
     /* droplets: the group is filled by the script */
     s += '<g class="efl-parts"></g>';
     s += `<rect x="60" y="360" width="680" height="86" fill="url(#${L('fade')})" pointer-events="none"/>`;
     s += labelsSvg();
+    s += tourSvg() + callSvg();
     s += '</g>';
     return s;
   };
