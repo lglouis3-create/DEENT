@@ -3,7 +3,8 @@
    Her practice cases (AR slides 4, 13, 15; deck 2 slide 10) are the floor: the spring case (LA2-002/003), the cat case (LA2-001), the oxymetazoline case (LA2-029/030), the fluticasone day-5 case
    (LA2-023), the epinephrine site and the motion sickness cases (LA2-045 to 060) are rebuilt with new patients, numbers or the reverse direction rather than copied.
    Conflicts with other decks: fexofenadine and fruit juice agree with Dr. Smith (slide 19, cited in LA2-007). Montelukast ages and the rhinitis medicamentosa mechanism conflict with Smith slides 28 and 37
-   and are not keyed (details in the q65 header). Resolved: LA2-003 (persistent moderate-severe AR) matches her 12/01 statement that moderate-severe persistent AR gets an intranasal steroid plus an intranasal antihistamine (T@90967 12/01; slide 12 prints its heading as "Persistent Mild AR").
+   and are not keyed (details in the q65 header). Resolved: LA2-003 (persistent moderate-severe AR) matches her 12/01 statement that moderate-severe persistent AR gets an intranasal steroid plus an intranasal antihistamine (T@90967 12/01; slide 12 prints its heading as "Persistent Mild AR"); her updated initial regimen (Lam_AR_InitialRegimen_updated.pdf page 4) and slide 39 of Lam_AllergicRhinitis_slides.pdf print it under Moderate-Severe.
+   Regimen items follow her updated initial regimen (2026-12), which replaces the handout slide 11-12 table.
    lowYield (she said she will not test them, 12/01): LA2-001 (episodic severity, T@61141), LA2-008 (antihistamine stop itching and taper, T@72964), LA2-020 (HIV protease inhibitor with nasal steroids, T@70567), LA2-021 (nasal steroid ages, T@69406).
    Arithmetic items (LA2-027 maoi, LA2-028 pseudoephedrine month, epinephrine and steroid doses, patch times) use only numbers printed on the slides.
    Left out on purpose: the diphenhydramine-before-famotidine order, famotidine child dose, any hypersensitivity delay time, Dymista/Ryaltris OTC status, and the fluticasone day-5 "medication therapy problem" label (no key on the slide). */
@@ -16,10 +17,10 @@ QUESTIONS.push(
   {t:"Persistent, mild: an intranasal steroid", correct:false, why:"Persistent AR needs symptoms more than 4 days a week and more than 4 weeks; hers stop when she leaves."},
   {t:"Intermittent, moderate-severe: an intranasal steroid", correct:false, why:"Her sleep and daily activities are not affected, so the AR is mild, not moderate-severe."},
   {t:"Perennial, mild: an oral decongestant", correct:false, why:"A decongestant is added only for congestion, and the cat is not a year-around environmental allergen for her."},
-  {t:"Episodic, mild: an oral or intranasal antihistamine", correct:true, why:"Episodic AR follows exposure to an allergen outside the person's environment, and slide 12 makes an oral or intranasal antihistamine first line."},
+  {t:"Episodic, mild: an oral or intranasal antihistamine", correct:true, why:"Episodic AR follows exposure to an allergen outside the person's environment, and her updated regimen lists an oral or intranasal antihistamine first for it."},
  ],
- teach:"Episodic: exposure to an allergen that is not part of the person's environment. First line is an oral or intranasal antihistamine; an intranasal steroid is second line because it takes 1 to 2 weeks.",
- cite:"AllergicRhinitis.pdf slides 3–4, 12"},
+ teach:"Episodic: exposure to an allergen that is not part of the person's environment. Her updated regimen lists an oral or intranasal antihistamine first and the intranasal steroid after it; the steroid takes 1 to 2 weeks.",
+ cite:"AllergicRhinitis.pdf slides 3–4, 12; Lam_AR_InitialRegimen_updated.pdf page 5"},
 
 {id:"LA2-002", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-assess", sub:"sev", concept:"la2-002-seasonal-case",
  tags:["hard", "case", "two-facts"], source:'slide',
@@ -43,7 +44,7 @@ QUESTIONS.push(
   {t:"Diphenhydramine plus pseudoephedrine", correct:false, why:"Neither is an intranasal steroid, which is the foundation of persistent AR therapy."},
  ],
  teach:"Persistent AR with impaired sleep is moderate-severe. He starts an intranasal steroid together with an intranasal antihistamine, because the antihistamine acts quickly while the steroid needs 1 to 2 weeks.",
- cite:"AllergicRhinitis.pdf slides 11–13; T@90967 12/01"},
+ cite:"AllergicRhinitis.pdf slides 11–13; Lam_AR_InitialRegimen_updated.pdf page 4; Lam_AllergicRhinitis_slides.pdf slides 39, 42–43; T@90967 12/01"},
 
 {id:"LA2-004", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"mtp", concept:"la2-004-duplicate-ins",
  tags:["hard", "case", "reasoning"], source:'slide',
@@ -126,8 +127,8 @@ QUESTIONS.push(
   {t:"Cromolyn nasal spray 3 to 6 times daily alone", correct:false, why:"Slide 10 says cromolyn is not as effective as other agents."},
   {t:"An oral antihistamine plus a decongestant", correct:true, why:"Slide 11: intermittent mild AR takes an oral or intranasal antihistamine or intranasal steroid, with a decongestant added for congestion."},
  ],
- teach:"Add (+) congestion: oral or topical decongestant.",
- cite:"AllergicRhinitis.pdf slides 10–11"},
+ teach:"Add (+) congestion: oral or topical decongestant. Her updated regimen lists an oral antihistamine, an intranasal antihistamine or an intranasal steroid for mild intermittent AR.",
+ cite:"AllergicRhinitis.pdf slides 10–11; Lam_AR_InitialRegimen_updated.pdf page 2"},
 
 {id:"LA2-013", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"conj", concept:"la2-013-eyes-only",
  tags:["hard", "case"], source:'slide',
@@ -138,8 +139,8 @@ QUESTIONS.push(
   {t:"Artificial tears plus olopatadine eye drops", correct:true, why:"Slide 12: for allergic conjunctivitis alone, first line is artificial tears plus an ocular antihistamine/mast cell stabilizer; olopatadine (Pataday) is on slide 8."},
   {t:"Oxymetazoline nasal spray twice daily for 3 days", correct:false, why:"Slide 8 gives decongestants a role in nasal congestion."},
  ],
- teach:"Second line or add-on: oral antihistamine.",
- cite:"AllergicRhinitis.pdf slides 8, 12"},
+ teach:"Add-on: oral antihistamine (her updated regimen).",
+ cite:"AllergicRhinitis.pdf slides 8, 12; Lam_AR_InitialRegimen_updated.pdf page 6"},
 
 {id:"LA2-014", skill:"tell", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"diff", concept:"la2-014-tell-ar",
  tags:["hard", "case", "reasoning"], source:'slide',
@@ -247,7 +248,7 @@ QUESTIONS.push(
   {t:"Onset takes 1 to 2 weeks, so continue it consistently", correct:true, why:"Slide 6 gives an onset of relief of 1 to 2 weeks."},
   {t:"It works best when used as needed", correct:false, why:"Slide 6 describes regular daily dosing."},
  ],
- teach:"If more control is needed, an antihistamine is second line or add-on, and a decongestant can be added for congestion.",
+ teach:"For moderate-severe persistent AR her updated regimen starts an intranasal steroid together with an intranasal antihistamine, which acts in 15 minutes; a decongestant is added for congestion.",
  cite:"AllergicRhinitis.pdf slides 6, 12, 15"},
 
 {id:"LA2-024", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"crom", concept:"la2-024-crom-case",

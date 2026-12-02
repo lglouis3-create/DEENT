@@ -3,6 +3,9 @@
    Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); no transcript of her lecture exists, so every item is source:'slide'.
    Coverage audit of slides 2-24 done 2026-11-30: every directly stated fact was considered; the facts below are left out on purpose.
    Facts left out on purpose:
+   Checked 2026-12-02 against her full deck Lam_CoughColdFever_slides.pdf (101 slides): (1) and (6) are settled there (see q77_cc_lam_slides_b.js, LCS-011, LCS-012):
+   oral over 99.5 F is a fever (deck slides 79, 97) and oral over 100.4 F excludes self-care (deck 16); dextromethorphan is safe from 2 years and is not on the
+   2-4 year exception list (deck 46, 67). Still open: adult acetaminophen 325-650 mg (deck 90) vs 325-1000 mg (handout), so LC1-092/093 no longer state the top dose.
    (1) Temperature thresholds disagree inside her deck: the cold exclusion (slide 5) is oral >100.4 F, while the fever table (slide 20) gives oral fever as >99.5 F.
        No item uses an oral temperature between 99.5 and 100.4 F, and the truncated exclusion line "Temperature >100.4F (oral) or >100" (slide 5) is not asked.
    (2) The subacute cough line (slide 4) names fever >101 F for concern of bacterial sinusitis; the exclusions use 100.4 F. Not asked.
@@ -210,7 +213,7 @@ mk('LC1-043','lc-decon','pse','dose','fact','pse-dose',
  ['30 mg every 8 to 12 hours','Slide 9 gives 60 mg every 4-6 hours.'],
  ['120 mg every 2 to 4 hours','Slide 9 gives 60 mg every 4-6 hours.'],
  ['240 mg once every 24 hours','Slide 9 gives 60 mg every 4-6 hours.']],
- 'Pseudoephedrine is 60 mg PO every 4-6 hours for short-term use of 3-5 days.', 'slide 9'),
+ 'Pseudoephedrine is 60 mg PO every 4-6 hours for short-term use of 3-5 days (her slide deck: max 5 days, Lam_CoughColdFever_slides.pdf slide 30).', 'slide 9'),
 
 mk('LC1-044','lc-decon','pse','class','fact','pse-btc',
  'Where is pseudoephedrine sold?', [
@@ -241,7 +244,7 @@ mk('LC1-050','lc-decon','intra','class','fact','oxy-preferred',
  ['Oxymetazoline','Slide 10: safe within normal doses; oxymetazoline is the preferred agent.'],
  ['Phenylephrine nasal spray','Slide 10 names oxymetazoline as preferred.'],
  ['Pseudoephedrine','An oral agent to avoid in the first trimester (slide 9).'],
- ['Chlorpheniramine','A first-generation antihistamine, generally not recommended in pregnancy (slide 11).']],
+ ['Chlorpheniramine','A first-generation antihistamine, not a decongestant; her slide deck lists it as safe in pregnancy (Lam_CoughColdFever_slides.pdf slides 39, 68).']],
  'Intranasal decongestants are safe in pregnancy within normal doses; oxymetazoline is preferred.', 'slide 10'),
 
 mk('LC1-053','lc-decon','anti','dose','fact','dph-max',
@@ -283,7 +286,7 @@ mk('LC1-058','lc-cough-rx','anes','adverse','adverse','benzocaine-peds',
  ['Reye syndrome','Slide 22 ties Reye syndrome to aspirin in children under 16.'],
  ['Paradoxical excitation','Slide 11 ties paradoxical excitation to antihistamines at 2 to under 6.'],
  ['Infant botulism','Slide 7 ties infant botulism to honey under 1 year.']],
- 'Topical analgesics: under 2 years avoid (methemoglobinemia); the lozenge is for those over 5; avoid phenol in pregnancy (fetotoxic in animal studies).', 'slide 12'),
+ 'Topical analgesics: under 2 years avoid (methemoglobinemia); oral lozenges from 5 years (Lam_CoughColdFever_slides.pdf slides 42, 67: avoid under 5, choking hazard); avoid phenol in pregnancy (fetotoxic in animal studies).', 'slide 12'),
 
 mk('LC1-059','lc-cough-rx','oral','class','fact','oral-antitussive-role',
  'Oral antitussives are indicated for which type of cough?', [
@@ -491,18 +494,18 @@ mk('LC1-091','lc-fever-rx','nondrug','counsel','fact','sponging',
 mk('LC1-092','lc-fever-rx','meds','dose','fact','ibu-adult',
  'What is the adult ibuprofen dose for fever?', [
  ['200 to 400 mg every 6 to 8 hours','Slide 22: adults 200-400 mg q6-8 hours.'],
- ['325 to 1000 mg every 4 to 6 hours','That is the adult acetaminophen dose (slide 22).'],
+ ['325 to 650 mg every 4 to 6 hours','That is the adult acetaminophen dose (Lam_CoughColdFever_slides.pdf slide 90; the handout, slide 22, prints 325-1000 mg).'],
  ['100 to 200 mg every 12 hours','Slide 22 gives 200-400 mg q6-8 hours.'],
  ['800 mg every 4 hours','Slide 22 gives 200-400 mg q6-8 hours.']],
  'Ibuprofen: 200-400 mg q6-8 h; OTC maximum 1.2 g/day; Rx labeling maximum 3.2 g/day.', 'slide 22'),
 
 mk('LC1-093','lc-fever-rx','meds','dose','fact','apap-adult-max',
  'What is the usual maximum acetaminophen dose per day for an adult?', [
- ['4 g','Slide 22: 325-1000 mg q4-6 h, max 4 g/day.'],
+ ['4 g','Slide 22: max 4 g/day (adult dose 325-1000 mg q4-6 h in the handout, 325-650 mg q4-6 h on Lam_CoughColdFever_slides.pdf slide 90).'],
  ['1.2 g','Slide 22 gives 1.2 g as the OTC ibuprofen maximum.'],
  ['2 g','Slide 22 gives 2 g for patients with liver disease or heavy alcohol use.'],
  ['3.2 g','Slide 22 gives 3.2 g as the Rx ibuprofen maximum.']],
- 'Acetaminophen: adults 325-1000 mg q4-6 h, max 4 g/day.', 'slide 22'),
+ 'Acetaminophen: adults max 4 g/day; the single dose is 325-1000 mg q4-6 h in the handout and 325-650 mg q4-6 h on her slide deck (slide 90), so the dose range is not asked.', 'slide 22'),
 
 mk('LC1-094','lc-fever-rx','meds','dose','fact','apap-child',
  'What is the pediatric acetaminophen dose?', [

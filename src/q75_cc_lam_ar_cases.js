@@ -4,7 +4,9 @@
    LAC-001..012: one item per drop-down blank of the six practice cases in guide_ex4_lnb.js (cases 1 to 6, two blanks each, in order), same patient and same key.
    LAC-013..024: further cases built on the same pages (new patients, numbers or the reverse direction); her page 6 and page 10 questions are rebuilt, not copied.
    Left out on purpose: the hypersensitivity delay times on page 2 (type 2 "5-6 days", type 3 "> 1 week", type 4 "within 48 hours to weeks"; not used as a key or a distractor), the famotidine child dose
-   (printed "12.5 mg-50 mg or 1 mg/kg"), the dose for a child under 15 kg (not on page 3), and page 10 question 2 (scopolamine counseling: no option matches page 9 exactly; "most common" is not printed). */
+   (printed "12.5 mg-50 mg or 1 mg/kg"), the dose for a child under 15 kg (not on page 3), and page 10 question 2 (scopolamine counseling: no option matches page 9 exactly; "most common" is not printed).
+   2026-12-02: her full slide deck (Lam_AllergicReaction_MotionSickness_slides.pdf slide 41) words that option "Dry mouth and vision changes are the most common side effects";
+   a rebuilt item on it is LAS-007 in q76_cc_lam_slides_a.js, with the EpiPen picture steps (slide 19) and Neffy (slides 18, 21). */
 
 QUESTIONS.push(
 {id:"LAC-001", skill:"case", prof:'Lam', tier:'new', topic:"la-ah-present", sub:"types", concept:"lac-001-peanut-type1",

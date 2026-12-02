@@ -384,7 +384,7 @@ const GLOSSARY_UI = (() => {
   function filtered(){
     const toks = norm(st.q).split(' ').filter(Boolean), mine = sync().w;
     return sorted().filter(t =>
-      (st.filter === 'all' || (st.filter === 'e1' && hasExam(t, 1)) || (st.filter === 'e2' && hasExam(t, 2)) || (st.filter === 'e3' && hasExam(t, 3)) || (st.filter === 'mine' && mine[t.id])) &&
+      (st.filter === 'all' || (st.filter === 'e1' && hasExam(t, 1)) || (st.filter === 'e2' && hasExam(t, 2)) || (st.filter === 'e3' && hasExam(t, 3)) || (st.filter === 'e4' && hasExam(t, 4)) || (st.filter === 'mine' && mine[t.id])) &&
       (!st.kind || t.kind === st.kind) && toks.every(k => t._n.indexOf(k) !== -1));
   }
   // the search opens the forms behind "+N more" when it matches one of them and nothing shown
@@ -431,7 +431,7 @@ const GLOSSARY_UI = (() => {
     return `<h2 class="gltitle">Glossary</h2>
 <p class="glquiet" id="glquiet"${st.unsaved ? '' : ' hidden'}>My words could not be saved on this device. They are kept until this page is closed.</p>
 <div class="gltop"><input type="search" id="glq" value="${esc(st.q)}" placeholder="Search terms and definitions" aria-label="Search the glossary" autocomplete="off" autocapitalize="off" spellcheck="false">
-<div class="glf" role="group" aria-label="Show">${fb('all', 'All')}${fb('e3', 'Exam 3')}${fb('e2', 'Exam 2')}${fb('e1', 'Exam 1')}${fb('mine', `My words (<span id="glmyn">${n}</span>)`)}${
+<div class="glf" role="group" aria-label="Show">${fb('all', 'All')}${GLOSSARY_TERMS.some(t => hasExam(t, 4)) ? fb('e4', 'Exam 4') : ''}${fb('e3', 'Exam 3')}${fb('e2', 'Exam 2')}${fb('e1', 'Exam 1')}${fb('mine', `My words (<span id="glmyn">${n}</span>)`)}${
   k.length ? `<label class="glkind"><span class="gsr">Kind</span><select id="glkind" aria-label="Kind of term"><option value="">Every kind</option>${k.map(x => `<option value="${esc(x)}"${st.kind === x ? ' selected' : ''}>${esc(x.charAt(0).toUpperCase() + x.slice(1))}</option>`).join('')}</select></label>` : ''}</div></div>`;
   }
   function drawBody(){

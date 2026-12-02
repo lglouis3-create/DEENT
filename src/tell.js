@@ -1,4 +1,4 @@
-const TELL_HTML = `
+let TELL_HTML = `
 <h2>Tell apart</h2>
 <p class="sub">Pairs that share wording. Each row gives the feature that separates them, the trap and the slide.</p>
 
@@ -210,3 +210,5 @@ const TELL_HTML = `
 <tr><td><b>Preservative-free</b> products by class</td><td><span class="ln">Prostaglandin: latanoprost (Xelpros), tafluprost (Zioptan).</span><span class="ln">Beta blocker: timolol, certain ones; combination: Cosopt PF.</span><span class="ln">CAI: Trusopt, certain brand names only (the CAI slide says Trusopt is preservative-free).</span><span class="ln">Single-use individual bottles.</span></td><td>Expecting the brand to be recalled; she said she will say preservative-free in the stem</td><td>Lam Glaucoma slide 22, 35, 55, 68; T@55501 11/19</td></tr>
 </tbody></table>
 `;
+// Exam 4 sections are written in their own file (loaded before this one) and added here (2026-12-02)
+if (typeof TELL_EX4 !== 'undefined') TELL_HTML += TELL_EX4;

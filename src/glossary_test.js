@@ -68,7 +68,8 @@ const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '
     /* ---- the full data ---- */
     const fd = await p.evaluate(() => {
       const G = GLOSSARY_TERMS, wc = t => t.def.trim().split(/\s+/).length, labels = t => (t.def.match(/(?:Dr\. )?(?:Smith|Sikazwe|Patel)\s*:/g) || []).length;
-      const exam = x => x === 1 || x === 2 || x === 3 || (Array.isArray(x) && x.length === 2 && x[0] === 1 && x[1] === 2);
+      // one exam (1 to 4) or a list of distinct exams (Exam 4, the cumulative final, reuses earlier terms; 2026-12-02)
+      const exam = x => [1, 2, 3, 4].includes(x) || (Array.isArray(x) && x.length >= 2 && x.every(n => [1, 2, 3, 4].includes(n)) && new Set(x).size === x.length);
       const bad = [];
       G.forEach(t => { for (const k of ['id', 'term', 'def', 'cite', 'kind', 'deck', 'prof']) if (typeof t[k] !== 'string' || !t[k].trim()) bad.push(t.id + ':' + k); if (!['slide', 'lecture', 'general'].includes(t.src)) bad.push(t.id + ':src'); if (!exam(t.exam)) bad.push(t.id + ':exam'); });
       const hasE = (t, n) => Array.isArray(t.exam) ? t.exam.includes(n) : t.exam === n;
@@ -77,14 +78,14 @@ const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '
         merged: G.filter(t => labels(t) >= 2).length, mergedProf: G.filter(t => labels(t) >= 2 && !/\//.test(t.prof) && false).length,
         noUrl: G.filter(t => t.src === 'general' && !/https?:\/\//.test(t.cite)).map(t => t.id),
         bond: G.filter(t => /Sikazwe/.test(t.prof) && /(triple|double) bond/i.test(t.def)).map(t => t.id),
-        e1: G.filter(t => hasE(t, 1)).length, e2: G.filter(t => hasE(t, 2)).length, e3: G.filter(t => hasE(t, 3)).length, both: G.filter(t => hasE(t, 1) && hasE(t, 2)).length};
+        e1: G.filter(t => hasE(t, 1)).length, e2: G.filter(t => hasE(t, 2)).length, e3: G.filter(t => hasE(t, 3)).length, e4: G.filter(t => hasE(t, 4)).length, none: G.filter(t => ![1, 2, 3, 4].some(n => hasE(t, n))).length, both: G.filter(t => hasE(t, 1) && hasE(t, 2)).length};
     });
     check(fd.n >= 700 && fd.uniq === fd.n, `${tag}: the glossary has 700+ entries and the ids are unique (${fd.n}, ${fd.uniq} ids)`, fd);
-    check(fd.bad.length === 0, `${tag}: every entry has id, term, def, cite, kind, deck, prof, a src of slide/lecture/general and an exam of 1, 2, 3 or [1, 2]`, fd.bad.slice(0, 8));
+    check(fd.bad.length === 0, `${tag}: every entry has id, term, def, cite, kind, deck, prof, a src of slide/lecture/general and an exam of 1 to 4 or a list of them`, fd.bad.slice(0, 8));
     check(fd.long.length === 0, `${tag}: every definition is 35 words or fewer unless it carries one definition per professor named (${fd.merged} merged entries)`, fd.long);
     check(fd.noUrl.length === 0, `${tag}: every general entry's cite has an http link`, fd.noUrl.slice(0, 8));
     check(fd.bond.length === 0, `${tag}: no Sikazwe entry's definition says "double bond" or "triple bond" (functional groups, not bonds)`, fd.bond);
-    check(fd.e1 + fd.e2 + fd.e3 - fd.both === fd.n && fd.e1 > 0 && fd.e2 > 0 && fd.e3 > 0, `${tag}: the Exam 1, Exam 2 and Exam 3 counts add up (${fd.e1} + ${fd.e2} + ${fd.e3} - ${fd.both} both = ${fd.n})`, fd);
+    check(fd.none === 0 && fd.e1 > 0 && fd.e2 > 0 && fd.e3 > 0 && fd.e4 > 0, `${tag}: every entry belongs to an exam (Exam 1 ${fd.e1}, Exam 2 ${fd.e2}, Exam 3 ${fd.e3}, Exam 4 ${fd.e4}; none ${fd.none})`, fd);
     const real = await p.evaluate(() => ['P5-111', 'S4-046', 'L1-032'].map(id => {
       const q = QUESTIONS.find(x => x.id === id); if (!q) return {id, missing: true};
       const parts = []; const add = s => { if (typeof s === 'string' && s) parts.push(s.replace(/<[^>]+>/g, ' ')); };
@@ -253,9 +254,9 @@ const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '
     await p.fill('#glq', 'polyaromatic'); await p.waitForTimeout(150);
     check(await p.evaluate(id => { const e = document.querySelector(`#v-gloss .gle[data-gle="${id}"] .galso`); return !!e && /polyaromatic/.test(e.textContent) && !e.querySelector('.gmore'); }, GEN3), `${tag}: a search that matches a form behind "+N more" shows it`);
     await p.fill('#glq', ''); await p.waitForFunction(() => !GLOSSARY_UI.state.pending, null, {timeout: 20000});
-    const data = await p.evaluate(() => { const T = GLOSSARY_UI.terms(), pr = T.filter(t => Array.isArray(t.parts)), dr = T.filter(t => /^Dr\. (Smith|Sikazwe|Patel): /.test(t.def));
-      return {n: pr.length, dr: dr.length, drNoParts: dr.filter(t => !Array.isArray(t.parts) || t.parts.length < 2).map(t => t.id), bad: pr.filter(t => t.parts.length < 2 || t.parts.map(x => 'Dr. ' + x.prof + ': ' + x.def).join(' ') !== t.def || !t.parts.every(x => x.def && x.cite && ['Smith', 'Sikazwe', 'Patel'].includes(x.prof)) ||
-        new Set(t.parts.flatMap(x => x.cite.split('; '))).size !== new Set(t.cite.split('; ')).size).map(t => t.id), single: T.filter(t => !t.parts && /^Dr\. (Smith|Sikazwe|Patel): /.test(t.def)).length}; });
+    const data = await p.evaluate(() => { const T = GLOSSARY_UI.terms(), pr = T.filter(t => Array.isArray(t.parts)), dr = T.filter(t => /^Dr\. (Smith|Sikazwe|Patel|Lam): /.test(t.def));
+      return {n: pr.length, dr: dr.length, drNoParts: dr.filter(t => !Array.isArray(t.parts) || t.parts.length < 2).map(t => t.id), bad: pr.filter(t => t.parts.length < 2 || t.parts.map(x => 'Dr. ' + x.prof + ': ' + x.def).join(' ') !== t.def || !t.parts.every(x => x.def && x.cite && ['Smith', 'Sikazwe', 'Patel', 'Lam'].includes(x.prof)) ||
+        new Set(t.parts.flatMap(x => x.cite.split('; '))).size !== new Set(t.cite.split('; ')).size).map(t => t.id), single: T.filter(t => !t.parts && /^Dr\. (Smith|Sikazwe|Patel|Lam): /.test(t.def)).length}; });
     check(data.n >= 50 && data.bad.length === 0 && data.drNoParts.length === 0, `${tag}: every entry whose text names professors has parts: the joined text and the joined cites are unchanged`, data);
     const mg = await p.evaluate(id => { const li = document.querySelector(`#v-gloss .gle[data-gle="${id}"]`), ps = [...li.querySelectorAll('.gpart')];
       return {n: ps.length, labels: ps.map(x => x.querySelector('.gpl').textContent), w: ps.map(x => +getComputedStyle(x.querySelector('.gpl')).fontWeight), decks: ps.map(x => [...x.querySelectorAll('.gslc')].map(c => c.dataset.gsl)), defs: ps.map(x => x.querySelector('.gdd').textContent.slice(0, 20))}; }, ACET);

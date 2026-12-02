@@ -14,7 +14,17 @@
        anhydrase inhibitors make fewer droplets; M3 agonists with echothiophate, and netarsudil, speed the drainage through
        the meshwork; prostaglandin agonists speed the uveoscleral drainage (and the meshwork a little); brimonidine
        adds a little uveoscleral flow. The effects are qualitative; no number is shown (the slides give none for this picture);
-     * a level bar "Pressure in the eye: lower / normal / higher" follows how crowded the anterior chamber is.
+     * a level bar "Pressure in the eye: lower / normal / higher" follows how crowded the anterior chamber is;
+     * three flow bars under it (made at the ciliary body, out through the meshwork, out by the uveoscleral route) follow the
+       chosen condition and drug (flows(): the drug's factors f.in/f.tm/f.uv and the condition's meshwork factor), no numbers;
+     * on the drawing (2026-12-02, Louis: the figure did not show what is being done): a pulsing ring and a short labelled
+       arrow mark where the chosen drug acts (SITES on DRUGS, CALLS) and where the condition's problem is (MODE_SITES);
+     * "What is wrong" / "What this drug changes" sit directly under the drawing and the bars, above the buttons;
+     * "Explain it step by step": a five-step tour (TOUR) that rings one part at a time with one sentence each, the last step
+       saying what the chosen condition and drug change; the animation keeps running behind it;
+     * droplets waiting to drain line up along the iris from the drain back toward the pupil (a queue at the drain, slotsFor),
+       pass the meshwork slowly in open-angle glaucoma, and in angle closure the few that leave by the uveoscleral route seep
+       away at the iris root instead of crossing the bowed iris.
    The model is a drawing aid, not a measurement: rates are chosen to make each change visible within seconds.
 
    Technical notes. SVG, drawn in vector units, so it is as sharp as the screen allows at any device pixel ratio; at most 118
@@ -78,6 +88,9 @@ const EYE_FLOW = (() => {
 <radialGradient id="${L('drop')}" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#7cc3ee"/><stop offset="1" stop-color="#2573b3"/></radialGradient>
 <linearGradient id="${L('fade')}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--paper);stop-opacity:0"/><stop offset="1" style="stop-color:var(--paper);stop-opacity:1"/></linearGradient>
 <pattern id="${L('mesh')}" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="5" height="5" fill="#d7a5ba"/><line x1="0" y1="0" x2="0" y2="5" stroke="#9b5a77" stroke-width="1.5"/></pattern>
+<marker id="${L('ad')}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#8a5a00"/></marker>
+<marker id="${L('ap')}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b3261e"/></marker>
+<marker id="${L('at')}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#7a2ea0"/></marker>
 <filter id="${L('shadow')}" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="2.5" stdDeviation="2.6" flood-color="#3b2a1c" flood-opacity=".28"/></filter>
 </defs>`;
 
@@ -98,7 +111,7 @@ const EYE_FLOW = (() => {
     {id: 'lens', n: 10, t: ['Lens'], txt: [400, 344, 'middle'], tgt: null, tgtN: () => [400, 344]},
     {id: 'cb', n: 11, t: ['Ciliary body'], txt: [884, 356, 'end'], tgt: () => [638, 340], tgtN: () => [168, 338]},
     {id: 'cp', n: 12, t: ['Ciliary', 'processes'], txt: [884, 410, 'end'], tgt: () => [2 * CX - 240, 318], tgtN: () => [234, 312]},
-    {id: 'vit', n: 13, t: ['Vitreous humor'], txt: [400, 412, 'middle'], tgt: null, tgtN: () => [330, 408]},
+    {id: 'vit', n: 13, t: ['Vitreous humor'], txt: [470, 424, 'middle'], tgt: null, tgtN: () => [432, 418]},
   ];
   const labelsSvg = () => {
     let s = '<g class="efl-lt" font-size="17">', n = '<g class="efl-ln">';
@@ -113,6 +126,35 @@ const EYE_FLOW = (() => {
     });
     return s + '</g>' + n + '</g>';
   };
+
+  /* rings on the drawing (both sides): h-* where a drug acts, p-* where the condition's problem is */
+  const RINGS = [
+    {k: 'h-cp', x: 232, y: 312, rx: 44, ry: 32, rot: 42},     /* ciliary processes of the ciliary body: production */
+    {k: 'h-tm', x: 146, y: 242, rx: 22, ry: 26},              /* trabecular meshwork */
+    {k: 'h-sc', x: 127, y: 246, rx: 14, ry: 19},              /* Schlemm's canal */
+    {k: 'h-uv', x: 160, y: 340, rx: 18, ry: 46, rot: 14},     /* the uveoscleral route */
+    {k: 'p-tm', x: 146, y: 242, rx: 27, ry: 31},              /* open angle: the meshwork drains poorly */
+    {k: 'p-angle', x: 158, y: 232, rx: 28, ry: 15, rot: -28}, /* angle closure: the iris over the angle */
+  ];
+  /* short labels with an arrow (left side only; the narrow view shows the left half): place x, y of the pill, arrow from, bend, to */
+  const CALLS = {
+    'd-cp': {kind: 'd', t: 'Makes less fluid', x: 200, y: 392, a: [232, 393, 232, 370, 232, 349]},
+    'd-tm': {kind: 'd', t: 'Drains more', x: 192, y: 166, a: [204, 186, 176, 196, 159, 231]},
+    'd-tm2': {kind: 'd', t: 'Drains a little more', x: 192, y: 166, a: [204, 186, 176, 196, 159, 231]},
+    'd-uv': {kind: 'd', t: 'Drains more', x: 134, y: 418, a: [154, 419, 152, 404, 155, 390]},
+    'd-uv2': {kind: 'd', t: 'Drains some more', x: 134, y: 418, a: [154, 419, 152, 404, 155, 390]},
+    'p-poag': {kind: 'p', t: 'Meshwork drains poorly', x: 184, y: 196, a: [194, 216, 176, 226, 161, 245]},
+    'p-pacg': {kind: 'p', t: 'Iris blocks the angle', x: 184, y: 196, a: [194, 214, 176, 214, 160, 226]},
+  };
+  const callSvg = () => Object.keys(CALLS).map(k => { const c = CALLS[k], a = c.a, w = Math.round(c.t.length * 7.6 + 18);
+    return `<g class="efl-cl efl-cl-${c.kind}" data-efls="${k}"><path class="efl-ca" d="M${a[0]} ${a[1]} Q${a[2]} ${a[3]} ${a[4]} ${a[5]}" marker-end="url(#${L(c.kind === 'p' ? 'ap' : 'ad')})"/>` +
+      `<rect x="${c.x}" y="${c.y}" width="${w}" height="22" rx="11"/><text x="${c.x + 9}" y="${c.y + 15.5}">${esc(c.t)}</text></g>`; }).join('');
+  /* the tour's highlights (left side): t1 the ciliary processes, t2 the way in through the pupil, t3 meshwork and canal, t4 the uveoscleral route */
+  const tourSvg = () =>
+    `<ellipse class="efl-tr" data-efls="t1" cx="232" cy="312" rx="50" ry="36" transform="rotate(42 232 312)"/>` +
+    `<path class="efl-tr" data-efls="t2" d="M250 318 C300 304 350 292 374 272 C394 254 300 228 182 236" marker-end="url(#${L('at')})"/>` +
+    `<ellipse class="efl-tr" data-efls="t3" cx="138" cy="246" rx="30" ry="30"/>` +
+    `<path class="efl-tr" data-efls="t4" d="M178 262 C176 292 164 332 150 372 C142 400 138 420 136 436" marker-end="url(#${L('at')})"/>`;
 
   /* the dynamic, hydrated scene is in one function so the static markup (bow 0, no droplets) and the page use the same drawing */
   const sceneSvg = () => {
@@ -154,13 +196,14 @@ const EYE_FLOW = (() => {
     /* the two routes, as faint guides under the droplets */
     s += both(m => { const t = 'M168 242 C156 240 144 242 128 246 C112 258 92 284 82 324', u = 'M178 262 C176 292 164 332 150 372 C142 400 138 420 136 436';
       return `<path class="efl-route efl-route-tm" d="${m ? mirrorPath(t) : t}"/><path class="efl-route efl-route-uv" d="${m ? mirrorPath(u) : u}"/>`; });
-    /* where the chosen drug acts: soft rings, shown by the drug button */
-    s += both(m => { const o = (x, y, rx, ry, c, rot) => `<ellipse class="efl-h ${c}" cx="${m ? 2 * CX - x : x}" cy="${y}" rx="${rx}" ry="${ry}"${rot ? ` transform="rotate(${m ? -rot : rot} ${m ? 2 * CX - x : x} ${y})"` : ''}/>`;
-      return o(232, 312, 42, 30, 'efl-h-cp', 42) + o(146, 242, 22, 26, 'efl-h-tm') + o(128, 246, 15, 19, 'efl-h-sc') + o(170, 322, 40, 52, 'efl-h-cm', 20); });
+    /* where the chosen drug acts (amber) and where the condition's problem is (red): pulsing rings, switched on by the script */
+    s += both(m => RINGS.map(r => { const x = m ? 2 * CX - r.x : r.x, rot = r.rot ? (m ? -r.rot : r.rot) : 0;
+      return `<ellipse class="${r.k[0] === 'p' ? 'efl-p' : 'efl-h'}" data-efls="${r.k}" cx="${x}" cy="${r.y}" rx="${r.rx}" ry="${r.ry}"${rot ? ` transform="rotate(${rot} ${x} ${r.y})"` : ''}/>`; }).join(''));
     /* droplets: the group is filled by the script */
     s += '<g class="efl-parts"></g>';
     s += `<rect x="60" y="360" width="680" height="86" fill="url(#${L('fade')})" pointer-events="none"/>`;
     s += labelsSvg();
+    s += tourSvg() + callSvg();
     s += '</g>';
     return s;
   };
@@ -168,35 +211,71 @@ const EYE_FLOW = (() => {
   const SVG_OPEN = '<svg class="efl-svg" viewBox="-90 0 980 456" role="img" aria-label="Cross-section of the front of the eye: cornea, sclera, iris, pupil, lens, ciliary body, anterior and posterior chambers, trabecular meshwork and Schlemm’s canal, with droplets of aqueous humor flowing to the drains." preserveAspectRatio="xMidYMid meet">';
 
   /* ------------------------------------------------------------------ text */
+  /* txt: the "What is wrong" / "What this drug changes" line; now: the tour's last step; sites: rings (r) and labels (c) on the drawing */
   const MODES = {
-    normal: {b: 'Normal', status: 'Normal drainage', txt: 'The ciliary body makes aqueous humor. It flows through the pupil into the anterior chamber and drains through the trabecular meshwork into Schlemm’s canal, and by the smaller uveoscleral route (slide 14, panel A).'},
-    poag: {b: 'Open-angle glaucoma', status: 'Open-angle glaucoma', txt: 'The angle is open, but the trabecular meshwork does not drain well, so the liquid keeps being made and builds up in the anterior chamber (slide 14, panel B; slide 13: POAG is related to the drainage system not working effectively).'},
-    pacg: {b: 'Angle-closure glaucoma', status: 'Angle-closure glaucoma', txt: 'Forward bowing of the iris blocks trabecular meshwork drainage, so the liquid cannot reach the drain (slide 14, panel C). Slide 13: a medical emergency, and the pressure must be lowered quickly.'},
+    normal: {b: 'Normal', status: 'Normal drainage', txt: 'Nothing. The ciliary body makes aqueous humor, and it drains through the trabecular meshwork into Schlemm’s canal and by the smaller uveoscleral route (slide 14, panel A).',
+      now: 'In the normal eye the fluid that is made drains away through both routes.', sites: {r: [], c: []}},
+    poag: {b: 'Open-angle glaucoma', status: 'Open-angle glaucoma', txt: 'The angle is open, but the trabecular meshwork drains poorly, so fluid keeps being made and builds up in the anterior chamber (slide 14, panel B; slide 13).',
+      now: 'In open-angle glaucoma the meshwork drains poorly, so fluid waits at the slow drain and the pressure rises.', sites: {r: ['p-tm'], c: ['p-poag']}},
+    pacg: {b: 'Angle-closure glaucoma', status: 'Angle-closure glaucoma', txt: 'The iris bows forward and blocks the trabecular meshwork, so fluid cannot reach the drain; a medical emergency, the pressure must be lowered quickly (slides 13 and 14, panel C).',
+      now: 'In angle-closure glaucoma the iris blocks the angle, so fluid cannot reach the meshwork and the pressure rises.', sites: {r: ['p-angle'], c: ['p-pacg']}},
   };
   const DRUGS = {
-    none: {b: 'No drug', status: 'No drug', txt: 'Pick a drug class to see which step of the flow it changes.', f: {in: 1, tm: 1, uv: 1}, hl: ''},
-    beta: {b: 'Beta blockers', status: 'Beta blockers', txt: 'Beta blockers (slide 18): block the beta-adrenergic receptor on the ciliary body. Less aqueous humor is made; not much effect on outflow.', f: {in: 0.6, tm: 1, uv: 1}, hl: 'cp'},
-    alpha2: {b: 'Alpha-2 agonists', status: 'Alpha-2 agonists', txt: 'Alpha-2 agonists (slide 22): bind alpha-2 receptors on the ciliary body. They decrease the rate of aqueous humor production; brimonidine also gives some increase in uveoscleral outflow.', f: {in: 0.65, tm: 1, uv: 1.7}, hl: 'cp'},
-    cai: {b: 'Carbonic anhydrase inhibitors', status: 'Carbonic anhydrase inhibitors', txt: 'Carbonic anhydrase inhibitors (slide 26): block carbonic anhydrase, so less sodium and bicarbonate are available for secretion and the ciliary body secretes less aqueous humor.', f: {in: 0.6, tm: 1, uv: 1}, hl: 'cp'},
-    m3: {b: 'M3 agonists, echothiophate', status: 'M3 agonists and echothiophate', txt: 'M3 agonists (slide 32) and echothiophate, an irreversible acetylcholinesterase inhibitor that raises acetylcholine (slide 34): they contract the sphincter muscle and the trabecular meshwork, which increases outflow.', f: {in: 1, tm: 1.9, uv: 1}, hl: 'tm'},
-    rho: {b: 'Netarsudil', status: 'Netarsudil', txt: 'Netarsudil, a Rho kinase inhibitor (slide 41): may lower the resistance to outflow through the trabecular meshwork by relaxing its tone, with fewer fibrosis-related protein deposits, and by changing the permeability of the cells lining Schlemm’s canal.', f: {in: 1, tm: 1.9, uv: 1}, hl: 'tm sc'},
-    pg: {b: 'Prostaglandin agonists', status: 'Prostaglandin agonists', txt: 'Prostaglandin agonists (slide 37): agonist at the PGF2α receptor, relaxing the ciliary muscle. They increase uveoscleral and, to a lesser extent, trabecular outflow, and do not affect aqueous humor production.', f: {in: 1, tm: 1.25, uv: 3.4}, hl: 'cm'},
+    none: {b: 'No drug', status: 'No drug', txt: 'No drug chosen. Pick a drug class to see which step of the flow it changes.', f: {in: 1, tm: 1, uv: 1},
+      now: 'Pick a drug class to see which step it changes.', sites: {r: [], c: []}},
+    beta: {b: 'Beta blockers', status: 'Beta blockers', txt: 'Block the beta-adrenergic receptor on the ciliary body: less aqueous humor is made; not much effect on outflow (slide 18).', f: {in: 0.6, tm: 1, uv: 1},
+      now: 'Beta blockers: the ciliary body makes less fluid.', sites: {r: ['h-cp'], c: ['d-cp']}},
+    alpha2: {b: 'Alpha-2 agonists', status: 'Alpha-2 agonists', txt: 'Bind alpha-2 receptors on the ciliary body: less aqueous humor is made; brimonidine also gives some more uveoscleral outflow (slide 22).', f: {in: 0.65, tm: 1, uv: 1.7},
+      now: 'Alpha-2 agonists: the ciliary body makes less fluid, and with brimonidine some more drains by the uveoscleral route.', sites: {r: ['h-cp', 'h-uv'], c: ['d-cp', 'd-uv2']}},
+    cai: {b: 'Carbonic anhydrase inhibitors', status: 'Carbonic anhydrase inhibitors', txt: 'Block carbonic anhydrase, so less sodium and bicarbonate are available and the ciliary body secretes less aqueous humor (slide 26).', f: {in: 0.6, tm: 1, uv: 1},
+      now: 'Carbonic anhydrase inhibitors: the ciliary body makes less fluid.', sites: {r: ['h-cp'], c: ['d-cp']}},
+    m3: {b: 'M3 agonists, echothiophate', status: 'M3 agonists and echothiophate', txt: 'M3 agonists (slide 32) and echothiophate, which raises acetylcholine (slide 34), contract the sphincter muscle and the trabecular meshwork: more outflow through the meshwork.', f: {in: 1, tm: 1.9, uv: 1},
+      now: 'M3 agonists and echothiophate: more fluid drains through the meshwork.', sites: {r: ['h-tm'], c: ['d-tm']}},
+    rho: {b: 'Netarsudil', status: 'Netarsudil', txt: 'A Rho kinase inhibitor: may lower the resistance of the trabecular meshwork by relaxing its tone, and changes the cells lining Schlemm’s canal: more outflow (slide 41).', f: {in: 1, tm: 1.9, uv: 1},
+      now: 'Netarsudil: more fluid drains through the meshwork and Schlemm’s canal.', sites: {r: ['h-tm', 'h-sc'], c: ['d-tm']}},
+    pg: {b: 'Prostaglandin agonists', status: 'Prostaglandin agonists', txt: 'Agonists at the PGF2α receptor relax the ciliary muscle: more uveoscleral outflow and a little more through the meshwork; production unchanged (slide 37).', f: {in: 1, tm: 1.25, uv: 3.4},
+      now: 'Prostaglandin agonists: more fluid drains by the uveoscleral route and a little more through the meshwork.', sites: {r: ['h-uv', 'h-tm'], c: ['d-uv', 'd-tm2']}},
   };
+  /* the tour: one sentence a step; the last one follows the chosen condition and drug */
+  const TOUR = [
+    'The ciliary processes of the ciliary body make aqueous humor (slides 15 and 16).',
+    'It flows from the posterior chamber through the pupil into the anterior chamber (slide 14, panel A).',
+    'Most of it leaves through the trabecular meshwork into Schlemm’s canal (slide 14, panel A).',
+    'A smaller part leaves by the uveoscleral route (slide 14, panel A).',
+    null,
+  ];
+  const tourText = (n, mode, drug) => n === TOUR.length ? `${MODES[mode].now} ${DRUGS[drug].now}` : TOUR[n - 1];
+  const sitesFor = (mode, drug, tour) => {
+    if (tour && tour < TOUR.length) return ['t' + tour];
+    const M = MODES[mode].sites, D = DRUGS[drug].sites; return M.r.concat(M.c, D.r, D.c); };
+  /* the three flow bars: the condition's meshwork factor and the drug's factors (no number is shown) */
+  const METERS = [{k: 'in', t: 'Made (ciliary body)'}, {k: 'tm', t: 'Out: meshwork'}, {k: 'uv', t: 'Out: uveoscleral'}];
+  const MODE_TM = {normal: 1, poag: 0.3, pacg: 0};
+  const flows = (mode, drug) => { const d = DRUGS[drug].f; return {in: d.in, tm: MODE_TM[mode] * d.tm, uv: d.uv}; };
+  const meterPct = v => 100 * v / (v + 1);                    /* normal (1) sits at the middle mark */
+  /* with a drug chosen, the word says what the drug changes against the same condition without it (v0) */
+  const changeWord = (v, v0) => v > v0 * 1.05 + 1e-6 ? (v >= 2.5 ? 'much more' : v < 0.95 ? 'up, below normal' : 'up') : v < v0 * 0.95 - 1e-6 ? 'down' : v <= 0.001 ? 'still blocked' : 'no change';
+  const meterWord = v => v <= 0.001 ? 'blocked' : v < 0.5 ? 'slow' : v < 0.95 ? 'less' : v <= 1.05 ? 'normal' : v >= 2.5 ? 'much more' : 'more';
   const DRUG_ORDER = ['none', 'beta', 'alpha2', 'cai', 'm3', 'rho', 'pg'];
-  const WHAT = 'What this shows. Each droplet stands for aqueous humor. The ciliary body makes it (slides 15 and 16); it passes through the pupil into the anterior chamber and drains by the trabecular meshwork and Schlemm’s canal, and by the smaller uveoscleral route (slide 14, panel A). In open-angle glaucoma the meshwork drains poorly (panel B); in angle closure the iris bows forward and blocks it (panel C). The drug buttons change one step each. The droplet count shows how crowded the chamber is, not a measured pressure.';
+  const WHAT = 'What this shows. Each droplet stands for aqueous humor. The ciliary body makes it (slides 15 and 16); it passes through the pupil into the anterior chamber and drains by the trabecular meshwork and Schlemm’s canal, and by the smaller uveoscleral route (slide 14, panel A). In open-angle glaucoma the meshwork drains poorly (panel B); in angle closure the iris bows forward and blocks it (panel C). The drug buttons change one step each: an amber ring and label mark where the chosen drug acts, a red one marks the problem of the chosen condition, and the three flow bars show what is made and what leaves by each drain. The droplet count shows how crowded the chamber is, not a measured pressure.';
   const FIGCAP = 'Drawn after Dr. Smith’s Eye slides 14–16, 18, 22, 26, 32, 34, 37 and 41. The drawing is a teaching picture, not an anatomical measurement: the speeds and the number of droplets are chosen to make each change visible.';
 
   const buttons = (attr, ord, map, first) => ord.map(k => `<button type="button" class="chip efl-b" data-efl-${attr}="${k}" aria-pressed="${k === first ? 'true' : 'false'}">${esc(map[k].b)}</button>`).join('');
   const markup = () => `<figure class="fig efl" data-efl="1" data-eflmode="normal" data-efldrug="none">` +
     `<p class="dnpurpose"><b>Purpose.</b> ${esc(PURPOSE)}</p>` +
     `<div class="efl-stage">${SVG_OPEN}${sceneSvg()}</svg></div>` +
-    `<div class="efl-gauge"><div class="efl-gl"><b>Pressure in the eye</b></div><div class="efl-bar" aria-hidden="true"><div class="efl-fill"></div><div class="efl-tick" style="left:33.3%"></div><div class="efl-tick" style="left:66.6%"></div></div>` +
-    `<div class="efl-gs" aria-hidden="true"><span>lower</span><span>normal</span><span>higher</span></div></div>` +
+    `<div class="efl-tour" hidden><p class="efl-tl" aria-live="polite"></p><div class="efl-tb">` +
+    `<button type="button" class="chip efl-b" data-efl-tour="back">Back</button><button type="button" class="chip efl-b" data-efl-tour="next">Next</button><button type="button" class="chip efl-b" data-efl-tour="close">Close</button></div></div>` +
+    `<div class="efl-gauge"><div class="efl-gl"><b>Pressure in the eye</b></div><div class="efl-bar" aria-hidden="true"><div class="efl-ghost"></div><div class="efl-fill"></div><div class="efl-wo"></div><div class="efl-tick" style="left:33.3%"></div><div class="efl-tick" style="left:66.6%"></div></div><span class="efl-pw">normal</span>` +
+    `<span></span><div class="efl-gs" aria-hidden="true"><span>lower</span><span>normal</span><span>higher</span></div><span></span>` +
+    `<span class="efl-mh">Aqueous humor flow (dark mark: normal<span class="efl-mlg">; faint bar and line: without the drug</span>)</span>` +
+    METERS.map(m => `<span class="efl-ml">${esc(m.t)}</span><span class="efl-mb" data-m="${m.k}" aria-hidden="true"><i class="efl-mg"></i><i class="efl-mf" style="width:50%"></i><i class="efl-mn"></i><i class="efl-mo"></i></span><span class="efl-mw" data-m="${m.k}">normal</span>`).join('') + `</div>` +
     `<p class="efl-status" role="status" aria-live="polite">Normal drainage, no drug. Pressure in the eye: normal.</p>` +
+    `<div class="efl-info"><p class="efl-il efl-il-m"><b>What is wrong:</b> <span class="efl-mt">${esc(MODES.normal.txt)}</span></p><p class="efl-il efl-il-d"><b>What this drug changes:</b> <span class="efl-dt">${esc(DRUGS.none.txt)}</span></p></div>` +
+    `<button type="button" class="chip efl-b efl-tstart" data-efl-tour="start">Explain it step by step</button>` +
     `<div class="efl-ctl"><div class="efl-grp" role="group" aria-label="Condition"><span class="efl-gt">Condition</span>${buttons('mode', ['normal', 'poag', 'pacg'], MODES, 'normal')}</div>` +
     `<div class="efl-grp" role="group" aria-label="Drug class acting (one at a time)"><span class="efl-gt">Drug acting</span>${buttons('drug', DRUG_ORDER, DRUGS, 'none')}</div>` +
     `<div class="efl-grp efl-play"><button type="button" class="chip efl-b" data-efl-pause="1" aria-pressed="false">Pause</button><button type="button" class="chip efl-b efl-step" data-efl-step="1">Step</button></div></div>` +
-    `<div class="efl-info"><p class="efl-mt">${esc(MODES.normal.txt)}</p><p class="efl-dt">${esc(DRUGS.none.txt)}</p></div>` +
     `<ol class="efl-legend" aria-label="Parts of the eye">${LABELS.map(l => `<li value="${l.n}">${esc(l.t.join(' '))}</li>`).join('')}</ol>` +
     `<p class="efl-what">${esc(WHAT)}</p>` +
     `<figcaption>${esc(FIGCAP)}</figcaption></figure>`;
@@ -216,16 +295,45 @@ const EYE_FLOW = (() => {
 .efl .efl-legend li::before{content:attr(value) ".";display:inline-block;min-width:1.7em;font-weight:700;color:var(--accent)}
 .efl .efl-route{fill:none;stroke:var(--accent);stroke-opacity:.38;stroke-width:2;stroke-dasharray:5 6;stroke-linecap:round}
 .efl .efl-route-uv{stroke-width:1.4;stroke-opacity:.32}
-.efl .efl-h{fill:#fff3b0;fill-opacity:.42;stroke:#c98a00;stroke-width:2;stroke-dasharray:4 3;opacity:0;transition:opacity .25s;pointer-events:none}
-.efl[data-efldrug="beta"] .efl-h-cp,.efl[data-efldrug="alpha2"] .efl-h-cp,.efl[data-efldrug="cai"] .efl-h-cp,.efl[data-efldrug="m3"] .efl-h-tm,.efl[data-efldrug="rho"] .efl-h-tm,.efl[data-efldrug="rho"] .efl-h-sc,.efl[data-efldrug="pg"] .efl-h-cm{opacity:1}
+.efl .efl-h,.efl .efl-p,.efl .efl-tr{fill:#fff3b0;fill-opacity:.42;stroke:#b07800;stroke-width:2.4;stroke-dasharray:5 3;opacity:0;transition:opacity .25s;pointer-events:none}
+.efl .efl-p{fill:#fbd3cf;stroke:#b3261e}
+.efl .efl-tr{fill:#ecdcf6;fill-opacity:.35;stroke:#7a2ea0;stroke-width:3;stroke-dasharray:7 4}.efl path.efl-tr{fill:none;stroke-linecap:round}
+.efl .efl-on{opacity:1;animation:eflpulse 1.5s ease-in-out infinite}
+@keyframes eflpulse{0%,100%{stroke-opacity:1;stroke-width:3.2}50%{stroke-opacity:.35;stroke-width:1.6}}
+.efl .efl-cl{display:none;pointer-events:none}.efl .efl-cl.efl-on{display:inline;animation:none}
+.efl .efl-cl rect{fill:#fff8d6;stroke:#b07800;stroke-width:1.4}.efl .efl-cl text{fill:#5c3d00;font-size:14px;font-weight:700}
+.efl .efl-ca{fill:none;stroke:#8a5a00;stroke-width:2}
+.efl .efl-cl-p rect{fill:#fdeceb;stroke:#b3261e}.efl .efl-cl-p text{fill:#8a1c12}.efl .efl-cl-p .efl-ca{stroke:#b3261e}
+@media (prefers-reduced-motion:reduce){.efl .efl-on{animation:none}}
 .efl .efl-parts circle{fill:url(#efl-drop);stroke:#1f6aa5;stroke-width:.7}
-.efl .efl-gauge{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:2px;align-items:center;margin:10px 0 2px}
-.efl .efl-gl{font-size:14px;grid-row:1;grid-column:1}
-.efl .efl-bar{grid-row:1;grid-column:2;position:relative;height:14px;border:1px solid var(--line);border-radius:7px;background:var(--surface);overflow:hidden}
+.efl .efl-tour{margin:8px 0 4px;padding:8px 10px;border:2px solid #7a2ea0;border-radius:8px;background:var(--surface)}
+.efl .efl-tour[hidden]{display:none}
+.efl .efl-tl{margin:0 0 6px;font-size:14.5px;line-height:1.5;color:var(--text)}
+.efl .efl-tb{display:flex;gap:6px;flex-wrap:wrap}
+.efl .efl-tb .efl-b[disabled]{opacity:.45}
+.efl .efl-tstart{margin:2px 0 10px}.efl.efl-touring .efl-tstart{display:none}
+.efl .efl-gauge{max-width:760px;display:grid;grid-template-columns:fit-content(8.2em) minmax(60px,1fr) 6.4em;column-gap:10px;row-gap:3px;align-items:center;margin:10px 0 2px}
+.efl .efl-gl{font-size:14px}
+.efl .efl-pw,.efl .efl-mw{font-size:12px;line-height:1.2;color:var(--text-dim)}.efl .efl-pw.efl-chg{color:var(--text);font-weight:700}
+.efl .efl-mg,.efl .efl-ghost{position:absolute;left:0;top:0;bottom:0;width:0;background:#4d8fc4;opacity:.28;border-radius:4px;display:none;transition:width .45s}
+.efl .efl-ghost{background:var(--text-dim)}
+.efl .efl-mo,.efl .efl-wo{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed #1d4f7a;opacity:.7;display:none;transition:left .45s}
+.efl .efl-wo{border-left-color:var(--text)}
+.efl .efl-mlg{display:none}
+.efl.efl-num .efl-gs{display:none}
+.efl.efl-hasdrug .efl-mg,.efl.efl-hasdrug .efl-mo,.efl.efl-hasdrug .efl-ghost,.efl.efl-hasdrug .efl-wo{display:block}.efl.efl-hasdrug .efl-mlg{display:inline}
+.efl .efl-mw.efl-chg{color:var(--text);font-weight:700}
+.efl .efl-mh{grid-column:1/-1;font-size:12.5px;font-weight:600;color:var(--text-dim);margin-top:4px}
+.efl .efl-ml{font-size:13px;color:var(--text)}
+.efl .efl-mb{position:relative;height:10px;border:1px solid var(--line);border-radius:5px;background:var(--surface);overflow:hidden}
+.efl .efl-mf{position:absolute;left:0;top:0;bottom:0;background:#4d8fc4;border-radius:4px;transition:width .45s}
+.efl .efl-mn{position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--text-dim);opacity:.7}
+.efl .efl-bar{position:relative;height:14px;border:1px solid var(--line);border-radius:7px;background:var(--surface);overflow:hidden}
 .efl .efl-fill{position:absolute;left:0;top:0;bottom:0;width:50%;background:var(--accent);border-radius:6px;transition:background-color .3s}
+.efl.efl-hasdrug .efl-fill{opacity:.9}
 .efl[data-eflhi="1"] .efl-fill{background:var(--bad)}.efl[data-eflhi="0"] .efl-fill{background:var(--ok)}
 .efl .efl-tick{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
-.efl .efl-gs{grid-row:2;grid-column:2;display:flex;justify-content:space-between;font-size:12px;color:var(--text-dim)}
+.efl .efl-gs{display:flex;justify-content:space-between;font-size:11px;color:var(--text-dim)}
 .efl .efl-gs span:nth-child(2){position:absolute;left:50%;transform:translateX(-50%)}.efl .efl-gs{position:relative;height:16px}
 .efl .efl-status{margin:6px 0 8px;font-size:14px;font-weight:600;color:var(--text)}
 .efl .efl-ctl{display:flex;flex-direction:column;gap:8px}
@@ -236,6 +344,9 @@ const EYE_FLOW = (() => {
 .efl .efl-step{display:none}.efl.efl-rm .efl-step{display:inline-flex}
 .efl .efl-info{margin:10px 0 4px;padding:8px 10px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:6px;background:var(--accent-bg)}
 .efl .efl-info p{margin:0 0 4px;font-size:14px;line-height:1.5}.efl .efl-info p:last-child{margin:0}
+.efl .efl-il-m b{color:#b3261e}.efl .efl-il-d b{color:#8a5a00}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .efl .efl-il-m b{color:#f08a80}:root:not([data-theme="light"]) .efl .efl-il-d b{color:#e9b949}}
+:root[data-theme="dark"] .efl .efl-il-m b{color:#f08a80}:root[data-theme="dark"] .efl .efl-il-d b{color:#e9b949}
 .efl .efl-what{font-size:13.5px;line-height:1.5;color:var(--text);margin:8px 2px 2px}
 @media (min-width:760px){.efl .efl-ctl{flex-direction:row;flex-wrap:wrap;gap:8px 22px}.efl .efl-gt{flex:0 0 auto;margin-right:4px}}
 #v-diagrams .diagrid>div:has(figure.efl){grid-column:1/-1}`;
@@ -255,7 +366,6 @@ const EYE_FLOW = (() => {
 
   /* ------------------------------------------------------------------ the simulation (no DOM) */
   const CAP = 118, I0 = 5.0, UV0 = 0.9, TMB = 4.1, Q0 = 16;
-  const MODE_TM = {normal: 1, poag: 0.3, pacg: 0};
   const V_IN = 150, V_AC = 120, V_OUT = 95;
   const polyLen = pts => { const c = [0]; for (let i = 1; i < pts.length; i++) c.push(c[i - 1] + Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1])); return c; };
   const alongP = (pts, cum, s) => { if (s <= 0) return pts[0]; const n = pts.length - 1; if (s >= cum[n]) return pts[n];
@@ -275,10 +385,13 @@ const EYE_FLOW = (() => {
 
   const newSim = () => ({mode: 'normal', drug: 'none', bow: 0, t: 0, parts: [], waitL: [], waitR: [], spawn: 0, tmAcc: 0, uvAcc: 0, slotsL: [], slotsB: -1, seed: 7, level: 0.5, count: 0});
   const rnd = s => { s.seed = (s.seed * 1664525 + 1013904223) % 4294967296; return s.seed / 4294967296; };
-  const slotsFor = bow => { /* resting places inside the left half of the anterior chamber, nearest the drain first */
-    irisUpdate(bow); const pts = [], gy = irisY(GATE_X) - 12;
-    for (let row = 0, y = 0; ; row++) { y = 232 - row * 9.4; if (y < 70) break;
-      for (let x = 158 + (row % 2 ? 5.5 : 0); x < 396; x += 11) { const top = innerY(x) + 8, bot = irisY(x) - 7; if (y > top && y < bot) pts.push([x, y, Math.hypot(x - 160, (y - gy) * 1.15)]); } }
+  /* resting places inside the left half of the anterior chamber for droplets waiting to drain. They fill along the iris
+     surface from the drain back toward the pupil, deeper near the drain (each row up costs 3x its height), so a backlog reads
+     as a queue at a slow drain, not as a clump stuck to the meshwork. */
+  const slotsFor = bow => {
+    irisUpdate(bow); const pts = [];
+    for (let row = 0, y = 0; ; row++) { y = 252 - row * 9.4; if (y < 70) break;
+      for (let x = 158 + (row % 2 ? 5.5 : 0); x < 396; x += 11) { const top = innerY(x) + 8, bot = irisY(x) - 7; if (y > top && y < bot) pts.push([x, y, (x - 158) + 3 * (irisY(x) - y)]); } }
     pts.sort((a, b) => a[2] - b[2]); return pts; };
   const rates = s => { const d = DRUGS[s.drug].f, w = s.waitL.length + s.waitR.length;
     return {inflow: I0 * d.in, tm: TMB * MODE_TM[s.mode] * d.tm * (0.4 + 0.6 * w / Q0), uv: UV0 * d.uv}; };
@@ -300,10 +413,13 @@ const EYE_FLOW = (() => {
     const takeWait = () => { const a = s.waitL[0], b = s.waitR[0]; if (!a && !b) return null; if (a && b) return a.wt <= b.wt ? s.waitL.shift() : s.waitR.shift(); return a ? s.waitL.shift() : s.waitR.shift(); };
     let guard = 4;
     while (s.tmAcc >= 1 && guard-- > 0 && (s.waitL.length || s.waitR.length)) { const p = takeWait(); s.tmAcc -= 1;
-      const pts = smooth([[p.x, p.y]].concat(OUT_TM)); p.ph = 'tm'; p.pts = pts; p.cum = polyLen(pts); p.s = 0; p.sp = Math.min(2, DRUGS[s.drug].f.tm) * V_OUT; }
+      /* through a poorly draining meshwork (open angle) a droplet squeezes through slowly */
+      const pts = smooth([[p.x, p.y]].concat(OUT_TM)); p.ph = 'tm'; p.pts = pts; p.cum = polyLen(pts); p.s = 0; p.sp = Math.min(2, DRUGS[s.drug].f.tm) * V_OUT * (s.mode === 'poag' ? 0.4 : 1); }
     guard = 4;
     while (s.uvAcc >= 1 && guard-- > 0 && (s.waitL.length || s.waitR.length)) { const p = takeWait(); s.uvAcc -= 1;
-      const pts = smooth([[p.x, p.y]].concat(OUT_UV)); p.ph = 'uv'; p.pts = pts; p.cum = polyLen(pts); p.s = 0; p.sp = V_OUT * 0.9; }
+      /* angle closure: the route starts behind the bowed iris, so the droplet seeps away at the iris root instead of crossing the iris */
+      const pts = s.bow > 0.5 ? smooth([[p.x, p.y], [(p.x + 162) / 2, (p.y + irisY(162) - 8) / 2], [162, irisY(162) - 8]]) : smooth([[p.x, p.y]].concat(OUT_UV));
+      p.ph = 'uv'; p.seep = s.bow > 0.5; p.pts = pts; p.cum = polyLen(pts); p.s = 0; p.sp = V_OUT * (p.seep ? 0.3 : 0.9); }
     /* move */
     for (let i = s.parts.length - 1; i >= 0; i--) { const p = s.parts[i];
       if (p.ph === 'in') { p.s += V_IN * dt; const pos = alongP(PIN[p.k], PIN_C[p.k], p.s);
@@ -323,6 +439,17 @@ const EYE_FLOW = (() => {
     s.level += (target - s.level) * Math.min(1, dt * 1.4);
     s.count = w;
   };
+  /* the level the pressure bar settles at for a condition and drug: a hidden run of the same model (cached; the
+     status line names a level only once the bar is near it, and says rising or falling before that) */
+  const STEADY = {};
+  const steady = (mode, drug) => { const k = mode + '|' + drug; if (STEADY[k] !== undefined) return STEADY[k];
+    const s = newSim(); s.mode = mode; s.drug = drug; let a = 0, n = 0;
+    for (let t = 0; t < 55; t += 0.05) { step(s, 0.05, []); if (t > 30) { a += s.level; n++; } }
+    return (STEADY[k] = a / n); };
+  const pressureText = (mode, drug) => { const L = steady(mode, drug), w = levelWord(L); if (drug === 'none') return w;
+    const d = L - steady(mode, 'none');
+    if (d < -0.05) return w === 'higher' ? 'down, still high' : w === 'normal' ? 'down to normal' : 'down, lower';
+    if (d > 0.05) return 'up, ' + w; return 'no change, ' + w; };
   /* where a droplet is drawn (right-hand droplets in the 'in', 'ac' and 'wait' phases are mirrored) */
   const drawPos = p => (p.ph === 'tm' || p.ph === 'uv') ? [p.x, p.y] : [p.side ? 2 * CX - p.x : p.x, p.y];
   const levelWord = lv => lv < 0.36 ? 'lower' : lv > 0.64 ? 'higher' : 'normal';
@@ -338,12 +465,13 @@ const EYE_FLOW = (() => {
     const svg = fig.querySelector('.efl-svg'), g = fig.querySelector('.efl-parts'); if (!svg || !g) return null;
     const I = {fig, svg, g, sim: newSim(), pool: [], vis: true, paused: false, raf: 0, last: 0, rm: reduced(), els: {
       iL: fig.querySelector('.efl-irisL'), iR: fig.querySelector('.efl-irisR'),
-      fill: fig.querySelector('.efl-fill'), status: fig.querySelector('.efl-status'), mt: fig.querySelector('.efl-mt'), dt: fig.querySelector('.efl-dt'), pause: fig.querySelector('[data-efl-pause]')},
-      lastWord: '', lastSay: 0, io: null, ro: null};
+      fill: fig.querySelector('.efl-fill'), status: fig.querySelector('.efl-status'), mt: fig.querySelector('.efl-mt'), dt: fig.querySelector('.efl-dt'), pause: fig.querySelector('[data-efl-pause]'),
+      pw: fig.querySelector('.efl-pw'), tour: fig.querySelector('.efl-tour'), tl: fig.querySelector('.efl-tl'), tstart: fig.querySelector('[data-efl-tour=start]')},
+      tour: 0, lastWord: '', lastSay: 0, io: null, ro: null};
     for (let i = 0; i < CAP; i++) { const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); c.setAttribute('r', 0); c.setAttribute('cx', 0); c.setAttribute('cy', 0); g.appendChild(c); I.pool.push(c); }
     inst.set(fig, I);
     /* a settled picture to start from */
-    warm(I, 7); render(I, true);
+    warm(I, 30); render(I, true); sites(I); meters(I);
     if (I.rm) { I.paused = true; fig.classList.add('efl-rm'); if (I.els.pause) { I.els.pause.setAttribute('aria-pressed', 'true'); I.els.pause.textContent = 'Play'; } }
     fitMode(I);
     try { if (typeof ResizeObserver !== 'undefined') { I.ro = new ResizeObserver(() => fitMode(I)); I.ro.observe(fig); } } catch (e) { /* the labels stay as set */ }
@@ -365,16 +493,23 @@ const EYE_FLOW = (() => {
   function render(I, force){
     assign(I); const s = I.sim;
     s.parts.forEach(p => { if (!p.el) return; const q = drawPos(p), jx = p.ph === 'wait' ? Math.sin(s.t * 2.2 + p.jp) * 1.1 : 0, jy = p.ph === 'wait' ? Math.cos(s.t * 1.9 + p.jp) * 1.1 : 0;
-      p.el.setAttribute('cx', r1(q[0] + jx)); p.el.setAttribute('cy', r1(q[1] + jy)); p.el.setAttribute('r', p.ph === 'uv' ? p.r * 0.82 : p.r);
-      let op = 0.92; if ((p.ph === 'tm' || p.ph === 'uv') && p.s > p.cum[p.cum.length - 1] * 0.72) op = Math.max(0, 0.92 * (1 - (p.s / p.cum[p.cum.length - 1] - 0.72) / 0.28));
+      const sf = p.seep ? Math.min(1, p.s / (p.cum[p.cum.length - 1] || 1)) : 0;
+      p.el.setAttribute('cx', r1(q[0] + jx)); p.el.setAttribute('cy', r1(q[1] + jy)); p.el.setAttribute('r', r1(p.ph === 'uv' ? p.r * 0.82 * (1 - 0.5 * sf) : p.r));
+      let op = 0.92; if (p.seep) op = 0.92 * (1 - sf); else if ((p.ph === 'tm' || p.ph === 'uv') && p.s > p.cum[p.cum.length - 1] * 0.72) op = Math.max(0, 0.92 * (1 - (p.s / p.cum[p.cum.length - 1] - 0.72) / 0.28));
       if (p.ph === 'in' && p.s < 14) op = 0.92 * p.s / 14;
       const o = String(r1(op)); if (p.o !== o) { p.o = o; p.el.setAttribute('opacity', o); } });
     if (I.iBow !== s.bow || force) { I.iBow = s.bow; const d = irisD(s.bow), m = mirrorPath(d); if (I.els.iL) I.els.iL.setAttribute('d', d); if (I.els.iR) I.els.iR.setAttribute('d', m); }
     const lv = s.level; if (I.els.fill) I.els.fill.style.width = (lv * 100).toFixed(1) + '%';
-    const word = levelWord(lv); I.fig.setAttribute('data-eflhi', word === 'higher' ? '1' : word === 'lower' ? '0' : '');
-    if (word !== I.lastWord) { I.lastWord = word; say(I, force); }
+    const pt = pressureNow(I), word = levelWord(I.settled ? steady(s.mode, s.drug) : lv);   /* settled: the colour agrees with the word */
+    I.fig.setAttribute('data-eflhi', word === 'higher' ? '1' : word === 'lower' ? '0' : '');
+    if (I.els.pw && I.els.pw.textContent !== pt) { I.els.pw.textContent = pt; I.els.pw.classList.toggle('efl-chg', s.drug !== 'none' || /ing$/.test(pt)); }
+    if (pt !== I.lastWord) { I.lastWord = pt; say(I, force); }
   }
-  function sayText(I){ const s = I.sim; return `${MODES[s.mode].status}, ${s.drug === 'none' ? 'no drug' : DRUGS[s.drug].status}. Pressure in the eye: ${levelWord(s.level)}.`; }
+  /* the pressure word: the settled level (and what the drug changed) once the bar is near where it settles, rising or falling before */
+  function pressureNow(I){ const s = I.sim, L = steady(s.mode, s.drug), dlt = s.level - L, was = I.settled;
+    I.settled = Math.abs(dlt) < (was ? 0.14 : 0.09);
+    return I.settled ? pressureText(s.mode, s.drug) : dlt < 0 ? 'rising' : 'falling'; }
+  function sayText(I){ const s = I.sim; return `${MODES[s.mode].status}, ${s.drug === 'none' ? 'no drug' : DRUGS[s.drug].status}. Pressure in the eye: ${pressureNow(I)}.`; }
   function say(I, force){ const now = (typeof performance !== 'undefined' ? performance.now() : 0); if (!force && now - I.lastSay < 2500) { I.pendingSay = true; return; } I.lastSay = now; I.pendingSay = false; if (I.els.status) I.els.status.textContent = sayText(I); }
   function frame(I, ts){
     I.raf = 0; if (!I.fig.isConnected) { stop(I); live.delete(I); return; }
@@ -387,22 +522,59 @@ const EYE_FLOW = (() => {
   }
   function kick(I){ if (!I.raf && I.vis && !document.hidden && !I.paused) { I.last = 0; I.raf = requestAnimationFrame(ts => frame(I, ts)); } }
   function stop(I){ if (I.raf) { cancelAnimationFrame(I.raf); I.raf = 0; } }
-  function settle(I){ /* when not animating, show the settled picture of the new setting */ if (I.paused || I.rm) { warm(I, 14); render(I, true); } }
+  function settle(I){ /* when not animating, show the settled picture of the new setting */ if (I.paused || I.rm) { warm(I, 40); render(I, true); } }
 
+  /* the rings and labels on the drawing: the condition's problem and the drug's site, or the tour step's part */
+  function sites(I){
+    const on = new Set(sitesFor(I.sim.mode, I.sim.drug, I.tour));
+    I.fig.setAttribute('data-eflsites', [...on].join(' '));
+    I.fig.querySelectorAll('[data-efls]').forEach(el => {
+      const v = on.has(el.getAttribute('data-efls')); el.classList.toggle('efl-on', v);
+      /* size each label's pill to its text once it is drawn */
+      if (v && el.classList.contains('efl-cl') && !el.hasAttribute('data-w')) { const t = el.querySelector('text'), r = el.querySelector('rect');
+        try { const w = t.getComputedTextLength(); if (w > 0) { r.setAttribute('width', r1(w + 18)); el.setAttribute('data-w', '1'); } } catch (e) { /* the estimate stays */ } }
+    });
+  }
+  function meters(I){
+    const v = flows(I.sim.mode, I.sim.drug);
+    const hd = I.sim.drug !== 'none', v0 = flows(I.sim.mode, 'none'); I.fig.classList.toggle('efl-hasdrug', hd);
+    METERS.forEach(m => { const mb = I.fig.querySelector(`.efl-mb[data-m="${m.k}"]`), w = I.fig.querySelector(`.efl-mw[data-m="${m.k}"]`), word = hd ? changeWord(v[m.k], v0[m.k]) : meterWord(v[m.k]);
+      if (mb) { const p0 = meterPct(v0[m.k]).toFixed(1) + '%'; mb.querySelector('.efl-mf').style.width = meterPct(v[m.k]).toFixed(1) + '%'; mb.querySelector('.efl-mg').style.width = p0; mb.querySelector('.efl-mo').style.left = p0; }
+      if (w) { w.textContent = word; w.classList.toggle('efl-chg', word !== 'normal'); } });
+    /* the pressure bar's "without the drug" mark: where the same condition settles with no drug */
+    const p0 = (steady(I.sim.mode, 'none') * 100).toFixed(1) + '%', g = I.fig.querySelector('.efl-ghost'), o = I.fig.querySelector('.efl-wo');
+    if (g) g.style.width = p0; if (o) o.style.left = p0;
+  }
+  function tourShow(I, n){
+    I.tour = Math.max(0, Math.min(TOUR.length, n)); const on = I.tour > 0, E = I.els;
+    I.fig.classList.toggle('efl-touring', on); I.fig.setAttribute('data-eflts', String(I.tour));
+    if (E.tour) E.tour.hidden = !on;
+    if (on && E.tl) { E.tl.textContent = ''; const b = document.createElement('b'); b.textContent = `Step ${I.tour} of ${TOUR.length}: `; E.tl.appendChild(b); E.tl.appendChild(document.createTextNode(tourText(I.tour, I.sim.mode, I.sim.drug))); }
+    const back = I.fig.querySelector('[data-efl-tour=back]'), next = I.fig.querySelector('[data-efl-tour=next]');
+    if (back) back.disabled = I.tour <= 1; if (next) next.disabled = I.tour >= TOUR.length;
+    sites(I);
+  }
   function setMode(I, m){ if (!MODES[m]) return; const f = I.fig; I.sim.mode = m; f.setAttribute('data-eflmode', m);
     f.querySelectorAll('[data-efl-mode]').forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-efl-mode') === m ? 'true' : 'false'));
-    const el = I.els.mt; if (el) el.textContent = MODES[m].txt; I.lastWord = levelWord(I.sim.level); say(I, true); settle(I); }
+    const el = I.els.mt; if (el) el.textContent = MODES[m].txt; I.lastWord = ''; I.settled = false; settle(I); say(I, true);
+    meters(I); if (I.tour === TOUR.length) tourShow(I, I.tour); else sites(I); }
   function setDrug(I, d){ if (!DRUGS[d]) return; const f = I.fig; I.sim.drug = d; f.setAttribute('data-efldrug', d);
     f.querySelectorAll('[data-efl-drug]').forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-efl-drug') === d ? 'true' : 'false'));
-    const el = I.els.dt; if (el) el.textContent = DRUGS[d].txt; I.lastWord = levelWord(I.sim.level); say(I, true); settle(I); }
+    const el = I.els.dt; if (el) el.textContent = DRUGS[d].txt; I.lastWord = ''; I.settled = false; settle(I); say(I, true);
+    meters(I); if (I.tour === TOUR.length) tourShow(I, I.tour); else sites(I); }
 
   if (typeof document !== 'undefined' && document.body && document.head) {
     if (!document.getElementById('eflcss')) { const st = document.createElement('style'); st.id = 'eflcss'; st.textContent = CSS; document.head.appendChild(st); }
     const scan = root => { if (!root || !root.querySelectorAll) return; if (root.matches && root.matches('figure.efl[data-efl]')) build(root); root.querySelectorAll('figure.efl[data-efl]').forEach(build); };
     document.addEventListener('click', e => {
-      const t = e.target && e.target.closest ? e.target.closest('.efl [data-efl-mode], .efl [data-efl-drug], .efl [data-efl-pause], .efl [data-efl-step]') : null; if (!t) return;
+      const t = e.target && e.target.closest ? e.target.closest('.efl [data-efl-mode], .efl [data-efl-drug], .efl [data-efl-pause], .efl [data-efl-step], .efl [data-efl-tour]') : null; if (!t) return;
       const fig = t.closest('figure.efl'), I = fig && build(fig); if (!I) return;
-      if (t.hasAttribute('data-efl-mode')) setMode(I, t.getAttribute('data-efl-mode'));
+      if (t.hasAttribute('data-efl-tour')) { const a = t.getAttribute('data-efl-tour');
+        if (a === 'start') { tourShow(I, 1); const nx = fig.querySelector('[data-efl-tour=next]'); if (nx) nx.focus(); }
+        else if (a === 'next') tourShow(I, I.tour + 1);
+        else if (a === 'back') tourShow(I, I.tour - 1);
+        else { tourShow(I, 0); if (I.els.tstart) I.els.tstart.focus(); } }
+      else if (t.hasAttribute('data-efl-mode')) setMode(I, t.getAttribute('data-efl-mode'));
       else if (t.hasAttribute('data-efl-drug')) setDrug(I, t.getAttribute('data-efl-drug'));
       else if (t.hasAttribute('data-efl-pause')) { I.paused = !I.paused; t.setAttribute('aria-pressed', I.paused ? 'true' : 'false'); t.textContent = I.paused ? 'Play' : 'Pause'; if (I.paused) stop(I); else kick(I); }
       else { warm(I, 1.5); render(I, true); I.lastSay = 0; say(I, true); }
@@ -414,5 +586,5 @@ const EYE_FLOW = (() => {
   }
 
   const stats = () => ({frames: statsAll.n, avgMs: statsAll.win.length ? statsAll.win.reduce((a, b) => a + b, 0) / statsAll.win.length : 0, maxMs: statsAll.win.length ? Math.max.apply(null, statsAll.win) : 0});
-  return {KEY, MODES, DRUGS, LABELS, CAP, newSim, step, rates, levelWord, stats, markup, irisD, mirrorPath, instance: fig => inst.get(fig), setMode, setDrug};
+  return {KEY, MODES, DRUGS, LABELS, CALLS, TOUR, CAP, newSim, step, rates, flows, sitesFor, steady, pressureText, changeWord, levelWord, stats, markup, irisD, mirrorPath, instance: fig => inst.get(fig), setMode, setDrug};
 })();

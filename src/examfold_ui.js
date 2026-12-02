@@ -97,7 +97,8 @@ const EXAMFOLD_UI = (function examFoldUi(){
   const SECTION_EXAM = {
     tell: {'tell-l1-diseases': 1, 'tell-l1-drugs': 1, 'tell-l2': 1, 'tell-l3': 1, 'tell-smith-safety': 1, 'tell-sun': 1,
            'tell-s3': 1, 'tell-s4': 1,
-           'tell-ey-glaucoma': 3, 'tell-ey-inflow': 3, 'tell-ey-outflow': 3, 'tell-ey-allergy': 3, 'tell-ey-dry': 3, 'tell-oo-chem': 3, 'tell-lg-glaucoma': 3},
+           'tell-ey-glaucoma': 3, 'tell-ey-inflow': 3, 'tell-ey-outflow': 3, 'tell-ey-allergy': 3, 'tell-ey-dry': 3, 'tell-oo-chem': 3, 'tell-lg-glaucoma': 3,
+           'tell-ex4-antihistamines': 4, 'tell-ex4-ar': 4, 'tell-ex4-uri': 4, 'tell-ex4-decon': 4, 'tell-ex4-cough': 4, 'tell-ex4-antipyretics': 4, 'tell-ex4-flu': 4, 'tell-ex4-anaph': 4, 'tell-ex4-motion': 4},
     ref: {'ref-l1-classes': 1, 'ref-l1-acnemap': 1, 'ref-l1-nr': 1, 'ref-l1-steroids': 1, 'ref-l2': 1, 'ref-l3': 1,
           'ref-targets': 1, 'ref-sun': 1, 'ref-s3': 1, 'ref-s4': 1,
           'ref-p5-ftu': 2, 'ref-p5-tcs': 2, 'ref-p5-drugs': 2, 'ref-p5-diaper': 2,
@@ -105,7 +106,8 @@ const EXAMFOLD_UI = (function examFoldUi(){
           'ref-p7-shampoo': 2, 'ref-p7-pso': 2, 'ref-p7-sys': 2, 'ref-p7-bio': 2,
           'ref-p8-otc': 2, 'ref-p8-plant': 2, 'ref-p8-bites': 2, 'ref-p8-vector': 2, 'ref-p8-lice': 2, 'ref-p8-venom': 2,
           'ref-p8-sun': 2, 'ref-p8-smithpatel': 2, 'ref-p8-wound': 2, 'ref-p8-wcc': 2,
-          'ref-ey-tears': 3, 'ref-ey-flow': 3, 'ref-ey-gl': 3, 'ref-ey-ac': 3, 'ref-ey-de': 3, 'ref-oo-otic-oral': 3, 'ref-oo-oral': 3, 'ref-oo-classes': 3, 'ref-oo-glaucoma': 3, 'ref-oo-glaucoma-values': 3, 'ref-oo-eye-route': 3, 'ref-oo-dry-allergy': 3, 'ref-oo-steroid': 3, 'ref-lg-classes': 3, 'ref-lg-problems': 3, 'ref-lg-pf': 3, 'ref-lg-combos': 3, 'ref-lg-admin': 3, 'ref-lg-mrp': 3, 'ref-lg-sig': 3},
+          'ref-ey-tears': 3, 'ref-ey-flow': 3, 'ref-ey-gl': 3, 'ref-ey-ac': 3, 'ref-ey-de': 3, 'ref-oo-otic-oral': 3, 'ref-oo-oral': 3, 'ref-oo-classes': 3, 'ref-oo-glaucoma': 3, 'ref-oo-glaucoma-values': 3, 'ref-oo-eye-route': 3, 'ref-oo-dry-allergy': 3, 'ref-oo-steroid': 3, 'ref-lg-classes': 3, 'ref-lg-problems': 3, 'ref-lg-pf': 3, 'ref-lg-combos': 3, 'ref-lg-admin': 3, 'ref-lg-mrp': 3, 'ref-lg-sig': 3,
+          'ref-ex4-histamine': 4, 'ref-ex4-ah-gen': 4, 'ref-ex4-ah-chem': 4, 'ref-ex4-ar-drugs': 4, 'ref-ex4-mast-lt': 4, 'ref-ex4-decon': 4, 'ref-ex4-cough': 4, 'ref-ex4-uri': 4, 'ref-ex4-ar-class': 4, 'ref-ex4-antipyretic': 4, 'ref-ex4-apap-od': 4, 'ref-ex4-pg-nsaid-chem': 4, 'ref-ex4-flu': 4, 'ref-ex4-fever': 4, 'ref-ex4-anaph': 4, 'ref-ex4-motion': 4},
   };
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
   const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
@@ -337,7 +339,7 @@ const EXAMFOLD_UI = (function examFoldUi(){
       const mine = runs.filter(r => r.exam === n);
       const exm = ((typeof COURSE !== 'undefined' && COURSE.exams) || []).find(x => x.id === 'exam' + n) || {};
       const lec = ((typeof COURSE !== 'undefined' && COURSE.lectures) || []).find(l => l.exam === n && l.module);
-      const title = lec ? String(lec.module).replace(/^(Exam \d+): /, '$1 · ') : 'Exam ' + n;
+      const title = 'Exam ' + n + (lec ? ' · ' + String(lec.module).replace(/^Exam \d+: /, '') : '');
       const f = document.createElement('details');
       f.className = 'rfold'; f.id = `rfold-${view}-${n}`; f.dataset.view = view; f.dataset.exam = String(n); f.dataset.title = title;
       // "Open" and "Close" are drawn by the stylesheet, so the header's own text is the same open or closed

@@ -1,4 +1,4 @@
-const REFERENCE_HTML = `
+let REFERENCE_HTML = `
 <h2>Reference</h2>
 <p class="sub">Each table names the slide it was copied from. The course drug chart is a guide only (course introduction deck).</p>
 
@@ -922,3 +922,5 @@ const REFERENCE_HTML = `
 </tbody></table>
 <p class="prose">Day supply (not on the exam, T@42583 11/19): Trusopt 2%, 1 gtt OU TID is 6 drops a day; 10 mL at 0.05 mL per drop is 200 drops; 200 divided by 6 is 33 days, the answer she gave (slide 5).</p>
 `;
+// Exam 4 sections are written in their own file (loaded before this one) and added here (2026-12-02)
+if (typeof REF_EX4 !== 'undefined') REFERENCE_HTML += REF_EX4;

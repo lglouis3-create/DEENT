@@ -3,6 +3,8 @@
    in the Guides (guide_ex4_lnc.js, cases 1-8, in order; same key). LCC-017..030 are further case items built on her slides.
    Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); no transcript of her lectures exists yet, so every item is source:'slide'.
    Left out on purpose (conflicts inside her slides; none is keyed):
+   Checked 2026-12-02 against her full deck Lam_CoughColdFever_slides.pdf (101 slides): (1), (3) and (6) are settled there and keyed in q77_cc_lam_slides_b.js (LCS-005, LCS-009,
+   LCS-011, LCS-012); LCC-014's adult acetaminophen distractor now shows 325-650 mg (deck slide 90; handout 325-1,000 mg, still open).
    (1) Oral fever: slides 5-6 exclude self-care over 100.4 F; slide 20 calls oral fever over 99.5 F. No case uses an oral reading from 99.6 to 100.4 F.
    (2) Oxymetazoline: slide 10 prints "max 2 doses/24 hours" and "dose every 4-6 hours". No item asks the number of doses.
    (3) Dextromethorphan from 2 years if a physician instructs (slide 13) against no OTC cough and cold products under 4 (slides 6, 8). No item gives it to a child.
@@ -140,7 +142,7 @@ mk('LCC-013','lc-fever','refer','counsel',['case','exam-style'],'c7-triage',
 mk('LCC-014','lc-fever-rx','meds','dose',['case','exam-style','numbers'],'c7-dose',
  C7 + ' If an antipyretic is added, which dose basis is correct?', [
  ['Acetaminophen 10-15 mg/kg every 4-6 hours','Slide 22: the child dose of acetaminophen.'],
- ['Acetaminophen 325-1,000 mg every 4-6 hours','That is the adult dose (slide 22).'],
+ ['Acetaminophen 325 to 650 mg every 4-6 hours','That is the adult dose (Lam_CoughColdFever_slides.pdf slide 90; the handout, slide 22, prints 325-1,000 mg).'],
  ['Ibuprofen 10-15 mg/kg every 4-6 hours','Ibuprofen for children is 5-10 mg/kg every 6-8 hours (slide 22).'],
  ['Aspirin 10-15 mg/kg every 4-6 hours','Aspirin is not used under 16 (Reye syndrome) (slide 22).']],
  'Children: acetaminophen 10-15 mg/kg every 4-6 hours (max 75 mg/kg/day); ibuprofen 5-10 mg/kg every 6-8 hours (max 40 mg/kg/day).', 'slide 22'),
@@ -255,7 +257,7 @@ mk('LCC-028','lc-decon','pse','adverse',['case','hard'],'pse-night',
  ['Take the doses earlier in the day','Slide 9: insomnia is a CNS effect; take it in the morning.'],
  ['Add diphenhydramine at bedtime','Slide 9 advises morning dosing for the insomnia, not a second drug.'],
  ['Double the evening dose to finish sooner','A higher dose adds stimulation (slide 9).'],
- ['Continue it nightly for 3 more weeks','Pseudoephedrine is limited to 3-5 days (slide 9).']],
+ ['Continue it nightly for 3 more weeks','Pseudoephedrine is limited to 3-5 days (slide 9), max 5 days on her slide deck (Lam_CoughColdFever_slides.pdf slide 30).']],
  'Pseudoephedrine CNS stimulation: restlessness, insomnia (take in the morning), anxiety, tremors; limit to 3-5 days.', 'slide 9'),
 
 mk('LCC-029','lc-decon','pse','counsel',['case','hard'],'pse-lact',
