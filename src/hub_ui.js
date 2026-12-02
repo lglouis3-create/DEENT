@@ -252,6 +252,7 @@ const HUB_UI = (() => {
     RET.push(entry); PARKED = {entry, id};
     const t = topicOf(id);
     drillList(qs, t.name + (lv === 'check' ? ': easy questions' : ': challenge questions'));
+    try { if (typeof MODES_UI !== 'undefined' && MODES_UI && MODES_UI.attach) MODES_UI.attach(qs); } catch (e) { console.error('hub_ui: learn mode', e); }
     if (typeof backBtn === 'function') backBtn();
   }
   function leaveFor(fn) {       // an action of the hub that moves to another tab: Back returns to the hub
