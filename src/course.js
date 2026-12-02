@@ -191,6 +191,22 @@ const COURSE = {
     {id:'L13c', deck:'Lam_OticDisorders_slides.pdf',
      label:'Lecture 13: Ear conditions (Lam, 11/20)',
      prof:'Lam', exam:3, module:'Exam 3: Lectures 9–13'},
+    // Exam 4 material (added 2026-11-30): cough, cold, allergy, fever, pain. Dr. Smith taught hers on 11/24; the other dates are not known.
+    {id:'L14a', deck:'CoughColdAllergyFever2026Students.pdf',
+     label:'Cough, cold, allergy and fever drugs (Smith, 11/24)',
+     prof:'Smith', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14b', deck:'AllergicRhinitis.pdf',
+     label:'Allergic rhinitis (Lam)',
+     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14c', deck:'Lam_AllergicReactions_MotionSickness.pdf',
+     label:'Allergic reactions and motion sickness (Lam)',
+     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14d', deck:'Cough_Cold_Fever.pdf',
+     label:'Cough, cold and fever (Lam)',
+     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+    {id:'L14e', deck:'f26DEENTACCFlu-FPImc.pdf',
+     label:'Allergy, cough, cold, flu, fever, pain and inflammation chemistry (Sikazwe)',
+     prof:'Sikazwe', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
   ],
 
   exams: [
@@ -346,6 +362,13 @@ const COURSE = {
           // Lecture 8 points she stressed that had no question: Lyme neurologic/cardiac, scorpion stings, sunscreen expiration, snow and sand, stopping a reacting product, Fitzpatrick type, silicone for scars
           'q21_L08_gaps.js',
           'q51_found_patel.js',
+          // Exam 4 (cough, cold, allergy, fever, pain; taught 11/24, 2026-11-30): topics first, then foundation and harder items per writer
+          'q52_cc_smith_a_topics.js', 'q55_cc_smith_b_topics.js', 'q58_cc_sik_a_topics.js', 'q61_cc_sik_b_topics.js', 'q64_cc_lam_a_topics.js', 'q67_cc_lam_b_topics.js',
+          'q53_cc_smith_a.js', 'q54_cc_smith_a_hard.js', 'q56_cc_smith_b.js', 'q57_cc_smith_b_hard.js',
+          'q59_cc_sik_a.js', 'q60_cc_sik_a_hard.js', 'q62_cc_sik_b.js', 'q63_cc_sik_b_hard.js',
+          'q65_cc_lam_a.js', 'q66_cc_lam_a_hard.js', 'q68_cc_lam_b.js', 'q69_cc_lam_b_hard.js',
+          // Dr. Sikazwe's Exam 3 coverage audit (2026-11-30): one-fact items for facts that had none
+          'q70_found_sik_ex3_a.js', 'q71_found_sik_ex3_b.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)
@@ -427,7 +450,7 @@ const COURSE = {
           // Intro to Pharmacology drill's layout toggle; temporary until the kit has it)
           'topic_list_ui.js', 'topicbar_ui.js',
           // Topic hub (course-level, 2026-11-25): one page to study one topic (Learn, Check yourself, Challenge); data first, then the page; after topicbar_ui.js
-          'hub_data.js', 'hub_ui.js',
+          'hub_data.js', 'video_data.js', 'video_ui.js', 'hub_ui.js',
           'gloss_ui.js',   // glossary.js entries marked cs:true (RARE) are glossed in their own case only (wraps the core's glossify)
           // "See it on the structure": annotated structure figures in the explanations of
           // Dr. Sikazwe's structure/SAR questions, shown after an answer (course-level, Louis

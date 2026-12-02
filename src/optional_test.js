@@ -123,6 +123,8 @@ const ANSWER = right => {
       const mine = lab.filter(x => x.mine), other = lab.filter(x => !x.mine);
       check(mine.length === 1 && mine[0].opt && mine[0].text === 'Optional', 'Topics shows the optional topic with a visible "Optional" label', mine);
       check(other.every(x => !x.opt), 'no other topic carries the label', other.filter(x => x.opt).map(x => x.name));
+      // the topic sits in the folder of its own exam (Louis, 2026-11-30), closed unless that exam is the active one: open it first
+      await page.evaluate(id => { const c = document.querySelector(`#v-topics details.topic:has(button[data-t="${id}"])`), b = c && c.closest('.exambody'); if (b) b.hidden = false; }, info.id);
       check(mine.length === 1 && await page.isVisible(`#v-topics details.topic:has(button[data-t="${info.id}"]) summary [data-optional]`),
             'the label is on the topic line, visible with the topic closed');
 

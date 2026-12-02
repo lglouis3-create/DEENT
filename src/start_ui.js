@@ -77,6 +77,13 @@
 #v-topics .sf-list{margin:14px 0 0}
 #v-topics .sf-list h4{margin:0 0 4px;font-size:16px}
 #v-topics .sf-deck{margin:14px 0 6px;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--text-dim)}
+#v-topics details.sf-grp{margin:10px 0 0}
+#v-topics details.sf-grp>summary.sf-deck{margin:0 0 6px;min-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;cursor:pointer;list-style:none;padding:6px 2px}
+#v-topics details.sf-grp>summary.sf-deck::-webkit-details-marker{display:none}
+#v-topics details.sf-grp>summary.sf-deck::before{content:"▸";font-size:13px;transition:transform .15s}
+#v-topics details.sf-grp[open]>summary.sf-deck::before{transform:rotate(90deg)}
+#v-topics details.sf-grp>summary.sf-deck small{font-weight:400;letter-spacing:0;text-transform:none;font-size:12.5px}
+#v-topics #sflist{scroll-margin-top:70px}
 #v-topics .sf-topic{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;min-height:52px;text-align:left;font:inherit;
   color:var(--text);background:var(--paper);border:1px solid var(--line);border-left-width:4px;border-radius:10px;padding:8px 12px;margin:0 0 6px;cursor:pointer}
 #v-topics .sf-topic:hover{border-color:var(--ink)}
@@ -147,10 +154,13 @@
       if (dk.length === 1) subject = deckName(dk[0]);
       else if (dk.length > 1) subject = dk.map(d => deckName(d).split(':')[0]).join(', ');
       const exams = [...new Set(core.map(examNo).filter(n => n != null))].sort((a, b) => a - b);
-      return {name: p, ts, onExam, subject, exams, nq: core.reduce((s, t) => s + bt[t.id].length, 0), core};
+      // the card counts the topics of the exam chosen with the chips (all exams when "All exams" is chosen)
+      const use = onExam && act != null ? core.filter(t => examNo(t) === act) : core;
+      return {name: p, ts, onExam, subject, exams, nq: use.reduce((s, t) => s + bt[t.id].length, 0), core: use};
     }).filter(Boolean);
   }
 
+  const GOPEN = new Map();              // topic-group folders the reader opened or closed (this visit only)
   let SEL = null;                       // the professor whose topics are listed (this visit only)
   let EXN;                              // the exam chosen with the "Study for" chips (this visit only): undefined = the active exam, 0 = all exams
   const curExam = () => (EXN === undefined ? activeNo() : (EXN === 0 ? null : EXN));
@@ -256,8 +266,16 @@
         <span class="sf-tn" title="${esc(t.name)}">${esc(shortName(t.name))}</span>${tag ? `<span class="sf-tag">${esc(tag)}</span>` : '<span></span>'}
         <span class="sf-tl">${barHtml(tl)}<span>${bt[t.id].length} questions${tl.done ? ` · ${tl.done} answered, ${tl.r} right, ${tl.w} wrong` : ' · not started'}</span></span></button>`;
     };
-    return `<div class="sf-list" id="sflist"><h4>${esc(dr(pf.name))}: pick a topic</h4>${groups.map(g =>
-      `<p class="sf-deck">${g.key === '~optional' ? 'Optional practice, outside the exams' : esc(g.d ? deckName(g.d) : 'Other topics')}</p>${g.ts.map(row).join('')}`).join('')}</div>`;
+    // each group (a lecture deck) is a folder: the first is open, the others closed until tapped, so a professor with 30 topics
+    // does not mean a long scroll (Louis, 2026-11-30). A reader's own opening is kept for this visit only.
+    const total = groups.reduce((n, g) => n + g.ts.length, 0);
+    const keyOf = g => pf.name + '|' + (g.key || '');
+    const isOpen = (g, i) => (GOPEN.has(keyOf(g)) ? GOPEN.get(keyOf(g)) : (i === 0 || total <= 8));
+    return `<div class="sf-list" id="sflist"><h4>${esc(dr(pf.name))}: pick a topic</h4>${groups.map((g, i) => {
+      const nq = g.ts.reduce((n, t) => n + (bt[t.id] || []).length, 0);
+      const nm = g.key === '~optional' ? 'Optional practice, outside the exams' : esc(g.d ? deckName(g.d) : 'Other topics');
+      return `<details class="sf-grp" data-sf-g="${esc(keyOf(g))}"${isOpen(g, i) ? ' open' : ''}><summary class="sf-deck"><span>${nm}</span><small>${g.ts.length} topic${g.ts.length === 1 ? '' : 's'} · ${nq} questions</small></summary>${g.ts.map(row).join('')}</details>`;
+    }).join('')}</div>`;
   }
 
   // the topic with the most answered questions that are not yet solid (the rule of Weak spots)
@@ -343,11 +361,12 @@
     const pb = ev.target.closest('[data-sf-prof]');
     if (pb) { SEL = SEL === pb.dataset.sfProf ? null : pb.dataset.sfProf; paint(); const l = document.getElementById('sflist');
       const keep = document.querySelector(`#startflow [data-sf-prof="${CSS_ESC(SEL || pb.dataset.sfProf)}"]`); if (keep && keep.focus) keep.focus({preventScroll: true});
-      if (l && l.scrollIntoView && SEL) { try { l.scrollIntoView({block: 'nearest'}); } catch (e) {} } return; }
+      if (l && l.scrollIntoView && SEL) { try { l.scrollIntoView({block: 'start', behavior: 'smooth'}); } catch (e) {} } return; }
     const tb = ev.target.closest('[data-sf-topic]');
     if (tb) { openTopic(tb.dataset.sfTopic); return; }
     if (ev.target.closest('[data-sf-review]') && LAST_NB && LAST_NB.qs && typeof drillList === 'function') drillList(LAST_NB.qs, LAST_NB.name);
   });
+  document.addEventListener('toggle', ev => { const d = ev.target; if (d && d.matches && d.matches('details.sf-grp') && d.dataset.sfG) GOPEN.set(d.dataset.sfG, d.open); }, true);
   const CSS_ESC = s => (window.CSS && window.CSS.escape) ? window.CSS.escape(s) : String(s).replace(/["\\]/g, '\\$&');
 
   const ort = renderTopics;

@@ -114,6 +114,7 @@ const HUB_UI = (() => {
       }).join('')}</div></div>`;
       first = false;
     }
+    try { const vh = window.VIDEO_UI && window.VIDEO_UI.forTopic(id); if (vh) { h += piece('video', 'Watch Dr. Sikazwe explain these slides', 'his recording of the Exam 3 slides', vh, take()); } } catch (e) { /* no recording shown */ }
     (d.fig || []).forEach(k => {
       if (typeof DIA === 'undefined' || !DIA[k]) return;
       const nm = (typeof DIA_NAMES !== 'undefined' && DIA_NAMES[k]) || (DIA[k].match(/<text class="title"[^>]*>([^<]*)</) || [])[1] || k;
@@ -231,6 +232,7 @@ const HUB_UI = (() => {
     if (VIEW !== 'topics') RET.push({view: VIEW, y: window.scrollY});
     TARGET = {id, focus: focus || null}; PARKED = null;
     show('topics');
+    if (!focus) { try { window.scrollTo(0, 0); } catch (e) {} }     // the topic's page starts at its top, not where the list was scrolled
     if (typeof backBtn === 'function') backBtn();
     return true;
   }
@@ -292,6 +294,9 @@ details.hub-piece>summary small{flex:1 1 100%;margin-left:23px;font-weight:400;c
 .hub-drugs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
 .hub-drug{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:48px;padding:8px 10px;font:inherit;text-align:left;color:var(--text);background:var(--surface,#fff);border:1px solid var(--line);border-radius:8px;cursor:pointer}
 .hub-drug small{color:var(--text-dim);font-size:12.5px}
+/* the summary of a topic is one flex row in the core; "Study this topic" must wrap to a line of its own, or it squeezes the name to nothing */
+#v-topics details.topic>summary{flex-wrap:wrap}
+#v-topics details.topic>summary .tname{flex:1 1 180px;min-width:min(180px,100%)}
 .hub-go{flex:1 1 100%;order:9;display:flex;margin:6px 0 0 23px}
 .hub-go button{min-height:44px;padding:6px 16px;font:inherit;font-size:14.5px;font-weight:600;color:#fff;background:var(--accent);border:0;border-radius:8px;cursor:pointer}
 .hub-card{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
