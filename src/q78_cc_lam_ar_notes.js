@@ -8,16 +8,18 @@
    with persistent mild AR.
    Conflicts and readings left unkeyed:
    - Duration of decongestant use: the handout prints 5 days for oral pseudoephedrine and 3-5 days for intranasal products (slide 8). A note placed "3 days max"
-     on the oral line; the transcript settles it: oral "about 5 days or so, 3 to 5 days", intranasal "3 days max. I put here 3 to 5 days ... which is on the
-     labeling, but most literature say 3 day max" (T@82100). No item here keys a decongestant duration; LT-017 (3 days, intranasal literature) and LA2-025
-     (3 to 5 days, slide 8) stand.
-   - Follow up when symptoms are controlled: slide 15 prints "Moderate-severe PER: reduce dose and continue for one month" and "Other severity: continue
-     therapy as needed". Stopping after the month, and as-needed use to limit rebound, are not printed and were not said on 12/01, so no option keys them;
-     LAN-003 keys only the printed rule and has no "stop after one month" option.
-   - Episodic AR: the updated regimen lists the intranasal steroid second with no condition; adding it only when the allergen exposure is frequent is not in
-     the regimen or the 12/01 transcript, so it is not keyed.
+     on the oral line; the 12/01 transcript: oral "about 5 days or so, 3 to 5 days", intranasal "3 days max. I put here 3 to 5 days ... which is on the
+     labeling, but most literature say 3 day max" (T@82100). On 12/02 she again said 3 days for intranasal and about 3 to 5 days for oral, but put 3 days on the
+     label and 3 to 5 days in the literature (T@3414, T@3560 12/02). Only the 3 day intranasal limit is keyed without a source (LT-017 reworded); LA2-025
+     (3 to 5 days, slide 8) stands; no item asks which source says which.
    - Cromolyn onset: slide 10 gives 3-7 days to first improvement and 2-4 weeks for full benefit; she said 3 to 4 weeks (T@85831). No item here keys an onset.
-   Slides 14-15 were not taught in the 12/01 recording; the items on slide 15 rest on the handout alone (source 'slide'). */
+   Settled by her 12/02 lecture (DEENT_Lecture_12.02_transcript.txt, cited "12/02"), now keyed:
+   - Follow up when symptoms are controlled: moderate-severe, decrease the dose, continue for one more month, then stop; on the exam she "would probably say
+     just decrease the dose" (T@20437, T@20489, T@20759 12/02). Mild: use as needed (T@21019 12/02). LAN-003 now keys "lower the dose for one month, then
+     stop"; LAN-004 keys as needed; LAT-008 asks why the dose is lowered first (T@20558 12/02).
+   - Episodic AR: an antihistamine first; if the patient will be exposed to the item multiple times, add an intranasal steroid (T@7495, T@8048 12/02).
+     Keyed in LAT-001 and LAT-014 (q79_cc_lam_ar_1202.js).
+   Slides 14-15 were not taught in the 12/01 recording; she taught the follow up on 12/02 (T@18279 to T@21056 12/02), so LAN-003..006 now cite both. */
 
 QUESTIONS.push(
 {id:"LAN-001", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-assess", sub:"excl", concept:"lan-001-excl-sata", multi:true,
@@ -45,28 +47,28 @@ QUESTIONS.push(
  cite:"AllergicRhinitis.pdf slides 3, 5, 9; T@54766 12/01"},
 
 {id:"LAN-003", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"follow", concept:"lan-003-controlled-modsev",
- tags:["hard", "case"], source:'slide',
+ tags:["hard", "case"], source:'both',
  stem:"A patient with moderate-severe persistent allergic rhinitis started an intranasal steroid plus an intranasal antihistamine. At follow up, the symptoms are controlled. What is the plan now?",
  options:[
-  {t:"Reduce the dose and continue for one month", correct:true, why:"Slide 15: for moderate-severe persistent AR with controlled symptoms, reduce the dose and continue for one month."},
-  {t:"Stop both sprays now that symptoms are gone", correct:false, why:"Slide 15 continues therapy for a month at a reduced dose; it does not stop it once controlled."},
-  {t:"Keep the same full dose for one more year", correct:false, why:"Slide 15 reduces the dose; a year at full dose is not on the slide."},
-  {t:"Continue therapy only as needed from now on", correct:false, why:"Slide 15 gives as-needed therapy for the other severities of AR, not for moderate-severe persistent AR."},
+  {t:"Lower the dose for one month, then stop", correct:true, why:"Slide 15 and her 12/02 lecture: decrease the dose, continue one more month, then stop (T@20437, T@20489 12/02). On the exam she would say just decrease the dose (T@20759 12/02)."},
+  {t:"Stop both sprays now that symptoms are gone", correct:false, why:"She lowers the dose first, because stopping at once can bring the symptoms back (T@20558 12/02)."},
+  {t:"Keep the same full dose for one more year", correct:false, why:"The dose is decreased, and only for one more month (T@20437 12/02)."},
+  {t:"Continue therapy only as needed from now on", correct:false, why:"As-needed use is for mild AR (T@21019 12/02), not for moderate-severe AR."},
  ],
- teach:"Controlled moderate-severe persistent AR: reduce the dose, continue one month. Other severities: continue as needed.",
- cite:"AllergicRhinitis.pdf slide 15"},
+ teach:"Controlled moderate-severe AR: decrease the dose, one more month, then stop. Mild: use as needed. She does not ask for a taper schedule.",
+ cite:"AllergicRhinitis.pdf slide 15; T@20437, T@20759, T@21019 12/02"},
 
 {id:"LAN-004", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"follow", concept:"lan-004-controlled-mild",
- tags:["hard", "case"], source:'slide',
+ tags:["hard", "case"], source:'both',
  stem:"A patient with mild intermittent allergic rhinitis takes loratadine, and the sneezing and runny nose are now controlled. What does the follow-up plan call for?",
  options:[
-  {t:"Continue therapy as needed", correct:true, why:"Slide 15: for any severity other than moderate-severe persistent AR, continue therapy as needed once symptoms are controlled."},
-  {t:"Reduce the dose for one month", correct:false, why:"Slide 15 reserves the reduced dose for one month for moderate-severe persistent AR."},
+  {t:"Continue therapy as needed", correct:true, why:"Slide 15: for any severity other than moderate-severe persistent AR, continue therapy as needed once symptoms are controlled; she said mild AR can use it as needed (T@21019 12/02)."},
+  {t:"Reduce the dose for one month", correct:false, why:"Decreasing the dose for one month, then stopping, is for moderate-severe AR (T@20437 12/02)."},
   {t:"Add an intranasal steroid daily", correct:false, why:"A steroid is added when an antihistamine gives no benefit (12/01 lecture), not once symptoms are controlled."},
   {t:"Refer the patient to an allergist", correct:false, why:"Slide 15 refers when symptoms worsen or do not decrease after 1–2 weeks, not when they are controlled."},
  ],
- teach:"Slide 15 splits controlled AR in two: moderate-severe persistent (reduce, one month) and everything else (as needed).",
- cite:"AllergicRhinitis.pdf slide 15"},
+ teach:"Controlled AR splits in two: moderate-severe (decrease the dose, one month, then stop) and mild (as needed).",
+ cite:"AllergicRhinitis.pdf slide 15; T@20437, T@21019 12/02"},
 
 {id:"LAN-005", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"follow", concept:"lan-005-no-decrease",
  tags:["hard", "case", "two-facts"], source:'both',
@@ -77,11 +79,11 @@ QUESTIONS.push(
   {t:"Keep the same dose for another 2 weeks", correct:false, why:"The 1–2 week onset has passed, and slide 15 refers when symptoms do not decrease after 1–2 weeks."},
   {t:"Add oxymetazoline twice daily for 10 days", correct:false, why:"Ten days is well past the 3–5 day limit and risks rebound congestion (slides 8–9)."},
  ],
- teach:"Most symptoms improve within 2 weeks; no decrease after 1–2 weeks of treatment means referral.",
- cite:"AllergicRhinitis.pdf slides 6, 8–9, 15; T@69221 12/01"},
+ teach:"Most symptoms improve within 2 weeks; no improvement within 1–2 weeks of starting an OTC product means medical attention: it may be an underlying disease or non-allergic rhinitis (T@18279, T@19417, T@19596 12/02).",
+ cite:"AllergicRhinitis.pdf slides 6, 8–9, 15; T@69221 12/01; T@19417 12/02"},
 
 {id:"LAN-006", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"follow", concept:"lan-006-seek-sata", multi:true,
- tags:["hard", "case"], source:'slide',
+ tags:["hard", "case"], source:'both',
  stem:"At follow up, a patient treating allergic rhinitis with nonprescription products reports these findings. Which call for medical attention? Select all that apply.",
  options:[
   {t:"New wheezing and shortness of breath", correct:true, why:"Slide 15 lists symptoms of asthma, wheezing or shortness of breath."},
@@ -89,8 +91,8 @@ QUESTIONS.push(
   {t:"Congestion returning after each nasal spray dose", correct:true, why:"Slide 15 lists symptoms of non-allergic rhinitis, which includes rhinitis medicamentosa."},
   {t:"Sneezing improved within 2 weeks of use", correct:false, why:"Slide 15 says most symptoms improve within 2 weeks; improvement is the expected course."},
  ],
- teach:"Seek attention: worsening or no decrease after 1–2 weeks, non-allergic rhinitis, asthma or COPD symptoms.",
- cite:"AllergicRhinitis.pdf slide 15"},
+ teach:"Seek attention: worsening or no decrease after 1–2 weeks, non-allergic rhinitis (such as rebound congestion), asthma or COPD symptoms such as wheezing or shortness of breath (T@19687, T@19822 12/02).",
+ cite:"AllergicRhinitis.pdf slide 15; T@19687, T@19822 12/02"},
 
 {id:"LAN-007", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"decae", concept:"lan-007-pse-lactation",
  tags:["hard", "case", "counseling"], source:'both',

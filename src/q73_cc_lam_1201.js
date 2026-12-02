@@ -5,7 +5,9 @@
    have no new item and the older items on them are lowYield.
    Left out on purpose: spray depth ("1/4 to 0.25 inch" at T@92114 against "1/4 to 1/2 inch" at T@92410); cromolyn onset ("3 to 4 weeks", T@85831, against slide 10 "3 to 7 days"
    to first improvement and 2 to 4 weeks for the maximum; only "weeks, start 2 to 4 weeks ahead" is keyed); montelukast ages versus Dr. Smith (not addressed); the slide 15 cases (not addressed).
-   Intranasal decongestant limit: she said 3 days in most literature and 3 to 5 days on the label (T@82184); LT-018 keys the literature value, older items keep the label's 3 to 5 days. */
+   Intranasal decongestant limit: she said 3 days in most literature and 3 to 5 days on the label (T@82184); LT-018 keys the literature value, older items keep the label's 3 to 5 days.
+   12/02 (DEENT_Lecture_12.02_transcript.txt, cited "12/02"): she gave 3 days again but put "3 to 5 days" in the literature and 3 days on the label (T@3414 12/02); LT-017 now keys only the 3 day limit, without naming a source.
+   LT-023 asks about episodic AR only: on 12/02 intermittent mild AR has three equal choices (T@1704 12/02). LT-026: the "oral antihistamine alone" distractor was replaced, since on 12/02 an antihistamine alone is one of her three choices for intermittent moderate-severe AR (T@4640 12/02). */
 
 QUESTIONS.push(
 {id:"LT-001", skill:"patho", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"diff", concept:"lt-001-cough-pnd",
@@ -149,8 +151,8 @@ QUESTIONS.push(
   {t:"Loratadine, desloratadine and fexofenadine", correct:true, why:"She named these three for a patient who wants a non-sedating drug."},
   {t:"Levocetirizine, loratadine and fexofenadine", correct:false, why:"Levocetirizine is the more sedating one on slide 7."},
  ],
- teach:"Cetirizine and loratadine are preferred in pregnancy; loratadine interacts with amiodarone.",
- cite:"AllergicRhinitis.pdf slide 7; T@73952 12/01"},
+ teach:"Cetirizine and loratadine are preferred in pregnancy; loratadine interacts with amiodarone. Desloratadine is Rx; an OTC recommendation question offers OTC products only (T@22361, T@22622 12/02).",
+ cite:"AllergicRhinitis.pdf slide 7; T@73952 12/01; T@22361 12/02"},
 
 {id:"LT-014", skill:"mech", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"oral", concept:"lt-014-combo-why",
  tags:["foundation", "recall", "fact"], source:"both",
@@ -190,15 +192,15 @@ QUESTIONS.push(
 
 {id:"LT-017", skill:"dose", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"decon", concept:"lt-017-intranasal-3",
  tags:["foundation", "recall", "fact"], source:"both",
- stem:"What is the maximum duration of intranasal decongestant use that most literature gives?",
+ stem:"A patient asks how many days in a row she may use an oxymetazoline nasal spray. Which limit did Dr. Lam stress?",
  options:[
-  {t:"1 day", correct:false, why:"She gave 3 days as the literature maximum."},
-  {t:"7 days", correct:false, why:"She gave 3 days as the literature maximum."},
-  {t:"14 days", correct:false, why:"She gave 3 days as the literature maximum."},
-  {t:"3 days", correct:true, why:"She said most literature says 3 days maximum, while the label says 3 to 5 days."},
+  {t:"1 day", correct:false, why:"She gave 3 days on 12/01 and on 12/02, not 1 day."},
+  {t:"7 days", correct:false, why:"Seven days is past both the 3 day limit and the 3 to 5 day range; longer use causes rebound congestion."},
+  {t:"14 days", correct:false, why:"Fourteen days is the time a nasal steroid takes to reach full effect, not a decongestant limit."},
+  {t:"3 days", correct:true, why:"She gave 3 days on both days and put 3 to 5 days in the other source: the label on 12/01 (T@82184 12/01), the literature on 12/02 (T@3414 12/02)."},
  ],
- teach:"Intranasal decongestants act in 5 to 10 minutes; use longer causes rebound congestion.",
- cite:"AllergicRhinitis.pdf slides 8–9; T@82184, T@81982 12/01"},
+ teach:"Intranasal decongestants act in 5 to 10 minutes; use longer causes rebound congestion. Oral: about 3 to 5 days (T@3560 12/02). Which source says 3 and which says 3 to 5 changed between her two lectures, so only the 3 day limit is keyed.",
+ cite:"AllergicRhinitis.pdf slides 8–9; T@82184, T@81982 12/01; T@3414, T@3560 12/02"},
 
 {id:"LT-018", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"ddi", concept:"lt-018-bph",
  tags:["foundation", "recall", "counsel"], source:"both",
@@ -262,15 +264,15 @@ QUESTIONS.push(
 
 {id:"LT-023", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"lt-023-interm-first",
  tags:["foundation", "recall", "fact"], source:"both",
- stem:"Which drug type is first line for intermittent or episodic mild allergic rhinitis, and why?",
+ stem:"Which drug type is first line for episodic allergic rhinitis, and why?",
  options:[
   {t:"An intranasal steroid, because it works fastest", correct:false, why:"She said the steroid needs 1 to 2 weeks."},
   {t:"A decongestant, because it treats all symptoms", correct:false, why:"She added a decongestant only for congestion."},
-  {t:"An antihistamine, because it works quickly", correct:true, why:"She said to start with an antihistamine (oral or intranasal) because of its fast effect."},
+  {t:"An antihistamine, because it works quickly", correct:true, why:"She said an antihistamine (oral or intranasal) is first line for episodic AR of any severity because of its quick onset; no one waits 1 to 2 weeks for a steroid before an exposure (T@7495, T@7794 12/02)."},
   {t:"Cromolyn, because it prevents symptoms", correct:false, why:"She called cromolyn slow, so it is not first line."},
  ],
- teach:"If there is no benefit, add an intranasal steroid; add a decongestant for congestion. Her updated regimen lists an oral antihistamine, an intranasal antihistamine or an intranasal steroid for mild intermittent AR, and an oral or intranasal antihistamine, then an intranasal steroid, for episodic AR.",
- cite:"AllergicRhinitis.pdf slides 11–12; T@88767, T@88912 12/01"},
+ teach:"Episodic: add an intranasal steroid if the patient will be exposed to the allergen multiple times; add a decongestant for congestion (T@8048, T@8226 12/02). Intermittent mild AR is different: an oral antihistamine, an intranasal antihistamine or an intranasal steroid are equal choices (T@1704, T@3134 12/02).",
+ cite:"AllergicRhinitis.pdf slides 11–12; T@88767, T@88912 12/01; T@7495, T@8048 12/02"},
 
 {id:"LT-024", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"bridge", concept:"lt-024-bridge",
  tags:["foundation", "recall", "fact"], source:"both",
@@ -278,11 +280,11 @@ QUESTIONS.push(
  options:[
   {t:"To lower the steroid dose permanently", correct:false, why:"She said it is stopped after the steroid is working, not used to lower the dose."},
   {t:"To relieve the nasal congestion right away", correct:false, why:"She said antihistamines do nothing for congestion."},
-  {t:"To bridge the 1 to 2 weeks the steroid needs", correct:true, why:"She said it bridges until the steroid reaches full effect and can be stopped after about 2 weeks."},
+  {t:"To bridge the 1 to 2 weeks the steroid needs", correct:true, why:"She said it bridges until the steroid reaches full effect; a bridge is stopped about 2 weeks after that, keeping the steroid alone (T@7112, T@7271 12/02)."},
   {t:"To prevent nosebleeds from the steroid spray", correct:false, why:"She gave bridging as the reason."},
  ],
  teach:"She said the bridge can be oral or intranasal; her updated regimen prints the pair as an intranasal antihistamine plus an intranasal steroid.",
- cite:"AllergicRhinitis.pdf slides 11–12; T@89461, T@89728 12/01"},
+ cite:"AllergicRhinitis.pdf slides 11–12; T@89461, T@89728 12/01; T@7271 12/02"},
 
 {id:"LT-025", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"spray", concept:"lt-025-spray-tilt",
  tags:["foundation", "recall", "counsel"], source:"both",
@@ -300,13 +302,13 @@ QUESTIONS.push(
  tags:["hard", "case", "two-facts"], source:"both",
  stem:"A patient has sneezing and a runny nose 3 days a week for 2 weeks. It is waking her at night. Which plan fits best?",
  options:[
-  {t:"Intranasal steroid plus an intranasal antihistamine", correct:true, why:"Impaired sleep makes it moderate-severe; her updated regimen lists an intranasal antihistamine plus an intranasal steroid, and she said the antihistamine bridges until the steroid works."},
-  {t:"An oral antihistamine alone for 2 weeks, then reassess", correct:false, why:"That is the plan for mild disease; her sleep is affected."},
+  {t:"Intranasal steroid plus an intranasal antihistamine", correct:true, why:"Impaired sleep makes it moderate-severe. For intermittent moderate-severe AR she gave three choices: the steroid with a bridge, an antihistamine alone, or this pair (T@4640, T@5387 12/02); the pair is the only one offered here."},
+  {t:"Diphenhydramine at bedtime to help her sleep", correct:false, why:"A first-generation antihistamine has more risk than benefit in AR (T@12372 12/02)."},
   {t:"Oxymetazoline spray every day for 2 weeks", correct:false, why:"Decongestants are for congestion and limited to a few days."},
   {t:"Cromolyn spray used when symptoms start", correct:false, why:"She said cromolyn is slow and not a PRN drug."},
  ],
  teach:"Three days a week for 2 weeks is intermittent (4 days a week or less, or 4 weeks or less).",
- cite:"AllergicRhinitis.pdf slides 4, 11–12; Lam_AR_InitialRegimen_updated.pdf page 3; T@58100, T@89461, T@89728 12/01"},
+ cite:"AllergicRhinitis.pdf slides 4, 11–12; Lam_AR_InitialRegimen_updated.pdf page 3; T@58100, T@89461, T@89728 12/01; T@4640 12/02"},
 
 {id:"LT-027", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"lt-027-interm-mild-noeffect",
  tags:["hard", "case"], source:"both",
@@ -329,8 +331,8 @@ QUESTIONS.push(
   {t:"Montelukast tablets once daily", correct:false, why:"She called montelukast usually a last line agent."},
   {t:"An oral or intranasal antihistamine", correct:true, why:"For mild persistent AR she starts the steroid and adds an antihistamine if the patient still has complaints."},
  ],
- teach:"Persistent mild: intranasal steroid 1st; oral or intranasal antihistamine 2nd (her updated regimen).",
- cite:"AllergicRhinitis.pdf slides 11–12; T@90774 12/01"},
+ teach:"Persistent mild: intranasal steroid 1st; oral or intranasal antihistamine 2nd (her updated regimen; T@6014 12/02).",
+ cite:"AllergicRhinitis.pdf slides 11–12; T@90774 12/01; T@6014 12/02"},
 
 {id:"LT-029", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"lt-029-persist-ms-why",
  tags:["hard", "case", "reasoning"], source:"both",
@@ -341,8 +343,8 @@ QUESTIONS.push(
   {t:"The antihistamine acts fast; the steroid needs 1 to 2 weeks", correct:true, why:"She combines them for quick symptom relief in severe disease."},
   {t:"The antihistamine prevents nosebleeds from the steroid", correct:false, why:"She gave quick relief as the reason."},
  ],
- teach:"Persistent moderate-severe: intranasal steroid plus intranasal antihistamine; add a decongestant if congested.",
- cite:"AllergicRhinitis.pdf slides 11–12; T@90967, T@89860 12/01"},
+ teach:"Persistent moderate-severe: the combination first, because of the severity (T@6164, T@6395 12/02); add a decongestant if congested.",
+ cite:"AllergicRhinitis.pdf slides 11–12; T@90967, T@89860 12/01; T@6164 12/02"},
 
 {id:"LT-030", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"nonsed", concept:"lt-030-falls",
  tags:["hard", "case", "two-facts"], source:"both",
