@@ -396,9 +396,9 @@ mk('SA1-040','sa-lt','path','patho','fact','sa-f-ltc4-ltd4',
 mk('SA1-041','sa-lt','mont','mech','mechanism','sa-f-mont-target',
  'Which receptor does montelukast inhibit?', 0, [
  ['Cysteinyl leukotriene receptor','Slide 28: montelukast "inhibits the cysteinyl leukotriene receptor (CysLT)" (T@46970 11/24).'],
- ['Histamine H1 receptor','Slide 28 names the CysLT receptor; H1 is the antihistamine target.'],
- ['Muscarinic receptor','Slide 28 names the CysLT receptor.'],
- ['Alpha-1 adrenoceptor','Slide 28 names the CysLT receptor; alpha-1 is the decongestant target.']],
+ ['Histamine type 1 receptor','Slide 28 names the CysLT receptor; H1 is the antihistamine target.'],
+ ['Muscarinic acetylcholine receptor','Slide 28 names the CysLT receptor.'],
+ ['Alpha-1 adrenergic receptor','Slide 28 names the CysLT receptor; alpha-1 is the decongestant target.']],
  'Montelukast is a leukotriene receptor antagonist that inhibits the CysLT receptor (slide 28; T@46970 11/24).',
  'slide 28; T@46970 11/24'),
 

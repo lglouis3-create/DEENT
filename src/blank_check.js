@@ -28,6 +28,26 @@ const L = loadBank(src);
 ctx.QUESTIONS = L.Q;  // since kit #101 gradeBlank reads the bank (another item's accepted answer is plain wrong)
 const B = L.Q.filter(q => q.type === 'blank');
 const W = {
+  // Exam 4, Dr. Smith (q54, q57), 2026-12-02
+  'SAB-001': ['leukotriene B4', 'histamine', 'prostaglandin'],
+  'SAB-002': ['active', 'open', 'bound'],
+  'SAB-003': ['membrane', 'histamine', 'basophil'],
+  'SAB-004': ['alpha 1', 'beta 2', 'beta 1'],
+  'SAB-005': ['alpha 2', 'beta 2', 'muscarinic'],
+  'SAB-006': ['P-glycoprotein', 'OCT', 'MDR1'],
+  'SAB-007': ['potassium', 'calcium', 'chloride'],
+  'SAB-008': ['IgG', 'IgM', 'IgA'],
+  'SAB-009': ['ethanolamine', 'alkylamine', 'phenothiazine'],
+  'SBB-001': ['delta', 'kappa', 'sigma'],
+  'SBB-002': ['mu', 'kappa', 'sigma'],
+  'SBB-003': ['AMPA', 'GABA', 'kainate'],
+  'SBB-004': ['potassium', 'calcium', 'chloride'],
+  'SBB-005': ['mucolytic', 'antitussive', 'demulcent'],
+  'SBB-006': ['RNA', 'mucin', 'protein'],
+  'SBB-007': ['hydrogen', 'peptide', 'ester'],
+  'SBB-008': ['arachidonic acid', 'heme', 'NSAID'],
+  'SBB-009': ['alpha 2', 'beta 2', 'muscarinic'],
+  'SBB-010': ['naloxone', 'activated charcoal', 'fomepizole'],
  'BL1-001': ['GRE', 'retinoid response element', 'TRE'],
  'BL1-002': ['RARE', 'glucocorticoid responsive element', 'TRE'],
  'BL2-001': ['vitamin A', 'retinoic acid', 'vitamin E'],

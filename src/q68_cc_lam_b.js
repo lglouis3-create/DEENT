@@ -89,22 +89,6 @@ mk('LC1-018','lc-collect','flags','tell','fact','flag-weightloss',
  'Red flags in chronic cough: weight loss and hemoptysis (lung cancer, TB); smoking with chronic mucus (COPD); cardiac history, dyspnea, edema (heart failure); dyspnea (interstitial lung disease).', 'slide 4'),
 
 // ---------- differentiating cold, allergy, flu, COVID (slides 4-5) ----------
-mk('LC1-019','lc-diff','table','tell','fact','onset-abrupt',
- 'Which two illnesses begin abruptly?', [
- ['Allergic rhinitis and influenza','Slides 4-5: onset is abrupt for allergic rhinitis and influenza.'],
- ['Common cold and COVID-19','Slides 4-5: both begin gradually.'],
- ['Common cold and influenza','The cold begins gradually.'],
- ['Allergic rhinitis and COVID-19','COVID-19 begins gradually.']],
- 'Onset is gradual for the common cold and COVID-19 and abrupt for allergic rhinitis and influenza.', 'slides 4-5'),
-
-mk('LC1-020','lc-diff','table','tell','fact','itchy-eyes',
- 'Which illness has itchy eyes as a prominent symptom?', [
- ['Allergic rhinitis','Slide 5: itchy eyes are ++ only in allergic rhinitis.'],
- ['Common cold','Slide 5: itchy eyes are absent in the common cold.'],
- ['Influenza (flu)','Slide 5: itchy eyes are absent in influenza.'],
- ['COVID-19 infection','Slide 5: itchy eyes are absent in COVID-19.']],
- 'Itchy eyes point to allergic rhinitis.', 'slide 5'),
-
 mk('LC1-021','lc-diff','table','tell','fact','no-aches',
  'Which illness has no muscle aches and no tiredness?', [
  ['Allergic rhinitis','Slides 4-5: muscle aches and tiredness are absent in allergic rhinitis.'],
@@ -244,14 +228,6 @@ mk('LC1-044','lc-decon','pse','class','fact','pse-btc',
  ['In a locked drug cabinet','Slide 9: it is behind the counter.']],
  'Pseudoephedrine is behind the counter, with purchase limits of 3.6 grams daily and 9 grams per month.', 'slide 9'),
 
-mk('LC1-045','lc-decon','pse','dose','fact','pse-monthly',
- 'What is the monthly pseudoephedrine purchase limit per patient?', [
- ['9 grams','Slide 9: 3.6 grams daily and 9 grams per month.'],
- ['3.6 grams','Slide 9: 3.6 grams is the daily limit.'],
- ['7.2 grams','Slide 9 gives 9 grams per month.'],
- ['30 grams','Slide 9 gives 9 grams per month.']],
- 'Purchase limits are 3.6 grams daily and 9 grams monthly.', 'slide 9'),
-
 mk('LC1-046','lc-decon','pse','counsel','fact','pse-morning',
  'To avoid insomnia, when should pseudoephedrine be taken?', [
  ['In the morning','Slide 9: CNS stimulation includes insomnia, so take it in the morning.'],
@@ -259,14 +235,6 @@ mk('LC1-046','lc-decon','pse','counsel','fact','pse-morning',
  ['With the evening meal','Slide 9: it causes insomnia, so it is taken in the morning.'],
  ['After waking at night','Slide 9: it is taken in the morning.']],
  'Pseudoephedrine can cause restlessness, insomnia, anxiety and tremors; take it in the morning.', 'slide 9'),
-
-mk('LC1-048','lc-decon','pse','adverse','fact','maoi-wait',
- 'How long before using pseudoephedrine should an MAOI be discontinued?', [
- ['2 weeks','Slide 9: D/C MAOIs 2 weeks before use.'],
- ['24 hours','Slide 9 gives 2 weeks.'],
- ['3 days','Slide 9 gives 2 weeks.'],
- ['6 weeks','Slide 9 gives 2 weeks.']],
- 'MAOIs and ergot derivatives raise the risk of hypertension and vasoconstriction with pseudoephedrine.', 'slide 9'),
 
 mk('LC1-049','lc-decon','pse','counsel','fact','pse-pregnancy',
  'In which part of pregnancy must pseudoephedrine be avoided?', [

@@ -147,14 +147,6 @@ mk('LC2-013','lc-decon','case','case',['case','exam-style','two-facts'],'poll-bp
  ['Chlorpheniramine','Contraindicated with symptomatic BPH, and avoided in the elderly (slide 11).']],
  'Pseudoephedrine worsens hypertension, BPH and glaucoma; first-generation antihistamines are contraindicated in symptomatic BPH and avoided in the elderly.', 'slides 9-11'),
 
-mk('LC2-014','lc-decon','intra','case',['case','two-facts'],'preg-decon',
- 'Ms. Ahmad, 28, is 8 weeks pregnant and has nasal congestion from a cold. Which product is the best choice?', [
- ['Intranasal oxymetazoline','Intranasal decongestants are safe in pregnancy within normal doses, and oxymetazoline is the preferred agent (slide 10).'],
- ['Oral pseudoephedrine','Must be avoided during the first trimester (slide 9).'],
- ['Chlorpheniramine','Generally not recommended in pregnancy (slide 11).'],
- ['Codeine with guaifenesin','Codeine products are avoided in pregnancy and lactation (slide 14).']],
- 'Pregnancy: intranasal oxymetazoline is preferred; avoid oral pseudoephedrine in the first trimester.', 'slides 9-11, 14'),
-
 mkm('LC2-015','lc-decon','pse','adverse',['case','two-facts'],'maoi-select',
  'Mr. Dalton takes phenelzine and has a cold with congestion and a nonproductive cough. Which products should be avoided? Select all that apply.', [
  ['Pseudoephedrine',true,'MAOIs raise the risk of hypertension; discontinue MAOIs 2 weeks before use (slide 9).'],
@@ -166,18 +158,10 @@ mkm('LC2-015','lc-decon','pse','adverse',['case','two-facts'],'maoi-select',
 mk('LC2-016','lc-decon','pse','dose',['case','numbers','two-facts'],'pse-limit',
  'A patient has already bought 8 grams of pseudoephedrine this month and asks for 1.5 grams more today. What should the pharmacist do?', [
  ['Decline, because the total would pass the 9 gram monthly limit','8 g plus 1.5 g is 9.5 g, over the limit of 9 grams per month (slide 9).'],
- ['Sell it, because it is under the 3.6 gram daily limit','The daily limit is met, but the monthly limit of 9 grams would be passed (slide 9).'],
+ ['Sell it, because it is under the 3.6 gram daily limit','1.5 g is under the daily limit, but 8 g plus 1.5 g passes the monthly limit of 9 grams (slide 9).'],
  ['Sell it, because it is sold behind the counter','Behind-the-counter status does not remove the purchase limits (slide 9).'],
  ['Sell it, since the 9 gram limit is per week','The limit is 9 grams per month, not per week (slide 9).']],
  'Limits: 3.6 grams daily and 9 grams per month; short-term use of 3-5 days.', 'slide 9'),
-
-mk('LC2-017','lc-decon','intra','adverse',['case','hard'],'rm-case',
- 'Mr. Green, 50, has used oxymetazoline spray every few hours for 10 days and says his congestion is now worse. What best explains this?', [
- ['Rhinitis medicamentosa from long use; limit use to 3 to 5 days','Rebound congestion is associated with a long duration of therapy; counsel a limit of 3-5 days (slide 10).'],
- ['Bacterial sinusitis that needs an antibiotic','Antibiotics are ineffective for the common cold, and nothing in the case points to bacterial infection (slide 8).'],
- ['Allergic rhinitis that began after the spray','Nothing in the case suggests allergy, and rebound is the known effect of long use (slide 10).'],
- ['Systemic absorption of the spray','Systemic absorption is minimal and shows as other effects (slide 10).']],
- 'Rhinitis medicamentosa (rebound congestion) comes with long use of decongestants; the mechanism is unknown.', 'slide 10'),
 
 mk('LC2-018','lc-decon','intra','adverse',['hard','reasoning'],'insomnia-decon',
  'Ms. Pratt has congestion that keeps her awake at night. Oral pseudoephedrine would add insomnia. Which option suits a patient whose complaint is sleeplessness?', [

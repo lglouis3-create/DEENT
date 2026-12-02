@@ -354,7 +354,7 @@ mk('SA2-035','sa-dec','old','tell',['hard','two-facts'],'sa-h-old-decongestants'
 
 mk('SA2-036','sa-dec','old','tell',['hard','two-facts'],'sa-h-phenylephrine',
  'Which statement describes phenylephrine?', 0, [
- ['Replaced pseudoephedrine in many products to keep OTC status','Slide 34: it "has replaced pseudoephedrine in many products to maintain OTC status"; therapeutic doses do not seem as effective.'],
+ ['Replaced pseudoephedrine to keep products OTC','Slide 34: it "has replaced pseudoephedrine in many products to maintain OTC status"; therapeutic doses do not seem as effective.'],
  ['Banned in 2004 after use as a weight loss aid','Slide 34 gives this for ephedrine.'],
  ['Withdrawn because of hemorrhagic stroke','Slide 34 gives this for phenylpropanolamine.'],
  ['One quarter as potent as ephedrine on the heart','Slide 35 gives this for pseudoephedrine.']],

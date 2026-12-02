@@ -34,7 +34,7 @@ QUESTIONS.push(
 
 {id:"LT-003", skill:"patho", prof:'Lam', tier:'new', topic:"la-ar-assess", sub:"type", concept:"lt-003-cockroach",
  tags:["foundation", "recall", "fact"], source:"both",
- stem:"Which of these did she give as a trigger of perennial allergic rhinitis?",
+ stem:"Which of these is a trigger of perennial allergic rhinitis?",
  options:[
   {t:"Cedar pollen", correct:false, why:"She named cedar as a seasonal trigger."},
   {t:"Cockroach droppings", correct:true, why:"She named pet dander and cockroach droppings as year-round triggers."},
@@ -94,7 +94,7 @@ QUESTIONS.push(
 
 {id:"LT-008", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"ins", concept:"lt-008-ins-best",
  tags:["foundation", "recall", "fact"], source:"both",
- stem:"Which drug class does she list as the most efficacious for allergic rhinitis, covering itching, runny nose, sneezing and congestion?",
+ stem:"Which drug class is the most efficacious for allergic rhinitis, covering itching, runny nose, sneezing and congestion?",
  options:[
   {t:"Oral second-gen antihistamine", correct:false, why:"She ranks it next, and it is less effective for congestion."},
   {t:"Intranasal cromolyn sodium", correct:false, why:"She described cromolyn as slow and preventive."},
@@ -103,18 +103,6 @@ QUESTIONS.push(
  ],
  teach:"Intranasal steroid onset is 1 to 2 weeks.",
  cite:"AllergicRhinitis.pdf slide 5; T@66898 12/01"},
-
-{id:"LT-009", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"ins", concept:"lt-009-daily-only",
- tags:["foundation", "recall", "counsel"], source:"both",
- stem:"A patient sprays an intranasal steroid 4 times a day hoping for faster relief. What is the counseling point?",
- options:[
-  {t:"Four times a day is the usual dose", correct:false, why:"She said it is dosed daily."},
-  {t:"More doses do not help; it is dosed once daily", correct:true, why:"She said increasing the frequency does not help and the drugs are dosed daily."},
-  {t:"It works faster if taken at bedtime", correct:false, why:"She did not give a time-of-day effect on onset."},
-  {t:"Add a second steroid spray", correct:false, why:"She did not advise a second steroid."},
- ],
- teach:"Onset stays 1 to 2 weeks whatever the frequency.",
- cite:"AllergicRhinitis.pdf slide 6; T@69249, T@69119 12/01"},
 
 {id:"LT-010", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insae", concept:"lt-010-nosebleed",
  tags:["foundation", "recall", "adverse"], source:"both",
@@ -154,7 +142,7 @@ QUESTIONS.push(
 
 {id:"LT-013", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"nonsed", concept:"lt-013-nonsed",
  tags:["foundation", "recall", "fact"], source:"both",
- stem:"Which three oral antihistamines did she name as non-sedating?",
+ stem:"Which three oral antihistamines are the non-sedating ones?",
  options:[
   {t:"Cetirizine, levocetirizine and loratadine", correct:false, why:"Cetirizine and levocetirizine are the more sedating ones on slide 7."},
   {t:"Cetirizine, desloratadine and fexofenadine", correct:false, why:"Cetirizine is the more sedating one on slide 7."},
@@ -262,7 +250,7 @@ QUESTIONS.push(
 
 {id:"LT-022", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"monte", concept:"lt-022-monte-last",
  tags:["foundation", "recall", "fact"], source:"both",
- stem:"Where does she place montelukast among allergic rhinitis drugs?",
+ stem:"Where does montelukast rank among allergic rhinitis drugs?",
  options:[
   {t:"First line for mild allergic rhinitis", correct:false, why:"She said it is usually a last line agent."},
   {t:"Second line after antihistamines", correct:false, why:"She said it is usually a last line agent."},
@@ -322,7 +310,7 @@ QUESTIONS.push(
 
 {id:"LT-027", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"lt-027-interm-mild-noeffect",
  tags:["hard", "case"], source:"both",
- stem:"A patient with mild intermittent allergic rhinitis has used an oral antihistamine for a week with little benefit. Which next step does she describe?",
+ stem:"A patient with mild intermittent allergic rhinitis has used an oral antihistamine for a week with little benefit. Which next step fits?",
  options:[
   {t:"Replace it with an oral decongestant for 2 weeks", correct:false, why:"A decongestant treats congestion and is used for days."},
   {t:"Add montelukast as the next drug", correct:false, why:"She called montelukast usually a last line agent."},
@@ -394,7 +382,7 @@ QUESTIONS.push(
 
 {id:"LT-033", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"ddi", concept:"lt-033-bph-alt",
  tags:["hard", "case", "reasoning"], source:"both",
- stem:"A 65-year-old man with BPH has a very stuffy nose. Which choice does her reasoning support?",
+ stem:"A 65-year-old man with BPH has a very stuffy nose. Which choice fits best?",
  options:[
   {t:"Oral pseudoephedrine every 4 to 6 hours", correct:false, why:"It constricts the urethra and can reduce urine outflow in BPH."},
   {t:"Oral pseudoephedrine at half the dose", correct:false, why:"She gave switching to the intranasal product, not a lower oral dose."},
@@ -406,7 +394,7 @@ QUESTIONS.push(
 
 {id:"LT-034", skill:"pk", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"ddi", concept:"lt-034-htn-rule",
  tags:["hard", "case"], source:"both",
- stem:"A patient with hypertension controlled at 126/78 asks for pseudoephedrine. Which statement matches her rule?",
+ stem:"A patient with hypertension controlled at 126/78 asks for pseudoephedrine. Which statement is correct?",
  options:[
   {t:"Not allowed with any hypertension", correct:false, why:"She said it may be used if the hypertension is controlled."},
   {t:"Allowed when the pressure is above 140/90", correct:false, why:"Caution applies to uncontrolled pressure above 140/90."},
@@ -415,42 +403,6 @@ QUESTIONS.push(
  ],
  teach:"Vasoconstriction explains the effect on blood pressure.",
  cite:"AllergicRhinitis.pdf slide 10; T@83540 12/01"},
-
-{id:"LT-035", skill:"dose", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"decon", concept:"lt-035-pse-5-4",
- tags:["hard", "numbers", "case"], source:"both",
- stem:"A customer bought 3.6 g of pseudoephedrine this month. Under the monthly limit, how much more can be sold this month?",
- options:[
-  {t:"3.6 g", correct:false, why:"3.6 g is the daily limit, and more than 3.6 g remains in the month."},
-  {t:"5.4 g", correct:true, why:"The monthly limit is 9 g; 9 minus 3.6 is 5.4 g."},
-  {t:"9 g", correct:false, why:"9 g is the monthly limit before any sale."},
-  {t:"1.8 g", correct:false, why:"9 minus 7.2 gives 1.8 g, which is not what was sold."},
- ],
- teach:"She said to know the limits (3.6 g a day, 9 g a month) for the law exam.",
- cite:"AllergicRhinitis.pdf slide 8; T@81230, T@81265 12/01"},
-
-{id:"LT-036", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"decae", concept:"lt-036-pse-preg-case",
- tags:["hard", "case", "two-facts"], source:"both",
- stem:"A woman at 8 weeks of pregnancy has a stuffy nose and asks for Sudafed. Which response fits?",
- options:[
-  {t:"Use it for up to 5 days at the usual dose", correct:false, why:"She said not to use it in the first trimester."},
-  {t:"Avoid it; it can reduce fetal blood flow early", correct:true, why:"She said not to use pseudoephedrine in the first trimester."},
-  {t:"Use it, since it also treats postnasal drip", correct:false, why:"The drip benefit does not offset the first trimester concern."},
-  {t:"Use it, taking the dose in the morning", correct:false, why:"Timing does not remove the first trimester concern."},
- ],
- teach:"An intranasal decongestant has minimal absorption and is generally safe in pregnancy.",
- cite:"AllergicRhinitis.pdf slide 9; T@85397 12/01"},
-
-{id:"LT-037", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"crom", concept:"lt-037-crom-immediate",
- tags:["hard", "case"], source:"both",
- stem:"A patient who wants relief today asks for cromolyn nasal spray. Which statement fits?",
- options:[
-  {t:"It is slow and works best started weeks ahead", correct:true, why:"She said it takes weeks and is great for prevention, not immediate response."},
-  {t:"It gives relief within 15 to 30 minutes", correct:false, why:"She said it does not give an immediate response."},
-  {t:"It is taken when symptoms appear", correct:false, why:"She said it is not a PRN drug."},
-  {t:"It is unsafe in children under 12", correct:false, why:"She said it is used in children and pregnant women."},
- ],
- teach:"Cromolyn: 3 to 6 times a day.",
- cite:"AllergicRhinitis.pdf slide 10; T@85831, T@86342 12/01"},
 
 {id:"LT-038", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"spray", concept:"lt-038-spray-case",
  tags:["hard", "case"], source:"both",

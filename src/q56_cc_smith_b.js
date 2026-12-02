@@ -106,9 +106,9 @@ mk('SB1-017','sb-dc-drugs','a2','adverse','adverse','cc2-found-a2-cns-dep','both
 mk('SB1-018','sb-dc-drugs','a2','adverse','adverse','cc2-found-septum','both',
  'Long-term use of the topical decongestants can damage which structure?', 1, [
  ['The nasal septum','Slide 37: damage to the nasal septum with long-term use (T@59369 11/24).'],
- ['The eardrum','Slide 37 does not list damage to the eardrum.'],
- ['The cornea','Slide 37 does not list damage to the eye.'],
- ['The trachea','Slide 37 does not list damage to the trachea.']],
+ ['The tympanic membrane','Slide 37 does not list damage to the eardrum.'],
+ ['The cornea of the eye','Slide 37 does not list damage to the eye.'],
+ ['The tracheal lining','Slide 37 does not list damage to the trachea.']],
  'Long-term use can damage the nasal septum (slide 37).',
  'slide 37; T@59369 11/24'),
 
@@ -252,9 +252,9 @@ mk('SB1-036','sb-topical','local','mech','mechanism','cc2-found-topical-class','
 mk('SB1-037','sb-topical','local','adverse','adverse','cc2-found-topical-skin','slide',
  'Which skin effects can the topical local anesthetic antitussives cause?', 1, [
  ['Irritation, redness or blistering','Slide 45: irritation, redness or blistering of skin.'],
- ['Photosensitivity and hives','Slide 45 lists irritation, redness or blistering.'],
- ['Pigment loss and thinning','Slide 45 lists irritation, redness or blistering.'],
- ['Dryness and scaling','Slide 45 lists irritation, redness or blistering.']],
+ ['Hives and photosensitivity rash','Slide 45 lists irritation, redness or blistering.'],
+ ['Pigment loss and skin thinning','Slide 45 lists irritation, redness or blistering.'],
+ ['Dryness, scaling and peeling','Slide 45 lists irritation, redness or blistering.']],
  'Side effects of the topical local anesthetics: irritation, redness or blistering of skin (slide 45; T@72047 11/24).',
  'slide 45; T@72047 11/24'),
 
@@ -297,9 +297,9 @@ mk('SB1-041','sb-topical','dem','mech','mechanism','cc2-found-demulcent','both',
 mk('SB1-042','sb-topical','dem','pk','fact','cc2-found-demulcent-30','both',
  'How long are demulcents usually effective?', 2, [
  ['No more than 30 minutes','Slide 46: effective for no more than 30 minutes usually; T@73762 11/24.'],
- ['About 2 hours','Slide 46 gives no more than 30 minutes.'],
- ['About 4 hours','Slide 46 gives no more than 30 minutes.'],
- ['About 8 hours','Slide 46 gives no more than 30 minutes.']],
+ ['Up to about 2 hours','Slide 46 gives no more than 30 minutes.'],
+ ['Up to about 4 hours','Slide 46 gives no more than 30 minutes.'],
+ ['Up to about 8 hours','Slide 46 gives no more than 30 minutes.']],
  'Demulcents usually work for no more than 30 minutes (slide 46).',
  'slide 46; T@73762 11/24'),
 
@@ -533,9 +533,9 @@ mk('SB1-067','sb-apod','phase','adverse','fact','cc2-found-phase4','both',
 mk('SB1-068','sb-apod','nomo','patho','fact','cc2-found-nomogram-name','both',
  'Which tool is used for diagnosis of the risk of liver toxicity after a single acute acetaminophen ingestion?', 2, [
  ['The Rumack-Matthew nomogram','Slide 57: Rumack-Matthew nomogram for the risk of APAP-induced hepatotoxicity after a single acute ingestion.'],
- ['The Child-Pugh score','Slide 57 gives the Rumack-Matthew nomogram.'],
- ['A urine drug screen','Slide 57 gives the Rumack-Matthew nomogram.'],
- ['A liver biopsy','Slide 56 mentions liver biopsy findings in phase III; slide 57 gives the nomogram for risk.']],
+ ['The Child-Pugh liver score','Slide 57 gives the Rumack-Matthew nomogram.'],
+ ['A urine acetaminophen screen','Slide 57 gives the Rumack-Matthew nomogram.'],
+ ['A percutaneous liver biopsy','Slide 56 mentions liver biopsy findings in phase III; slide 57 gives the nomogram for risk.']],
  'The Rumack-Matthew nomogram plots serum acetaminophen concentration against hours after a single acute ingestion (slide 57).',
  'slide 57; T@98145 11/24'),
 

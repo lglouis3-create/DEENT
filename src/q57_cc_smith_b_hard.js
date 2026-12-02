@@ -119,7 +119,7 @@ mk('SB2-014','sb-cough','mech','mech',['reverse'],'cc2-hard-peripheral','both',
 
 mk('SB2-015','sb-topical','local','counsel',['case'],'cc2-hard-menthol-storage','both',
  'A parent keeps a menthol and camphor throat spray and lozenges in a low drawer, calling them harmless because they are OTC. Which counseling point is correct?', 3, [
- ['Keep them away from children, because menthol and camphor can be toxic or lethal','Slide 45 and T@72316 11/24: menthol 2 g can be fatal and camphor can be lethal in children; she asks that they be kept out of reach.'],
+ ['Store them out of reach; small amounts can be lethal to a child','Slide 45 and T@72316 11/24: menthol 2 g can be fatal and camphor can be lethal in children; she asks that they be kept out of reach.'],
  ['Risk is limited to skin irritation, so storage does not matter','Slide 45 lists irritation, redness or blistering and also fatal and seizure doses.'],
  ['They are safe in children when sprayed rather than swallowed','T@72705 11/24: when sprayed in the throat the person ingests it, which is why it is toxic.'],
  ['They are safe in any amount because they are local anesthetics','Slide 45 gives doses of menthol and camphor that are fatal or produce seizures.']],
@@ -393,7 +393,7 @@ mk('SB2-044','sb-apod','nomo','epi',['reasoning'],'cc2-hard-nomo-line-moved','tr
 
 mk('SB2-045','sb-apod','nomo','epi',['reasoning'],'cc2-hard-nomo-source','transcript',
  'The nomogram was made from which patients?', 2, [
- ['Emergency room patients with acute overdoses who were treated and followed','T@98458 11/24: patients who came to the emergency room after an acute overdose; levels were drawn, they were treated with NAC and watched.'],
+ ['ER patients with acute overdoses who were treated and followed','T@98458 11/24: patients who came to the emergency room after an acute overdose; levels were drawn, they were treated with NAC and watched.'],
  ['Healthy volunteers given increasing doses of acetaminophen','T@98458 11/24 gives emergency room patients with overdoses.'],
  ['Patients with chronic liver disease on daily acetaminophen','T@106678 11/24: the data came from acute overdoses, not chronic ingestion.'],
  ['Children treated with acetaminophen for fever at home','T@98458 11/24 gives emergency room patients with overdoses.']],

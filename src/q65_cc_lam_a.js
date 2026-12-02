@@ -257,7 +257,7 @@ QUESTIONS.push(
 
 {id:"LA1-021", skill:"pk", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la1-021-preg-ins",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which intranasal corticosteroid does mark as preferred in pregnancy?",
+ stem:"Which intranasal corticosteroid is preferred in pregnancy?",
  options:[
   {t:"Budesonide", correct:true, why:"Slide 6 lists budesonide as preferred in pregnancy and slide 7 says it has the most evidence of safety."},
   {t:"Beclomethasone", correct:false, why:"Slide 6 gives beclomethasone no pregnancy comment."},
@@ -274,7 +274,7 @@ QUESTIONS.push(
   {t:"Mometasone (Nasonex)", correct:false, why:"Slide 6 lists no protease inhibitor interaction for mometasone."},
   {t:"Triamcinolone (Nasacort)", correct:false, why:"Slide 6 lists no protease inhibitor interaction for triamcinolone."},
   {t:"Beclomethasone (Qnasl)", correct:false, why:"Slide 6 lists no protease inhibitor interaction for beclomethasone."},
-  {t:"Fluticasone propionate (Flonase)", correct:true, why:"Slide 6 lists the protease inhibitor interaction for budesonide and both fluticasone products, with 'avoid combination'."},
+  {t:"Budesonide (Rhinocort)", correct:true, why:"Slide 6 lists the protease inhibitor interaction for budesonide and both fluticasone products, with 'avoid combination'."},
  ],
  teach:"Protease inhibitor interaction (avoid): budesonide, fluticasone furoate, fluticasone propionate.",
  cite:"AllergicRhinitis.pdf slide 6"},
@@ -317,7 +317,7 @@ QUESTIONS.push(
 
 {id:"LA1-026", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"oral", concept:"la1-026-rx-ah",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which oral second-generation antihistamine on is prescription only?",
+ stem:"Which oral second-generation antihistamine is prescription only?",
  options:[
   {t:"Desloratadine", correct:true, why:"Slide 7 marks desloratadine (Clarinex) as Rx."},
   {t:"Cetirizine", correct:false, why:"Slide 7 marks cetirizine as OTC."},
@@ -377,7 +377,7 @@ QUESTIONS.push(
 
 {id:"LA1-031", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"inah", concept:"la1-031-azelastine",
  tags:["foundation", "recall", "adverse"], source:'slide',
- stem:"Which intranasal antihistamine on causes a bitter taste and loss of smell?",
+ stem:"Which intranasal antihistamine causes a bitter taste and loss of smell?",
  options:[
   {t:"Azelastine", correct:true, why:"Slide 8 lists bitter taste and anosmia for azelastine (Astepro)."},
   {t:"Olopatadine", correct:false, why:"Slide 8 lists a metallic taste for olopatadine, with less bitter taste."},
@@ -399,9 +399,9 @@ QUESTIONS.push(
  teach:"Dymista = azelastine + fluticasone; Ryaltris = olopatadine + mometasone.",
  cite:"AllergicRhinitis.pdf slide 8"},
 
-{id:"LA1-033", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"eye", concept:"la1-033-eye-q12",
+{id:"LA1-033", skill:"class", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-other", sub:"eye", concept:"la1-033-eye-q12",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which ophthalmic antihistamine on is dosed every 12 hours?",
+ stem:"Which ophthalmic antihistamine is dosed every 12 hours?",
  options:[
   {t:"Alcaftadine", correct:false, why:"Slide 8 gives alcaftadine (Lastacaft) once daily."},
   {t:"Olopatadine", correct:false, why:"Slide 8 gives olopatadine (Pataday) once daily."},
@@ -447,18 +447,6 @@ QUESTIONS.push(
  teach:"Counsel to limit decongestant use to 3 to 5 days.",
  cite:"AllergicRhinitis.pdf slide 9"},
 
-{id:"LA1-037", skill:"pk", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"decae", concept:"la1-037-oxy-preg",
- tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which decongestant does give as the preferred agent during pregnancy?",
- options:[
-  {t:"Oxymetazoline 0.05%", correct:true, why:"Slide 9 lists oxymetazoline as the preferred agent to use during pregnancy."},
-  {t:"Pseudoephedrine 60 mg", correct:false, why:"Slide 9 says pseudoephedrine must be avoided during the first trimester."},
-  {t:"Phenylephrine 1%", correct:false, why:"Slide 9 gives phenylephrine a children 6 years and older note, not a pregnancy preference."},
-  {t:"Phenylephrine 0.25%", correct:false, why:"Slide 9 gives phenylephrine a children 6 years and older note, not a pregnancy preference."},
- ],
- teach:"Pseudoephedrine: avoid in the 1st trimester. Oxymetazoline: preferred in pregnancy. Phenylephrine: children 6 years and older.",
- cite:"AllergicRhinitis.pdf slide 9"},
-
 {id:"LA1-038", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"ddi", concept:"la1-038-maoi",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"How long before starting a decongestant should an MAOI be discontinued?",
@@ -495,18 +483,6 @@ QUESTIONS.push(
  teach:"Persistent mild: INS first line; oral or intranasal antihistamine second line or add-on.",
  cite:"AllergicRhinitis.pdf slides 11–12"},
 
-{id:"LA1-041", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"reg1", concept:"la1-041-episodic-first",
- tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which drugs are first line for episodic allergic rhinitis?",
- options:[
-  {t:"Intranasal steroid spray", correct:false, why:"Slide 12 lists INS as second line or add-on, because it takes 1 to 2 weeks."},
-  {t:"Oral or intranasal antihistamine", correct:true, why:"Slide 12 lists an oral or intranasal antihistamine as first line."},
-  {t:"Oral or topical decongestant", correct:false, why:"Slide 12 adds a decongestant only for congestion."},
-  {t:"Montelukast tablets", correct:false, why:"Slide 10 limits montelukast to an adjunct role."},
- ],
- teach:"Episodic: oral or intranasal antihistamine first; INS second line or add-on.",
- cite:"AllergicRhinitis.pdf slide 12"},
-
 {id:"LA1-042", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"conj", concept:"la1-042-conj-first",
  tags:["foundation", "recall", "fact"], source:'slide',
  stem:"What is first line for allergic conjunctivitis alone?",
@@ -521,7 +497,7 @@ QUESTIONS.push(
 
 {id:"LA1-043", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"mtp", concept:"la1-043-rm-mgmt",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which management of rhinitis medicamentosa does mark as preferred?",
+ stem:"Which management of rhinitis medicamentosa is preferred?",
  options:[
   {t:"Increasing how often it is sprayed each day", correct:false, why:"Slide 15 lists withdrawal, not more frequent use."},
   {t:"Doubling the decongestant dose each day", correct:false, why:"Slide 15 lists withdrawal, not a higher dose."},
@@ -569,7 +545,7 @@ QUESTIONS.push(
 
 {id:"LA1-047", skill:"patho", prof:'Lam', tier:'new', topic:"la-ah-present", sub:"types", concept:"la1-047-type3",
  tags:["foundation", "recall", "fact"], source:'slide',
- stem:"Which example does give for a type 3 immune-complex reaction?",
+ stem:"Which reaction is the example of a type 3 immune-complex reaction?",
  options:[
   {t:"Serum sickness reaction", correct:true, why:"Slide 2 gives serum sickness for type 3."},
   {t:"Anaphylactic reaction", correct:false, why:"Slide 2 gives anaphylaxis for type 1."},

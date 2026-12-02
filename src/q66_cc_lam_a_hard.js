@@ -42,7 +42,7 @@ QUESTIONS.push(
   {t:"Pseudoephedrine plus oxymetazoline", correct:false, why:"These are two decongestants, which treat congestion only and risk rebound congestion."},
   {t:"Diphenhydramine plus pseudoephedrine", correct:false, why:"Neither is an intranasal steroid, which is the foundation of persistent AR therapy."},
  ],
- teach:"Persistent AR with impaired sleep is moderate-severe. She starts an intranasal steroid together with an intranasal antihistamine, because the antihistamine acts quickly while the steroid needs 1 to 2 weeks.",
+ teach:"Persistent AR with impaired sleep is moderate-severe. He starts an intranasal steroid together with an intranasal antihistamine, because the antihistamine acts quickly while the steroid needs 1 to 2 weeks.",
  cite:"AllergicRhinitis.pdf slides 11–13; T@90967 12/01"},
 
 {id:"LA2-004", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"mtp", concept:"la2-004-duplicate-ins",
@@ -56,18 +56,6 @@ QUESTIONS.push(
  ],
  teach:"Duplicate therapy sits under 'Unnecessary drug therapy' in the Indication domain of the framework.",
  cite:"AllergicRhinitis.pdf slide 14"},
-
-{id:"LA2-005", skill:"pk", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la2-005-preg-oral",
- tags:["hard", "case", "two-facts"], source:'slide',
- stem:"A pregnant patient whose provider has diagnosed allergic rhinitis wants an oral antihistamine. Which choice is preferred?",
- options:[
-  {t:"Loratadine", correct:true, why:"Slide 7 says loratadine and cetirizine are preferred in pregnancy."},
-  {t:"Desloratadine", correct:false, why:"Slide 7 lists desloratadine as Rx without a pregnancy preference."},
-  {t:"Fexofenadine", correct:false, why:"Slide 7 lists fexofenadine with a fruit juice interaction, not a pregnancy preference."},
-  {t:"Levocetirizine", correct:false, why:"Slide 7 lists levocetirizine as faster in onset and more sedating, without a pregnancy preference."},
- ],
- teach:"In pregnancy, loratadine and cetirizine are preferred antihistamines and budesonide is the preferred nasal steroid.",
- cite:"AllergicRhinitis.pdf slide 7"},
 
 {id:"LA2-006", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"oral", concept:"la2-006-amio-case",
  tags:["hard", "case", "two-facts"], source:'slide',
@@ -117,18 +105,6 @@ QUESTIONS.push(
  teach:"Cetirizine and levocetirizine have faster onset and are more sedating; levocetirizine is dosed 5 mg at bedtime.",
  cite:"AllergicRhinitis.pdf slide 7"},
 
-{id:"LA2-010", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"inah", concept:"la2-010-add-inah",
- tags:["hard", "case", "reasoning"], source:'slide',
- stem:"A patient using fluticasone propionate daily still has sneezing and itching after 3 weeks. Which add-on is supported?",
- options:[
-  {t:"Intranasal azelastine", correct:true, why:"Slide 8 says an intranasal antihistamine is combined with an intranasal steroid when symptoms are not controlled by the steroid alone."},
-  {t:"Intranasal ipratropium", correct:false, why:"Slide 10 limits ipratropium to rhinorrhea."},
-  {t:"Montelukast", correct:false, why:"Slide 10 limits montelukast to an adjunct when other therapies fail or are not tolerated."},
-  {t:"Cromolyn sodium spray", correct:false, why:"Slide 10 says cromolyn is not as effective as other agents."},
- ],
- teach:"Intranasal antihistamine add-on: onset 15 minutes; azelastine causes bitter taste and loss of smell.",
- cite:"AllergicRhinitis.pdf slides 8, 10"},
-
 {id:"LA2-011", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"ipra", concept:"la2-011-ipra-case",
  tags:["hard", "case"], source:'slide',
  stem:"A patient on an intranasal steroid has a constantly dripping nose as the main remaining symptom. Which add-on fits?",
@@ -175,18 +151,6 @@ QUESTIONS.push(
   {t:"COVID-19 infection", correct:false, why:"Slide 2: COVID-19 has gradual onset and ++ aches and tiredness."},
  ],
  teach:"Itchy eyes are ++ only in allergic rhinitis.",
- cite:"AllergicRhinitis.pdf slides 2–3"},
-
-{id:"LA2-015", skill:"tell", prof:'Lam', tier:'new', topic:"la-ar-patho", sub:"diff", concept:"la2-015-tell-cold",
- tags:["hard", "case", "reasoning"], source:'slide',
- stem:"A 34-year-old has had a sore throat as the first symptom, followed by sneezing and a stuffy nose over two days, with a temperature of 99.5 F. There are no itchy eyes. Which illness fits?",
- options:[
-  {t:"The common cold", correct:true, why:"Gradual onset, sore throat first, sneezing and a low-grade fever resolving in 2 to 3 days fit a cold."},
-  {t:"Allergic rhinitis", correct:false, why:"Slide 3: a sore throat and fever are absent, and itchy eyes are present, in allergic rhinitis."},
-  {t:"Influenza (the flu)", correct:false, why:"Slide 2: influenza has abrupt onset, ++ aches and no sneezing."},
-  {t:"COVID-19 infection", correct:false, why:"Slide 2: COVID-19 has no sneezing and gradual onset with ++ aches and tiredness."},
- ],
- teach:"Cold: gradual onset; sore throat is the first symptom; low-grade fever (oral temperature under 100.4 F) usually resolves in 2 to 3 days.",
  cite:"AllergicRhinitis.pdf slides 2–3"},
 
 {id:"LA2-016", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-assess", sub:"excl", concept:"la2-016-refer-child",
@@ -334,18 +298,6 @@ QUESTIONS.push(
  teach:"MAOIs with decongestants raise the risk of hypertension; discontinue the MAOI 2 weeks before use.",
  cite:"AllergicRhinitis.pdf slide 10"},
 
-{id:"LA2-028", skill:"dose", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"decon", concept:"la2-028-pse-month",
- tags:["hard", "numbers"], source:'slide',
- stem:"A pharmacy has sold a patient 7.2 g of pseudoephedrine this month. Under the pharmacy limits, how much more can be sold this month?",
- options:[
-  {t:"3.6 g", correct:false, why:"3.6 g is the daily limit, but only 1.8 g remains under the monthly limit."},
-  {t:"0 g", correct:false, why:"7.2 g is below the 9 g monthly limit."},
-  {t:"5.4 g", correct:false, why:"9 minus 3.6 is 5.4, which ignores the 7.2 g already sold."},
-  {t:"1.8 g", correct:true, why:"The monthly limit is 9 g; 9 minus 7.2 is 1.8 g."},
- ],
- teach:"Limits: 3.6 g daily and 9 g per month.",
- cite:"AllergicRhinitis.pdf slide 8"},
-
 {id:"LA2-029", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"cases", concept:"la2-029-afrin",
  tags:["hard", "case", "reasoning"], source:'slide',
  stem:"A 32-year-old has used oxymetazoline 0.05% two sprays in each nostril twice daily for 10 days. Her congestion is worse and returns after each dose. What explains this?",
@@ -382,18 +334,6 @@ QUESTIONS.push(
  teach:"Montelukast is only an adjunct when other therapies fail or are not tolerated, or with asthma; the benefit does not outweigh the risk (FYI).",
  cite:"AllergicRhinitis.pdf slides 10–11"},
 
-{id:"LA2-032", skill:"class", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"eye", concept:"la2-032-eye-q12",
- tags:["hard", "two-facts"], source:'slide',
- stem:"A patient asks which eye drop for itchy eyes is used every 12 hours rather than once daily. Which is it?",
- options:[
-  {t:"Ketotifen (Zaditor)", correct:true, why:"Slide 8 gives ketotifen 1 drop in affected eye(s) every 12 hours."},
-  {t:"Alcaftadine (Lastacaft)", correct:false, why:"Slide 8 gives alcaftadine once daily."},
-  {t:"Olopatadine (Pataday)", correct:false, why:"Slide 8 gives olopatadine once daily."},
-  {t:"Azelastine (Astepro)", correct:false, why:"Slide 8 lists azelastine as a nasal spray."},
- ],
- teach:"All three eye drops on the slide are OTC.",
- cite:"AllergicRhinitis.pdf slide 8"},
-
 {id:"LA2-033", skill:"case", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"epi", concept:"la2-033-bee-sting",
  tags:["hard", "case"], source:'slide',
  stem:"A 25-year-old is stung by a bee and within minutes has throat tightness, wheezing and a falling blood pressure. Which drug is given first?",
@@ -420,7 +360,7 @@ QUESTIONS.push(
 
 {id:"LA2-035", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"edose", concept:"la2-035-epi-22kg",
  tags:["hard", "numbers", "case"], source:'slide',
- stem:"A 22-kg child prescribed a self-care epinephrine auto-injector. What is the dose?",
+ stem:"A 22-kg child is prescribed a self-care epinephrine auto-injector. What is the dose?",
  options:[
   {t:"0.3 mg IM", correct:false, why:"Slide 3 gives 0.3 mg for adults over 30 kg."},
   {t:"0.15 mg IM", correct:true, why:"Slide 3: children 15 to 30 kg receive 0.15 mg IM, repeated in 5 to 15 minutes if needed."},
@@ -442,16 +382,16 @@ QUESTIONS.push(
  teach:"In-hospital children: 0.01 mg/kg (max 0.3 mg) IM every 5 to 30 minutes.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 3"},
 
-{id:"LA2-037", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"edose", concept:"la2-037-epi-hosp-35",
+{id:"LA2-037", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"edose", concept:"la2-037-epi-hosp-40",
  tags:["hard", "numbers"], source:'slide',
- stem:"In the hospital, a 35-kg adolescent has anaphylaxis. Using the pediatric in-hospital rule, what is the dose?",
+ stem:"In the hospital, a 40-kg adolescent has anaphylaxis. What IM epinephrine dose is given?",
  options:[
-  {t:"0.3 mg", correct:true, why:"0.01 mg/kg x 35 kg = 0.35 mg, but the maximum is 0.3 mg."},
-  {t:"0.35 mg", correct:false, why:"The calculation gives 0.35 mg, which exceeds the 0.3 mg maximum."},
-  {t:"0.5 mg", correct:false, why:"0.5 mg is the adult in-hospital dose, not the pediatric rule."},
+  {t:"0.3 mg", correct:false, why:"0.3 mg is the cap of the 0.01 mg/kg rule for children 15 to 30 kg and the adult auto-injector dose, not the in-hospital dose over 30 kg."},
+  {t:"0.4 mg", correct:false, why:"0.01 mg/kg x 40 kg is 0.4 mg, but the 0.01 mg/kg rule is the column for children 15 to 30 kg; over 30 kg the adult dose applies."},
+  {t:"0.5 mg", correct:true, why:"Slide 3: in hospital, patients over 30 kg get the adult dose, 0.5 mg IM every 10 to 20 minutes."},
   {t:"0.15 mg", correct:false, why:"0.15 mg is the auto-injector dose for 15 to 30 kg."},
  ],
- teach:"Maximum pediatric in-hospital dose 0.3 mg.",
+ teach:"In hospital: children 15 to 30 kg 0.01 mg/kg (max 0.3 mg) IM every 5 to 30 minutes; over 30 kg 0.5 mg IM every 10 to 20 minutes.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 3"},
 
 {id:"LA2-038", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"steroid", concept:"la2-038-mp-80kg",
@@ -564,7 +504,7 @@ QUESTIONS.push(
 
 {id:"LA2-047", skill:"patho", prof:'Lam', tier:'new', topic:"la-ms-patho", sub:"risk", concept:"la2-047-risk-case", multi:true,
  tags:["hard", "case"], source:'slide',
- stem:"A 29-year-old woman takes a hormonal contraceptive, has migraine headaches and gets anxious when she travels. Which of these are risk factors for motion sickness for motion sickness? Select all that apply.",
+ stem:"A 29-year-old woman takes a hormonal contraceptive, has migraine headaches and gets anxious when she travels. Which of these are risk factors for motion sickness? Select all that apply.",
  options:[
   {t:"Female sex of the patient", correct:true, why:"Slide 7 lists females."},
   {t:"Taking a hormonal contraceptive", correct:true, why:"Slide 8 lists pregnancy and the use of hormonal contraceptives."},
