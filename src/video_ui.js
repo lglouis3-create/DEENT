@@ -54,7 +54,7 @@
     const box = b.closest('.vid'), v = box && box.querySelector('video'); if (!v) return;
     if (b.hasAttribute('data-vid-t')) seek(v, Number(b.getAttribute('data-vid-t')));
     else {
-      const s = Number(b.getAttribute('data-vid-s')); v.playbackRate = s;
+      const s = Number(b.getAttribute('data-vid-s')); v.defaultPlaybackRate = s; v.playbackRate = s;   // the default too: loading the file resets the rate to it
       box.querySelectorAll('.vid-s').forEach(x => { const on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', String(on)); });
     }
   });
