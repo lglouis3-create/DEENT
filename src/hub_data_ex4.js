@@ -8,8 +8,8 @@
     'la-ar-follow': {guide: ['gobj-lna-5']},
     'la-ah-present': {guide: ['gobj-lnb-1', 'gobj-lnb-2']}, 'la-ah-treat': {guide: ['gobj-lnb-3']}, 'la-ah-couns': {guide: ['gobj-lnb-4']},
     'la-ms-patho': {guide: ['gobj-lnb-5']}, 'la-ms-plan': {guide: ['gobj-lnb-6', 'gobj-lnb-7']},
-    'lc-collect': {guide: ['gobj-lnc-1']}, 'lc-diff': {guide: ['gobj-lnc-2']}, 'lc-nondrug': {guide: ['gobj-lnc-3']},
-    'lc-decon': {guide: ['gobj-lnc-3']}, 'lc-cough-rx': {guide: ['gobj-lnc-4']}, 'lc-counsel': {guide: ['gobj-lnc-4']},
+    'lc-collect': {guide: ['gobj-lnc-1', 'gobj-lnc-7', 'gobj-lnc-8']}, 'lc-diff': {guide: ['gobj-lnc-2']}, 'lc-nondrug': {guide: ['gobj-lnc-3']},
+    'lc-decon': {guide: ['gobj-lnc-3', 'gobj-lnc-8']}, 'lc-cough-rx': {guide: ['gobj-lnc-4']}, 'lc-counsel': {guide: ['gobj-lnc-4']},
     'lc-fever': {guide: ['gobj-lnc-5']}, 'lc-fever-rx': {guide: ['gobj-lnc-6']},
     // Dr. Smith (11/24) and Dr. Sikazwe (11/30, 12/01) Exam 4 Guides
     'sa-hist': {guide: ['gobj-sca-1']}, 'sa-ah': {guide: ['gobj-sca-2', 'gobj-sca-3']}, 'sa-gen': {guide: ['gobj-sca-3', 'gobj-sca-4']},
