@@ -191,22 +191,22 @@ const COURSE = {
     {id:'L13c', deck:'Lam_OticDisorders_slides.pdf',
      label:'Lecture 13: Ear conditions (Lam, 11/20)',
      prof:'Lam', exam:3, module:'Exam 3: Lectures 9–13'},
-    // Exam 4 material (added 2026-11-30): cough, cold, allergy, fever, pain. Dr. Smith taught hers on 11/24; the other dates are not known.
+    // Exam 4 (syllabus p. 6 and pp. 14-15: Lectures 14-18, Monday 12/7). Dates from the syllabus schedule; Lectures 17 and 18 (12/02, 12/03) were not yet taught when their decks were added.
     {id:'L14a', deck:'CoughColdAllergyFever2026Students.pdf',
-     label:'Cough, cold, allergy and fever drugs (Smith, 11/24)',
-     prof:'Smith', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+     label:'Lecture 14: Cough, cold, allergy and fever drugs (Smith, 11/24)',
+     prof:'Smith', exam:4, module:'Exam 4: Lectures 14–18'},
     {id:'L14b', deck:'AllergicRhinitis.pdf',
-     label:'Allergic rhinitis (Lam)',
-     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+     label:'Lecture 16: Allergic rhinitis (Lam, 12/01)',
+     prof:'Lam', exam:4, module:'Exam 4: Lectures 14–18'},
     {id:'L14c', deck:'Lam_AllergicReactions_MotionSickness.pdf',
-     label:'Allergic reactions and motion sickness (Lam)',
-     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+     label:'Lecture 18: Allergic reactions and motion sickness (Lam, 12/03)',
+     prof:'Lam', exam:4, module:'Exam 4: Lectures 14–18'},
     {id:'L14d', deck:'Cough_Cold_Fever.pdf',
-     label:'Cough, cold and fever (Lam)',
-     prof:'Lam', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+     label:'Lectures 17–18: Cough, cold and fever (Lam, 12/02 and 12/03)',
+     prof:'Lam', exam:4, module:'Exam 4: Lectures 14–18'},
     {id:'L14e', deck:'f26DEENTACCFlu-FPImc.pdf',
-     label:'Allergy, cough, cold, flu, fever, pain and inflammation chemistry (Sikazwe)',
-     prof:'Sikazwe', exam:4, module:'Exam 4: cough, cold, allergy, fever'},
+     label:'Lectures 15–16: Allergy, cough, cold, flu, fever and pain chemistry (Sikazwe, 11/30 and 12/01)',
+     prof:'Sikazwe', exam:4, module:'Exam 4: Lectures 14–18'},
   ],
 
   exams: [
@@ -284,10 +284,26 @@ const COURSE = {
        {key:'sik', name:'Dr. Sikazwe: otic, oral, ophthalmic chemistry', marks:14, filter:{exam:3, prof:'Sikazwe'}},
        {key:'lam', name:'Dr. Lam: glaucoma therapeutics', marks:18, filter:{exam:3, prof:'Lam'}},
      ]},
+    {id:'exam4', name:'Exam 4', date:'Mon 12/07, 9:00–10:30 AM', when:'2026-12-07T09:00',
+     questions:50, minutes:90, sata:null,
+     // Syllabus p. 6: "Final Exam 4, Monday 12/7, 9-10:30 AM, Lectures 14-18 (50%), Prior material (50%)", "(60 questions)", worth 30% of the grade.
+     // Louis (2026-11-30): the exam will have 50 questions in total, with cumulative questions (how many not yet known). The syllabus prints 60.
+     blurb:'Cumulative final. Lectures 14–18 (Dr. Smith 11/24, Dr. Sikazwe 11/30 and 12/01, Dr. Lam 12/01 to 12/03) count for 50% and prior material (Exams 1 to 3) for the other 50%, per the syllabus. Practice coverage: the Lectures 14–18 questions so far and every earlier question.',
+     facts:[['Covers', 'Final Exam 4: Lectures 14–18 (50%) and prior material (50%), syllabus p. 6.'],
+            ['When', 'Mon 12/07, 9:00–10:30 AM.'],
+            ['Questions', 'Louis: 50 questions in total. The syllabus table prints 60; this practice paper uses 50, split 25 and 25 by the syllabus percentages.'],
+            ['Cumulative', 'Dr. Smith (11/24, T@2671): the exam carries cumulative questions from all professors. How many each professor writes is not known yet.'],
+            ['Syllabus formats', 'The syllabus lists multiple-choice, select-all, short-answer, true/false and matching as possible formats and gives no count of each.']],
+     factsMain:['Covers', 'Questions', 'Cumulative'],
+     pools:[
+       // 50% / 50% of 50 questions = 25 and 25 (syllabus p. 6). The split by professor inside each half is not known.
+       {key:'new', name:'Lectures 14–18: cough, cold, allergy, fever, pain', marks:25, filter:{exam:4}},
+       {key:'old', name:'Prior material: Exams 1 to 3', marks:25, filter:{exam:[1, 2, 3]}},
+     ]},
   ],
   // Exam 1 was on Mon 11/09; the Exam view, the weighted pass and Weak spots follow Exam 2 from
   // 11/09 (the core draws papers for one exam, the active one). Exam 1's own entry above is kept.
-  activeExam: 'exam3',
+  activeExam: 'exam4',
 
   // What a question asks the student to do. The first four follow Dr. Smith, 11/03:
   // "what are these drugs targeting, why are they targeting it, and what makes them
@@ -369,6 +385,8 @@ const COURSE = {
           'q65_cc_lam_a.js', 'q66_cc_lam_a_hard.js', 'q68_cc_lam_b.js', 'q69_cc_lam_b_hard.js',
           // Dr. Sikazwe's Exam 3 coverage audit (2026-11-30): one-fact items for facts that had none
           'q70_found_sik_ex3_a.js', 'q71_found_sik_ex3_b.js',
+          // Exam 4: questions from the 12/01 lecture transcript (Dr. Sikazwe, Dr. Lam), added 2026-12-02
+          'q72_cc_sik_1201.js', 'q73_cc_lam_1201.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)

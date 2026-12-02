@@ -3,13 +3,13 @@
    Her practice cases (AR slides 4, 13, 15; deck 2 slide 10) are the floor: the spring case (LA2-002/003), the cat case (LA2-001), the oxymetazoline case (LA2-029/030), the fluticasone day-5 case
    (LA2-023), the epinephrine site and the motion sickness cases (LA2-045 to 060) are rebuilt with new patients, numbers or the reverse direction rather than copied.
    Conflicts with other decks: fexofenadine and fruit juice agree with Dr. Smith (slide 19, cited in LA2-007). Montelukast ages and the rhinitis medicamentosa mechanism conflict with Smith slides 28 and 37
-   and are not keyed (details in the q65 header). Open reading: LA2-003 (persistent moderate-severe AR) relies on slide 12's second "Persistent Mild AR" block, read as moderate-severe;
-   the deciding option feature is an intranasal steroid, the wrong options have two steroids, two decongestants or no steroid, and slide 13's own option A is budesonide plus azelastine.
+   and are not keyed (details in the q65 header). Resolved: LA2-003 (persistent moderate-severe AR) matches her 12/01 statement that moderate-severe persistent AR gets an intranasal steroid plus an intranasal antihistamine (T@90967 12/01; slide 12 prints its heading as "Persistent Mild AR").
+   lowYield (she said she will not test them, 12/01): LA2-001 (episodic severity, T@61141), LA2-008 (antihistamine stop itching and taper, T@72964), LA2-020 (HIV protease inhibitor with nasal steroids, T@70567), LA2-021 (nasal steroid ages, T@69406).
    Arithmetic items (LA2-027 maoi, LA2-028 pseudoephedrine month, epinephrine and steroid doses, patch times) use only numbers printed on the slides.
    Left out on purpose: the diphenhydramine-before-famotidine order, famotidine child dose, any hypersensitivity delay time, Dymista/Ryaltris OTC status, and the fluticasone day-5 "medication therapy problem" label (no key on the slide). */
 
 QUESTIONS.push(
-{id:"LA2-001", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-assess", sub:"sev", concept:"la2-001-episodic-case",
+{id:"LA2-001", skill:"case", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-assess", sub:"sev", concept:"la2-001-episodic-case",
  tags:["hard", "case", "two-facts"], source:'slide',
  stem:"A 30-year-old woman sneezes, has a runny nose and itchy eyes within hours of visiting her sister's house, where there is a cat. Symptoms stop when she leaves, and her sleep and daily activities are not affected. Which classification and first-line choice fit best?",
  options:[
@@ -34,7 +34,7 @@ QUESTIONS.push(
  cite:"AllergicRhinitis.pdf slide 4"},
 
 {id:"LA2-003", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-plan", sub:"cases", concept:"la2-003-regimen-persistent",
- tags:["hard", "case"], source:'slide',
+ tags:["hard", "case"], source:'both',
  stem:"A 41-year-old man has had daily spring congestion, runny nose and sneezing for 6 weeks, and it is disturbing his sleep. Which initial regimen fits best?",
  options:[
   {t:"Fluticasone plus triamcinolone", correct:false, why:"These are two intranasal steroids, which is duplicate therapy."},
@@ -42,8 +42,8 @@ QUESTIONS.push(
   {t:"Pseudoephedrine plus oxymetazoline", correct:false, why:"These are two decongestants, which treat congestion only and risk rebound congestion."},
   {t:"Diphenhydramine plus pseudoephedrine", correct:false, why:"Neither is an intranasal steroid, which is the foundation of persistent AR therapy."},
  ],
- teach:"Persistent AR with impaired sleep is moderate-severe; an intranasal steroid is the foundation, and an intranasal antihistamine is added when symptoms need more control.",
- cite:"AllergicRhinitis.pdf slides 11–13"},
+ teach:"Persistent AR with impaired sleep is moderate-severe. She starts an intranasal steroid together with an intranasal antihistamine, because the antihistamine acts quickly while the steroid needs 1 to 2 weeks.",
+ cite:"AllergicRhinitis.pdf slides 11–13; T@90967 12/01"},
 
 {id:"LA2-004", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-follow", sub:"mtp", concept:"la2-004-duplicate-ins",
  tags:["hard", "case", "reasoning"], source:'slide',
@@ -93,7 +93,7 @@ QUESTIONS.push(
  teach:"Fruit juice (orange, apple, grapefruit) lowers fexofenadine absorption by competing for transporter activity.",
  cite:"AllergicRhinitis.pdf slide 7; CoughColdAllergyFever2026Students.pdf slide 19"},
 
-{id:"LA2-008", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"orae", concept:"la2-008-cetirizine-taper",
+{id:"LA2-008", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-ins", sub:"orae", concept:"la2-008-cetirizine-taper",
  tags:["hard", "case"], source:'slide',
  stem:"A woman has taken cetirizine every day for three years and plans to stop it suddenly. Which advice prevents a rare but serious effect?",
  options:[
@@ -238,7 +238,7 @@ QUESTIONS.push(
  teach:"Dust mites: covers cleaned at least weekly. Pets: out of the bedroom, bathed weekly.",
  cite:"AllergicRhinitis.pdf slide 5"},
 
-{id:"LA2-020", skill:"adverse", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la2-020-ins-pi",
+{id:"LA2-020", skill:"adverse", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la2-020-ins-pi",
  tags:["hard", "case", "two-facts"], source:'slide',
  stem:"A patient taking a protease inhibitor needs an intranasal steroid for allergic rhinitis. Which choice avoids the interaction?",
  options:[
@@ -250,7 +250,7 @@ QUESTIONS.push(
  teach:"Mometasone, triamcinolone and beclomethasone carry no protease inhibitor warning on slide 6.",
  cite:"AllergicRhinitis.pdf slide 6"},
 
-{id:"LA2-021", skill:"case", prof:'Lam', tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la2-021-age3",
+{id:"LA2-021", skill:"case", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-ins", sub:"insrx", concept:"la2-021-age3",
  tags:["hard", "case", "two-facts"], source:'slide',
  stem:"A 3-year-old has been diagnosed with allergic rhinitis by his pediatrician, who approves a nasal steroid. Which product is labeled for his age?",
  options:[

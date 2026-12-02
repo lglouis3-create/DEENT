@@ -56,4 +56,5 @@ TOPICS.push(
    {id:'scope', name:'Cold and flu drug groups and scope', cite:'slide 33'},
    {id:'route', name:'Inhaled and oral decongestants', cite:'slide 34'},
    {id:'mao',   name:'Pseudoephedrine: bioavailability and MAO', cite:'slide 35'},
-   {id:'sar',   name:'SAR of the decongestants', cite:'slide 36'}]});
+   {id:'sar',   name:'SAR of the decongestants', cite:'slide 36'},
+   {id:'logp',  name:'Log P, low doses and local action', cite:'slides 34–35'}]});

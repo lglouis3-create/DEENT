@@ -145,7 +145,7 @@ const EXAMFOLD_UI = (function examFoldUi(){
       out.push({exam: n, el});
     });
     const a = activeN();
-    if (a != null && !have.includes(a) && !out.some(x => x.exam === a)) {
+    if (a != null && !have.includes(a) && !out.some(x => x.exam === a) && a <= Math.max.apply(null, have.concat([0]))) {   // an exam after the last drawn one gets no empty folder of its own
       const el = document.createElement('p'); el.className = 'sub'; el.id = 'dg-none-' + a;
       el.textContent = 'No drawn diagrams for the Exam ' + a + ' lectures yet.';
       out.push({exam: a, el});
@@ -155,6 +155,9 @@ const EXAMFOLD_UI = (function examFoldUi(){
   function diaKey(pane){
     const groups = diaGroups(), panels = [...pane.querySelectorAll(':scope > .panel')];
     if (!panels.length || panels.length !== groups.length) return;
+    // the list that starts open: the active exam's, or the latest exam before it that has diagrams
+    const dgNums = [...new Set(groups.map(x => groupExam(x[1])))].filter(x => x != null).sort((p, q) => p - q), dgA = activeN();
+    const dgOpen = dgA == null ? dgNums[dgNums.length - 1] : (dgNums.includes(dgA) ? dgA : (dgNums.filter(x => x < dgA).pop() || dgNums[dgNums.length - 1]));
     const head = document.createElement('h3'); head.className = 'dgkeyh'; head.textContent = 'Jump to a diagram';
     panels[0].before(head);
     // one closed list per exam (the active exam's open), so the folders below stay in view on a phone
@@ -165,7 +168,7 @@ const EXAMFOLD_UI = (function examFoldUi(){
       if (n !== last) {
         close(); cnt = 0;
         const f = document.getElementById('rfold-diagrams-' + n);
-        box = document.createElement('details'); box.className = 'dgkey'; box.open = n === activeN();
+        box = document.createElement('details'); box.className = 'dgkey'; box.open = n === dgOpen;
         box.innerHTML = '<summary><b>' + esc(f ? f.dataset.title : 'Exam ' + n) + '</b><small></small></summary>';
         pn.before(box); last = n;
       }
@@ -206,9 +209,9 @@ const EXAMFOLD_UI = (function examFoldUi(){
     const s = readSt()[view];
     if (s && typeof s === 'object' && n in s) return !!s[n];
     const a = activeN();
-    if (a == null || nums.includes(a)) return n === a || (a == null && n === nums[nums.length - 1]);
+    if (a == null || nums.includes(a)) return n === a || (a == null && n === Math.max.apply(null, nums));
     const before = nums.filter(x => x < a);
-    return n === (before.length ? before[before.length - 1] : nums[nums.length - 1]);
+    return n === (before.length ? Math.max.apply(null, before) : Math.max.apply(null, nums));   // nums may be newest first
   };
 
   const CSS = `
