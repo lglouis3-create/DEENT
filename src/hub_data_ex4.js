@@ -23,3 +23,9 @@
     'kb-apap': {guide: ['gobj-skb-5']}, 'kb-nsaid': {guide: ['gobj-skb-6']}, 'kb-sal': {guide: ['gobj-skb-7']}, 'kb-aaa': {guide: ['gobj-skb-8']}
   });
 })();
+
+// drawn structures (Atlas, Dr. Sikazwe's Exam 4 deck) on his Exam 4 topic pages
+(function () {
+  const A = {"ka-hist": ["l-histidine", "histamine"], "ka-h1": ["board:k-ah1", "board:k-ah2"], "ka-g1": ["board:k-ah1"], "ka-g2": ["board:k-ah2"], "ka-mast": ["board:k-mast"], "ka-cough": ["morphine", "codeine", "hydrocodone", "dextromethorphan", "benzonatate", "chlophedianol"], "ka-la": ["benzocaine (throat)", "n-hydroxybenzocaine", "lidocaine", "dyclonine", "phenol"], "ka-decon": ["board:k-decon"], "kb-ada": ["amantadine", "rimantadine"], "kb-nai": ["sialic acid oxocarbenium", "oseltamivir", "oseltamivir carboxylate", "zanamivir", "peramivir"], "kb-xof": ["baloxavir marboxil", "baloxavir acid"], "kb-pg": ["arachidonic acid"], "kb-apap": ["acetaminophen", "napqi", "acetylcysteine"], "kb-nsaid": ["salicylic acid (nsaid core)", "aspirin", "ibuprofen", "naproxen"], "kb-sal": ["board:k-sal"], "kb-aaa": ["board:k-aaa"]};
+  Object.keys(A).forEach(k => { if (HUB_DATA[k]) HUB_DATA[k].atlas = A[k]; });
+})();

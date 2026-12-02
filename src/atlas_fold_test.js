@@ -36,14 +36,14 @@ const keys = p => p.evaluate(() => JSON.stringify([Object.keys(localStorage).fil
 
     // 1. the page as it opens
     let s = await state();
-    check(s.folders.length === 2 && s.loose === 0 && s.boards.every(x => x.inFolder && x.d && x.h3), `${tag}: two folders hold every board, each board a details with its heading in the summary`, JSON.stringify(s.folders));
-    check(/^Exam 1 · Dr\. Sikazwe's dermatology deck$/.test(s.folders[0].title) && /^Exam 3 · Dr\. Sikazwe's ear, mouth and eye deck$/.test(s.folders[1].title), `${tag}: the folders are titled by exam and deck`, s.folders.map(f => f.title).join(' | '));
-    check(s.folders[0].boards === 14 && s.folders[1].boards === 7 && s.folders[0].tiles === 91 && s.folders[1].tiles === 52, `${tag}: Exam 1 holds 14 boards and 91 structures, Exam 3 holds 7 and 52`, JSON.stringify(s.folders.map(f => [f.boards, f.tiles])));
-    check(/^14 boards · \d+ structures( · \d+ reference-only hidden)?$/.test(s.folders[0].n) && /^7 boards · \d+ structures/.test(s.folders[1].n), `${tag}: each folder says how many boards and structures it holds`, s.folders.map(f => f.n).join(' | '));
+    check(s.folders.length === 3 && s.loose === 0 && s.boards.every(x => x.inFolder && x.d && x.h3), `${tag}: three folders hold every board, each board a details with its heading in the summary`, JSON.stringify(s.folders));
+    check(/^Exam 1 · Dr\. Sikazwe's dermatology deck$/.test(s.folders[0].title) && /^Exam 3 · Dr\. Sikazwe's ear, mouth and eye deck$/.test(s.folders[1].title) && /^Exam 4 · Dr\. Sikazwe's allergy, cough, cold, flu, fever and pain deck$/.test(s.folders[2].title), `${tag}: the folders are titled by exam and deck`, s.folders.map(f => f.title).join(' | '));
+    check(s.folders[0].boards === 14 && s.folders[1].boards === 7 && s.folders[0].tiles === 91 && s.folders[1].tiles === 52 && s.folders[2].boards === 9 && s.folders[2].tiles === 81, `${tag}: Exam 1 holds 14 boards and 91 structures, Exam 3 holds 7 and 52, Exam 4 holds 9 and 81`, JSON.stringify(s.folders.map(f => [f.boards, f.tiles])));
+    check(/^14 boards · \d+ structures( · \d+ reference-only hidden)?$/.test(s.folders[0].n) && /^7 boards · \d+ structures/.test(s.folders[1].n) && /^9 boards · \d+ structures/.test(s.folders[2].n), `${tag}: each folder says how many boards and structures it holds`, s.folders.map(f => f.n).join(' | '));
     const act = await p.evaluate(() => COURSE.activeExam);
     check(s.folders.every(f => f.open === (f.title.split(' · ')[0].replace(/\s/g, '').toLowerCase() === act)), `${tag}: only the active exam's folder (${act}) is open`, JSON.stringify(s.folders.map(f => [f.id, f.open])));
     check(s.boards.every(x => !x.open) && s.tilesOn === 0, `${tag}: every board is closed and no tile is on screen`, s.tilesOn);
-    // with Exam 4 active (no boards of its own) no folder starts open: open the last one (Exam 3) for the measurements that follow
+    // when the active exam has no folder of its own, none starts open: open the last one for the measurements that follow
     if (!s.folders.some(f => f.open)) { await p.evaluate(() => { const d = document.querySelector('#v-atlas details.atfold:last-of-type'); if (d) d.open = true; }); await p.waitForTimeout(150); s = await state(); }
     check(s.folders.every(f => f.h >= 44) && s.boards.filter(x => x.h !== null).every(x => x.h >= 44) && s.boards.some(x => x.h !== null), `${tag}: every summary is at least 44 px tall`, JSON.stringify([s.folders.map(f => f.h), s.boards.map(x => x.h)]));
     check(s.boards.every(x => /^\d+ structures?$/.test(x.n)), `${tag}: each board shows its count of structures`, s.boards.map(x => x.n).join(', '));
@@ -53,6 +53,8 @@ const keys = p => p.evaluate(() => JSON.stringify([Object.keys(localStorage).fil
     if (SHOTS) await p.screenshot({path: path.join(SHOTS, `atlas_${w}.png`), fullPage: true});
 
     // 2. opening by tap and by keyboard
+    // the Exam 3 folder is used below; with Exam 4 active it starts closed
+    await p.evaluate(() => { document.getElementById('atfold-ooo').open = true; }); await p.waitForTimeout(100);
     await p.click('#atfold-dpaw > summary'); await p.waitForTimeout(150);
     check(await p.evaluate(() => document.getElementById('atfold-dpaw').open), `${tag}: a tap opens the Exam 1 folder`);
     await p.click('#at-a-glucocorticoids > details > summary'); await p.waitForTimeout(150);
@@ -83,7 +85,7 @@ const keys = p => p.evaluate(() => JSON.stringify([Object.keys(localStorage).fil
     s = await state();
     const hit = await p.evaluate(() => { const v = document.getElementById('v-atlas'); const ts = [...v.querySelectorAll('.attile')].filter(t => !t.hidden && t.checkVisibility()); return {n: ts.length, all: ts.every(t => /timolol/.test(t.dataset.find)), want: [...v.querySelectorAll('.attile')].filter(t => /timolol/.test(t.dataset.find) && !t.classList.contains('is-ref')).length}; });
     check(hit.n > 0 && hit.all && hit.n === hit.want, `${tag}: a search for "timolol" shows its tiles, all of them, on screen`, JSON.stringify(hit));
-    check(s.folders[0].none && !s.folders[1].none && s.folders[1].open, `${tag}: the folder with the match opens and the folder without one is hidden`, JSON.stringify(s.folders.map(f => [f.id, f.open, f.none])));
+    check(s.folders[0].none && !s.folders[1].none && s.folders[1].open && s.folders[2].none, `${tag}: the folder with the match opens and the folders without one are hidden`, JSON.stringify(s.folders.map(f => [f.id, f.open, f.none])));
     check(s.boards.every(x => x.none ? true : x.open) && s.boards.some(x => x.none), `${tag}: boards with a match are open, boards without one hidden`);
     check(/ of 7 boards · \d+ of \d+ structures? match(es)?$/.test(s.folders[1].n) && s.boards.filter(x => !x.none).every(x => /^\d+ of \d+ match(es)?$/.test(x.n)), `${tag}: the counts say how many match`, s.folders[1].n);
     await p.fill('#atq', 'salicylic'); await p.waitForTimeout(250);
@@ -91,7 +93,7 @@ const keys = p => p.evaluate(() => JSON.stringify([Object.keys(localStorage).fil
     check(s.folders[0].open && !s.folders[0].none && s.tilesOn > 0, `${tag}: a search for an Exam 1 structure opens the closed Exam 1 folder`, JSON.stringify(s.folders.map(f => [f.id, f.open, f.none])));
     await p.fill('#atq', 'qzxv'); await p.waitForTimeout(250);
     s = await state();
-    check(s.folders.every(f => f.none) && await p.evaluate(() => { const e = document.querySelector('#v-atlas .atempty'); return !e.hidden && /No structure matches/.test(e.textContent); }), `${tag}: a search with no match hides both folders and says so`);
+    check(s.folders.every(f => f.none) && await p.evaluate(() => { const e = document.querySelector('#v-atlas .atempty'); return !e.hidden && /No structure matches/.test(e.textContent); }), `${tag}: a search with no match hides every folder and says so`);
     await p.fill('#atq', ''); await p.waitForTimeout(250);
     const post = await p.evaluate(() => [...document.querySelectorAll('#v-atlas details.atfold, #v-atlas details.atbfold')].map(d => d.open));
     s = await state();
@@ -102,8 +104,8 @@ const keys = p => p.evaluate(() => JSON.stringify([Object.keys(localStorage).fil
     const c0 = (await state()).count;
     await refBtn.click(); await p.waitForTimeout(200);
     s = await state();
-    check(/^143 structures/.test(s.count) && !/reference-only hidden/.test(s.folders[0].n + s.folders[1].n) && c0 !== s.count, `${tag}: "Show reference-only" still works and the folder counts follow`, s.count + ' / ' + s.folders.map(f => f.n).join(' | '));
-    check(s.folders.reduce((a, f) => a + +(f.n.match(/· (\d+) structures/) || [0, 0])[1], 0) === 143, `${tag}: with reference tiles shown the folder counts add up to 143`);
+    check(/^224 structures/.test(s.count) && !/reference-only hidden/.test(s.folders.map(f => f.n).join('')) && c0 !== s.count, `${tag}: "Show reference-only" still works and the folder counts follow`, s.count + ' / ' + s.folders.map(f => f.n).join(' | '));
+    check(s.folders.reduce((a, f) => a + +(f.n.match(/· (\d+) structures/) || [0, 0])[1], 0) === 224, `${tag}: with reference tiles shown the folder counts add up to 224`);
     await refBtn.click(); await p.waitForTimeout(200);
 
     // 6. Hide names
@@ -113,7 +115,7 @@ const keys = p => p.evaluate(() => JSON.stringify([Object.keys(localStorage).fil
       const names = ATLAS.boards.flatMap(b => b.sections.flatMap(s => s.items.map(i => i.plain))); const txt = v.innerText;
       const t = v.querySelector('#at-c-beta .attile'); t.querySelector('.atrev').click();
       return {sm, leak: names.filter(nm => nm.length > 4 && txt.includes(nm)).slice(0, 5), shown: t.classList.contains('shown'), namesoff: v.classList.contains('namesoff')}; });
-    check(hn.namesoff && hn.sm.length > 0 && hn.sm.every(x => /^Board \d+ of 21\s+\d+ structures?$/.test(x)), `${tag}: in Hide names a board's summary reads "Board n of 21" and its count`, hn.sm.slice(0, 3).join(' | '));
+    check(hn.namesoff && hn.sm.length > 0 && hn.sm.every(x => /^Board \d+ of 30\s+\d+ structures?$/.test(x)), `${tag}: in Hide names a board's summary reads "Board n of 30" and its count`, hn.sm.slice(0, 3).join(' | '));
     check(hn.leak.length === 0, `${tag}: Hide names shows no structure name on the page`, hn.leak.join(', '));
     await p.waitForTimeout(150);
     check(hn.shown && /1 revealed/.test((await state()).count), `${tag}: Reveal name still reveals one tile and the count says so`, (await state()).count);

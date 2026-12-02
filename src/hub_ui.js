@@ -129,6 +129,24 @@ const HUB_UI = (() => {
       const {id: sid, rows} = spec(k), s = S.ref[sid]; if (!s) return;
       h += piece('ref', 'Reference: ' + plain(s.title), rows ? 'the rows of this topic, from Reference' : 'from Reference', `<div class="hub-doc">${figs(rowsOnly(s.html, rows))}</div>`, take(), sid);
     });
+    // drawn structures from the Atlas: 'board:<id>' takes a whole board, any other key one item (ATLAS.item)
+    try {
+      if (typeof ATLAS !== 'undefined' && ATLAS && (d.atlas || []).length) {
+        const keys = [];
+        d.atlas.forEach(k => {
+          if (/^board:/.test(k)) { const b = ATLAS.boards.find(x => x.id === k.slice(6)); if (b) b.sections.forEach(sc => sc.items.forEach(it => keys.push(it.plain))); }
+          else keys.push(k);
+        });
+        const tiles = [...new Set(keys)].map(k => {
+          const it = ATLAS.item(k), svg = ATLAS.FG && ATLAS.FG[k]; if (!it || !svg) return '';
+          let txt = it.t || '';
+          try { if (typeof ATLAS_UI !== 'undefined' && ATLAS_UI.strip) txt = ATLAS_UI.strip(txt).text; } catch (e) {}
+          txt = String(txt).replace(/\s*\((?:slides?|T|p\.)\s[^)]*\)/g, '').trim();
+          return `<figure class="hub-st"><div class="hub-stsvg">${svg}</div><figcaption><b>${esc2(it.n || k)}</b>${it.slide ? ' <small>slide ' + esc2(String(it.slide)) + '</small>' : ''}<span>${esc2(txt)}</span></figcaption></figure>`;
+        }).filter(Boolean);
+        if (tiles.length) h += piece('atlas', 'Structures of this topic (' + tiles.length + ')', 'drawn from his slides; shaded groups are the ones he names', `<div class="hub-sts">${tiles.join('')}</div>`, take());
+      }
+    } catch (e) { console.error('hub_ui: structures', e); }
     const dr = (d.drugs || []).map(dlOf).filter(Boolean);
     if (dr.length) {
       h += piece('drugs', 'Drugs of this topic (' + dr.length + ')', 'tap one to open it in the Drug list',
@@ -293,6 +311,11 @@ details.hub-piece>summary small{flex:1 1 100%;margin-left:23px;font-weight:400;c
 .hub-walk{border:1px solid var(--line);border-radius:10px;background:var(--paper);padding:8px 12px 4px;margin:0 0 10px}
 .hub-walk .hub-wt{font-weight:600;font-size:15px;margin:0 0 4px}
 .hub-walk .wkbars{margin:0 0 6px}
+.hub-sts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.hub-st{margin:0;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff);display:flex;flex-direction:column;gap:6px}
+.hub-stsvg svg{width:100%;height:auto;max-height:200px;color:var(--text)}
+.hub-st figcaption{display:flex;flex-direction:column;gap:2px;font-size:14px}
+.hub-st figcaption small{color:var(--text-dim)}
 .hub-drugs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
 .hub-drug{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:48px;padding:8px 10px;font:inherit;text-align:left;color:var(--text);background:var(--surface,#fff);border:1px solid var(--line);border-radius:8px;cursor:pointer}
 .hub-drug small{color:var(--text-dim);font-size:12.5px}

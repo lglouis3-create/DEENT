@@ -48,7 +48,14 @@ PROPS = 'MolecularFormula,MolecularWeight,SMILES,InChIKey,IUPACName,Title'
 TEACHING = {'steroid numbering skeleton', 'glucocorticoid sar', 'alpha-hydroxy acid', 'beta-hydroxy acid',
             'benzoyl radical', 'zinc oxide', 'titanium dioxide', 'hyaluronic acid',
             'polleve-4 cyclopropyl hydroxy diacid', 'crisaborole benzyl alcohol metabolite',
-            'crisaborole benzoic acid metabolite'}
+            'crisaborole benzoic acid metabolite',
+            # Exam 3 (OOO) teaching tiles, stored as teaching structures since 2026-11-21
+            'carbamide peroxide', 'benzocaine hydroxylamine', 'imidazoline', 'sulfone',
+            'sulfonamide fragment', 'aryloxypropanolamine', 'carbamate', 'ester', 'prostane',
+            'androstane', 'phosphoryl', 'amide fragment', 'aryl imidazoline NH core',
+            'arylethanolamine', 'n-desethyl dorzolamide', 'n-desethyl brinzolamide',
+            # Exam 4 (ACCF)
+            'sialic acid oxocarbenium'}
 DELAY = 0.25          # seconds between requests (PubChem asks automated clients to pace requests)
 
 

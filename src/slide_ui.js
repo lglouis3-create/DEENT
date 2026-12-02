@@ -183,6 +183,20 @@ const SLIDE_UI = (() => {
        decks:   the decks the line names itself, in order */
     function scan(text, ctx){
       ctx = ctx || {};
+      /* a number does not run on into the next element's text: "Slide 41" in one element and "5–6 membered ring" in the
+         next are read as "Slide 41" (an invisible separator is put between them for the scan, and the offsets mapped back) */
+      const glue = (ctx.breaks || []).filter(i => i > 0 && i < text.length && /\d/.test(text[i - 1]) && /[\d\u2013\u2014\u2011-]/.test(text[i])).sort((a, b) => a - b);
+      if (glue.length) {
+        let t2 = '', at = 0;
+        glue.forEach(g => { t2 += text.slice(at, g) + '\u2063'; at = g; });
+        t2 += text.slice(at);
+        const back = o => { let k = 0; while (k < glue.length && glue[k] + k < o) k++; return o - k; };
+        const fwd = b => b + glue.filter(g => g <= b).length;
+        const r = scan(t2, Object.assign({}, ctx, {breaks: (ctx.breaks || []).map(fwd)}));
+        r.links.forEach(l => { l.s = back(l.s); l.e = back(l.e); l.alt = back(l.alt); });
+        r.refused.forEach(x => { x.s = back(x.s); x.e = back(x.e); x.raw = x.raw.replace(/\u2063/g, ''); });
+        return r;
+      }
       const cand = [], links = [], refused = [], named = [], ctxDecks = ctx.decks || [], files = [];
       const brk = ctx.breaks || [], cut = i => brk.indexOf(i) >= 0;      // a new element's text starts here: a word start
       let m;
@@ -237,7 +251,11 @@ const SLIDE_UI = (() => {
       kept.forEach(c => {
         const raw = text.slice(c.s, c.e), before = text.slice(Math.max(0, c.s - 60), c.s);
         let deck = c.deck, printed = false, why = '';
-        if (deck === 'sun?') {
+        if (deck === 'handout') {
+          // a name of one of Dr. Lam's handouts (SLIDES.names deck 'handout'): its "slide N" or "page N" is a page of the
+          // handout, not of a slide deck, so it stays text; it is not a deck named in the sentence, so nothing carries from it
+          why = 'a page of a handout, not of a slide deck'; deck = null;
+        } else if (deck === 'sun?') {
           deck = sunDeck(text, c.s, c.e, ctx);
           if (!deck) why = 'two decks are called Sun (Dr. Smith, Dr. Patel) and nothing here says which';
         } else if (deck === null) {
@@ -275,7 +293,7 @@ const SLIDE_UI = (() => {
             if (deck && printed && D[deck].unit !== 'Page') { why = 'a printed slide number outside Dr. Sikazwe’s deck'; deck = null; }
           }
         }
-        if (!deck) { refused.push({s: c.s, e: c.e, raw, why}); return; }
+        if (!deck) { refused.push(c.deck === 'handout' ? {s: c.s, e: c.e, raw, why, handout: true} : {s: c.s, e: c.e, raw, why}); return; }
         if (c.pri <= 1) { explicit.push({s: c.s, e: c.e, deck}); if (named.indexOf(deck) < 0) named.push(deck); }
         items(c.list, c.ls).forEach((it, i) => {
           let n = 0;
@@ -301,7 +319,10 @@ const SLIDE_UI = (() => {
     }
     /* the place of a question: the deck its source line names first, and its professor's sun deck */
     function questionCtx(cite){
-      const d = scan(cite || '', null).decks;
+      const r = scan(cite || '', null), d = r.decks;
+      // a source line that cites one of Dr. Lam's handouts as well: a bare "slide N" in the explanation may be a page of
+      // the handout or a slide of the deck, so the place declares no deck (a citation that names its deck is still linked)
+      if (r.refused.some(x => x.handout)) return {decks: [], handout: true};
       return d.length ? {decks: [d[0]], sun: SUN[D[d[0]].prof] || null} : {decks: []};
     }
     const file = (deck, page) => S.dir + '/' + deck + '/' + (page < 10 ? '0' : '') + page + '.' + S.ext;

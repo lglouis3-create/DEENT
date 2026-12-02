@@ -4,7 +4,8 @@
   "names: [name, deck id, bare]. How running text names a deck directly before 'slide N'. bare = 1: the number may follow the name itself ('PCol 55', 'PP 8'). 'sun?' = the word Sun, shared by Dr. Smith's Exam 1 deck and Dr. Patel's Exam 2 deck: it goes to the deck of the professor named with it, else to the fourth field of the section's row, and is never guessed.",
   "sections: [id or id prefix ending in '-', deck id or null, note, sun deck]. The deck a bare 'slide N', '(p. N)' or Slide-column number belongs to, by the section it is read in: an <h3 id> of reference.js or tell.js, a <section class=gobj id> or <h2 class=gdeck id> of guide.js, an Atlas board (at-), the practice patients of a Diseases card (dzcases-<card id>). null = the section draws on more than one deck, so a bare number there is not linked; a list of decks = a bare number is linked only where a professor named with it, or the column heading, leaves one of them. The fourth field says which deck 'Sun' means in that section ('sun' = Dr. Smith's, 'p8s' = Dr. Patel's); left out where a section sets both side by side.",
   "notes: [deck id, clean page, text]. A line the viewer shows with that slide, for a citation whose content is not printed on the clean slide.",
-  "printed: [deck id, clean page, number]. Only for a deck cited by page (Dr. Sikazwe's): the viewer says which slide number is printed on a page and takes it to be the clean page's own place in the file, except for the rows here. Read from the clean deck with pdftotext on 2026-11-13: all 70 clean pages print their own place except page 59, which prints 51."
+  "printed: [deck id, clean page, number]. Only for a deck cited by page (Dr. Sikazwe's): the viewer says which slide number is printed on a page and takes it to be the clean page's own place in the file, except for the rows here. Read from the clean deck with pdftotext on 2026-11-13: all 70 clean pages print their own place except page 59, which prints 51.",
+  "names with deck 'handout' (2026-12-02): how text names one of Dr. Lam's Exam 4 handouts (AllergicRhinitis.pdf, Cough_Cold_Fever.pdf, Lam_AllergicReactions_MotionSickness.pdf, Lam_AR_InitialRegimen_updated.pdf). Her handouts are not slide decks here (her Exam 3 handouts were not mapped either), so a 'slide N' or 'page N' after such a name stays text, and a question whose source line cites a handout declares no deck for its explanations."
  ],
  "names": [
   [
@@ -310,6 +311,121 @@
   [
    "Lam",
    "lg",
+   1
+  ],
+  [
+   "Smith Cough Cold Allergy Fever",
+   "cs",
+   0
+  ],
+  [
+   "Smith Cough Cold Allergy",
+   "cs",
+   0
+  ],
+  [
+   "Sikazwe Allergy Cough Cold Flu",
+   "ck",
+   0
+  ],
+  [
+   "Sikazwe ACC",
+   "ck",
+   0
+  ],
+  [
+   "Lam AR slides",
+   "la",
+   1
+  ],
+  [
+   "AR&MS slides",
+   "lb",
+   1
+  ],
+  [
+   "Lam Reactions slides",
+   "lb",
+   1
+  ],
+  [
+   "Lam CCF slides",
+   "lcf",
+   1
+  ],
+  [
+   "Lam slide deck,",
+   "lcf",
+   0
+  ],
+  [
+   "Lam Allergic Rhinitis",
+   "handout",
+   0
+  ],
+  [
+   "Lam Cough Cold Fever",
+   "handout",
+   0
+  ],
+  [
+   "Lam Allergic Reactions and Motion Sickness",
+   "handout",
+   0
+  ],
+  [
+   "Lam Allergic Reactions",
+   "handout",
+   0
+  ],
+  [
+   "AllergicRhinitis.pdf",
+   "handout",
+   0
+  ],
+  [
+   "AllergicRhinitis.pdf)",
+   "handout",
+   0
+  ],
+  [
+   "Cough_Cold_Fever.pdf",
+   "handout",
+   0
+  ],
+  [
+   "Cough_Cold_Fever.pdf)",
+   "handout",
+   0
+  ],
+  [
+   "Lam_AllergicReactions_MotionSickness.pdf",
+   "handout",
+   0
+  ],
+  [
+   "Lam_AllergicReactions_MotionSickness.pdf)",
+   "handout",
+   0
+  ],
+  [
+   "Lam_AR_InitialRegimen_updated.pdf",
+   "handout",
+   0
+  ],
+  [
+   "deck",
+   "lcf",
+   0
+  ],
+  [
+   "Deck",
+   "lcf",
+   0
+  ],
+  [
+   "ACCF",
+   "ck",
    1
   ]
  ],
@@ -713,9 +829,21 @@
    "p8s"
   ],
   [
+   "at-c-",
+   "oo",
+   "Atlas board of Exam 3: every structure is from Dr. Sikazwe's OOO deck (Sikazwe_OOO_mc.pdf)",
+   "sun"
+  ],
+  [
+   "at-k-",
+   "ck",
+   "Atlas board of Exam 4: every structure is from Dr. Sikazwe's ACCF deck (f26DEENTACCFlu-FPImc.pdf)",
+   "sun"
+  ],
+  [
    "at-",
    "mc",
-   "Atlas board: every structure is from Dr. Sikazwe's DPAW deck",
+   "Atlas board of Exams 1 and 2 (ids at-a-, at-b-): every structure is from Dr. Sikazwe's DPAW deck",
    "sun"
   ],
   [
@@ -1058,6 +1186,138 @@
    "tell-lt-",
    "lt",
    "Tell apart: Dr. Lam, Otic disorders",
+   "sun"
+  ],
+  [
+   "gdeck-sca",
+   "cs",
+   "Guide heading: Dr. Smith, Cough, Cold, Allergy, Fever (allergy and decongestant drugs)",
+   "sun"
+  ],
+  [
+   "gobj-sca-",
+   "cs",
+   "Guide: Dr. Smith, Cough, Cold, Allergy, Fever, part A, by learning objective",
+   "sun"
+  ],
+  [
+   "gdeck-scb",
+   "cs",
+   "Guide heading: Dr. Smith, Cough, Cold, Allergy, Fever (cough, fever and pain drugs)",
+   "sun"
+  ],
+  [
+   "gobj-scb-",
+   "cs",
+   "Guide: Dr. Smith, Cough, Cold, Allergy, Fever, part B, by learning objective",
+   "sun"
+  ],
+  [
+   "gdeck-ska",
+   "ck",
+   "Guide heading: Dr. Sikazwe, Allergy, Cough, Cold drug chemistry",
+   "sun"
+  ],
+  [
+   "gobj-ska-",
+   "ck",
+   "Guide: Dr. Sikazwe, Allergy, Cough, Cold, Flu deck, slides 4-36",
+   "sun"
+  ],
+  [
+   "gdeck-skb",
+   "ck",
+   "Guide heading: Dr. Sikazwe, Flu, Fever and Pain drug chemistry",
+   "sun"
+  ],
+  [
+   "gobj-skb-",
+   "ck",
+   "Guide: Dr. Sikazwe, Allergy, Cough, Cold, Flu deck, slides 37-72",
+   "sun"
+  ],
+  [
+   "gdeck-lna",
+   null,
+   "Guide heading: Dr. Lam, Allergic rhinitis. Mixed: her handout (AllergicRhinitis.pdf, 'slide N' = handout page) and her slide deck; a bare number is not linked",
+   "sun"
+  ],
+  [
+   "gobj-lna-",
+   null,
+   "Guide: Dr. Lam, Allergic rhinitis. Mixed: handout pages cited as 'slide N' and her slide deck ('Lam AR slides deck slide N', linked by name)",
+   "sun"
+  ],
+  [
+   "gdeck-lnb",
+   null,
+   "Guide heading: Dr. Lam, Allergic reactions and motion sickness. Mixed: her handout ('page N') and her slide deck",
+   "sun"
+  ],
+  [
+   "gobj-lnb-",
+   null,
+   "Guide: Dr. Lam, Allergic reactions and motion sickness. Mixed: handout pages and her slide deck ('AR&MS slides deck slide N', linked by name)",
+   "sun"
+  ],
+  [
+   "gdeck-lnc",
+   null,
+   "Guide heading: Dr. Lam, Cough, cold and fever. Mixed: her handout (Cough_Cold_Fever.pdf, 'slide N' = handout page) and her slide deck",
+   "sun"
+  ],
+  [
+   "gobj-lnc-",
+   null,
+   "Guide: Dr. Lam, Cough, cold and fever. Mixed: handout pages cited as 'slide N' and her slide deck ('Lam slide deck, slide N', linked by name)",
+   "sun"
+  ],
+  [
+   "ref-ex4-histamine",
+   "cs",
+   "Reference: Dr. Smith, histamine and its receptors",
+   "sun"
+  ],
+  [
+   "ref-ex4-ah-gen",
+   "cs",
+   "Reference: Dr. Smith, first vs second generation antihistamines",
+   "sun"
+  ],
+  [
+   "ref-ex4-ah-chem",
+   "ck",
+   "Reference: Dr. Sikazwe, antihistamine chemical classes",
+   "sun"
+  ],
+  [
+   "ref-ex4-pg-nsaid-chem",
+   "ck",
+   "Reference: Dr. Sikazwe, prostaglandins and NSAID chemistry",
+   "sun"
+  ],
+  [
+   "ref-ex4-flu",
+   "ck",
+   "Reference: Dr. Sikazwe, anti-influenza agents",
+   "sun"
+  ],
+  [
+   "tell-ex4-flu",
+   "ck",
+   "Tell apart: Dr. Sikazwe, anti-influenza agents",
+   "sun"
+  ],
+  [
+   "ref-ex4-",
+   null,
+   "Reference, Exam 4: a section that sets two or three professors side by side, or cites Dr. Lam's handouts ('slide N' / 'page N' of a handout); each cell names its deck, a bare number is not linked",
+   "sun"
+  ],
+  [
+   "tell-ex4-",
+   null,
+   "Tell apart, Exam 4: rows set Dr. Smith's, Dr. Sikazwe's and Dr. Lam's material side by side; each cell names its deck",
    "sun"
   ]
  ],

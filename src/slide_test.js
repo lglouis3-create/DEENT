@@ -191,10 +191,13 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
         const run = {slk: document.querySelectorAll('#v-exam .slk').length, cite: document.querySelectorAll('#v-exam .cite').length, opts: document.querySelectorAll('#v-exam button.opt').length};
         document.querySelector('#v-exam button.opt').click(); finishExam(true); await new Promise(r => setTimeout(r, 900));
         return {run, review: {cards: document.querySelectorAll('#v-exam .qcard').length, cites: document.querySelectorAll('#v-exam .cite').length, linked: [...document.querySelectorAll('#v-exam .cite')].filter(c => c.querySelector('.slk')).length,
+                // a source line that cites only one of Dr. Lam's Exam 4 handouts has no slide (they are not decks here)
+                handout: [...document.querySelectorAll('#v-exam .cite')].filter(c => !c.querySelector('.slk') && /handout|regimen|AllergicRhinitis|Cough_Cold_Fever|Lam_AllergicReactions|Lam_AR_InitialRegimen|Lam Allergic|Lam Cough Cold Fever/.test(c.textContent)).length,
+                unlinked: [...document.querySelectorAll('#v-exam .cite')].filter(c => !c.querySelector('.slk')).map(c => c.textContent.slice(0, 90)).slice(0, 12),
                 stems: document.querySelectorAll('#v-exam .stem .slk').length}};
       });
       check(ex.run.opts > 1 && !ex.run.slk && !ex.run.cite, 'a running exam paper shows no source line and no slide button', ex.run);
-      check(ex.review.cites > 10 && ex.review.linked === ex.review.cites && !ex.review.stems, `the exam review links every source line (${ex.review.linked} of ${ex.review.cites}) and no question stem`, ex.review);
+      check(ex.review.cites > 10 && ex.review.linked + ex.review.handout === ex.review.cites && !ex.review.stems, `the exam review links every source line (${ex.review.linked} of ${ex.review.cites}; ${ex.review.handout} cite only a handout of Dr. Lam's) and no question stem`, ex.review);
       await page.evaluate(() => { EX = null; });
 
       /* ---- the reading tabs ---- */
@@ -467,10 +470,12 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
           return {id: (sec ? sec.id : '') + '#' + (same.indexOf(g) + 1), list: i ? i.textContent : '', inList: i ? [...i.querySelectorAll('.slk')].map(__sig) : [], got: [...g.querySelectorAll('.slk')].map(__sig)}; }));
         check(bars.length >= 234 && Object.keys(model.gbar).length === bars.length && bars.every(x => same(x.got, model.gbar[x.id])), `guide objective bars (${bars.length}): each holds the links the model expects (${sum(model.gbar)} in all)`, diff(bars, model.gbar));
         // the slide list on the right of a bar, read here on its own: "PCol 8–76; Sun 3; PP 17, 28, 37" (a part that is not a deck's list has no link)
-        const ABB = {Eye: 'ey', OOO: 'oo', PP: 'pp', PCol: 'pc', Sun: 'sun', DPAW: 'mc', DT: 'p5', AT: 'p6', SD: 'p7', OE: 'p8o', SE: 'p8s', WC: 'p8w', WCC: 'p8c', 'Patel Dermatitis': 'p5', 'Patel Acne': 'p6', 'Patel Scaly': 'p7', 'Patel Outdoor': 'p8o', 'Patel Sun Exposure': 'p8s', 'Patel Wound': 'p8w', 'Patel Warts': 'p8c', 'Lam Glaucoma': 'lg', 'Lam Ophthalmic': 'lo', 'Lam Oral': 'lr', 'Lam Otic': 'lt'};
-        const listOf = t => t.split(';').reduce((out, part) => { const m = /^(Eye|OOO|PP|PCol|Sun|DPAW|DT|AT|SD|OE|SE|WCC|WC|Patel Dermatitis|Patel Acne|Patel Scaly|Patel Outdoor|Patel Sun Exposure|Patel Wound|Patel Warts|Lam Glaucoma|Lam Ophthalmic|Lam Oral|Lam Otic)(?: slides?)? (\d[\d, –-]*)$/.exec(part.trim());
+        const ABB = {Eye: 'ey', OOO: 'oo', PP: 'pp', PCol: 'pc', Sun: 'sun', DPAW: 'mc', DT: 'p5', AT: 'p6', SD: 'p7', OE: 'p8o', SE: 'p8s', WC: 'p8w', WCC: 'p8c', 'Patel Dermatitis': 'p5', 'Patel Acne': 'p6', 'Patel Scaly': 'p7', 'Patel Outdoor': 'p8o', 'Patel Sun Exposure': 'p8s', 'Patel Wound': 'p8w', 'Patel Warts': 'p8c', 'Lam Glaucoma': 'lg', 'Lam Ophthalmic': 'lo', 'Lam Oral': 'lr', 'Lam Otic': 'lt', 'Smith Cough Cold Allergy': 'cs', 'Sikazwe ACC': 'ck', 'Lam slide deck,': 'lcf'};
+        // Dr. Lam's Exam 4 handouts are not slide decks here: a bar whose list names only a handout (or a lecture date) has no link
+        const HANDOUT_LIST = /^(?:Lam Allergic Rhinitis|Lam Allergic Reactions|Lam Cough Cold Fever|lecture \d)/;
+        const listOf = t => t.split(';').reduce((out, part) => { const m = /^(Eye|OOO|PP|PCol|Sun|DPAW|DT|AT|SD|OE|SE|WCC|WC|Patel Dermatitis|Patel Acne|Patel Scaly|Patel Outdoor|Patel Sun Exposure|Patel Wound|Patel Warts|Lam Glaucoma|Lam Ophthalmic|Lam Oral|Lam Otic|Smith Cough Cold Allergy|Sikazwe ACC|Lam slide deck,)(?: slides?)? (\d[\d, –-]*)$/.exec(part.trim());
           return m ? out.concat(m[2].split(',').map(x => { const r = /^(\d+)(?:[–-](\d+))?$/.exec(x.trim()); return ABB[m[1]] + ' ' + r[1] + (r[2] ? '-' + r[2] : ''); })) : out; }, []);
-        const barBad = bars.filter(x => !x.inList.length || !same(x.inList, listOf(x.list)));
+        const barBad = bars.filter(x => (!x.inList.length && !HANDOUT_LIST.test(x.list.trim())) || !same(x.inList, listOf(x.list)));
         check(!barBad.length, 'every one of the objective bars has its whole slide list linked, each number to the deck its abbreviation names', barBad.slice(0, 4).map(x => `${x.id}: "${x.list}" has [${x.inList.join(', ')}]`).join(' | '));
 
         /* Diseases: the steps of every card (the cards with more than one professor among them), the three other views, the drug panels */
