@@ -45,7 +45,7 @@ const check = (ok, name, info) => { if (ok) { pass++; } else { fail++; console.l
             if (hub) {
               // the page must be what the reader sees: no Start block above it, its title near the top of the window
               const top = hub.getBoundingClientRect().top;
-              if (document.querySelector('#v-topics #startflow') || top > 400 || top < -50) out.vis = (out.vis || []).concat(id + ' (top ' + Math.round(top) + (document.querySelector('#v-topics #startflow') ? ', Start block still shown' : '') + ')');
+              if (document.querySelector('#v-topics #startflow') || top > innerHeight * 0.6 || top < -50) out.vis = (out.vis || []).concat(id + ' (top ' + Math.round(top) + (document.querySelector('#v-topics #startflow') ? ', Start block still shown' : '') + ')');
               const go = hub.querySelector('[data-hub-start="check"], [data-hub-start="challenge"], #hub-check button, #hub-challenge button');
               const btns = [...hub.querySelectorAll('#hub-check button, #hub-challenge button')].filter(x => !x.disabled);
               if (!btns.length) { out.qbad.push(id + ' (no start button)'); continue; }
