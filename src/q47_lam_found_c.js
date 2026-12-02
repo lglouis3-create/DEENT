@@ -205,7 +205,7 @@ QUESTIONS.push(
 
 {id:"FC-019", skill:"class", prof:'Lam', tier:'new', topic:"lt-water", sub:"drug", concept:"fc-019",
  tags:["foundation", "recall", "fact"], source:"slide",
- stem:"On her slide, isopropyl alcohol ear drops are combined with which agent?",
+ stem:"In the drying ear drops, isopropyl alcohol is combined with which agent?",
  options:[
   {t:"Mineral oil", correct:false, why:"Oil is not part of this product."},
   {t:"Anhydrous glycerin", correct:true, why:"Slide 31 lists isopropyl alcohol in anhydrous glycerin."},

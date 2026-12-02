@@ -114,7 +114,7 @@ mk('LC2-008','lc-diff','coldx','counsel',['case','hard'],'asthma-refer',
  'Exclusions for self-care of a cold include breathing trouble, chronic cardiopulmonary disease, a high temperature, infants under 3 months, HIV or immunosuppression, worsening symptoms, frailty and hypersensitivity to the OTC medicine.', 'slides 5, 8; T@33311 12/02'),
 
 mk('LC2-009','lc-diff','coughx','counsel',['case','hard'],'croup-case',
- 'A mother says her 5-year-old has a barking cough and makes a high-pitched noise when breathing in. Which statement is correct?', [
+ 'A mother says her 5-year-old has a barking cough and makes a high-pitched noise when breathing in. What does this suggest, and can the child be treated with self-care?', [
  ['This suggests croup, which excludes self-care','A barking cough with inspiratory stridor (croup) is an exclusion for self-care of cough (slide 6).'],
  ['This suggests pertussis, which excludes self-care','Pertussis is cough spells ending in a whooping sound (slide 6).'],
  ['This suggests aspiration pneumonia, which excludes self-care','Aspiration pneumonia is a cough that begins suddenly without fever or URI symptoms (slide 6).'],
@@ -310,7 +310,7 @@ mk('LC2-034','lc-counsel','follow','epi',['case','hard'],'cough-3wk',
  'Cold symptoms other than cough improve in 7-14 days; cough may last up to 8 weeks; a cough not resolved by 3 weeks is referred. In lecture (12/02) she said a post-infectious cough can take about 8 weeks to settle and needs no antibiotic; the handout still refers a cough not resolved by 3 weeks.', 'slides 4, 17; T@28938 12/02'),
 
 mk('LC2-035','lc-counsel','case','case',['case','exam-style','two-facts'],'copd-self-care',
- 'A 52-year-old woman with COPD and type 2 diabetes has a productive cough with yellow-green mucus that has worsened over 2 weeks despite guaifenesin. She also has shortness of breath playing with her grandchildren. Which statement about self-care is correct?', [
+ 'A 52-year-old woman with COPD and type 2 diabetes has a productive cough with yellow-green mucus that has worsened over 2 weeks despite guaifenesin. She also has shortness of breath playing with her grandchildren. Is she a candidate for self-care?', [
  ['Not eligible, because of her dyspnea and COPD','Slide 6 lists difficulty breathing or dyspnea, and chronic illness (asthma, COPD, CHF, diabetes), as exclusions.'],
  ['Eligible if the guaifenesin dose is raised','Slide 6 excludes her, and slide 14 notes a lack of evidence for guaifenesin in acute cough.'],
  ['Eligible, because the sore throat and fever resolved','The resolved cold symptoms do not remove the exclusions on slide 6.'],
@@ -335,19 +335,19 @@ mk('LC2-037','lc-fever','patho','patho',['reasoning','hard'],'chills-setpoint',
  'A pyrogen leads to PGE2, which resets the hypothalamic set point; the temperature-raising responses follow until the new set point is reached.', 'slide 18'),
 
 mk('LC2-038','lc-fever','measure','tell',['case','numbers'],'toddler-temporal',
- 'A 2-year-old has a temporal artery reading of 100.2 F. Which statement is correct?', [
- ['It is not a fever, because the cutoff for ages 3 to 47 months is above 100.3 F','Slide 20: temporal fever for 3-47 months old is above 100.3 F.'],
- ['It is a fever, because a temporal reading above 100.1 F is a fever at any age','Above 100.1 F applies to children over 4 years (slide 20).'],
- ['It is a fever, because the cutoff for ages 0 to 2 months is above 100.7 F','That cutoff of above 100.7 F is for ages 0 to 2 months, and 100.2 F is below it (slide 20).'],
- ['It is a fever, because above 99.5 F is a fever','Above 99.5 F is the oral cutoff (slide 20).']],
+ 'A 2-year-old has a temporal artery reading of 100.2 F. Does this reading count as a fever?', [
+ ['No; for ages 3 to 47 months the cutoff is above 100.3 F','Slide 20: temporal fever for 3-47 months old is above 100.3 F.'],
+ ['Yes; a temporal reading above 100.1 F is a fever at any age','Above 100.1 F applies to children over 4 years (slide 20).'],
+ ['Yes; for ages 0 to 2 months the cutoff is above 100.7 F','That cutoff of above 100.7 F is for ages 0 to 2 months, and 100.2 F is below it (slide 20).'],
+ ['Yes; any reading above 99.5 F is a fever','Above 99.5 F is the oral cutoff (slide 20).']],
  'Temporal cutoffs depend on age: 0-2 months above 100.7 F; 3-47 months above 100.3 F; over 4 years above 100.1 F.', 'slide 20'),
 
 mk('LC2-039','lc-fever','measure','tell',['case','numbers'],'axillary-994',
- 'An adult has an axillary temperature of 99.4 F. Which statement is correct?', [
- ['It is a fever, because the axillary cutoff is above 99 F','Slide 20: axillary normal range is 94.5-99 F; fever is above 99 F.'],
- ['It is not a fever, because the cutoff is above 99.5 F','Above 99.5 F is the oral cutoff (slide 20).'],
- ['It is not a fever, because the cutoff is above 100.4 F','Above 100.4 F is the rectal and tympanic cutoff (slide 20).'],
- ['It is not a fever, because the cutoff is above 100.1 F','Above 100.1 F is the temporal cutoff for those over 4 years (slide 20).']],
+ 'An adult has an axillary temperature of 99.4 F. Does this reading count as a fever?', [
+ ['Yes; the axillary cutoff is above 99 F','Slide 20: axillary normal range is 94.5-99 F; fever is above 99 F.'],
+ ['No; the axillary cutoff is above 99.5 F','Above 99.5 F is the oral cutoff (slide 20).'],
+ ['No; the axillary cutoff is above 100.4 F','Above 100.4 F is the rectal and tympanic cutoff (slide 20).'],
+ ['No; the axillary cutoff is above 100.1 F','Above 100.1 F is the temporal cutoff for those over 4 years (slide 20).']],
  'Sites differ: rectal and tympanic above 100.4 F, oral above 99.5 F, axillary above 99 F.', 'slide 20'),
 
 mk('LC2-040','lc-fever','measure','tell',['hard','reverse'],'same-cutoff',
@@ -449,7 +449,7 @@ mk('LC2-051','lc-fever-rx','meds','case',['case','two-facts'],'five-month',
  'Ibuprofen: over 6 months; acetaminophen: safe in pediatrics; aspirin: not for children under 16.', 'slides 22-23'),
 
 mk('LC2-052','lc-fever-rx','special','counsel',['case','two-facts'],'elderly-antipyretic',
- 'A 76-year-old has a fever and asks which antipyretic is safer. Which statement is correct?', [
+ 'A 76-year-old has a fever and asks which antipyretic is safer. What should the pharmacist tell him?', [
  ['Acetaminophen is safe; ibuprofen needs caution','Slide 23: elderly, ibuprofen use with caution, increased risk of serious side effects; acetaminophen safe.'],
  ['Ibuprofen is safe; acetaminophen needs caution','Slide 23 gives ibuprofen the caution.'],
  ['Both are avoided in the elderly','Slide 23 lists acetaminophen as safe in the elderly.'],

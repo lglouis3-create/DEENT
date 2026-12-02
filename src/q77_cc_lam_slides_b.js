@@ -124,7 +124,7 @@ mk('LCS-010','lc-fever-rx','meds','dose',['numbers','case','exam-style'],'apap-h
 
 // ---------- oral temperature: two numbers, two jobs (slides 16, 79, 97) ----------
 mk('LCS-011','lc-fever','measure','tell',['case','two-facts','hard'],'oral-100',
- 'A 30-year-old with a runny nose and sneezing for 2 days has an oral temperature of 100.0 F. He has no other symptoms or conditions. Which statement is correct?', [
+ 'A 30-year-old with a runny nose and sneezing for 2 days has an oral temperature of 100.0 F. He has no other symptoms or conditions. Does he have a fever, and can he use self-care?', [
  ['It is a fever, but it does not exclude self-care','Over 99.5 F oral is a fever (slides 79, 97); the cold exclusion is an oral temperature over 100.4 F (slide 16).'],
  ['It is not a fever, since the oral cutoff is 100.4 F','The oral fever cutoff is over 99.5 F (slide 79); 100.4 F is the self-care exclusion (slide 16).'],
  ['It is a fever, and any fever excludes self-care now','Slide 16 excludes a temperature over 100.4 F (oral), not every fever.'],

@@ -359,7 +359,7 @@ mk('KA1-040','ka-mast','dual','class','class','ka-f-dual-drug',
  'Slide 23: dual acting agents in eye drop formulations include azelastine, ketotifen, epinastine, olopatadine, bepotastine and alcaftadine.', 'slides 10, 17, 22, 23'),
 
 mk('KA1-041','ka-mast','dual','chem','chem','ka-f-dual-sar',
- 'Which structural description matches the SAR of the dual acting agents?', [
+ 'Which structural features does the SAR give for the dual acting agents?', [
  ['Multi-cyclic with ionizable CO2H and amines','Slide 23 SAR: multi-cyclic structures; ionizable CO2H and amines (N).'],
  ['Single ring with a sulfonamide and an ester','Slide 23 gives multi-cyclic structures.'],
  ['Acyclic chain with a phenol and an ether','Slide 23 gives multi-cyclic structures.'],

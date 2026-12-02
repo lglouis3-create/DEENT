@@ -206,11 +206,11 @@ mk('SA2-019','sa-gen','ae1','adverse',['hard','two-facts'],'sa-h-hapten-types',
  'slide 18; T@35742 11/24'),
 
 mk('SA2-020','sa-gen','diff','tell',['hard','two-facts'],'sa-h-gen2-statements',
- 'Which statement about second generation antihistamines is correct?', 1, [
- ['Some are metabolized by CYP3A4, so drug interactions need watching','Slide 14: "Some metabolized by CYP3A4, so need to watch for DIs" (T@27210 11/24).'],
- ['They occupy 50% to 90% of brain H1 receptors','Slide 17 gives this for first generation drugs; second generation drugs have reduced CNS distribution (slide 14).'],
- ['They are more likely than first generation drugs to block autonomic receptors','Slide 14: first generation drugs are more likely to block autonomic receptors.'],
- ['They are the usual choice for cough from postnasal drip','Slide 6 uses first generation drugs for this cough.']],
+ 'Which caution does a pharmacist keep in mind with second generation antihistamines?', 1, [
+ ['Drug interactions, since some are metabolized by CYP3A4','Slide 14: "Some metabolized by CYP3A4, so need to watch for DIs" (T@27210 11/24).'],
+ ['Deep sedation, since they occupy 50% to 90% of brain H1 receptors','Slide 17 gives this for first generation drugs; second generation drugs have reduced CNS distribution (slide 14).'],
+ ['Anticholinergic effects, since they block autonomic receptors more than first generation drugs','Slide 14: first generation drugs are more likely to block autonomic receptors.'],
+ ['Overuse for cough from postnasal drip, their usual indication','Slide 6 uses first generation drugs for cough from postnasal drip; it is not a second generation indication.']],
  'Second generation drugs reach the CNS less and affect autonomic receptors less, but some depend on CYP3A4 (slide 14).',
  'slides 6, 14, 17; T@27210 11/24'),
 
@@ -280,7 +280,7 @@ mk('SA2-027','sa-lt','path','mech',['hard','two-facts'],'sa-h-ltra-pathway',
  'slides 27-28; T@46355 11/24'),
 
 mk('SA2-028','sa-lt','mont','tell',['hard','two-facts'],'sa-h-mont-vs-cet',
- 'Which pairing of drug and target is correct?', 1, [
+ 'A patient takes montelukast and cetirizine for allergic rhinitis. Which receptor does each drug block?', 1, [
  ['Montelukast and the CysLT receptor; cetirizine and the H1 receptor','Slide 28: montelukast inhibits CysLT; slides 12-13: antihistamines act at the H1 receptor.'],
  ['Montelukast and the H1 receptor; cetirizine and the CysLT receptor','The targets are swapped: montelukast blocks CysLT and cetirizine blocks H1.'],
  ['Montelukast and the H4 receptor; cetirizine and the CysLT receptor','Slide 11 puts H4 on eosinophils; neither drug is paired with it on the slides.'],
@@ -317,7 +317,7 @@ mk('SA2-031','sa-lt','mont','adverse',['hard','reasoning'],'sa-h-mont-common',
 
 // ---------- decongestants ----------
 mk('SA2-032','sa-dec','nose','mech',['hard','two-facts'],'sa-h-a1-a2-vessels',
- 'Which statement about alpha receptor agonists in the nasal mucosa is correct?', 0, [
+ 'In the nasal mucosa, which vessels do alpha-1 and alpha-2 agonism each act on?', 0, [
  ['Alpha-1 agonism constricts venous vessels and alpha-2 agonism constricts arterioles','Slide 31: alpha-1 constricts venous vessels with erectile characteristics; alpha-2 constricts arterioles (T@51968 and T@52128 11/24).'],
  ['Alpha-1 agonism constricts arterioles and alpha-2 agonism constricts venous vessels','The vessels are swapped relative to slide 31.'],
  ['Both receptors constrict venous vessels and arterioles equally','Slide 31 assigns a different vessel type to each receptor.'],
@@ -344,11 +344,11 @@ mk('SA2-034','sa-dec','uses','counsel',['hard','case'],'sa-h-flight',
  'slide 33, 37; T@61026 11/24'),
 
 mk('SA2-035','sa-dec','old','tell',['hard','two-facts'],'sa-h-old-decongestants',
- 'Which statement about older decongestants is correct?', 2, [
- ['Phenylpropanolamine left the market because of hemorrhagic stroke','Slide 34: phenylpropanolamine is "off market because of hemorrhagic stroke".'],
- ['Ephedrine left the market because of hemorrhagic stroke','Slide 34: ephedrine was banned in 2004 for cardiac problems as a weight loss aid.'],
- ['Phenylephrine was banned in 2004 as a weight loss aid','Slide 34: ephedrine, not phenylephrine, was banned in 2004.'],
- ['Pseudoephedrine was removed because of cardiac problems','Slide 35: pseudoephedrine remains on the market with behind-the-counter status.']],
+ 'Which older oral decongestant left the market because of hemorrhagic stroke?', 2, [
+ ['Phenylpropanolamine, once sold as a diet aid','Slide 34: phenylpropanolamine is "off market because of hemorrhagic stroke".'],
+ ['Ephedrine, once sold as a weight loss aid','Slide 34: ephedrine was banned in 2004 for cardiac problems as a weight loss aid, not for hemorrhagic stroke.'],
+ ['Phenylephrine, the least beta-active of the group','Slide 34: phenylephrine replaced pseudoephedrine in many products to keep OTC status; hemorrhagic stroke is the reason given for phenylpropanolamine.'],
+ ['Pseudoephedrine, a quarter as potent as ephedrine on the heart','Slide 35: pseudoephedrine remains on the market with behind-the-counter status.']],
  'Ephedrine: banned 2004 (weight loss aid, cardiac problems). Phenylpropanolamine: hemorrhagic stroke. Phenylephrine: replaced pseudoephedrine in many products (slide 34).',
  'slide 34; T@55242 11/24'),
 

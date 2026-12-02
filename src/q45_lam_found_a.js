@@ -37,7 +37,7 @@ QUESTIONS.push(
 
 {id:"FA-003", skill:"class", prof:'Lam', tier:'new', topic:"lm-collect", sub:"drugs", concept:"fa-lm-collect-003",
  tags:["foundation", "recall", "fact"], source:"both",
- stem:"Which eye drop is the handout's example of an anticholinergic that can raise eye pressure?",
+ stem:"Which eye drop is an anticholinergic that can raise eye pressure?",
  options:[
   {t:"Latanoprost", correct:false, why:"A prostaglandin analog used to lower eye pressure."},
   {t:"Timolol", correct:false, why:"A beta blocker used to lower eye pressure."},

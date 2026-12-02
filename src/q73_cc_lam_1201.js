@@ -396,12 +396,12 @@ QUESTIONS.push(
 
 {id:"LT-034", skill:"pk", prof:'Lam', tier:'new', topic:"la-ar-other", sub:"ddi", concept:"lt-034-htn-rule",
  tags:["hard", "case"], source:"both",
- stem:"A patient with hypertension controlled at 126/78 asks for pseudoephedrine. Which statement is correct?",
+ stem:"A patient with hypertension controlled at 126/78 asks for pseudoephedrine. Can he use it?",
  options:[
-  {t:"Not allowed with any hypertension", correct:false, why:"She said it may be used if the hypertension is controlled."},
-  {t:"Allowed when the pressure is above 140/90", correct:false, why:"Caution applies to uncontrolled pressure above 140/90."},
-  {t:"Allowed if controlled; caution above 140/90", correct:true, why:"She said guidelines allow it if controlled and advise caution above 140/90."},
-  {t:"It lowers blood pressure slightly", correct:false, why:"She said it can continue to raise blood pressure."},
+  {t:"No; it is not allowed with any hypertension", correct:false, why:"She said it may be used if the hypertension is controlled."},
+  {t:"Yes; it is allowed once pressure tops 140/90", correct:false, why:"Caution applies to uncontrolled pressure above 140/90."},
+  {t:"Yes, since it is controlled; caution above 140/90", correct:true, why:"She said guidelines allow it if controlled and advise caution above 140/90."},
+  {t:"Yes; it even lowers blood pressure slightly in his case", correct:false, why:"She said it can continue to raise blood pressure."},
  ],
  teach:"Vasoconstriction explains the effect on blood pressure.",
  cite:"AllergicRhinitis.pdf slide 10; T@83540 12/01"},

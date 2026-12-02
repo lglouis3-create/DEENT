@@ -8,6 +8,12 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-02 (Dr. Lam's 12/02 lecture and slide decks)
+
+- Dr. Lam's 12/02 lecture: updated allergy algorithm, follow-up, cold and cough.
+- Questions from her full slide decks for allergic rhinitis, allergic reactions and cough, cold and fever.
+- Questions now ask about the patient or drug, not what a slide says; 50 reworded.
+
 ## 2026-12-02 (Exam 4 study pages and fixes)
 
 - Tapping an Exam 4 topic on the Start tab now opens it; before, nothing happened.
