@@ -500,8 +500,8 @@ const EYE_FLOW = (() => {
       const o = String(r1(op)); if (p.o !== o) { p.o = o; p.el.setAttribute('opacity', o); } });
     if (I.iBow !== s.bow || force) { I.iBow = s.bow; const d = irisD(s.bow), m = mirrorPath(d); if (I.els.iL) I.els.iL.setAttribute('d', d); if (I.els.iR) I.els.iR.setAttribute('d', m); }
     const lv = s.level; if (I.els.fill) I.els.fill.style.width = (lv * 100).toFixed(1) + '%';
-    const word = levelWord(lv); I.fig.setAttribute('data-eflhi', word === 'higher' ? '1' : word === 'lower' ? '0' : '');
-    const pt = pressureNow(I);
+    const pt = pressureNow(I), word = levelWord(I.settled ? steady(s.mode, s.drug) : lv);   /* settled: the colour agrees with the word */
+    I.fig.setAttribute('data-eflhi', word === 'higher' ? '1' : word === 'lower' ? '0' : '');
     if (I.els.pw && I.els.pw.textContent !== pt) { I.els.pw.textContent = pt; I.els.pw.classList.toggle('efl-chg', s.drug !== 'none' || /ing$/.test(pt)); }
     if (pt !== I.lastWord) { I.lastWord = pt; say(I, force); }
   }
