@@ -1,6 +1,9 @@
 /* q68_cc_lam_b.js: FOUNDATION items for Dr. Lam's "Cough, Cold, and Fever" lecture (Exam 4), one fact each, a short stem with no patient case,
    four short options, tags "foundation", "recall" and one kind. Topics lc-* (q67_cc_lam_b_topics.js). Ids LC1-*.
-   Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); no transcript of her lecture exists, so every item is source:'slide'.
+   Source: Cough_Cold_Fever.pdf only (slide N = PDF page, 24 pages); items were written before a transcript existed.
+   12/02 transcript (src/decks/DEENT_Lecture_12.02_transcript.txt, gitignored; her cold and cough part runs from about T@22,900 to the end, which stops
+   mid-sentence at first-generation antihistamine cautions): items she spoke to carry a T@<offset> 12/02 cite and source:'both'; the others stay source:'slide'.
+   Spoken slip, not keyed: she said labels exclude children "4 years or younger" (T@46677); the handout, deck slide 29 and the FDA line give under 4 (LC1-042 keeps 4).
    Coverage audit of slides 2-24 done 2026-11-30: every directly stated fact was considered; the facts below are left out on purpose.
    Facts left out on purpose:
    Checked 2026-12-02 against her full deck Lam_CoughColdFever_slides.pdf (101 slides): (1) and (6) are settled there (see q77_cc_lam_slides_b.js, LCS-011, LCS-012):
@@ -29,7 +32,7 @@ function mk(id, topic, sub, skill, kind, concept, stem, opts, teach, cite) {
   const rest = opts.slice(1).map(o => ({t:o[0], correct:false, why:o[1]}));
   const options = rest.slice();
   options.splice(k, 0, {t:opts[0][0], correct:true, why:opts[0][1]});
-  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lc1-' + concept, tags:['foundation', 'recall', kind], source:'slide',
+  return {id, skill, prof:'Lam', tier:'new', topic, sub, concept:'lc1-' + concept, tags:['foundation', 'recall', kind], source:/T@/.test(cite) ? 'both' : 'slide',
           stem, options, teach, cite: D + ' ' + cite};
 }
 QUESTIONS.push(
@@ -41,7 +44,7 @@ mk('LC1-001','lc-collect','virus','patho','fact','virus-count',
  ['About 25 viruses','Slide 2 says more than 200 viruses, not about 25.'],
  ['About 50 viruses','Slide 2 says more than 200 viruses, not about 50.'],
  ['About 100 viruses','Slide 2 says more than 200 viruses, not about 100.']],
- 'More than 200 viruses can cause a cold, among them rhinovirus, adenovirus, parainfluenza and coronaviruses.', 'slide 2'),
+ 'More than 200 viruses can cause a cold, among them rhinovirus, adenovirus, parainfluenza and coronaviruses. In lecture (12/02) she gave the same count: over 200 viruses, which is why the virus is not identified and the symptoms are treated.', 'slide 2; T@41996 12/02'),
 
 mk('LC1-004','lc-collect','virus','patho','fact','upper-tract',
  'The viral infection of a common cold is limited to which part of the respiratory tract?', [
@@ -81,7 +84,7 @@ mk('LC1-017','lc-collect','flags','adverse','fact','acei-cough',
  ['Beta blockers','Slide 4 names ACE inhibitors for the medication history.'],
  ['Thiazide diuretics','Slide 4 names ACE inhibitors for the medication history.'],
  ['Statin medicines','Slide 4 names ACE inhibitors for the medication history.']],
- 'ACE inhibitors such as lisinopril, ramipril and benazepril can cause chronic cough, so ask about them.', 'slide 4'),
+ 'ACE inhibitors such as lisinopril, ramipril and benazepril can cause chronic cough, so ask about them. In lecture (12/02) she named ACE inhibitors as a drug cause of cough.', 'slide 4; T@29809 12/02'),
 
 mk('LC1-018','lc-collect','flags','tell','fact','flag-weightloss',
  'Weight loss with hemoptysis raises concern for which problem?', [
@@ -114,7 +117,7 @@ mk('LC1-023','lc-diff','table','tell','fact','cold-sorethroat',
  ['Allergic rhinitis','Slide 5: sore throat is absent in allergic rhinitis.'],
  ['Influenza (flu)','Slide 5: sore throat is ++ in influenza, with no mention of being first.'],
  ['COVID-19 infection','Slide 5: sore throat is ++ in COVID-19, with no mention of being first.']],
- 'A sore throat that starts first, followed by rhinorrhea and sneezing, fits a common cold.', 'slide 5'),
+ 'A sore throat that starts first, followed by rhinorrhea and sneezing, fits a common cold. In lecture (12/02): the cold starts gradually with a sore throat; allergic symptoms start abruptly.', 'slide 5; T@30182 12/02'),
 
 mk('LC1-024','lc-diff','table','tell','fact','cold-fever',
  'A fever in a common cold usually resolves in how long?', [
@@ -139,7 +142,7 @@ mk('LC1-027','lc-diff','coldx','counsel','fact','cold-infant-age',
  ['1 month','Slide 5 gives 3 months.'],
  ['6 months','Slide 5 gives 3 months.'],
  ['12 months','Slide 5 gives 3 months.']],
- 'Infants under 3 months are referred, as are patients with trouble breathing or chest pain, chronic cardiopulmonary disease, a high temperature or immunosuppression.', 'slide 5'),
+ 'Infants under 3 months are referred, as are patients with trouble breathing or chest pain, chronic cardiopulmonary disease, a high temperature or immunosuppression. In lecture (12/02) she grouped the extremes of age: infants under 3 months and frail patients of advanced age.', 'slide 5; T@33727 12/02'),
 
 mk('LC1-030','lc-diff','coughx','counsel','fact','cough-worsens',
  'A cough that worsens after how many days excludes a patient from self-care?', [
@@ -164,7 +167,7 @@ mk('LC1-034','lc-nondrug','cong','counsel','fact','steam-showers',
  ['Nasal strips','Slide 6: nasal strips lift up the nares.'],
  ['Nasal aspirator','Slide 7: used when mucus interferes with sleeping or eating.'],
  ['Aromatic oils','Slide 7: for children over 2 years.']],
- 'Steam showers loosen mucus and promote sinus drainage; nasal strips lift the nares.', 'slide 6'),
+ 'Steam showers loosen mucus and promote sinus drainage; nasal strips lift the nares. In lecture (12/02): a steamy shower, nasal strips and aromatherapy help nasal congestion but not a runny nose.', 'slide 6; T@38021 12/02'),
 
 mk('LC1-036','lc-nondrug','cough','counsel','fact','cool-mist',
  'Which type of mist is preferred in a humidifier or vaporizer?', [
@@ -172,7 +175,7 @@ mk('LC1-036','lc-nondrug','cough','counsel','fact','cool-mist',
  ['Warm mist','Slide 7 prefers cool mist.'],
  ['Hot steam','Slide 7 prefers cool mist.'],
  ['Heated vapor','Slide 7 prefers cool mist.']],
- 'Humidifiers and vaporizers add moisture to inspired air and soothe irritated airways; cool mist is preferred.', 'slide 7'),
+ 'Humidifiers and vaporizers add moisture to inspired air and soothe irritated airways; cool mist is preferred. In lecture (12/02): cool water, not hot, and clean the humidifier, since standing water grows bacteria that are then misted into the air.', 'slide 7; T@39307 12/02'),
 
 mk('LC1-037','lc-nondrug','cough','adverse','fact','honey-age',
  'Honey is avoided in children younger than what age?', [
@@ -180,7 +183,7 @@ mk('LC1-037','lc-nondrug','cough','adverse','fact','honey-age',
  ['6 months','Slide 7 gives under 1 year.'],
  ['2 years','Slide 7 gives under 1 year.'],
  ['4 years','Slide 7 gives under 1 year.']],
- 'Honey is avoided under 1 year (infant botulism); in children it is better than placebo and as effective as dextromethorphan for cough.', 'slide 7'),
+ 'Honey is avoided under 1 year (infant botulism); in children it is better than placebo and as effective as dextromethorphan for cough. In lecture (12/02) she said honey did better than OTC cough products in children for cough.', 'slide 7; T@39850 12/02'),
 
 mk('LC1-039','lc-nondrug','cough','dose','fact','salt-gargle',
  'A salt gargle uses how much salt per 8 oz of water?', [
@@ -188,7 +191,7 @@ mk('LC1-039','lc-nondrug','cough','dose','fact','salt-gargle',
  ['1/8 to 1/4 teaspoon','Slide 7 gives 1/2-1 teaspoon.'],
  ['2 to 3 teaspoons','Slide 7 gives 1/2-1 teaspoon.'],
  ['1 to 2 tablespoons','Slide 7 gives 1/2-1 teaspoon.']],
- 'Salt gargles are 1/2 to 1 teaspoon of salt in 8 oz of water, listed for sore throat.', 'slide 7'),
+ 'Salt gargles are 1/2 to 1 teaspoon of salt in 8 oz of water, listed for sore throat.', 'slide 7; T@40632 12/02'),
 
 // ---------- decongestants and antihistamines (slides 8-11) ----------
 mk('LC1-041','lc-decon','regimen','class','fact','cold-mainstay',
@@ -197,7 +200,7 @@ mk('LC1-041','lc-decon','regimen','class','fact','cold-mainstay',
  ['Antibiotic therapy','Slide 8: antibiotics are ineffective for the common cold.'],
  ['Antiviral therapy','Slide 8 says there is no cure; the mainstay is symptom management.'],
  ['Systemic corticosteroids','Slide 8 says the mainstay is symptom management.']],
- 'There is no cure for the common cold, antibiotics are ineffective, and OTC products are adjunctive treatment chosen by the most bothersome symptom.', 'slide 8'),
+ 'There is no cure for the common cold, antibiotics are ineffective, and OTC products are adjunctive treatment chosen by the most bothersome symptom. In lecture (12/02): no drug removes the virus; treatment reduces bothersome symptoms and prevents complications.', 'slide 8; T@35273 12/02'),
 
 mk('LC1-042','lc-decon','regimen','counsel','fact','label-age',
  'Manufacturers label cough and cold products "do not use" in children younger than what age?', [
@@ -205,7 +208,7 @@ mk('LC1-042','lc-decon','regimen','counsel','fact','label-age',
  ['1 year','Slide 8 gives younger than 4 years.'],
  ['2 years','Slide 8 gives younger than 4 years.'],
  ['6 years','Slide 8 gives younger than 4 years.']],
- 'The reasons are minimal benefit, lack of data and a higher overdose risk because dosing is weight-based.', 'slide 8'),
+ 'The reasons are minimal benefit, lack of data and a higher overdose risk because dosing is weight-based. In lecture (12/02) she added that a pharmacist may recommend an age-appropriate dose when the pediatrician says to use the product.', 'slide 8; T@46677 12/02'),
 
 mk('LC1-043','lc-decon','pse','dose','fact','pse-dose',
  'What is the usual oral pseudoephedrine dose?', [
@@ -221,7 +224,7 @@ mk('LC1-044','lc-decon','pse','class','fact','pse-btc',
  ['By prescription','Slide 9: it is sold behind the counter, not by prescription only.'],
  ['On the open shelf','Slide 9: it is behind the counter.'],
  ['In a locked drug cabinet','Slide 9: it is behind the counter.']],
- 'Pseudoephedrine is behind the counter, with purchase limits of 3.6 grams daily and 9 grams per month.', 'slide 9'),
+ 'Pseudoephedrine is behind the counter, with purchase limits of 3.6 grams daily and 9 grams per month.', 'slide 9; T@47657 12/02'),
 
 mk('LC1-046','lc-decon','pse','counsel','fact','pse-morning',
  'To avoid insomnia, when should pseudoephedrine be taken?', [
@@ -237,7 +240,7 @@ mk('LC1-049','lc-decon','pse','counsel','fact','pse-pregnancy',
  ['The third trimester','Slide 9 says the first trimester.'],
  ['The last two weeks','Slide 9 says the first trimester.'],
  ['During labor','Slide 9 says the first trimester.']],
- 'Pseudoephedrine: avoid in the first trimester; in lactation it may lower milk supply.', 'slide 9'),
+ 'Pseudoephedrine: avoid in the first trimester; in lactation it may lower milk supply. In lecture (12/02) she gave the reason: it can cut off blood flow to the fetus, especially in the first trimester.', 'slide 9; T@49435 12/02'),
 
 mk('LC1-050','lc-decon','intra','class','fact','oxy-preferred',
  'Which intranasal decongestant is the preferred agent in pregnancy?', [
@@ -245,7 +248,7 @@ mk('LC1-050','lc-decon','intra','class','fact','oxy-preferred',
  ['Phenylephrine nasal spray','Slide 10 names oxymetazoline as preferred.'],
  ['Pseudoephedrine','An oral agent to avoid in the first trimester (slide 9).'],
  ['Chlorpheniramine','A first-generation antihistamine, not a decongestant; her slide deck lists it as safe in pregnancy (Lam_CoughColdFever_slides.pdf slides 39, 68).']],
- 'Intranasal decongestants are safe in pregnancy within normal doses; oxymetazoline is preferred.', 'slide 10'),
+ 'Intranasal decongestants are safe in pregnancy within normal doses; oxymetazoline is preferred.', 'slide 10; T@50606 12/02'),
 
 mk('LC1-053','lc-decon','anti','dose','fact','dph-max',
  'What is the maximum adult daily dose of diphenhydramine?', [
@@ -261,7 +264,7 @@ mk('LC1-054','lc-decon','anti','adverse','adverse','fgah-adr',
  ['Insomnia','Insomnia is a CNS stimulant effect of pseudoephedrine (slide 9).'],
  ['Tremor','A CNS stimulant effect listed for pseudoephedrine (slide 9).'],
  ['Seizures','Not listed on slide 10 as an adverse effect.']],
- 'First-generation antihistamines cause anticholinergic effects and sedation; cardiovascular effects are not frequent.', 'slide 10'),
+ 'First-generation antihistamines cause anticholinergic effects and sedation; cardiovascular effects are not frequent. In lecture (12/02) she stressed the fall risk of sedation in older adults.', 'slide 10; T@51785 12/02'),
 
 mk('LC1-055','lc-decon','anti','counsel','fact','fgah-peds',
  'First-generation antihistamines should be avoided in children younger than what age?', [
