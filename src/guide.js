@@ -19,7 +19,7 @@
    Long tables are not repeated here; the chips jump to Tell apart, Reference,
    the Drug list and the Atlas.
    ========================================================================== */
-const GUIDE_HTML = `
+let GUIDE_HTML = `
 <h2>Guides by slide deck and learning objective</h2>
 <p class="sub">Each deck's own learning objectives, one section per objective, with what the lecture taught for it and the slide it comes from. PP = Skin-Pathophys-Students-2026.pdf, PCol = Skin-PCol-Students-2026.pdf, Sun = DEENT_Sun_Exposure_2026.pdf, DPAW = f26-DEENT-DPAW-mc.pdf, where "slide N" is the PDF page number (from DPAW PDF page 23 on, the number printed on the slide is one lower); (T) = said in lecture.</p>
 
@@ -7124,6 +7124,10 @@ Ciliary body epithelium (the cells that make aqueous humor): beta and alpha-2 re
 </section>
 </details>
 `;
+// Exam 4 reading pages are written in their own files and added here (the files load before this one)
+if (typeof GUIDE_EX4_LNA !== 'undefined') GUIDE_HTML += GUIDE_EX4_LNA;
+if (typeof GUIDE_EX4_LNB !== 'undefined') GUIDE_HTML += GUIDE_EX4_LNB;
+if (typeof GUIDE_EX4_LNC !== 'undefined') GUIDE_HTML += GUIDE_EX4_LNC;
 
 /* ==========================================================================
    TOPICS TAB, GROUPED BY SLIDE DECK (Louis, 2026-11-08)
@@ -7293,6 +7297,12 @@ Ciliary body epithelium (the cells that make aqueous humor): beta and alpha-2 re
         fold.body.appendChild(cards[i]);
       });
       groupByExam(el, cards, shown, e);
+      // the exam folders run in order, Exam 1 at the top (the deck order of the topic files can put a later exam between two earlier ones)
+      { const fs = [...el.querySelectorAll('section.examfold')];
+        if (fs.length > 1) {
+          const sorted = fs.slice().sort((a, b) => +a.dataset.exam - +b.dataset.exam);
+          if (sorted.some((f, i) => f !== fs[i])) { const mark = document.createComment(''); fs[0].before(mark); sorted.forEach(f => mark.before(f)); mark.remove(); }
+        } }
       // an optional topic goes at the end of the folder of the exam whose deck lists it (Louis, 2026-11-30: "Optional Exam 1 under
       // Exam 3 ... goes in the proper area"); with no such folder it goes after the last exam folder
       const folds = el.querySelectorAll('section.examfold');

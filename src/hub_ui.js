@@ -45,8 +45,9 @@ const HUB_UI = (() => {
     try { if (typeof EX !== 'undefined' && EX && EX.running && !EX.done) return true; } catch (e) {}
     return false;
   };
-  const has = id => !!(HUB_DATA[id] && topicOf(id) && qsOf(id).length &&
-    ['guide', 'walk', 'fig', 'tell', 'ref', 'drugs'].some(k => (HUB_DATA[id][k] || []).length));
+  // every topic with questions has a page (2026-12-02: the Exam 4 topics had no reading yet, so Start could not open them);
+  // a topic with no reading linked shows its Check yourself and Challenge steps, and Learn says no reading is linked yet
+  const has = id => !!(topicOf(id) && qsOf(id).length);
 
   /* ---------------- the sources, parsed once ---------------- */
   let SRC = null;
@@ -93,7 +94,7 @@ const HUB_UI = (() => {
     `<details class="hub-piece" data-piece="${key}"${open ? ' open' : ''}><summary><span class="hub-pt">${esc2(title)}</span>${sub ? `<small>${esc2(sub)}</small>` : ''}</summary><div class="hub-pb"${secid ? ` data-secid="${esc2(secid)}"` : ''}>${body}</div></details>`;
 
   function learnHTML(id) {
-    const d = HUB_DATA[id], S = sources(); let first = true;
+    const d = HUB_DATA[id] || {}, S = sources(); let first = true;
     const take = () => { const o = first; first = false; return o; };
     let h = '';
     (d.guide || []).forEach(gid => {
@@ -202,7 +203,7 @@ const HUB_UI = (() => {
     try { if (typeof armFigs === 'function') armFigs(root); } catch (e) {}
     try { if (window.CLEAN && window.CLEAN.run) window.CLEAN.run(root); } catch (e) {}
     try { if (typeof SLIDE_UI !== 'undefined' && SLIDE_UI && SLIDE_UI.relink) SLIDE_UI.relink(); } catch (e) {}
-    try { if (typeof WALK_UI !== 'undefined' && WALK_UI) (HUB_DATA[CUR].walk || []).forEach(w => { for (let i = 0; i < 3 && document.querySelector(`.wkpanel[data-wkp="${w}"]`); i++) WALK_UI.close(w); }); } catch (e) {}
+    try { if (typeof WALK_UI !== 'undefined' && WALK_UI) ((HUB_DATA[CUR] || {}).walk || []).forEach(w => { for (let i = 0; i < 3 && document.querySelector(`.wkpanel[data-wkp="${w}"]`); i++) WALK_UI.close(w); }); } catch (e) {}
   }
 
   function draw(id, focus) {

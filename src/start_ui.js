@@ -302,7 +302,8 @@
 
   function openTopic(id) {
     const hub = (typeof window !== 'undefined' && window.HUB_UI !== undefined) ? window.HUB_UI : (typeof HUB_UI !== 'undefined' ? HUB_UI : null);
-    if (hub && typeof hub.open === 'function') return hub.open(id);
+    // the topic page when it opens; otherwise (no page, or a running exam) the quiz of the topic
+    if (hub && typeof hub.open === 'function' && hub.open(id)) return true;
     // the professor and format chips of the topic list stay as the student left them; they are set aside for this call
     const saved = {}; let f = null;
     try { f = FILTER; ['prof', 'tier', 'tag'].forEach(k => { saved[k] = f[k]; f[k] = 'all'; }); } catch (e) { f = null; }
