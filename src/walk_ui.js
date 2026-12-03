@@ -680,14 +680,19 @@ const WALK_UI = (() => {
   function firstWalk() {
     const left = SECS.find(w => WALK_UI.pos(w.id) > 0);
     if (left) return {w: left, why: 'resume'};
+    // only topics of the exam being studied (course.js activeExam); none with a walkthrough: no suggestion
+    let act = null;
+    try { act = parseInt(String(COURSE.activeExam || '').replace(/\D/g, ''), 10) || null; } catch (e) {}
+    const exOf = t => { try { const d = (TOPIC_DECKS || []).find(x => x.id === t.deck); return d && d.exam != null ? d.exam : null; } catch (e) { return null; } };
     for (const t of TOPICS) {
       if (t.optional) continue;
+      if (act != null && exOf(t) !== act) continue;
       const ws = byTopic(t.id); if (!ws.length) continue;
       const pool = poolFor(t.id, null); if (!pool.length) continue;
       const m = masteryOf(pool);
       if (!m.total || m.mastered < m.total) return {w: ws[0], t};
     }
-    return {w: SECS.find(w => w.guide)};
+    return act != null ? null : {w: SECS.find(w => w.guide)};
   }
 
   const base = renderTopics;

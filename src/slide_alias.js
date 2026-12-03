@@ -27,6 +27,15 @@
     ['Lam_OralDisorders_handout', 'Dr. Lam: mouth handout'],
     ['Lam_OticDisorders_slides', 'Dr. Lam: ear'],
     ['Lam_OticDisorders_handout', 'Dr. Lam: ear handout'],
+    ['CoughColdAllergyFever2026Students', 'Dr. Smith: cough, cold, allergy, fever'],
+    ['f26DEENTACCFlu-FPImc', 'Dr. Sikazwe: allergy, cough, cold, flu, fever and pain chemistry'],
+    ['Lam_AllergicRhinitis_slides', 'Dr. Lam: allergic rhinitis deck'],
+    ['Lam_AllergicReaction_MotionSickness_slides', 'Dr. Lam: allergic reactions and motion sickness deck'],
+    ['Lam_CoughColdFever_slides', 'Dr. Lam: cough, cold and fever deck'],
+    ['AllergicRhinitis', 'Dr. Lam: allergic rhinitis handout'],
+    ['Lam_AllergicReactions_MotionSickness', 'Dr. Lam: allergic reactions and motion sickness handout'],
+    ['Cough_Cold_Fever', 'Dr. Lam: cough, cold and fever handout'],
+    ['Lam_AR_InitialRegimen_updated', 'Dr. Lam: updated allergic rhinitis regimen'],
     ['DrugChart_Ophthalmics', 'the eye drug chart'],
     ['DrugChart_Dermatology', 'the skin drug chart']
   ];
@@ -35,6 +44,9 @@
   if (!Array.isArray(SLIDES.names)) SLIDES.names = [];
   var byStem = {};
   Object.keys(SLIDES.decks).forEach(function (id) { (SLIDES.decks[id].files || []).forEach(function (f) { byStem[f.replace(/\.(pdf|docx)$/i, '').toLowerCase()] = id; }); });
+  // Dr. Lam's Exam 4 handouts (SLIDES.names rows with deck 'handout'): their friendly name is a handout name too, so a page
+  // cited after it stays text when the line is linked again after clean_ui.js has renamed the file
+  SLIDES.names.forEach(function (r) { if (r[1] === 'handout' && /\.(pdf|docx)$/i.test(r[0])) byStem[r[0].replace(/\.(pdf|docx)$/i, '').toLowerCase()] = 'handout'; });
   var have = {}; SLIDES.names.forEach(function (r) { have[r[0]] = 1; });
-  NAMES.forEach(function (d) { var id = byStem[d[0].toLowerCase()]; if (id && !have[d[1]]) { SLIDES.names.push([d[1], id, true]); have[d[1]] = 1; } });
+  NAMES.forEach(function (d) { var id = byStem[d[0].toLowerCase()]; if (id && !have[d[1]]) { SLIDES.names.push([d[1], id, id !== 'handout']); have[d[1]] = 1; } });
 })();

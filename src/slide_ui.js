@@ -183,6 +183,20 @@ const SLIDE_UI = (() => {
        decks:   the decks the line names itself, in order */
     function scan(text, ctx){
       ctx = ctx || {};
+      /* a number does not run on into the next element's text: "Slide 41" in one element and "5–6 membered ring" in the
+         next are read as "Slide 41" (an invisible separator is put between them for the scan, and the offsets mapped back) */
+      const glue = (ctx.breaks || []).filter(i => i > 0 && i < text.length && /\d/.test(text[i - 1]) && /[\d\u2013\u2014\u2011-]/.test(text[i])).sort((a, b) => a - b);
+      if (glue.length) {
+        let t2 = '', at = 0;
+        glue.forEach(g => { t2 += text.slice(at, g) + '\u2063'; at = g; });
+        t2 += text.slice(at);
+        const back = o => { let k = 0; while (k < glue.length && glue[k] + k < o) k++; return o - k; };
+        const fwd = b => b + glue.filter(g => g <= b).length;
+        const r = scan(t2, Object.assign({}, ctx, {breaks: (ctx.breaks || []).map(fwd)}));
+        r.links.forEach(l => { l.s = back(l.s); l.e = back(l.e); l.alt = back(l.alt); });
+        r.refused.forEach(x => { x.s = back(x.s); x.e = back(x.e); x.raw = x.raw.replace(/\u2063/g, ''); });
+        return r;
+      }
       const cand = [], links = [], refused = [], named = [], ctxDecks = ctx.decks || [], files = [];
       const brk = ctx.breaks || [], cut = i => brk.indexOf(i) >= 0;      // a new element's text starts here: a word start
       let m;
@@ -237,7 +251,11 @@ const SLIDE_UI = (() => {
       kept.forEach(c => {
         const raw = text.slice(c.s, c.e), before = text.slice(Math.max(0, c.s - 60), c.s);
         let deck = c.deck, printed = false, why = '';
-        if (deck === 'sun?') {
+        if (deck === 'handout') {
+          // a name of one of Dr. Lam's handouts (SLIDES.names deck 'handout'): its "slide N" or "page N" is a page of the
+          // handout, not of a slide deck, so it stays text; it is not a deck named in the sentence, so nothing carries from it
+          why = 'a page of a handout, not of a slide deck'; deck = null;
+        } else if (deck === 'sun?') {
           deck = sunDeck(text, c.s, c.e, ctx);
           if (!deck) why = 'two decks are called Sun (Dr. Smith, Dr. Patel) and nothing here says which';
         } else if (deck === null) {
@@ -249,6 +267,9 @@ const SLIDE_UI = (() => {
           if (!prof) prof = (PROF_AFTER.exec(text.slice(c.e)) || [])[1] || null;
           const adjacent = !!prof;
           if (c.page && !printed && (ctx.chart || NOT_DECK.test(before) || (!adjacent && otherSource(c.s)))) why = 'a page of the chart, the syllabus, a reading or a textbook, not of a slide deck';
+          // "(…slides.pdf slide 90; the handout, slide 22)": a bare number right after the word "handout" is a page of one
+          // of Dr. Lam's handouts, not of a deck (2026-12-02)
+          else if (!adjacent && /\bhandouts?,?\s*$/i.test(before)) { why = 'a page of a handout, not of a slide deck'; c.deck = 'handout'; }
           else {
             // where the place declares several decks: the one professor named in this sentence, else the block's own
             if (!prof && ctxDecks.length > 1) {
@@ -275,7 +296,7 @@ const SLIDE_UI = (() => {
             if (deck && printed && D[deck].unit !== 'Page') { why = 'a printed slide number outside Dr. Sikazwe’s deck'; deck = null; }
           }
         }
-        if (!deck) { refused.push({s: c.s, e: c.e, raw, why}); return; }
+        if (!deck) { refused.push(c.deck === 'handout' ? {s: c.s, e: c.e, raw, why, handout: true} : {s: c.s, e: c.e, raw, why}); return; }
         if (c.pri <= 1) { explicit.push({s: c.s, e: c.e, deck}); if (named.indexOf(deck) < 0) named.push(deck); }
         items(c.list, c.ls).forEach((it, i) => {
           let n = 0;
@@ -301,7 +322,10 @@ const SLIDE_UI = (() => {
     }
     /* the place of a question: the deck its source line names first, and its professor's sun deck */
     function questionCtx(cite){
-      const d = scan(cite || '', null).decks;
+      const r = scan(cite || '', null), d = r.decks;
+      // a source line that cites one of Dr. Lam's handouts as well: a bare "slide N" in the explanation may be a page of
+      // the handout or a slide of the deck, so the place declares no deck (a citation that names its deck is still linked)
+      if (r.refused.some(x => x.handout)) return {decks: [], handout: true};
       return d.length ? {decks: [d[0]], sun: SUN[D[d[0]].prof] || null} : {decks: []};
     }
     const file = (deck, page) => S.dir + '/' + deck + '/' + (page < 10 ? '0' : '') + page + '.' + S.ext;
@@ -325,6 +349,31 @@ const SLIDE_UI = (() => {
 
   /* Reference, Tell apart, Guides, Atlas: an enclosing element with a row in SLIDES.sections (a
      guide section, an Atlas board), else the heading above */
+  /* a structure strip's cell: which deck its structure is from. The cell carries the Atlas drawing, whose
+     aria-label is the item's name, and the first sentence of the item's note (views.js cmpStrip); the item's
+     meta.deck (DPAW, OOO, ACCF) is a name in SLIDES.names. A name drawn on boards of two decks (salicylic acid:
+     DPAW and ACCF) is told apart by the note, else by the question's own deck. */
+  let stripMap = null;
+  function stripDeck(cell, own){
+    if (!cell || typeof ATLAS === 'undefined' || !ATLAS.boards || !ATLAS.FG) return null;
+    if (!stripMap) {
+      stripMap = {};
+      const idOf = s => { const n = (SLIDES.names || []).find(r => r[0] === s); return n && D[n[1]] ? n[1] : null; };
+      const dec = document.createElement('textarea');
+      const first = t => { const plain = String(t || '').replace(/<[^>]+>/g, ''), stop = plain.search(/[.!?]/); dec.innerHTML = stop > 0 ? plain.slice(0, stop + 1) : plain; return dec.value.trim(); };
+      ATLAS.boards.forEach(b => (b.sections || []).forEach(sec => (sec.items || []).forEach(it => {
+        const m = /aria-label="([^"]*)"/.exec(ATLAS.FG[it.plain] || ''), d = it.meta && idOf(it.meta.deck);
+        if (m && d) (stripMap[m[1]] = stripMap[m[1]] || []).push({d, tell: first(it.t)});
+      })));
+    }
+    const svg = cell.querySelector('.cmpfig svg[aria-label]'), c = svg ? stripMap[svg.getAttribute('aria-label')] : null;
+    if (!c || !c.length) return null;
+    const ds = [...new Set(c.map(x => x.d))];
+    if (ds.length === 1) return ds[0];
+    const note = cell.querySelector('figcaption span'), byNote = note ? c.filter(x => x.tell === note.textContent.trim()) : [];
+    if (byNote.length && new Set(byNote.map(x => x.d)).size === 1) return byNote[0].d;
+    return ds.find(d => (own || []).indexOf(d) >= 0) || ds[0];
+  }
   function sectionCtx(el, view){
     let r;
     for (let a = el; a && a !== view && !r; a = a.parentElement) if (a.id) r = P.sectionDeck(a.id);
@@ -460,9 +509,13 @@ const SLIDE_UI = (() => {
     const ctx = Object.assign({decks: []}, ctxOf(unit) || {});
     if (breaks.length) ctx.breaks = breaks;
     // a structure strip in an explanation ("The structures side by side"): its captions are the Atlas notes, which
-    // cite Dr. Sikazwe's deck whatever deck the question is filed under (the row "at-", as on the Atlas tab)
+    // cite the Sikazwe deck the structure is drawn from (DPAW, OOO or ACCF), whatever deck the question is filed under
     const strip = !!unit.closest('.cmpcell');
-    if (strip) { const at = P.sectionDeck('at-') || {decks: []}; ctx.decks = at.decks; ctx.sun = at.sun || null; ctx.prof = null; }
+    if (strip) {
+      // the deck of the structure in this cell (the Atlas item's deck: DPAW, OOO or ACCF), else the row "at-"
+      const at = P.sectionDeck('at-') || {decks: []}, d = stripDeck(unit.closest('.cmpcell'), ctx.decks);
+      ctx.decks = d ? [d] : at.decks; ctx.sun = at.sun || null; ctx.prof = null;
+    }
     // a figure caption: the one deck it names; a table cell: the one deck its column heading names
     const cap = strip ? null : unit.closest('figcaption');
     if (cap) { const d = P.decksNamed(txt(cap)); if (d.length === 1) ctx.decks = d; }

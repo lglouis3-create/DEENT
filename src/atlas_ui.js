@@ -39,7 +39,9 @@ const ATLAS_DECKS = {
   DPAW: {short: 'DPAW', label: 'DPAW deck (Dr. Sikazwe, dermatology)', fold: 'Dr. Sikazwe\'s dermatology deck',
          assignedNote: 'slides 7-9, 12, 15-22, 24-33, 42-54, 60-65 (list of 11/06)'},
   OOO: {short: 'OOO', label: 'Otic/Oral/Ophthalmic deck (Dr. Sikazwe)', fold: 'Dr. Sikazwe\'s ear, mouth and eye deck',
-        assignedNote: 'slides 5-8, 15-21, 27-31, 33-48 (readings emailed 11/20)'}
+        assignedNote: 'slides 5-8, 15-21, 27-31, 33-48 (readings emailed 11/20)'},
+  ACCF: {short: 'ACCF', label: 'Allergy/Cough/Cold/Flu/Fever/Pain deck (Dr. Sikazwe)', fold: 'Dr. Sikazwe\'s allergy, cough, cold, flu, fever and pain deck',
+         assignedNote: 'no assigned-page list received for Exam 4'}
 };
 const ATLAS_UI = (() => {
   const RNG = '@?\\d+(?:[–-]@?\\d+)?';
@@ -397,7 +399,7 @@ const ATLAS_UI = (() => {
     const refBtn = el('button', 'chip'), shBtn = el('button', 'chip');
     refBtn.type = shBtn.type = 'button';
     const nRef = tiles.filter(t => t.classList.contains('is-ref')).length;
-    const legend = el('p', 'atlegend', 'Each tile\'s label gives its deck, slide number and exam (OOO is the otic, oral and ophthalmic deck, DPAW the dermatology deck); Exam 2 has no structures taught. ' +
+    const legend = el('p', 'atlegend', 'Each tile\'s label gives its deck, slide number and exam (DPAW is the dermatology deck, OOO the otic, oral and ophthalmic deck, ACCF the allergy, cough, cold, flu, fever and pain deck); Exam 2 has no structures taught. ' +
       '<b>Core</b>: taught or emphasized; study the structure. ' +
       '<b>Reference only</b>: shown to illustrate a concept; hidden by default, the concept stays examinable. ' +
       '<b>Needs verification</b>: on a slide but not confirmed as taught; kept out of questions.');

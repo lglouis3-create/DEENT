@@ -42,7 +42,7 @@ mk('LCC-001','lc-diff','table','tell',['case','exam-style'],'c1-ill',
  ['The common cold','A sore throat that comes first, sneezing (++) and a gradual start fit the common cold (slides 4-5).'],
  ['Allergic rhinitis','Allergic rhinitis has no sore throat and starts abruptly (slides 4-5).'],
  ['Influenza (the flu)','Influenza has no sneezing and starts abruptly (slide 4).'],
- ['A COVID-19 infection','COVID-19 has no sneezing (slide 4).']],
+ ['A COVID-19 infection','COVID-19 does not cause sneezing, so it does not fit this sneezing cold with a sore-throat onset (slide 4).']],
  'Sore throat first, sneezing ++ and a gradual start: the common cold. Sneezing is absent in influenza and COVID-19; sore throat is absent in allergic rhinitis.', 'slides 4-5; T@30182 12/02'),
 
 mk('LCC-002','lc-diff','coldx','counsel',['case','exam-style'],'c1-self',
@@ -72,16 +72,16 @@ mk('LCC-004','lc-diff','coldx','counsel',['case','exam-style','two-facts'],'c2-s
 mk('LCC-005','lc-collect','cls','epi',['case','exam-style'],'c3-cls',
  C3 + ' How is her cough classified?', [
  ['Chronic (over 8 weeks)','Slide 4: chronic is over 8 weeks; 9 weeks qualifies, and slide 4 says to ask about ACE inhibitors such as ramipril.'],
- ['Subacute (3 to 8 weeks)','Subacute ends at 8 weeks (slide 4).'],
- ['Acute (under 3 weeks)','Acute is under 3 weeks (slide 4).'],
+ ['Subacute (3 to 8 weeks)','A subacute cough is 3 to 8 weeks; a 9-week cough is past that, making it chronic (slide 4).'],
+ ['Acute (under 3 weeks)','An acute cough is under 3 weeks; a 9-week cough is chronic (slide 4).'],
  ['Post-infectious (3 to 8 weeks)','The post-infectious cough is the subacute group, 3-8 weeks (slide 4).']],
  'Acute under 3 weeks, subacute 3-8 weeks (often post-infectious), chronic over 8 weeks; for chronic cough ask about ACE inhibitors (lisinopril, ramipril, benazepril).', 'slide 4'),
 
 mk('LCC-006','lc-diff','coughx','counsel',['case','exam-style','two-facts'],'c3-refer',
  C3 + ' What is the right step?', [
  ['Refer her to a provider','Slide 6 excludes a cough that does not subside after 2-3 weeks, and slide 17 refers a cough not resolved by 3 weeks.'],
- ['Self-care with dextromethorphan','Her cough is past 2-3 weeks, so self-care is excluded (slide 6).'],
- ['Self-care with guaifenesin','Her cough is past 2-3 weeks, so self-care is excluded (slide 6).'],
+ ['Self-care with dextromethorphan','A cough past 2 to 3 weeks excludes self-care, so dextromethorphan is not appropriate; she is referred (slide 6).'],
+ ['Self-care with guaifenesin','A cough past 2 to 3 weeks excludes self-care, so guaifenesin is not appropriate; she is referred (slide 6).'],
  ['Self-care with honey and fluids','Non-drug care does not lift the 2-3 week exclusion (slide 6).']],
  'A cough that does not subside after 2-3 weeks excludes self-care; a chronic cough also raises the question of an ACE inhibitor.', 'slides 4, 6, 17; T@29809 12/02'),
 
@@ -89,8 +89,8 @@ mk('LCC-007','lc-decon','case','case',['case','exam-style','two-facts'],'c4-prod
  C4 + ' Which product is the best choice for him?', [
  ['Oxymetazoline nasal spray','It acts locally with minimal systemic absorption (slide 10); his BPH argues against both oral choices (slides 9, 11).'],
  ['Oral pseudoephedrine tablets','Pseudoephedrine worsens BPH symptoms and is used with caution in BPH (slide 9).'],
- ['Diphenhydramine','First-generation antihistamines are contraindicated in symptomatic BPH (slide 11).'],
- ['Chlorpheniramine','First-generation antihistamines are contraindicated in symptomatic BPH (slide 11).']],
+ ['Diphenhydramine','Diphenhydramine is a first-generation antihistamine contraindicated in symptomatic BPH, so it does not fit this man (slide 11).'],
+ ['Chlorpheniramine','Chlorpheniramine is a first-generation antihistamine contraindicated in symptomatic BPH, so it does not fit this man (slide 11).']],
  'BPH: pseudoephedrine worsens it (caution); a first-generation antihistamine is contraindicated if it is symptomatic; an intranasal decongestant avoids both.', 'slides 9-11'),
 
 mk('LCC-008','lc-decon','pse','adverse',['case','exam-style'],'c4-why',
@@ -121,7 +121,7 @@ mk('LCC-011','lc-collect','pres','tell',['case','exam-style'],'c6-type',
  C6 + ' How is his cough classified?', [
  ['Productive and acute','Wet and chesty with mucus is productive (slide 3); 5 days is under 3 weeks, so acute (slide 4).'],
  ['Nonproductive and acute','A nonproductive cough is dry and hacking (slide 3).'],
- ['Productive and subacute','Subacute starts at 3 weeks (slide 4).'],
+ ['Productive and subacute','A subacute cough starts at 3 weeks; a 5-day cold cough is acute, not subacute (slide 4).'],
  ['Nonproductive and chronic','It is wet, and chronic is over 8 weeks (slides 3-4).']],
  'Productive: wet, chest, with or without sputum. Nonproductive: dry, hacking. Acute: under 3 weeks.', 'slides 3-4'),
 
@@ -129,14 +129,14 @@ mk('LCC-012','lc-cough-rx','oral','class',['case','exam-style'],'c6-dm',
  C6 + ' What is the best reply about dextromethorphan?', [
  ['Not advised: it clears mucus','Slide 12: oral antitussives are not recommended for an acute cough from a cold; the body is clearing secretions.'],
  ['Recommended to suppress the cough','Antitussives suppress a nonproductive cough; his is productive (slide 12).'],
- ['Recommended with guaifenesin','Slide 14: avoid guaifenesin with dextromethorphan; opposing mechanisms.'],
+ ['Recommended with guaifenesin','Guaifenesin and dextromethorphan are avoided together because their mechanisms oppose each other, so the pairing is not recommended (slide 14).'],
  ['Recommended once he is 18 or older','He is old enough to buy it in Texas, but slide 12 advises against it here.']],
  'Oral antitussives: not for an acute cough from a cold; indicated to suppress a nonproductive cough.', 'slides 12, 14'),
 
 mk('LCC-013','lc-fever','refer','counsel',['case','exam-style'],'c7-triage',
  C7 + ' What is the right step?', [
  ['Self-care: non-drug measures first','Axillary over 99 F is a fever (slide 20), but no slide 20 referral sign applies; non-drug measures come first (slide 21).'],
- ['Refer him: any fever under 4 years','Slide 20 gives no such age rule; under 4 is the cough-medicine limit (slide 6).'],
+ ['Refer him: any fever under 4 years','There is no refer-any-fever-under-4 rule; under 4 years is the cough-medicine age limit, not a fever referral age (slides 6 and 20).'],
  ['Refer him: axillary fever over 99 F','Over 99 F makes it a fever (slide 20); it is not a referral criterion.'],
  ['Refer him: rectal reading needed first','Rectal is typical only for infants; readings vary by site (slide 19).']],
  'Fever triage in a child: rectal 104 F or more (over 3 months), seizure history, rash or spots, refusing drinks, lethargy or irritability, vomiting, stiff neck.', 'slides 19-21'),
@@ -160,7 +160,7 @@ mk('LCC-015','lc-fever','refer','counsel',['case','exam-style'],'c8-triage',
 mk('LCC-016','lc-fever','goals','epi',['case','exam-style'],'c8-aap',
  C8 + ' Her father asks about giving antipyretics on a schedule to prevent another seizure. What is correct?', [
  ['The AAP does not recommend it','Slide 21: antipyretics do not minimize recurrence, and the AAP does not recommend prophylaxis.'],
- ['The AAP recommends it during any fever','Slide 21 says the AAP does not recommend it.'],
+ ['The AAP recommends it during any fever','The AAP does not recommend antipyretic prophylaxis during fever to prevent febrile seizures (slide 21).'],
  ['It is recommended with ibuprofen only','No antipyretic is recommended as prophylaxis (slide 21).'],
  ['It is recommended with an antiepileptic','Prophylaxis with antiepileptics is not recommended either (slide 21).']],
  'Antipyretics ease discomfort but do not lower recurrence; the AAP does not recommend prophylaxis with antipyretics or antiepileptics.', 'slide 21'),
@@ -178,7 +178,7 @@ mk('LCC-018','lc-diff','coldx','counsel',['case','hard'],'steroid-cold',
  'Mr. Patel, 47, takes prednisone every day for rheumatoid arthritis. He has had a runny nose and sneezing for 2 days, with no fever. What is the best action?', [
  ['Refer him: he takes a chronic oral steroid','Slide 5 excludes HIV or chronic immunosuppressant therapy (oral steroids).'],
  ['Self-care: no fever is present','The steroid exclusion applies without a fever (slide 5).'],
- ['Self-care with pseudoephedrine for 3-5 days','His steroid therapy excludes self-care (slide 5).'],
+ ['Self-care with pseudoephedrine for 3-5 days','Daily prednisone (immunosuppression) excludes self-care, so pseudoephedrine for 3 to 5 days is not appropriate; refer him (slide 5).'],
  ['Self-care: rheumatoid arthritis is not on the list','The steroid he takes is on the list (slide 5).']],
  'Chronic immunosuppressant therapy such as oral steroids, and HIV, exclude self-care of a cold or cough.', 'slides 5-6; T@33930 12/02'),
 
@@ -186,7 +186,7 @@ mk('LCC-019','lc-diff','coughx','counsel',['case','hard','two-facts'],'tb-cough'
  'Ms. Ortiz, 39, has had a cough for 10 days. She mentions night sweats and has lost weight without trying. She cared for a relative with TB last year. What is the best action?', [
  ['Refer her: concern for tuberculosis','Slide 6 excludes concern for TB: TB exposure, unintentional weight loss, night sweats.'],
  ['Self-care: the cough is still acute','Under 3 weeks is acute (slide 4), but the TB signs exclude self-care (slide 6).'],
- ['Self-care with guaifenesin and water','The TB signs exclude self-care (slide 6).'],
+ ['Self-care with guaifenesin and water','Night sweats and weight loss are TB warning signs that exclude self-care, so guaifenesin and water is not appropriate; refer her (slide 6).'],
  ['Self-care, recheck the cough in 3 weeks','The TB signs exclude self-care now (slide 6).']],
  'Cough exclusions include concern for TB: TB exposure, unintentional weight loss, night sweats.', 'slides 4, 6'),
 
@@ -195,14 +195,14 @@ mk('LCC-020','lc-nondrug','cough','counsel',['case','hard'],'honey-child',
  ['A spoon of honey','Honey is safe over 1 year and is as effective as dextromethorphan for cough in children (slide 7).'],
  ['Codeine syrup at bedtime','Codeine cannot be used under 18 (slide 14).'],
  ['Benzonatate capsules at bedtime','Benzonatate is for children 10 years and older (slide 12).'],
- ['A warm-mist vaporizer at bedtime','Slide 7 prefers cool mist: fewer bacteria grow at cooler temperatures.']],
+ ['A warm-mist vaporizer at bedtime','Cool mist is preferred over warm mist, because fewer bacteria grow at cooler temperatures (slide 7).']],
  'Honey: avoid under 1 year (infant botulism); better than placebo and as effective as dextromethorphan in children. Cool mist is preferred. In lecture (12/02) she said honey did better than OTC cough products in children.', 'slides 7, 12, 14; T@40263 12/02'),
 
 mk('LCC-021','lc-cough-rx','dm','counsel',['case','hard'],'tx-age',
  'A 16-year-old with a dry, hacking cough from a cold comes alone to buy Delsym at a pharmacy in Texas. What is correct?', [
  ['No: in Texas the buyer must be 18','Slide 13: dextromethorphan is OTC, but the buyer must be 18 in Texas.'],
- ['He can buy it: it is OTC with no limit','Slide 13 sets an age of 18 to buy it in Texas.'],
- ['He needs a prescription: it is Rx only','Dextromethorphan is OTC (slide 13).'],
+ ['He can buy it: it is OTC with no limit','Dextromethorphan (Delsym) has an 18-year purchase age in Texas, so a 16-year-old cannot buy it (slide 13).'],
+ ['He needs a prescription: it is Rx only','Dextromethorphan is OTC, not prescription only, but the Texas purchase age is 18 (slide 13).'],
  ['He can buy it if under 9 g a month','The gram limit is for pseudoephedrine (slide 9).']],
  'Dextromethorphan (Delsym): OTC, must be 18 to buy in Texas; codeine is not OTC in Texas.', 'slides 9, 13'),
 
@@ -211,7 +211,7 @@ mk('LCC-022','lc-cough-rx','codeine','counsel',['case','hard'],'codeine-teen',
  ['Not for him: he is under 18','AC means codeine (slide 16), which cannot be used in children under 18 (slide 14).'],
  ['Fine: it is OTC in Texas for teenagers','Codeine is not OTC in Texas (slide 13).'],
  ['Fine at half the adult dose','Codeine cannot be used under 18 at any dose (slide 14).'],
- ['Fine: AC stands for an antihistamine','AC means contains codeine (slide 16).']],
+ ['Fine: AC stands for an antihistamine','"AC" means the product contains codeine, not an antihistamine, so guaifenesin AC is not fine for the boy (slide 16).']],
  'AC = contains codeine; codeine: not OTC in Texas, Schedule V, boxed warning, not under 18.', 'slides 13-14, 16'),
 
 mk('LCC-023','lc-counsel','names','adverse',['case','hard','two-facts'],'dm-ssri',
@@ -234,47 +234,47 @@ mk('LCC-025','lc-cough-rx','natural','counsel',['case','hard'],'zinc-use',
  'A patient with a cold that began 12 hours ago asks how to use zinc. Which advice is correct?', [
  ['Oral zinc every 2-4 hours, from now','Slide 15: oral zinc started within 24 hours of onset, taken every 2-4 hours.'],
  ['Zinc nasal spray, twice a day','The nasal spray was removed from the market: anosmia (slide 15).'],
- ['Oral zinc once daily, started after 3 days','Slide 15 starts it within 24 hours, every 2-4 hours.'],
- ['Zinc is proven to stop viral replication','Slide 15 calls it theory, from in vitro studies.']],
+ ['Oral zinc once daily, started after 3 days','Oral zinc is started within 24 hours of onset and taken every 2 to 4 hours, not once daily after 3 days (slide 15).'],
+ ['Zinc is proven to stop viral replication','Zinc\'s effect on viral replication is theory from in vitro studies, not proven (slide 15).']],
  'Zinc: oral, started within 24 hours, every 2-4 hours; nausea, GI upset, bitter taste; nasal spray removed (anosmia).', 'slide 15'),
 
 mk('LCC-026','lc-cough-rx','natural','adverse',['case','hard'],'echinacea-asthma',
  'Ms. Grant has a history of asthma and is not sick now. She wants echinacea to prevent colds this winter. What is correct?', [
  ['Avoid echinacea with a history of asthma','Slide 15: avoid echinacea in those with a history of asthma.'],
  ['Echinacea is safe; its only effect is mild GI upset','Mild GI discomfort is common, but asthma history is a reason to avoid it (slide 15).'],
- ['Echinacea is proven to prevent every cold','Slide 15 gives only some data for prevention.'],
+ ['Echinacea is proven to prevent every cold','Echinacea has only some prevention data, so it is not proven to prevent every cold, and it is avoided with asthma (slide 15).'],
  ['Echinacea is fine if taken with vitamin C','Combining products does not change the asthma warning (slide 15).']],
  'Echinacea: some data for prevention and treatment; avoid with a history of asthma; mild GI discomfort.', 'slide 15'),
 
 mk('LCC-027','lc-fever-rx','nondrug','counsel',['case','hard'],'sponge-child',
  'A mother plans to sponge her 4-year-old with rubbing alcohol for an oral temperature of 101.8 F. Which advice is correct?', [
  ['Avoid it; use fluids and light clothes','Slide 21: sponging with a hydroalcoholic solution risks skin absorption; fluids, light clothing and a 68 F room are advised.'],
- ['Sponging is fine because he is over 2 years','Slide 21 does not recommend sponging under 104 F; it causes shivering.'],
+ ['Sponging is fine because he is over 2 years','Sponging is not recommended below 104 F because it induces shivering, even in a child over 2 (slide 21).'],
  ['An ice bath works faster than sponging','Ice baths are also not recommended (slide 21).'],
- ['Add blankets so he sweats out the fever','Slide 21 says to remove blankets.']],
+ ['Add blankets so he sweats out the fever','Blankets should be removed, not added; extra blankets do not sweat out a fever (slide 21).']],
  'Fever non-drug care: fluids (Pedialyte over sugary drinks), light clothing, remove blankets, room at 68 F; no sponging under 104 F, no ice or alcohol.', 'slide 21'),
 
 mk('LCC-028','lc-decon','pse','adverse',['case','hard'],'pse-night',
  'Mr. Reed takes pseudoephedrine 60 mg every 4-6 hours, with his last dose at 10 p.m., and now cannot sleep. Which advice fits?', [
  ['Take the doses earlier in the day','Slide 9: insomnia is a CNS effect; take it in the morning.'],
- ['Add diphenhydramine at bedtime','Slide 9 advises morning dosing for the insomnia, not a second drug.'],
- ['Double the evening dose to finish sooner','A higher dose adds stimulation (slide 9).'],
+ ['Add diphenhydramine at bedtime','Pseudoephedrine insomnia is managed by morning dosing, not by adding diphenhydramine at bedtime (slide 9).'],
+ ['Double the evening dose to finish sooner','Doubling the evening dose adds CNS stimulation; morning dosing is the fix for the insomnia (slide 9).'],
  ['Continue it nightly for 3 more weeks','Pseudoephedrine is limited to 3-5 days (slide 9), max 5 days on her slide deck (Lam_CoughColdFever_slides.pdf slide 30).']],
  'Pseudoephedrine CNS stimulation: restlessness, insomnia (take in the morning), anxiety, tremors; limit to 3-5 days.', 'slide 9; T@48119 12/02'),
 
 mk('LCC-029','lc-decon','pse','counsel',['case','hard'],'pse-lact',
  'A breastfeeding mother with nasal congestion from a cold asks about pseudoephedrine. What should she be told?', [
  ['It may lower her milk supply','Slide 9: it decreases milk supply (increase hydration), with minimal excretion in milk.'],
- ['It passes into milk in large amounts','Slide 9 says excretion in breast milk is minimal.'],
- ['It is avoided only in the first 6 months','Slide 9 gives no such rule; the 1st-trimester rule is for pregnancy.'],
- ['It increases milk supply','Slide 9 says it decreases milk supply.']],
+ ['It passes into milk in large amounts','Pseudoephedrine is excreted in breast milk only minimally, not in large amounts (slide 9).'],
+ ['It is avoided only in the first 6 months','There is no first-6-months breastfeeding rule; the first-trimester caution is for pregnancy (slide 9).'],
+ ['It increases milk supply','Pseudoephedrine decreases milk supply, it does not increase it (slide 9).']],
  'Pseudoephedrine in lactation: lowers milk supply (increase hydration), minimal excretion; in pregnancy avoid the 1st trimester. In lecture (12/02) she added that some drug reaches the milk, so the infant may be agitated or irritable.', 'slide 9; T@49643 12/02'),
 
 mk('LCC-030','lc-fever-rx','follow','epi',['case','hard','two-facts'],'adult-fever-day',
  'Ms. Kent, 30, has had a fever for 2 days and takes acetaminophen 650 mg every 6 hours. She asks when she should see a provider if the fever continues. What is correct?', [
  ['If it lasts beyond 3 days in all','Slide 23: adults seek care if the fever does not resolve in 3 days.'],
  ['If it has not resolved within 24 hours','24 hours is the limit for children under 2 (slide 23).'],
- ['Only after 2 weeks of fever','Slide 23 gives 3 days for adults.'],
+ ['Only after 2 weeks of fever','Adults are referred when a fever lasts beyond 3 days, not only after 2 weeks (slide 23).'],
  ['Only if her dose exceeds 4 g a day','Her 2.6 g a day is under 4 g (slide 22); the timeframe is 3 days (slide 23).']],
  'Fever follow up: adults 3 days, children under 2 within 24 hours; also signs of severe infection, rash, spots, stiff neck, refusing fluids.', 'slides 22-23'),
 );

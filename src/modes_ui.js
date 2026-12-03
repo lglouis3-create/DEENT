@@ -277,5 +277,12 @@ button.opt.mdx{opacity:.45;text-decoration:line-through;cursor:default}
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
   setTimeout(init, 0);
 
-  window.MODES_UI = {level, counts, get mode() { load(); return MODE; }, setMode, CHALLENGE: CHALLENGE.slice()};
+  // a topic page's own question set (hub_ui startSet, built with drillList): the Learn helpers (hints, mix-ups, summary) apply to it too
+  function attach(list) {
+    if (!learn() || typeof Q === 'undefined' || !Q || !list || !list.length) return false;
+    Q.lm = {full: list.slice(), all: true, noFoundation: false, hint: {}, tally: [], counted: {}};
+    try { renderQuiz(); } catch (e) { console.error('modes_ui: attach', e); }
+    return true;
+  }
+  window.MODES_UI = {level, counts, get mode() { load(); return MODE; }, setMode, attach, CHALLENGE: CHALLENGE.slice()};
 })();

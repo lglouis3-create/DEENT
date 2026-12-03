@@ -61,17 +61,26 @@ const QUESTIONS = g('QUESTIONS'), DZ = g('DZ'), DL = g('DRUGLIST'), ATLAS = g('A
 
 console.log('\n=== slide_data.js and the files it points to ===');
 check(!!P && typeof P.scan === 'function' && Object.keys(UI).length === 1, 'slide_ui.js gives only its parser where there is no DOM');
-check(files.indexOf('slide_data.js') >= 0 && files.indexOf('slide_ui.js') === files.indexOf('slide_data.js') + 1 && files.indexOf('slide_data.js') > files.indexOf('dz_ui.js'),
-  'course.js `files` lists slide_data.js then slide_ui.js, after dz_ui.js');
+// slide_alias.js (the friendly deck names clean_ui.js shows, added to SLIDES.names) may stand between the two
+check(files.indexOf('slide_data.js') >= 0 && files.slice(files.indexOf('slide_data.js') + 1, files.indexOf('slide_ui.js')).every(f => f === 'slide_alias.js') &&
+  files.indexOf('slide_ui.js') > files.indexOf('slide_data.js') && files.indexOf('slide_data.js') > files.indexOf('dz_ui.js'),
+  'course.js `files` lists slide_data.js then slide_ui.js (slide_alias.js between them), after dz_ui.js');
 const tables = JSON.parse(fs.readFileSync(path.join(SRC, 'slide_tables.json'), 'utf8'));
-check(JSON.stringify(tables.names) === JSON.stringify(S.names) && JSON.stringify(tables.sections) === JSON.stringify(S.sections) && JSON.stringify(tables.notes || []) === JSON.stringify(S.notes || []),
+// slide_alias.js appends the friendly deck names after the table's own rows
+check(JSON.stringify(tables.names) === JSON.stringify(S.names.slice(0, tables.names.length)) && JSON.stringify(tables.sections) === JSON.stringify(S.sections) && JSON.stringify(tables.notes || []) === JSON.stringify(S.notes || []),
   'slide_data.js carries slide_tables.json as it stands (python3 slide_map.py --tables after an edit)');
 const lectures = vm.runInContext('COURSE.lectures', sb);
-const noDeck = lectures.filter(l => !ids.some(id => D[id].files.includes(l.deck)));
-check(!noDeck.length && ids.length === lectures.length, `every deck of course.js \`lectures\` (${lectures.length}) is a deck of slide_data.js (${ids.length})`, noDeck.map(l => l.deck).join(', '));
+// Dr. Lam's Exam 4 lectures are filed under her handouts (course.js), which are not slide decks here: a names row
+// with deck 'handout' names each; her slide decks for those lectures are decks of their own (la, lb, lcf)
+const HANDOUT = new Set((S.names || []).filter(r => r[1] === 'handout').map(r => r[0]));
+const noDeck = lectures.filter(l => !ids.some(id => D[id].files.includes(l.deck)) && !HANDOUT.has(l.deck));
+const lecDecks = new Set(lectures.map(l => l.deck)), unlectured = ids.filter(id => !D[id].files.some(f => lecDecks.has(f)));
+check(!noDeck.length && unlectured.every(id => D[id].prof === 'Lam' && D[id].exam === 4),
+  `every deck of course.js \`lectures\` (${lectures.length}) is a deck of slide_data.js (${ids.length}) or one of Dr. Lam's handouts; a deck with no lecture of its own is one of her Exam 4 slide decks (${unlectured.join(', ')})`,
+  noDeck.map(l => l.deck).concat(unlectured.filter(id => !(D[id].prof === 'Lam' && D[id].exam === 4))).join(', '));
 const profBad = lectures.filter(l => { const id = ids.find(i => D[i].files.includes(l.deck)); return id && (D[id].prof !== l.prof || D[id].exam !== l.exam); });
 check(!profBad.length, 'each deck carries the professor and exam course.js gives it', profBad.map(l => l.deck).join(', '));
-const badName = (S.names || []).filter(r => r[1] !== 'sun?' && !D[r[1]]);
+const badName = (S.names || []).filter(r => r[1] !== 'sun?' && r[1] !== 'handout' && !D[r[1]]);
 const badSec = (S.sections || []).filter(r => (Array.isArray(r[1]) ? r[1] : r[1] === null ? [] : [r[1]]).some(d => !D[d]) || (r[3] && !D[r[3]]));
 const badNote = (S.notes || []).filter(r => !D[r[0]] || !(r[1] >= 1 && r[1] <= D[r[0]].pages) || typeof r[2] !== 'string' || !r[2].trim());
 check(!badName.length && !badSec.length && !badNote.length, `the names (${S.names.length}), sections (${S.sections.length}) and notes (${(S.notes || []).length}) tables name only decks and pages that exist`, badName.concat(badSec, badNote).map(r => r[0]).join(', '));
@@ -99,7 +108,7 @@ check(!noImg.length, `every clean page has its image in ${S.dir}/ (${count} imag
 const extra = [];
 if (fs.existsSync(path.join(ROOT, S.dir))) for (const d of fs.readdirSync(path.join(ROOT, S.dir))) {
   if (!D[d]) { extra.push(d + '/'); continue; }
-  for (const f of fs.readdirSync(path.join(ROOT, S.dir, d))) { const m = /^(\d\d)\.(\w+)$/.exec(f); if (!m || m[2] !== S.ext || +m[1] < 1 || +m[1] > D[d].pages) extra.push(d + '/' + f); }
+  for (const f of fs.readdirSync(path.join(ROOT, S.dir, d))) { const m = /^(\d\d+)\.(\w+)$/.exec(f);  /* a deck past 99 pages (lcf, 101) has three-digit names */ if (!m || m[2] !== S.ext || +m[1] < 1 || +m[1] > D[d].pages) extra.push(d + '/' + f); }
 }
 check(!extra.length, `${S.dir}/ holds nothing but those images`, extra.slice(0, 12).join(', '));
 const dzCards = DZ ? DZ.cards.map(c => c.id) : [];
@@ -209,8 +218,12 @@ const cmpNames = q => {
 const fgTell = k => { const it = ATLAS && ATLAS.item ? ATLAS.item(k) : null; if (!it) return ''; const plain = String(it.t).replace(/<[^>]+>/g, ''), stop = plain.search(/[.!?]/); return decode(stop > 0 ? plain.slice(0, stop + 1) : plain); };
 const fgName = k => { const it = ATLAS && ATLAS.item ? ATLAS.item(k) : null; return it ? decode(String(it.n).replace(/<[^>]+>/g, '')) : ''; };
 // a caption is the group's name (<b>, may cite a slide: "distractor on slide 68") and the note: both are read
-const stripOf = q => { const names = cmpNames(q); return names.length < 2 ? [] : names.reduce((a, k) => a.concat([fgName(k), fgTell(k)]), []); };
 const atlasRow = P.sectionDeck('at-') || {decks: []}, atlasCtx = {decks: atlasRow.decks, sun: atlasRow.sun || null};
+// a strip cell's deck is its structure's deck: the Atlas item's meta.deck (DPAW, OOO, ACCF), a name in SLIDES.names;
+// slide_ui.js stripDeck finds the item from the cell (its drawing's name and its note)
+const atlasIdOf = s => { const n = S.names.find(r => r[0] === s); return n && D[n[1]] ? n[1] : null; };
+const stripCtx = k => { const it = ATLAS && ATLAS.item ? ATLAS.item(k) : null, d = it && it.meta && atlasIdOf(it.meta.deck);
+  return d ? {decks: [d], sun: atlasCtx.sun} : atlasCtx; };
 
 /* questions: the source line, then what the page shows with it after the answer; the place is
    the deck the source line names first */
@@ -224,10 +237,13 @@ for (const q of QUESTIONS) {
   (q.pairs || []).forEach((p, i) => add('Question explanation', q.id + ' pair ' + (i + 1), p.why, ctx, {kind: 'pair', key: q.id}));
   // the structure strip of an answered multiple-choice question ("The structures side by side"): its captions
   // are the Atlas notes, so their place is the Atlas's (the row "at-"), whatever deck the question is filed under
-  if (!q.type && q.teach) stripOf(q).forEach((t, i) => add('Question explanation', q.id + ' structure ' + (i + 1), t, atlasCtx, {kind: 'strip', key: q.id}));
+  if (!q.type && q.teach) { const ks = cmpNames(q); if (ks.length >= 2) ks.forEach((k, j) => [fgName(k), fgTell(k)].forEach((t, h) =>
+    add('Question explanation', q.id + ' structure ' + (2 * j + h + 1), t, stripCtx(k), {kind: 'strip', key: q.id}))); }
 }
-const qNoDeck = QUESTIONS.filter(q => !ctxOfQ[q.id].decks.length);
-check(!qNoDeck.length, `every question's source line names a deck the parser reads (${QUESTIONS.length} questions)`, qNoDeck.slice(0, 10).map(q => q.id + ': ' + q.cite).join(' | '));
+// a source line that cites one of Dr. Lam's handouts declares no deck (a bare number could be either); counted, not a failure
+const qNoDeck = QUESTIONS.filter(q => !ctxOfQ[q.id].decks.length && !ctxOfQ[q.id].handout);
+const qHandout = QUESTIONS.filter(q => ctxOfQ[q.id].handout);
+check(!qNoDeck.length, `every question's source line names a deck the parser reads, or one of Dr. Lam's handouts (${QUESTIONS.length} questions; ${qHandout.length} cite a handout and declare no deck)`, qNoDeck.slice(0, 10).map(q => q.id + ': ' + q.cite).join(' | '));
 const lecOf = q => { const f = lectures.find(l => (q.cite || '').includes(l.deck)); return f ? ids.find(i => D[i].files.includes(f.deck)) : null; };
 const qOther = QUESTIONS.filter(q => ctxOfQ[q.id].decks.length && lecOf(q) && ctxOfQ[q.id].decks[0] !== lecOf(q));
 check(!qOther.length, 'the deck the parser takes for a question is the deck the engine files it under', qOther.slice(0, 8).map(q => q.id).join(', '));
@@ -385,17 +401,18 @@ if (DL) {
   // the targets it reads from Reference "Drug targets": their chips carry the row's cite
   try { const T = DL.parseTargets(g('REFERENCE_HTML')); Object.entries(T).forEach(([id, t]) => (t.parts || []).forEach(p => add('Drug list', id + ' source chip', chip(p), {decks: [], chart: true}))); } catch (e) {}
 }
-/* Atlas: every board is Dr. Sikazwe's deck (the row "at-"); the page builds the tile lines from
+/* Atlas: every board is one of Dr. Sikazwe's decks (rows "at-c-" OOO, "at-k-" ACCF, "at-" DPAW); the page builds the tile lines from
    these fields, so this pass reads the fields and slide_test.js reads the tiles themselves */
 if (ATLAS) {
-  const at = P.sectionDeck('at-x') || {decks: []}, ctx = {decks: at.decks, sun: at.sun};
+  // each board takes its own row: at-c- (OOO), at-k- (ACCF), else at- (DPAW)
+  const ctxOfBoard = b => { const at = P.sectionDeck('at-' + (b.id || 'x')) || {decks: []}; return {decks: at.decks, sun: at.sun}; };
   const skipKey = /^(svg|smiles|mol|path|d|img|key|id|k)$/i;
-  const walk = (v, w) => {
+  const walk = (v, w, ctx) => {
     if (typeof v === 'string') { if (!/<svg|<path|^M[\d .,-]+/.test(v)) add('Atlas', w, v, ctx); }
-    else if (Array.isArray(v)) v.forEach(x => walk(x, w));
-    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (!skipKey.test(k) && typeof x !== 'function') walk(x, w);
+    else if (Array.isArray(v)) v.forEach(x => walk(x, w, ctx));
+    else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) if (!skipKey.test(k) && typeof x !== 'function') walk(x, w, ctx);
   };
-  (ATLAS.boards || []).forEach(b => walk(b, 'board ' + (b.id || b.title || '')));
+  (ATLAS.boards || []).forEach(b => walk(b, 'board ' + (b.id || b.title || ''), ctxOfBoard(b)));
 }
 /* walkthroughs: the player's text is spoken and shown as it is; it is not one of the linked
    places, so this only reports whether any of it cites a slide */
@@ -484,11 +501,16 @@ const BAR = ['Objective (PP 3)', 'Describe the basic structures and functions of
 check(read(BAR.join(''), ['pp']) === 'PP 3>pp 3' && read(BAR.join(''), {decks: ['pp'], breaks: [BAR[0].length, BAR[0].length + BAR[1].length]}) === 'PP 3>pp 3|PP 4–6>pp 4-6' &&
   read('applications. 3', {decks: ['pc'], breaks: [3]}) === '' && read('the skinslide 4', ['pp']) === '' && read('the skinslide 4', {decks: ['pp'], breaks: [8]}) === 'slide 4>pp 4',
   'where a new element\'s text starts, a deck name or "slide" starts a word although a letter stands before it in the joined text (a guide\'s objective bar)');
-const gbars = units.filter(u => u.kind === 'gbar'), barIn = gbars.filter(u => links.some(l => l.u === u && u.breaks.length && l.s >= u.breaks[u.breaks.length - 1]));
+// a bar whose slide list cites only one of Dr. Lam's handouts ("Lam Allergic Rhinitis slide 3") has nothing to link: it stays text
+const lastOf = u => u.breaks.length ? u.breaks[u.breaks.length - 1] : 0;
+const handoutBar = u => { const r = refused.filter(x => x.u === u && x.s >= lastOf(u));
+  // ... and a bar whose list cites no slide at all ("Key point (lecture 12/02)" … "lecture 12/02") has none either
+  return r.length > 0 ? r.every(x => x.handout) : !/\b(?:slides?|pages?|pp?\.)[\s\xa0]*\d/i.test(u.text.slice(lastOf(u))); };
+const gbars = units.filter(u => u.kind === 'gbar'), barIn = gbars.filter(u => links.some(l => l.u === u && u.breaks.length && l.s >= lastOf(u)) || handoutBar(u));
 const barSplit = refused.filter(x => /^split over/.test(x.why));
 check(gbars.length >= 234 && barIn.length === gbars.length && !barSplit.length, `every objective bar of the guides (${gbars.length}) has links in its slide list, and no citation of the reading files is split by a tag`, gbars.filter(u => barIn.indexOf(u) < 0).map(u => u.where).concat(barSplit.map(x => x.u.where + ': ' + x.raw)).join(', '));
 const strips = links.filter(l => l.u.kind === 'strip'), stripQ = [...new Set(units.filter(u => u.kind === 'strip').map(u => u.key))], stripOther = stripQ.filter(id => { const q = QUESTIONS.find(x => x.id === id); return q && q.prof !== 'Sikazwe'; });
-check(strips.length > 0 && strips.every(l => l.deck === 'mc') && stripOther.length >= 5, `the notes under the structures of an answered question (${stripQ.length} questions, ${stripOther.length} of another professor) are linked to Dr. Sikazwe's deck only (${strips.length} links)`, strips.filter(l => l.deck !== 'mc').slice(0, 6).map(l => l.u.where + ' ' + l.deck + ' ' + l.n).join(', '));
+check(strips.length > 0 && strips.every(l => ['mc', 'oo', 'ck'].indexOf(l.deck) >= 0) && stripOther.length >= 5, `the notes under the structures of an answered question (${stripQ.length} questions, ${stripOther.length} of another professor) are linked to Dr. Sikazwe's decks only (DPAW, OOO, ACCF: the deck of each structure; ${strips.length} links)`, strips.filter(l => ['mc', 'oo', 'ck'].indexOf(l.deck) < 0).slice(0, 6).map(l => l.u.where + ' ' + l.deck + ' ' + l.n).join(', '));
 const pairU = units.filter(u => u.kind === 'pair'), pairL = links.filter(l => l.u.kind === 'pair');
 check(pairU.length > 0 && pairU.every(u => pairL.some(l => l.u === u)), `every pair line of a matching question that cites a slide is linked (${pairL.length} links in ${new Set(pairU.map(u => u.key)).size} questions)`, pairU.filter(u => !pairL.some(l => l.u === u)).map(u => u.where).join(', '));
 

@@ -75,16 +75,17 @@ const sb = {console}; vm.createContext(sb);
 vm.runInContext(fs.readFileSync(path.join(SRC, 'atlas.js'), 'utf8') + '\nglobalThis.A = ATLAS;', sb);
 const A = sb.A;
 
-// 8. deck and exam labels (Exam 1 DPAW tiles and Exam 3 OOO tiles)
+// 8. deck and exam labels (Exam 1 DPAW tiles, Exam 3 OOO tiles, Exam 4 ACCF tiles)
 const DECKS = vm.runInContext('ATLAS_DECKS', sb);
 const badDeck = items.filter(it => !DECKS[it.deck || 'DPAW']);
 badDeck.length ? fail(`item(s) whose deck is not in ATLAS_DECKS: ${badDeck.map(i => i.key + '=' + i.deck).join(', ')}`)
                : ok(`every item has a deck in the registry (${Object.keys(DECKS).join(', ')})`);
-const badExam = items.filter(it => !['Exam 1', 'Exam 3'].includes(it.exam));
-badExam.length ? fail(`item(s) with an exam other than Exam 1 or Exam 3: ${badExam.map(i => i.key + '=' + i.exam).join(', ')}`)
-               : ok('every item is labelled Exam 1 or Exam 3');
-const badPair = items.filter(it => (it.deck || 'DPAW') === 'OOO' !== (it.exam === 'Exam 3'));
-badPair.length ? fail(`deck and exam disagree: ${badPair.map(i => i.key).join(', ')}`) : ok('OOO tiles are Exam 3, DPAW tiles Exam 1');
+const badExam = items.filter(it => !['Exam 1', 'Exam 3', 'Exam 4'].includes(it.exam));
+badExam.length ? fail(`item(s) with an exam other than Exam 1, Exam 3 or Exam 4: ${badExam.map(i => i.key + '=' + i.exam).join(', ')}`)
+               : ok('every item is labelled Exam 1, Exam 3 or Exam 4');
+const DECK_EXAM = {DPAW: 'Exam 1', OOO: 'Exam 3', ACCF: 'Exam 4'};
+const badPair = items.filter(it => DECK_EXAM[it.deck || 'DPAW'] !== it.exam);
+badPair.length ? fail(`deck and exam disagree: ${badPair.map(i => i.key).join(', ')}`) : ok('DPAW tiles are Exam 1, OOO tiles Exam 3, ACCF tiles Exam 4');
 
 // 3. comparisons
 const withLec = items.filter(it => it.lecture);
@@ -139,8 +140,10 @@ const uiSrc = fs.readFileSync(path.join(SRC, 'atlas_ui.js'), 'utf8');
   ? ok(`tile headings follow the priority; every tile shows its deck and exam, and core items from the assigned pages are marked (${items.filter(i => (i.priority || 'core') === 'core' && i.assigned).length} items)`)
   : fail('atlas_ui.js: tile heading or "Exam 1" label does not follow the priority and assigned pages');
 
-// 8b. unassigned items are never used by scored questions (also checked in 7); count the Exam 3 reference tiles
+// 8b. unassigned items are never used by scored questions (also checked in 7); count the Exam 3 and Exam 4 tiles
 {
+  const e4 = items.filter(it => it.exam === 'Exam 4');
+  ok(`${e4.length} Exam 4 tile(s): ${e4.filter(i => i.priority === 'core').length} core, ${e4.filter(i => i.priority !== 'core').length} reference; ${e4.filter(i => i.lecture).length} with a lecture/verified comparison`);
   const e3 = items.filter(it => it.exam === 'Exam 3');
   ok(`${e3.length} Exam 3 tile(s): ${e3.filter(i => i.priority === 'core').length} core, ${e3.filter(i => i.priority !== 'core').length} reference; ${e3.filter(i => i.assigned === false).length} not assigned`);
 }
