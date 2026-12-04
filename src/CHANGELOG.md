@@ -14,6 +14,7 @@ Every update adds its bullets here in the same commit that makes the change.
 - Exam 4 topic pages list the drugs their questions name, each opening its Drug list card.
 - Guides, Reference and Tell apart show stars for Exam 4, with an Exam 4 chip in the starred view.
 - Three questions on corticosteroid side effects, from the earlier slide Dr. Smith's 11/24 deck refers back to.
+- 12 questions on Dr. Sikazwe's allergy and cough slides, on the points he stressed in his recorded 11/30 lecture.
 
 ## 2026-12-04 (later: the professors' Exam 4 emails)
 
