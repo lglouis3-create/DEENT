@@ -7,7 +7,7 @@
      miscellaneous section of the drug table. Cumulative part: review mechanisms of action as for Exams 1 and 3. "I have a couple fill in
      the blank questions on this exam. They are questions regarding mechanism of action. Please study to the detail presented in class."
    Sources: CoughColdAllergyFever2026Students.pdf (58 slides; slide N = PDF page; slides 10, 11, 16 and 50 read as images);
-   DEENT_Lecture_11.24_transcript.txt (T@n = character offset, found by script); DrugChart_FCCA.pdf (her "drug table", pages 1 Allergy,
+   DEENT_Lecture_11.24_transcript.txt (T@n = character offset, found by script); Exam 4 drug table (her "drug table", pages 1 Allergy,
    2 Fever and the start of Cough & Cold, 3 Cough & Cold, 4 Miscellaneous; read as images). She opened this chart in class and called it
    "my drug table" (T@5000 to T@7100); she said of its miscellaneous section "you're gonna have to know those drug names" and "explain why is
    a first generation antihistamine able to help with nausea or ... sleep" (T@33147, T@33305), and of mast cell stabilization "if they're
@@ -91,7 +91,7 @@
      'SHB-009': ['potassium', 'calcium', 'chloride'],  'SHB-010': ['H2', 'H4', 'serotonin'] */
 (() => {
 const D = 'Cough, cold, allergy, fever 11/24 (CoughColdAllergyFever2026Students.pdf)';
-const CH = 'DrugChart_FCCA.pdf';
+const CH = 'Exam 4 drug table';
 // opts: [text, why]; the keyed option is first; k = 0..3 is the place it takes among the options.
 function mk(id, topic, sub, skill, tags, concept, stem, k, opts, teach, cite, src) {
   const rest = opts.slice(1).map(o => ({t:o[0], correct:false, why:o[1]}));
@@ -175,11 +175,11 @@ mk('SH-007','sa-ah','msc','counsel',['hard','case','reasoning'],'sh-ah-prophylax
 
 mk('SH-008','sa-ah','msc','class',['hard','drug-table'],'sh-ah-olopatadine',
  'Which second generation antihistamine also acts as a mast cell stabilizer?', 0, [
- ['Olopatadine','Her drug table lists olopatadine (Pataday, Patanase) as a "dual-acting second generation antihistamine or inverse agonist + mast cell stabilizer"; she said a drug listed as mast cell stabilizing is what she will test (DrugChart_FCCA.pdf p. 1; T@27870 11/24).'],
- ['Cetirizine','Cetirizine is listed as a second generation antihistamine (H1 inverse agonist) only, with no mast cell stabilization (DrugChart_FCCA.pdf p. 1).'],
- ['Fexofenadine','Fexofenadine is listed as a second generation H1 inverse agonist only (DrugChart_FCCA.pdf p. 1); its notable feature is the juice and OATP interaction (slide 19).'],
- ['Loratadine','Loratadine is listed as a second generation H1 inverse agonist only (DrugChart_FCCA.pdf p. 1).']],
- 'On the allergy page of the drug table only olopatadine carries "mast cell stabilizer" with its antihistamine class; cetirizine, levocetirizine, loratadine, desloratadine and fexofenadine are H1 inverse agonists (DrugChart_FCCA.pdf p. 1; T@27870 11/24).',
+ ['Olopatadine','Her drug table lists olopatadine (Pataday, Patanase) as a "dual-acting second generation antihistamine or inverse agonist + mast cell stabilizer"; she said a drug listed as mast cell stabilizing is what she will test (Exam 4 drug table p. 1; T@27870 11/24).'],
+ ['Cetirizine','Cetirizine is listed as a second generation antihistamine (H1 inverse agonist) only, with no mast cell stabilization (Exam 4 drug table p. 1).'],
+ ['Fexofenadine','Fexofenadine is listed as a second generation H1 inverse agonist only (Exam 4 drug table p. 1); its notable feature is the juice and OATP interaction (slide 19).'],
+ ['Loratadine','Loratadine is listed as a second generation H1 inverse agonist only (Exam 4 drug table p. 1).']],
+ 'On the allergy page of the drug table only olopatadine carries "mast cell stabilizer" with its antihistamine class; cetirizine, levocetirizine, loratadine, desloratadine and fexofenadine are H1 inverse agonists (Exam 4 drug table p. 1; T@27870 11/24).',
  'slide 13; ' + CH + ' p. 1; T@27870 11/24'),
 
 mk('SH-009','sa-ah','inv','mech',['hard','detail'],'sh-ah-continuum',
@@ -214,35 +214,35 @@ mk('SH-012','sa-gen','pd','mech',['hard','reasoning'],'sh-gen-why-some',
  'Why are some first generation antihistamines used for motion sickness and others not?', 0, [
  ['They differ in how strongly they act at receptors besides H1','"Not every first generation antihistamine is going to be great for treating something like motion sickness ... it just depends on their effect profile and how strong they are at interacting with the other receptors besides the H1" (T@8848 11/24).'],
  ['They differ in how strongly they bind the H2 receptor','H2 is not among the receptors that first generation drugs block (slide 16); the uses depend on muscarinic, serotonin and other non-H1 actions (T@8848 11/24).'],
- ['Some are H1 inverse agonists and others are not','All of the miscellaneous antihistamines on the drug table are first generation H1 inverse agonists (DrugChart_FCCA.pdf p. 4); they differ in their other receptor actions.'],
+ ['Some are H1 inverse agonists and others are not','All of the miscellaneous antihistamines on the drug table are first generation H1 inverse agonists (Exam 4 drug table p. 4); they differ in their other receptor actions.'],
  ['They differ in how much they stabilize mast cells','Mast cell stabilization prevents histamine release (slide 13); motion sickness use comes from actions at other receptors (T@8848, T@29451 11/24).']],
  'First generation antihistamines are not clean drugs: their non-allergy uses come from muscarinic, alpha, serotonin and sodium channel actions, and each drug has its own profile (slides 15-16; T@8848, T@9299 11/24).',
  'slides 15-16; T@8848 11/24; T@9299 11/24'),
 
-// ---------- hint 3 and 6: miscellaneous first generation antihistamines (DrugChart_FCCA.pdf p. 4) ----------
+// ---------- hint 3 and 6: miscellaneous first generation antihistamines (Exam 4 drug table p. 4) ----------
 mk('SH-013','sa-ah','uses','class',['drug-table','recall'],'sh-misc-cypro-name',
  'Which first generation antihistamine is used for eating disorders and cachexia?', 2, [
- ['Cyproheptadine','The drug table lists cyproheptadine (Periactin), Rx, for "Eating disorders, Cachexia" (DrugChart_FCCA.pdf p. 4); she tied the eating effect to central H1 blockade (T@31590 11/24).'],
- ['Doxylamine','Doxylamine (Unisom) is listed for sleep (DrugChart_FCCA.pdf p. 4).'],
- ['Meclizine','Meclizine (Bonine, Antivert) is listed for motion sickness, nausea/vomiting and vertigo (DrugChart_FCCA.pdf p. 4).'],
- ['Hydroxyzine','Hydroxyzine HCl and pamoate are listed for dermal itching and nausea/vomiting (DrugChart_FCCA.pdf p. 4).']],
- 'Miscellaneous section: dimenhydrinate and cyclizine, motion sickness; meclizine, motion sickness, n/v, vertigo; hydroxyzine and promethazine, dermal itching, n/v; cyproheptadine, eating disorders and cachexia; doxylamine, sleep (DrugChart_FCCA.pdf p. 4; T@33147 11/24).',
+ ['Cyproheptadine','The drug table lists cyproheptadine (Periactin), Rx, for "Eating disorders, Cachexia" (Exam 4 drug table p. 4); she tied the eating effect to central H1 blockade (T@31590 11/24).'],
+ ['Doxylamine','Doxylamine (Unisom) is listed for sleep (Exam 4 drug table p. 4).'],
+ ['Meclizine','Meclizine (Bonine, Antivert) is listed for motion sickness, nausea/vomiting and vertigo (Exam 4 drug table p. 4).'],
+ ['Hydroxyzine','Hydroxyzine HCl and pamoate are listed for dermal itching and nausea/vomiting (Exam 4 drug table p. 4).']],
+ 'Miscellaneous section: dimenhydrinate and cyclizine, motion sickness; meclizine, motion sickness, n/v, vertigo; hydroxyzine and promethazine, dermal itching, n/v; cyproheptadine, eating disorders and cachexia; doxylamine, sleep (Exam 4 drug table p. 4; T@33147 11/24).',
  'slide 6; ' + CH + ' p. 4; T@33147 11/24', 'slide'),
 
 mk('SH-014','sa-ah','uses','class',['drug-table','close-options'],'sh-misc-meclizine',
  'For which conditions is meclizine used?', 1, [
- ['Motion sickness, nausea/vomiting and vertigo','The drug table gives meclizine (Bonine, Antivert, OTC/Rx) "Motion sickness, nausea/vomiting, vertigo" (DrugChart_FCCA.pdf p. 4).'],
- ['Dermal itching and nausea/vomiting','Dermal itching with nausea/vomiting is the listing for hydroxyzine and promethazine (DrugChart_FCCA.pdf p. 4).'],
- ['Eating disorders, cachexia and nausea/vomiting','Eating disorders and cachexia are cyproheptadine\'s uses, with no nausea/vomiting on its row (DrugChart_FCCA.pdf p. 4).'],
- ['Sleep, nausea/vomiting and dermal itching','Sleep is doxylamine\'s listing and dermal itching that of hydroxyzine and promethazine; meclizine adds nausea/vomiting and vertigo to motion sickness (DrugChart_FCCA.pdf p. 4).']],
- 'Meclizine: motion sickness, nausea/vomiting, vertigo. Its antinausea action is thought to come from muscarinic and serotonin blockade and a central action (DrugChart_FCCA.pdf p. 4; T@29451 11/24).',
+ ['Motion sickness, nausea/vomiting and vertigo','The drug table gives meclizine (Bonine, Antivert, OTC/Rx) "Motion sickness, nausea/vomiting, vertigo" (Exam 4 drug table p. 4).'],
+ ['Dermal itching and nausea/vomiting','Dermal itching with nausea/vomiting is the listing for hydroxyzine and promethazine (Exam 4 drug table p. 4).'],
+ ['Eating disorders, cachexia and nausea/vomiting','Eating disorders and cachexia are cyproheptadine\'s uses, with no nausea/vomiting on its row (Exam 4 drug table p. 4).'],
+ ['Sleep, nausea/vomiting and dermal itching','Sleep is doxylamine\'s listing and dermal itching that of hydroxyzine and promethazine; meclizine adds nausea/vomiting and vertigo to motion sickness (Exam 4 drug table p. 4).']],
+ 'Meclizine: motion sickness, nausea/vomiting, vertigo. Its antinausea action is thought to come from muscarinic and serotonin blockade and a central action (Exam 4 drug table p. 4; T@29451 11/24).',
  'slide 6; ' + CH + ' p. 4; T@29451 11/24', 'slide'),
 
 mk('SH-015','sa-gen','pd','tell',['hard','two-facts'],'sh-misc-doxylamine',
  'Why is doxylamine used as a sleep aid while loratadine is not?', 3, [
- ['Doxylamine crosses into the brain and acts at central H1 receptors','Sedation is "the result of inverse agonism at the central H1 receptors"; first generation drugs cross the blood-brain barrier, second generation drugs like loratadine distribute poorly into the CNS (slides 14, 17; T@29372 11/24). The drug table lists doxylamine for sleep (DrugChart_FCCA.pdf p. 4).'],
+ ['Doxylamine crosses into the brain and acts at central H1 receptors','Sedation is "the result of inverse agonism at the central H1 receptors"; first generation drugs cross the blood-brain barrier, second generation drugs like loratadine distribute poorly into the CNS (slides 14, 17; T@29372 11/24). The drug table lists doxylamine for sleep (Exam 4 drug table p. 4).'],
  ['Doxylamine blocks alpha-1 receptors and lowers blood pressure','Alpha blockade causes orthostatic hypotension (slide 17; T@30681 11/24), not the sleep effect.'],
- ['Loratadine is not an H1 inverse agonist','Loratadine is a second generation H1 inverse agonist (DrugChart_FCCA.pdf p. 1); it differs in reaching the CNS poorly (slide 14).'],
+ ['Loratadine is not an H1 inverse agonist','Loratadine is a second generation H1 inverse agonist (Exam 4 drug table p. 1); it differs in reaching the CNS poorly (slide 14).'],
  ['Doxylamine blocks sodium channels in central neurons','Sodium channel block is the local anesthetic action that helps itching of the skin (slide 17; T@31647 11/24), not the cause of sleep.']],
  'Sleep from a first generation antihistamine comes from inverse agonism at central H1 receptors after it crosses the blood-brain barrier; second generation drugs cross poorly and sedate little (slides 14, 17; T@26238, T@29372 11/24).',
  'slides 14, 17; ' + CH + ' p. 4; T@26238 11/24; T@29372 11/24'),
@@ -253,7 +253,7 @@ mk('SH-016','sa-gen','pd','mech',['hard','reasoning'],'sh-misc-cypro-why',
  ['Antagonism at muscarinic receptors in the gut','Muscarinic blockade gives the anti-SLUDGE effects such as drying of secretions (slide 17; T@30080 11/24); she tied appetite to H1.'],
  ['Antagonism at alpha-1 receptors in vessels','Alpha-1 blockade causes orthostatic hypotension (slide 17; T@30681 11/24), not more eating.'],
  ['Blockade of sodium channels in sensory nerves','Sodium channel block is the local anesthetic effect used for itching (T@31647 11/24).']],
- 'Cyproheptadine (Rx) is listed for eating disorders and cachexia; the appetite effect comes from blocking central H1 receptors, which slide 17 lists as "Increased appetite" (DrugChart_FCCA.pdf p. 4; T@31590 11/24).',
+ 'Cyproheptadine (Rx) is listed for eating disorders and cachexia; the appetite effect comes from blocking central H1 receptors, which slide 17 lists as "Increased appetite" (Exam 4 drug table p. 4; T@31590 11/24).',
  'slide 17; ' + CH + ' p. 4; T@31128 11/24; T@31590 11/24'),
 
 mk('SH-017','sa-gen','pd','mech',['hard','reasoning'],'sh-misc-cyclizine',
@@ -262,7 +262,7 @@ mk('SH-017','sa-gen','pd','mech',['hard','reasoning'],'sh-misc-cyclizine',
  ['Alpha-1 adrenoceptor blockade','Alpha blockade is not used therapeutically; it causes orthostatic hypotension (T@30681 11/24).'],
  ['H2 receptor blockade','The H2 receptor is not among the receptors that first generation antihistamines block (slide 16).'],
  ['Sodium channel blockade','Sodium channel block gives local anesthesia, used for itching and stinging of the skin (T@31647 11/24).']],
- 'Antinausea action of first generation antihistamines: antimuscarinic effects, a possible central action at the nausea center, and serotonin blockade (slides 15-16; T@29451-29800 11/24). Cyclizine (Marezine) is listed for motion sickness (DrugChart_FCCA.pdf p. 4).',
+ 'Antinausea action of first generation antihistamines: antimuscarinic effects, a possible central action at the nausea center, and serotonin blockade (slides 15-16; T@29451-29800 11/24). Cyclizine (Marezine) is listed for motion sickness (Exam 4 drug table p. 4).',
  'slides 15-16; ' + CH + ' p. 4; T@29451 11/24'),
 
 mk('SH-018','sa-gen','pd','mech',['hard','two-facts'],'sh-misc-prometh-nv',
@@ -271,7 +271,7 @@ mk('SH-018','sa-gen','pd','mech',['hard','two-facts'],'sh-misc-prometh-nv',
  ['Alpha adrenoceptor blockade','Alpha blockade gives orthostatic hypotension, a side effect, "not going to be used therapeutically" (T@30681 11/24).'],
  ['Mast cell stabilization','Some first generation drugs stabilize mast cells (slide 15), which prevents histamine release; it was not given as a reason for antinausea action.'],
  ['Sodium channel blockade','Sodium channel block is the local anesthetic effect that helps itching (T@31647 11/24).']],
- 'Promethazine (Phenergan) is listed for dermal itching and nausea/vomiting; nausea relief is credited to antimuscarinic and serotonin blocking effects and possibly a central action (DrugChart_FCCA.pdf p. 4; T@29451-29800 11/24).',
+ 'Promethazine (Phenergan) is listed for dermal itching and nausea/vomiting; nausea relief is credited to antimuscarinic and serotonin blocking effects and possibly a central action (Exam 4 drug table p. 4; T@29451-29800 11/24).',
  'slides 15-16; ' + CH + ' p. 4; T@29714 11/24'),
 
 mk('SH-019','sa-gen','pd','mech',['hard','two-facts'],'sh-misc-hydroxyzine-itch',
@@ -280,25 +280,25 @@ mk('SH-019','sa-gen','pd','mech',['hard','two-facts'],'sh-misc-hydroxyzine-itch'
  ['Serotonin receptor blockade in the brain','Serotonin blockade helps with nausea and vomiting (T@29714 11/24), not itching.'],
  ['Muscarinic receptor blockade in glands','Muscarinic blockade gives drying, anti-SLUDGE effects such as less nose dripping (T@30080 11/24), not relief of itch.'],
  ['Alpha adrenoceptor blockade in vessels','Alpha blockade causes orthostatic hypotension (slide 17; T@30681 11/24), not relief of itch.']],
- 'Itching is relieved two ways: H1 inverse agonism (histamine at H1 "mediates pain and itching", slide 11) and sodium channel block in skin nerves, a local anesthetic effect (slide 17; T@31647 11/24). Hydroxyzine HCl and pamoate are listed for dermal itching and n/v (DrugChart_FCCA.pdf p. 4).',
+ 'Itching is relieved two ways: H1 inverse agonism (histamine at H1 "mediates pain and itching", slide 11) and sodium channel block in skin nerves, a local anesthetic effect (slide 17; T@31647 11/24). Hydroxyzine HCl and pamoate are listed for dermal itching and n/v (Exam 4 drug table p. 4).',
  'slides 11, 17; ' + CH + ' p. 4; T@31647 11/24'),
 
 mk('SH-020','sa-gen','pd','tell',['hard','two-facts'],'sh-misc-scopolamine',
  'Scopolamine and dimenhydrinate are both used for motion sickness. Which action do they share?', 3, [
- ['Muscarinic receptor blockade','Scopolamine is listed as an anticholinergic, not an antihistamine (DrugChart_FCCA.pdf p. 4; T@6395 11/24); first generation antihistamines such as dimenhydrinate owe their antinausea effect partly to antimuscarinic action (T@29451 11/24).'],
- ['H1 inverse agonism','Dimenhydrinate is an H1 inverse agonist, but scopolamine is an anticholinergic, not an antihistamine (DrugChart_FCCA.pdf p. 4; T@6395 11/24).'],
+ ['Muscarinic receptor blockade','Scopolamine is listed as an anticholinergic, not an antihistamine (Exam 4 drug table p. 4; T@6395 11/24); first generation antihistamines such as dimenhydrinate owe their antinausea effect partly to antimuscarinic action (T@29451 11/24).'],
+ ['H1 inverse agonism','Dimenhydrinate is an H1 inverse agonist, but scopolamine is an anticholinergic, not an antihistamine (Exam 4 drug table p. 4; T@6395 11/24).'],
  ['Serotonin receptor blockade','Serotonin blockade was given for the first generation antihistamines (T@29714 11/24); scopolamine is classed only as an anticholinergic.'],
  ['Alpha-1 adrenoceptor blockade','Alpha blockade is a side effect of first generation antihistamines (orthostatic hypotension), not shared with scopolamine and not the antinausea action (T@30681 11/24).']],
- 'Scopolamine (Transderm Scop, Rx) is an anticholinergic for motion sickness and n/v; dimenhydrinate is a first generation antihistamine whose antimuscarinic action helps nausea (DrugChart_FCCA.pdf p. 4; T@6395, T@29451 11/24).',
+ 'Scopolamine (Transderm Scop, Rx) is an anticholinergic for motion sickness and n/v; dimenhydrinate is a first generation antihistamine whose antimuscarinic action helps nausea (Exam 4 drug table p. 4; T@6395, T@29451 11/24).',
  'slides 15-16; ' + CH + ' p. 4; T@6395 11/24; T@29451 11/24'),
 
 mk('SH-021','sa-ah','uses','class',['drug-table','recall'],'sh-misc-doxyl-name',
  'Which first generation antihistamine is used as a sleep aid?', 1, [
- ['Doxylamine','Doxylamine (Unisom), OTC, is listed for sleep (DrugChart_FCCA.pdf p. 4); sedation comes from central H1 inverse agonism (slide 17).'],
- ['Cyclizine','Cyclizine (Marezine) is listed for motion sickness (DrugChart_FCCA.pdf p. 4).'],
- ['Cyproheptadine','Cyproheptadine (Periactin) is listed for eating disorders and cachexia (DrugChart_FCCA.pdf p. 4).'],
- ['Hydroxyzine','Hydroxyzine is listed for dermal itching and nausea/vomiting (DrugChart_FCCA.pdf p. 4).']],
- 'Doxylamine is the sleep drug of the miscellaneous section; she asked that students know those names and explain how a first generation drug helps sleep (DrugChart_FCCA.pdf p. 4; T@33147, T@33305 11/24).',
+ ['Doxylamine','Doxylamine (Unisom), OTC, is listed for sleep (Exam 4 drug table p. 4); sedation comes from central H1 inverse agonism (slide 17).'],
+ ['Cyclizine','Cyclizine (Marezine) is listed for motion sickness (Exam 4 drug table p. 4).'],
+ ['Cyproheptadine','Cyproheptadine (Periactin) is listed for eating disorders and cachexia (Exam 4 drug table p. 4).'],
+ ['Hydroxyzine','Hydroxyzine is listed for dermal itching and nausea/vomiting (Exam 4 drug table p. 4).']],
+ 'Doxylamine is the sleep drug of the miscellaneous section; she asked that students know those names and explain how a first generation drug helps sleep (Exam 4 drug table p. 4; T@33147, T@33305 11/24).',
  'slide 17; ' + CH + ' p. 4; T@33147 11/24', 'slide'),
 
 mk('SH-022','sa-gen','ae1','adverse',['hard','tell'],'sh-gen-antisludge',
@@ -316,8 +316,8 @@ mk('SH-023','sa-dec','a2','tell',['hard','drug-table','two-facts'],'sh-dec-class
  ['Pseudoephedrine is an oral alpha-1 agonist; oxymetazoline a topical alpha-2 agonist','The drug table lists pseudoephedrine as an alpha-1 agonist (phenethylamines) and oxymetazoline as an alpha-2 agonist (imidazolines); pseudoephedrine is taken orally (slide 35), the alpha-2 agonists are used topically (slide 37; T@58207 11/24).'],
  ['Pseudoephedrine is a topical alpha-2 agonist; oxymetazoline an oral alpha-1 agonist','The pairing is reversed: pseudoephedrine is the oral alpha-1 agonist (slide 35) and oxymetazoline the topical alpha-2 agonist (slide 37).'],
  ['Both are oral alpha-1 agonists; oxymetazoline is longer acting','Oxymetazoline is a topical alpha-2 agonist (slide 37); "we\'ve got one oral, the pseudoephedrine" (T@60512 11/24).'],
- ['Both are topical alpha-2 agonists; pseudoephedrine is weaker','Pseudoephedrine is oral and acts at alpha-1 receptors (slide 35; DrugChart_FCCA.pdf p. 2).']],
- 'Phenylethylamines (pseudoephedrine, oral): alpha-1 agonists that constrict venous vessels. Imidazolines (oxymetazoline, xylometazoline, tetrahydrozoline, topical): alpha-2 agonists that constrict arterioles; oxymetazoline may also agonize alpha-1A (slides 31, 35, 37; DrugChart_FCCA.pdf pp. 2-3).',
+ ['Both are topical alpha-2 agonists; pseudoephedrine is weaker','Pseudoephedrine is oral and acts at alpha-1 receptors (slide 35; Exam 4 drug table p. 2).']],
+ 'Phenylethylamines (pseudoephedrine, oral): alpha-1 agonists that constrict venous vessels. Imidazolines (oxymetazoline, xylometazoline, tetrahydrozoline, topical): alpha-2 agonists that constrict arterioles; oxymetazoline may also agonize alpha-1A (slides 31, 35, 37; Exam 4 drug table pp. 2-3).',
  'slides 31, 35, 37; ' + CH + ' pp. 2-3; T@58207 11/24; T@60512 11/24'),
 
 mk('SH-024','sa-dec','a1','adverse',['hard','tell'],'sh-dec-class-ae',
@@ -332,16 +332,16 @@ mk('SH-024','sa-dec','a1','adverse',['hard','tell'],'sh-dec-class-ae',
 // ---------- antitussive combinations on the drug table, dextromethorphan detail ----------
 mk('SH-025','sb-cough','mech','mech',['hard','drug-table','two-facts'],'sh-cough-codprom',
  'Codeine with promethazine combines which actions against cough?', 3, [
- ['Mu agonism, H1 inverse agonism and muscarinic antagonism','Codeine acts on mu opioid receptors in the medullary cough center; first generation antihistamines such as promethazine are H1 inverse agonists and muscarinic antagonists on the cough center and respiratory tract (slide 41; DrugChart_FCCA.pdf p. 3).'],
+ ['Mu agonism, H1 inverse agonism and muscarinic antagonism','Codeine acts on mu opioid receptors in the medullary cough center; first generation antihistamines such as promethazine are H1 inverse agonists and muscarinic antagonists on the cough center and respiratory tract (slide 41; Exam 4 drug table p. 3).'],
  ['Delta agonism, NMDA antagonism and muscarinic antagonism','Delta opioid agonism and NMDA antagonism are dextromethorphan\'s actions (slide 41); codeine acts on mu receptors.'],
  ['Mu agonism, NMDA antagonism and sodium channel block','NMDA antagonism belongs to dextromethorphan (slide 41) and sodium channel block to benzonatate (slide 42), not to promethazine.'],
- ['Mu antagonism, H1 agonism and muscarinic agonism','Codeine is a mu agonist and promethazine an H1 inverse agonist and muscarinic antagonist; every direction here is reversed (slide 41; DrugChart_FCCA.pdf p. 3).']],
- 'Codeine + promethazine (Phenergan with codeine, Rx) is listed as "Mu agonist + First Generation Antihistamines (or H1 inverse agonists)" for nonproductive cough (DrugChart_FCCA.pdf p. 3; slide 41; T@64803, T@66230 11/24).',
+ ['Mu antagonism, H1 agonism and muscarinic agonism','Codeine is a mu agonist and promethazine an H1 inverse agonist and muscarinic antagonist; every direction here is reversed (slide 41; Exam 4 drug table p. 3).']],
+ 'Codeine + promethazine (Phenergan with codeine, Rx) is listed as "Mu agonist + First Generation Antihistamines (or H1 inverse agonists)" for nonproductive cough (Exam 4 drug table p. 3; slide 41; T@64803, T@66230 11/24).',
  'slide 41; ' + CH + ' p. 3; T@64803 11/24; T@66230 11/24'),
 
 mk('SH-026','sb-topical','vs','mech',['hard','drug-table','two-facts'],'sh-cough-codguai',
  'Codeine with guaifenesin treats cough by which pair of actions?', 0, [
- ['Mu opioid agonism and thinning of mucus with water','Codeine acts on mu receptors in the cough center (slide 41); guaifenesin is an expectorant that may increase the volume and reduce the viscosity of secretions (slide 47; T@78614 11/24). The drug table lists "Mu agonist; Expectorant" (DrugChart_FCCA.pdf p. 3).'],
+ ['Mu opioid agonism and thinning of mucus with water','Codeine acts on mu receptors in the cough center (slide 41); guaifenesin is an expectorant that may increase the volume and reduce the viscosity of secretions (slide 47; T@78614 11/24). The drug table lists "Mu agonist; Expectorant" (Exam 4 drug table p. 3).'],
  ['Mu opioid agonism and breaking of disulfide bonds in mucus','Breaking disulfide bonds is acetylcysteine, a mucolytic (slide 48); guaifenesin adds water to mucus rather than breaking it down (T@78614 11/24).'],
  ['Delta opioid agonism and thinning of mucus with water','Delta opioid agonism is dextromethorphan\'s action (slide 41); codeine acts on mu receptors.'],
  ['Mu opioid agonism and cleaving of DNA in mucus','Cleaving DNA in purulent mucus is dornase alfa, a mucolytic (slide 48).']],
@@ -360,20 +360,20 @@ mk('SH-027','sb-cough','mech','mech',['hard','detail'],'sh-cough-dxm-nmda',
 // ---------- demulcent, mucolytic on the drug table ----------
 mk('SH-028','sb-topical','dem','mech',['hard','drug-table','tell'],'sh-dem-pectin',
  'How does pectin in a throat drop relieve a sore throat?', 2, [
- ['It forms a soothing film over the mucous membrane','Pectin is listed with the demulcents (DrugChart_FCCA.pdf p. 3); a demulcent "forms a soothing film over a mucous membrane, relieving minor pain and inflammation", usually for no more than 30 minutes (slide 46; T@73541 11/24).'],
- ['It blocks sodium channels in throat nerves','Sodium channel block is the action of menthol, benzocaine, camphor and phenol, listed as local anesthetics (DrugChart_FCCA.pdf p. 3; slide 44).'],
+ ['It forms a soothing film over the mucous membrane','Pectin is listed with the demulcents (Exam 4 drug table p. 3); a demulcent "forms a soothing film over a mucous membrane, relieving minor pain and inflammation", usually for no more than 30 minutes (slide 46; T@73541 11/24).'],
+ ['It blocks sodium channels in throat nerves','Sodium channel block is the action of menthol, benzocaine, camphor and phenol, listed as local anesthetics (Exam 4 drug table p. 3; slide 44).'],
  ['It adds water to mucus so it is coughed up','Adding water to mucus is guaifenesin, the expectorant (slide 47).'],
  ['It breaks disulfide bonds in thick mucus','Breaking disulfide bonds is acetylcysteine, a mucolytic (slide 48).']],
- 'Demulcents (honey, corn syrup, pectin) coat the throat and soothe it for about 30 minutes; they are listed with antitussives but do not act on the cough itself (slide 46; T@73541, T@79971 11/24; DrugChart_FCCA.pdf p. 3).',
+ 'Demulcents (honey, corn syrup, pectin) coat the throat and soothe it for about 30 minutes; they are listed with antitussives but do not act on the cough itself (slide 46; T@73541, T@79971 11/24; Exam 4 drug table p. 3).',
  'slide 46; ' + CH + ' p. 3; T@73541 11/24'),
 
 mk('SH-029','sb-apod','nomo','tell',['hard','drug-table','two-facts'],'sh-nac-two-uses',
  'A patient\'s acetaminophen level at 8 hours lies above the nomogram treatment line. The drug given is also used for what?', 3, [
- ['Congestion in cystic fibrosis, as a mucolytic','The antidote is N-acetylcysteine (slide 57; T@100433 11/24); acetylcysteine is also the mucolytic for cystic fibrosis congestion, possibly breaking disulfide bonds in mucus (slide 48). The drug table lists NAC as a mucolytic for APAP overdose (DrugChart_FCCA.pdf p. 3).'],
- ['Nonproductive cough, as a delta agonist','A delta opioid agonist for nonproductive cough is dextromethorphan (slide 41; DrugChart_FCCA.pdf p. 3).'],
- ['Productive cough, as an expectorant','The expectorant for productive cough is guaifenesin (slide 47; DrugChart_FCCA.pdf p. 3).'],
+ ['Congestion in cystic fibrosis, as a mucolytic','The antidote is N-acetylcysteine (slide 57; T@100433 11/24); acetylcysteine is also the mucolytic for cystic fibrosis congestion, possibly breaking disulfide bonds in mucus (slide 48). The drug table lists NAC as a mucolytic for APAP overdose (Exam 4 drug table p. 3).'],
+ ['Nonproductive cough, as a delta agonist','A delta opioid agonist for nonproductive cough is dextromethorphan (slide 41; Exam 4 drug table p. 3).'],
+ ['Productive cough, as an expectorant','The expectorant for productive cough is guaifenesin (slide 47; Exam 4 drug table p. 3).'],
  ['Cystic fibrosis, as a DNA-cleaving enzyme','Dornase alfa is the DNA-cleaving enzyme (slide 48); acetylcysteine is not an enzyme.']],
- 'N-acetylcysteine (Rx): mucolytic, and the treatment for acetaminophen overdose when the level is above the nomogram line (slides 48, 57; DrugChart_FCCA.pdf p. 3).',
+ 'N-acetylcysteine (Rx): mucolytic, and the treatment for acetaminophen overdose when the level is above the nomogram line (slides 48, 57; Exam 4 drug table p. 3).',
  'slides 48, 57; ' + CH + ' p. 3; T@100433 11/24'),
 
 // ---------- NSAIDs and acetaminophen ----------
@@ -410,7 +410,7 @@ mb('SHB-002','mech','sa-mc','cs','b-sh-steroid-receptor','SA2-025',
 
 mb('SHB-003','mech','sa-dec','nose','b-sh-alpha2-arteriole','SA1-049',
  'Agonism of ___ receptors constricts the arterioles that supply nutrition to the nasal mucosa.',
- ['alpha 2', 'alpha-2', 'alpha2', 'α2', 'α-2', 'a2', 'alpha 2 adrenergic', 'alpha 2 adrenoceptor'],
+ ['alpha 2', 'alpha2', 'a2', 'alpha 2 adrenergic', 'alpha 2 adrenoceptor'],
  'Slide 31: "Agonism of α2 receptors constricts arterioles that supply nutrition to the nasal mucosa"; α1 agonism constricts the venous vessels (T@52128 11/24).',
  'slide 31; T@52128 11/24'),
 
@@ -440,20 +440,20 @@ mb('SHB-007','mech','sb-nsaid','mech','b-sh-ibu-revers','SB1-051',
 
 mb('SHB-008','mech','sb-nsaid','mech','b-sh-nsaid-enzyme',null,
  'NSAIDs such as ibuprofen reduce prostaglandin and thromboxane synthesis by inhibiting the ___ enzymes.',
- ['cyclooxygenase', 'COX', 'cyclooxygenase (COX)', 'COX enzymes', 'cyclooxygenases', 'COX-1 and COX-2', 'COX 1 and COX 2'],
+ ['cyclooxygenase', 'COX', 'cyclooxygenase (COX)', 'COX enzymes', 'cyclooxygenases', 'COX-1 and COX-2'],
  'Slide 50 (figure): NSAIDs and aspirin inhibit cyclooxygenase, which turns arachidonic acid into prostaglandins, thromboxane and prostacyclin; "our NSAIDs like ibuprofen work here to stop the cyclooxygenase ... driven metabolism of arachidonic acid" (T@85041 11/24).',
  'slides 50-51; T@85041 11/24'),
 
 mb('SHB-009','mech','sb-topical','local','b-sh-topical-na','SB2-017',
  'Benzocaine, menthol and camphor relieve cough and sore throat as local anesthetics that block ___ channels.',
  ['sodium', 'Na', 'Na+', 'sodium channel', 'voltage-gated sodium'],
- 'Slide 44: topical antitussives are "Local anesthetic/Na+ channel blockers" that decrease sodium ion permeability; the drug table lists menthol, benzocaine (Cepacol, Chloraseptic), camphor and phenol as sodium channel blockers (DrugChart_FCCA.pdf p. 3; T@71136, T@71493 11/24).',
+ 'Slide 44: topical antitussives are "Local anesthetic/Na+ channel blockers" that decrease sodium ion permeability; the drug table lists menthol, benzocaine (Cepacol, Chloraseptic), camphor and phenol as sodium channel blockers (Exam 4 drug table p. 3; T@71136, T@71493 11/24).',
  'slide 44; ' + CH + ' p. 3; T@71136 11/24'),
 
 mb('SHB-010','mech','sa-gen','pd','b-sh-cypro-h1','SH-016',
  'Cyproheptadine is used for eating disorders because blocking central ___ receptors increases appetite.',
- ['H1', 'H1 receptor', 'histamine H1', 'H-1', 'histamine 1', 'histamine-1'],
- 'In class: histamine makes people not hungry, and "eating is because of the H1 receptor" (T@31128, T@31590 11/24); slide 17 lists increased appetite. Cyproheptadine is listed for eating disorders and cachexia (DrugChart_FCCA.pdf p. 4).',
+ ['H1', 'H1 receptor', 'histamine H1', 'H-1', 'histamine 1'],
+ 'In class: histamine makes people not hungry, and "eating is because of the H1 receptor" (T@31128, T@31590 11/24); slide 17 lists increased appetite. Cyproheptadine is listed for eating disorders and cachexia (Exam 4 drug table p. 4).',
  'slide 17; ' + CH + ' p. 4; T@31590 11/24')
 
 );

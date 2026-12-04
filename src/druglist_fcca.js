@@ -62,6 +62,8 @@
    slide 53 in the Reference) are all kept out of the wrong options.
    No storage of any kind is used by this file.
    ========================================================================== */
+/* q patterns avoid lookbehind (device_lint: older Safari); a prefix character class stands in, so
+   menthol skips any "and/& menthol" and guaifenesin any "+ guaifenesin". */
 const DRUGLIST_FCCA = (() => {
   const SMITH = DRUGLIST.BRAND_QUOTE;
   const C = (t, page) => ({t, by: 'chart', cite: 'Chart p. ' + page});
@@ -162,11 +164,11 @@ const DRUGLIST_FCCA = (() => {
 
   /* ---------- p. 1: allergy ---------- */
   const AH2 = {page: 1, dz: 'al', cls: 'ah2', use: 'Allergic Rhinitis Allergic Conjunctivitis', chem: 'p1ah2', tgt: 'fc-h1'};
-  add({id: 'cetirizine', name: 'Cetirizine', brands: ['Zyrtec'], rx: 'OTC', line: 'Cetirizine (Zyrtec)', q: '(?<!levo)cetirizine|zyrtec', sik: 'cetirizine',
+  add({id: 'cetirizine', name: 'Cetirizine', brands: ['Zyrtec'], rx: 'OTC', line: 'Cetirizine (Zyrtec)', q: '(?:^|[^o])cetirizine|zyrtec', sik: 'cetirizine',
     cov: {k: '16, 19', ar: '7', ars: '27, 28'}}, AH2);
   add({id: 'levocetirizine', name: 'Levocetirizine', brands: ['Xyzal'], rx: 'OTC', line: 'Levocetirizine (Xyzal)', q: 'levocetirizine|xyzal', sik: 'levocetirizine',
     cov: {k: '16, 19', ar: '7', ars: '27'}}, AH2);
-  add({id: 'loratadine', name: 'Loratadine', brands: ['Claritin'], rx: 'OTC', line: 'Loratadine (Claritin)', q: '(?<!des)loratadine|claritin', sik: 'loratadine',
+  add({id: 'loratadine', name: 'Loratadine', brands: ['Claritin'], rx: 'OTC', line: 'Loratadine (Claritin)', q: '(?:^|[^s])loratadine|claritin', sik: 'loratadine',
     cov: {k: '16, 18', ar: '7, 13', ars: '27, 28'}}, AH2);
   add({id: 'desloratadine', name: 'Desloratadine', brands: ['Clarinex'], rx: 'Rx', line: 'Desloratadine (Clarinex)', q: 'desloratadine|clarinex', sik: 'desloratadine',
     cov: {k: '16, 18', ar: '7', ars: '27'}}, AH2);
@@ -222,9 +224,9 @@ const DRUGLIST_FCCA = (() => {
     notes: [NOTE('The chart prints the Rx/OTC cell as "PO:OTC" (oral: OTC).'),
       NOTE('Diphenhydramine is on the chart twice: this p. 2 line (Benadryl, cough and cold) and the p. 4 line (PM drugs, Nytol, Sominex; dermal itching). Each is its own card.')],
     cov: {s: '17, 43', k: '9, 10', ar: '13', ccf: '10, 11', rx: '3, 9', ccfs: '37, 39, 68', rxs: '14, 37'}}, AH1);
-  add({id: 'chlorpheniramine', name: 'Chlorpheniramine', rx: 'OTC', brands: ['Chlor-Trimeton'], line: 'Chlorpheniramine (Chlor-Trimeton)', q: '(?<!dex)chlorpheniramine|chlor-trimeton',
+  add({id: 'chlorpheniramine', name: 'Chlorpheniramine', rx: 'OTC', brands: ['Chlor-Trimeton'], line: 'Chlorpheniramine (Chlor-Trimeton)', q: '(?:^|[^x])chlorpheniramine|chlor-trimeton',
     sik: 'chlorpheniramine', cov: {k: '9, 13', ccf: '10, 11', ccfs: '37, 38, 39, 68'}}, AH1);
-  add({id: 'brompheniramine', name: 'Brompheniramine', rx: 'OTC', brands: ['Bromax', 'Dimetane Extentab'], line: 'Brompheniramine (Bromax, Dimetane Extentab)', q: '(?<!dex)brompheniramine|bromax|dimetane',
+  add({id: 'brompheniramine', name: 'Brompheniramine', rx: 'OTC', brands: ['Bromax', 'Dimetane Extentab'], line: 'Brompheniramine (Bromax, Dimetane Extentab)', q: '(?:^|[^x])brompheniramine|bromax|dimetane',
     sik: 'brompheniramine', cov: {k: '9, 13', ccf: '10', ccfs: '37'}}, AH1);
   add({id: 'clemastine', name: 'Clemastine', rx: 'OTC', brands: [], line: 'Clemastine', q: 'clemastine|tavist', sik: 'clemastine',
     notes: [NOTE('The chart prints no brand for this line.')], cov: {k: '9, 10', ccf: '10, 11', ccfs: '37, 39, 68'}}, AH1);
@@ -258,7 +260,7 @@ const DRUGLIST_FCCA = (() => {
     cov: {s: '42, 43', k: '28', ccf: '12', ccfs: '44, 45, 67, 68'}}, OP);
   const LA = {page: 3, dz: 'cc', cls: 'na', rx: 'OTC', chem: 'p3la'};
   add({id: 'menthol', name: 'Menthol', brands: ['Vicks Cough Drops'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-menth', line: 'Menthol (Vicks Cough Drops)',
-    q: '(?<!camphor (and|&) )menthol|vicks cough drop', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA);
+    q: '(?:^|[^ ]|(?:^|[^d&]) )menthol|vicks cough drop', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA);
   add({id: 'benzocaine', name: 'Benzocaine', brands: ['Cepachol', 'Chloraseptic'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-la', line: 'Benzocaine (Cepachol & Chloraseptic',
     q: 'benzocaine|cepacol|cepachol',
     notes: [NOTE('The chart prints the line as "Benzocaine (Cepachol & Chloraseptic" (no closing bracket).'), SPELL('Dr. Lam\'s handout spells the brand "Cepacol"; the chart prints "Cepachol".', 'lam', 'Lam Cough Cold Fever slide 11')],
@@ -274,7 +276,7 @@ const DRUGLIST_FCCA = (() => {
   add({id: 'pectin', name: 'Pectin', brands: ['Halls Fruit Breezers'], chem: 'p3pect', line: 'Pectin (Halls Fruit Breezers)', q: 'pectin|halls',
     notes: [NOTDECK]}, DEM);
   add({id: 'guaifenesin', name: 'Guaifenesin', brands: ['Mucinex'], page: 3, dz: 'cc', cls: 'exp', rx: 'OTC', use: 'Symptomatic Relief of Productive Cough', chem: 'p3guai', tgt: 'fc-guai',
-    line: 'Guaifenesin (Mucinex)', q: '(?<!codeine \\+ )guaifenesin|mucinex', cov: {s: '47', ccf: '14, 16, 17', ccfs: '51, 55, 62, 65, 66, 68'}});
+    line: 'Guaifenesin (Mucinex)', q: '(?:^|[^ ]|(?:^|[^+]) )guaifenesin|mucinex', cov: {s: '47', ccf: '14, 16, 17', ccfs: '51, 55, 62, 65, 66, 68'}});
   add({id: 'nac', name: 'N-acetylcysteine', alt: ['NAC', 'Acetylcysteine'], brands: [], page: 3, dz: 'cc', cls: 'muco', rx: 'Rx', use: 'Treatment of APAP overdose', chem: 'p3nac', tgt: 'fc-nac',
     line: 'N-acetylcysteine (NAC)', q: 'acetylcysteine|\\bNAC\\b',
     notes: [NOTE('The chart prints "(NAC)", an abbreviation, where the other lines print a brand.')], cov: {s: '48, 57', k: '51'}});
@@ -286,7 +288,7 @@ const DRUGLIST_FCCA = (() => {
   const AH1M = {page: 4, dz: 'mi', cls: 'ah1', chartClass: 'First-Generation Antihistamines Or H1 inverse agonists', chem: 'p4', tgt: 'fc-h1'};
   add({id: 'dimenhydrinate', name: 'Dimenhydrinate', brands: ['Dramamine'], rx: 'OTC', use: 'Motion sickness', line: 'Dimenhydrinate (Dramamine)', q: 'dimenhydrinate|dramamine(?! less)',
     sik: 'dimenhydrinate', cov: {s: '17', k: '9, 10', rx: '9', rxs: '37'}}, AH1M);
-  add({id: 'cyclizine', name: 'Cyclizine', brands: ['Marezine'], rx: 'OTC', use: 'Motion sickness', line: 'Cyclizine (Marezine)', q: '(?<!chlor)cyclizine|marezine',
+  add({id: 'cyclizine', name: 'Cyclizine', brands: ['Marezine'], rx: 'OTC', use: 'Motion sickness', line: 'Cyclizine (Marezine)', q: '(?:^|[^r])cyclizine|marezine',
     sik: 'cyclizine', cov: {k: '9, 12'}}, AH1M);
   add({id: 'meclizine', name: 'Meclizine', brands: ['Bonine', 'Antivert'], rx: 'OTC/Rx', use: 'Motion sickness, nausea/vomiting, vertigo', line: 'Meclizine (Bonine, Antivert)',
     q: 'meclizine|bonine|antivert|dramamine less', sik: 'meclizine',
