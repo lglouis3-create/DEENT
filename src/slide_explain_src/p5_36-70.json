@@ -1,0 +1,497 @@
+[
+ {
+  "deck": "p5",
+  "page": 36,
+  "kind": "content",
+  "title": "OTC hydrocortisone 1%",
+  "lines": [
+   "The OTC topical corticosteroid commonly used is hydrocortisone 1%, a low to medium potency product that can go on the body and is the steroid always used on the face.",
+   "It is applied twice daily for a maximum of 3-7 days, or until the flare-up is cleared.",
+   "A flare not resolved in 7 days is a reason to seek assistance, and the product is never applied for longer than 2 weeks.",
+   "Slide 37 places hydrocortisone 0.25%, 0.5% and 1% in the lowest potency class (VII), and the step-care algorithm likewise allows only low potency on the face (slide 48)."
+  ],
+  "said": "Dr. Patel said hydrocortisone 1% is the only drug and strength used on the face (T@37425 11/06), and that a patient who still has symptoms after the 7 days is a straight referral (T@37425–37900 11/06).",
+  "cite": "slide 36; T@37425 11/06; T@37425–37900 11/06",
+  "notes": "Slide 36 calls the OTC product 'low to medium potency'; slide 37 classes hydrocortisone 1% as lowest (VII) and Dr. Patel called it low potency in the case (T@59799). Slide 52 says not longer than 7 days, slide 36 says not longer than 2 weeks; site text reads 7 days = seek help, 14 days = never past. No reason given in the sources for why stronger steroids are kept off the face; line 4 only sets slide 37 beside slide 48. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 37,
+  "kind": "content",
+  "title": "Potency classes and vehicles",
+  "lines": [
+   "Topical corticosteroids are ranked from class I (very high potency) to class VII (lowest potency), and one drug can fall in two classes depending on its strength and vehicle.",
+   "The vehicle changes the strength, from ointment (strongest) through cream, lotion, solution and gel to spray (weakest), because a thicker vehicle stays on the skin longer (T@38498–38869 11/06).",
+   "Mometasone furoate 0.1% shows this: the ointment is high potency (class II) and the cream is medium potency (class III-IV).",
+   "The arrowed products are clobetasol propionate 0.05% (very high); betamethasone dipropionate 0.05%, fluocinonide 0.05% and mometasone furoate 0.1% ointment (high); mometasone furoate 0.1% cream and triamcinolone acetonide 0.1% (medium); and OTC hydrocortisone 0.25%, 0.5% and 1% (lowest)."
+  ],
+  "said": "Dr. Patel told the class to concentrate on the arrowed drugs (T@37900 11/06) and to highlight the difference between mometasone ointment and cream (T@39633 11/06). For atopic dermatitis she recommends single-ingredient products only (T@41713 11/06).",
+  "cite": "slide 37; T@38498–38869 11/06; T@37900 11/06; T@39633 11/06; T@41713 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 38,
+  "kind": "content",
+  "title": "Topical calcineurin inhibitors: profile",
+  "lines": [
+   "Topical calcineurin inhibitors (TCIs) are a second-line option for mild-moderate atopic dermatitis that has not responded to topical steroids.",
+   "In Dr. Smith's pharmacology deck, tacrolimus binds FKBP and the complex inhibits calcineurin, and pimecrolimus acts on calcineurin, with less IL-2 and less T-cell and mast cell activation (Skin Pharmacology slides 24-27).",
+   "Their adverse effects are skin burning, tingling, cracking and pruritus, as with topical steroids, plus coughing and flu-like signs and symptoms, which the steroid list does not have.",
+   "Counseling adds points the steroid list does not have: no bathing, showering or swimming right after application, so the drug can absorb (T@42526 11/06), and no use in children < 2 years of age.",
+   "The response takes weeks (1-8 weeks), so the patient keeps applying it, whereas a topical steroid shows improvement in 24-48 hours (slide 52)."
+  ],
+  "said": "Dr. Patel asked whether TCIs are first or second line and answered second line (T@44161 11/06); later she asked which class has the 1-8 week response and the answer was TCIs (T@64477 11/06).",
+  "cite": "slide 38; T@42526 11/06; T@44161 11/06; T@64477 11/06",
+  "notes": "Slide 38 gives TCIs for mild-moderate AD; slide 39 gives tacrolimus for moderate-to-severe eczema. Mechanism taken from reference.js (Dr. Smith, PCol 24-27, rows tgt-tacrolimus and tgt-pimecrolimus), since slide 38 refers to the med chem and pharmacology slides. Checked: pimecrolimus 'lowers cytokines' was from Dr. Sikazwe's DPAW table (slides 28, 32), not Dr. Smith's deck; replaced with Dr. Smith's PCol 24-27 target row; 'adds two points' made 'adds points' (it adds three)."
+ },
+ {
+  "deck": "p5",
+  "page": 39,
+  "kind": "content",
+  "title": "Pimecrolimus and tacrolimus",
+  "lines": [
+   "Pimecrolimus (Elidel) is a 1% cream for mild-to-moderate eczema, and tacrolimus (Protopic) is an ointment for moderate-to-severe eczema; both are for children ≥ 2 years of age and adults and are applied twice daily to affected skin.",
+   "The tacrolimus strength follows age: 0.1% for adults (> 16 years) and 0.03% for > 2 years to 15 years of age.",
+   "Pimecrolimus also reduces the incidence of flares.",
+   "Severity separates the two drugs, and age sets the tacrolimus strength."
+  ],
+  "said": "Dr. Patel said the bolded items, the age, the percentage and the dosage form, are the main things to know about the TCIs (T@43718 11/06).",
+  "cite": "slide 39; T@43718 11/06",
+  "notes": "The slide does not state which tacrolimus strength applies at exactly 16 years (0.1% for > 16, 0.03% for > 2 to 15). Checked: line 4 'turns on severity first' (an inference of order) rewritten to what the slide states."
+ },
+ {
+  "deck": "p5",
+  "page": 40,
+  "kind": "content",
+  "title": "TCI boxed warning",
+  "lines": [
+   "TCIs carry a boxed warning for rare cases of lymphoma and skin malignancy, and they are avoided on malignant or premalignant skin conditions such as cutaneous T-cell lymphoma.",
+   "Because of this safety profile, treatment is reassessed after 6 weeks, the minimum amount necessary is used, and application is limited to the involved areas (T@44560 11/06).",
+   "The safety of intermittent use for > 1 year has not been established, and slide 38 ties the boxed warning to use only as a second-line agent and for short-term, intermittent treatment.",
+   "Use in children < 2 years of age is not recommended, and patients protect the skin against UV/sun exposure and use sunscreen."
+  ],
+  "said": "Dr. Patel said treatment is reassessed after 6 weeks because of the safety profile, so the class is used very intermittently at the minimum amount necessary (T@44560 11/06).",
+  "cite": "slide 40; slide 38; T@44161 11/06; T@44560 11/06; T@44928 11/06",
+  "notes": "No reason given in the sources for the sun-protection point. Checked: 'so' (a causal link the slide does not state) changed to 'and'."
+ },
+ {
+  "deck": "p5",
+  "page": 41,
+  "kind": "content",
+  "title": "Crisaborole: profile",
+  "lines": [
+   "Crisaborole (Eucrisa) 2% ointment is a third-line option for mild-moderate atopic dermatitis, used after a topical steroid and a TCI have been tried (T@45322 11/06).",
+   "In Dr. Smith's pharmacology deck it inhibits phosphodiesterase-4 (PDE-4), so cAMP is not broken down and inflammatory cells are inhibited (Skin Pharmacology slides 32-33).",
+   "Its adverse effect is skin burning and stinging, and it is not used in infants < 3 months of age.",
+   "Its counseling repeats the first four TCI points: a clean and dry area, a thin layer rubbed in until it vanishes, no bathing, showering or swimming right after application, and storage in a cool, dry, room-temperature place."
+  ],
+  "said": "Dr. Patel said burning and stinging are the adverse effects most commonly seen (T@45322 11/06).",
+  "cite": "slide 41; T@45322 11/06",
+  "notes": "Age conflict across professors: Dr. Smith's reference row lists crisaborole for '≥2 yr'; Dr. Patel's slides 41-42 give > 3 months (known open point in CLAUDE.md; site panels show Dr. Patel's). Mechanism from reference.js (PCol 32-33). Checked: 'Counseling matches the TCIs' narrowed: slide 41 has the first four TCI points, not the < 2 years and 1-8 week points."
+ },
+ {
+  "deck": "p5",
+  "page": 42,
+  "kind": "content",
+  "title": "Crisaborole: use",
+  "lines": [
+   "Crisaborole is applied as a thin layer twice daily to treat flares of mild to moderate eczema in adults and in infants and children > 3 months of age.",
+   "It is used only when a steroid is not appropriate or as an adjunct therapy.",
+   "Its lower age limit of 3 months sits below those of dupilumab (6 months), the TCIs (2 years) and the JAK inhibitors (12 years) (slides 40, 43, 46)."
+  ],
+  "cite": "slide 42; slides 40, 43, 46; T@45675 11/06",
+  "notes": "Checked: deleted line 4 (an infant who cannot use a steroid is a crisaborole patient), an inference no source states; line 3 reworded without 'lowest of the AD drugs in the deck'."
+ },
+ {
+  "deck": "p5",
+  "page": 43,
+  "kind": "content",
+  "title": "Dupilumab: profile",
+  "lines": [
+   "Dupilumab (Dupixent) is an injected monoclonal antibody, an IL-4 antagonist, for moderate-severe atopic dermatitis; it is also indicated for asthma, eosinophilic esophagitis, prurigo nodularis and rhinosinusitis with polyposis.",
+   "In Dr. Smith's pharmacology deck it binds the IL-4 receptor alpha subunit, which the IL-4 and IL-13 receptors share (Skin Pharmacology slide 64).",
+   "It may interact with CYP-450 enzymes, so warfarin or cyclosporine doses may need adjusting, and it is not used with live vaccines or in children < 6 months of age.",
+   "Adverse effects are urticaria, angioedema, skin rash, erythema and injection site reactions.",
+   "It is injected at a 90-degree angle into a clean, dry thigh or lower abdomen (the upper arm is also possible), sites are rotated, and the refrigerated syringe is left 30-45 minutes to reach room temperature before injection."
+  ],
+  "said": "Dr. Patel said dupilumab is a specialty medication that needs close monitoring and prior authorization (T@47208 11/06), that a case may include a live vaccine so the student knows not to recommend it (T@48048 11/06), and that the lower abdomen hurts the least (T@48832 11/06).",
+  "cite": "slide 43; T@47208 11/06; T@48048 11/06; T@48832 11/06",
+  "notes": "Mechanism from reference.js (PCol 64), since the slide refers to the med chem and pharmacology slides. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 44,
+  "kind": "content",
+  "title": "Dupilumab dosing",
+  "lines": [
+   "Adults start with 600 mg SUBQ once (2 x 300 mg injections) and then take 300 mg every other week.",
+   "Children 6-17 years are dosed by weight: > 60 kg take the adult dose; 30-60 kg take 400 mg once (2 x 200 mg) and then 200 mg every other week; 15-30 kg take 600 mg once (2 x 300 mg) and then 300 mg every 4 weeks.",
+   "The lightest band gets the larger 300 mg dose but less often, every 4 weeks instead of every other week (T@49983–50408 11/06).",
+   "A weight given in pounds is divided by 2.2 to get kilograms before the band is chosen (T@49983 11/06).",
+   "Dupilumab may be used together with topical corticosteroids or topical calcineurin inhibitors, and never with live vaccines."
+  ],
+  "said": "Dr. Patel said to know only the adult and children dosing (T@50408 11/06), so the infant bands (≥ 6 months to < 6 years) are not tested; she will give the patient's weight in the question (T@49587 11/06).",
+  "cite": "slide 44; T@49587 11/06; T@49983 11/06; T@49983–50408 11/06; T@50408 11/06; T@51207 11/06",
+  "notes": "Exactly 60 kg falls in the 30-60 kg band per site text (P5H-011). Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 45,
+  "kind": "content",
+  "title": "Tralokinumab",
+  "lines": [
+   "Tralokinumab inhibits the cytokine IL-13 and is an alternative to dupilumab for moderate to severe atopic dermatitis not controlled with, or unable to use, topical therapy.",
+   "Its indication names adults and also prints ≥ 12 y/o.",
+   "It comes only as a 150 mg injection, so the 600 mg start is four injections and the 300 mg maintenance dose is two injections every other week (T@53003 11/06).",
+   "Patients with body weight < 100 kg who achieve clear skin after 16 weeks can decrease the frequency to every 4 weeks.",
+   "Common adverse events are ocular adverse events, upper respiratory tract infections and injection-site reactions."
+  ],
+  "said": "Dr. Patel called it not an ideal option, because both the frequency and the number of injections go up compared with dupilumab (T@53419 11/06).",
+  "cite": "slide 45; T@52628 11/06; T@53003 11/06; T@53419 11/06",
+  "notes": "Slide 45 prints both 'in adults' and '≥12 y/o' for the indication; site text states both. Checked: line 2 no longer has 'the slide' as subject; no fact changed."
+ },
+ {
+  "deck": "p5",
+  "page": 46,
+  "kind": "content",
+  "title": "JAK inhibitors",
+  "lines": [
+   "JAK inhibitors inhibit the JAK enzyme and so decrease the downstream immune-mediated inflammatory response.",
+   "They are indicated for moderate-severe atopic dermatitis in patients ≥ 12 years of age whose disease is not adequately controlled with other systemic and biologic therapies, which makes them the refractory option.",
+   "Their boxed warnings place them last: serious infections (with oral therapy, active TB, invasive fungal infections, and bacterial, viral and other infections due to opportunistic pathogens, which may lead to hospitalization or death), higher all-cause mortality including sudden CV death, lymphoma and other malignancies, MACE (CV death, MI and stroke), and thrombosis (DVT, PE and arterial thrombosis).",
+   "Abrocitinib (Cibinqo) is 100 mg by mouth once daily, may increase to 200 mg after 12 weeks; upadacitinib (Rinvoq) is 15 mg by mouth once daily, may increase to 30 mg.",
+   "Ruxolitinib (Opzelura) is the topical one, applied at 60 g per week or 100 g per two weeks, and the topical form is avoided in patients with active, serious infections."
+  ],
+  "said": "Dr. Patel called JAK inhibitors the absolute last-line refractory option, after pointing to their many serious boxed warnings (T@54970 11/06); patients on them are followed every 2 weeks (T@55363 11/06), and upadacitinib is the most commonly prescribed (T@53841 11/06).",
+  "cite": "slide 46; T@53841 11/06; T@54970 11/06; T@55363 11/06",
+  "notes": "Checked: serious-infection warning completed from the slide (oral therapy; bacterial, viral infections were missing)."
+ },
+ {
+  "deck": "p5",
+  "page": 47,
+  "kind": "content",
+  "title": "Step care: non-lesional and mild",
+  "lines": [
+   "Every severity level starts with basic management: liberal, frequent moisturizer, warm baths or showers with non-soap cleansers usually once daily followed by moisturizer (even on clear areas), avoidance of proven allergens and common irritants such as soaps, wool and temperature extremes, and attention to comorbidities.",
+   "The non-lesional column names a petrolatum-based moisturizer, and mild disease adds antiseptic measures (antibiotics, if needed).",
+   "An acute flare in non-lesional or mild disease is treated by applying a low-to-medium potency topical steroid to inflamed skin twice daily for 3-7 days beyond clearance, with a TCI or crisaborole to consider."
+  ],
+  "said": "Dr. Patel said basic management applies to every patient every day (T@55775–56191 11/06) and that treatment always starts with low potency (T@56572 11/06).",
+  "cite": "slide 47; T@55775–56191 11/06; T@56572 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 48,
+  "kind": "content",
+  "title": "Step care: moderate and severe",
+  "lines": [
+   "Moderate disease adds a topical anti-inflammatory on areas of previous or potential flare: a maintenance topical steroid (low potency 1-2 times daily including the face, medium potency 1-2 times weekly except the face), or a maintenance TCI, or crisaborole 2% twice daily.",
+   "Among these the order is topical steroid first, TCI second, crisaborole third (slides 38, 41; T@57389 11/06).",
+   "Acute flares in moderate and severe disease step up to a medium-to-high potency steroid twice daily for 3-7 days beyond clearance, since a low potency steroid has usually been tried (T@58143 11/06); if not resolved in 7 days, nonadherence, infection, misdiagnosis, contact allergy to medications and referral are considered.",
+   "Severe disease adds referral to an AD specialist, phototherapy, dupilumab and systemic immunosuppressants (cyclosporine A, methotrexate, mycophenolate mofetil, azathioprine, corticosteroids), with wet-wrap therapy or short-term hospitalization for some patients to gain control.",
+   "The footnotes mark the four immunosuppressants as not FDA-approved for AD and systemic corticosteroids as not recommended for long-term maintenance."
+  ],
+  "said": "Dr. Patel said a patient may use two different topical steroids at once (T@57389 11/06), and that dupilumab is considered in severe disease once the topical agents have not worked (T@57774 11/06).",
+  "cite": "slide 48; T@57389 11/06; T@57774 11/06; T@58143 11/06; T@58538 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 49,
+  "kind": "content",
+  "title": "Adult atopic dermatitis case",
+  "lines": [
+   "A 21-year-old man has persistent pruritus on his knees and elbows that has intensified over 2-3 months and disturbs his sleep; he has had atopic dermatitis since age 10, corticosteroids helped in the past, and he takes loratadine and uses Jergens lotion.",
+   "His SCORAD of 40 falls in 25-50, so the severity is moderate, and dry, inflamed skin without lichenified plaques is the subacute status (slides 23-24).",
+   "In the moderate column of slide 48 the first-line maintenance therapy is basic management plus a topical corticosteroid.",
+   "Because he is not on a steroid now, the prescription starts at low potency: hydrocortisone 1%, a thin layer twice daily for 3-7 days (T@59799–60609 11/06)."
+  ],
+  "said": "Her PollEv answers for this case were moderate, subacute (T@25991–26757 11/06) and basic management plus a topical corticosteroid (T@58910 11/06); she said that although a steroid helped in the past, he is not on one now, so treatment starts again from low potency (T@60609 11/06).",
+  "cite": "slide 49; slides 23-24, 48; T@25991–26757 11/06; T@58910 11/06; T@59799–60609 11/06",
+  "notes": "Same case as slides 26 and 54. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 50,
+  "kind": "content",
+  "title": "Pharmacist role in AD",
+  "lines": [
+   "Pharmacists support both patients and providers in atopic dermatitis.",
+   "They improve adherence through patient education, take part in therapy optimization and monitoring of how the patient applies the products and responds (T@61404 11/06), and recommend appropriate moisturizers and OTC products.",
+   "They also give patient-friendly education on therapy plans and provide accessible support."
+  ],
+  "cite": "slide 50; T@61404 11/06; T@61784 11/06",
+  "notes": "No reason given in the sources beyond the slide's list. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 51,
+  "kind": "content",
+  "title": "Non-drug counseling for AD",
+  "lines": [
+   "Bathing is kept short and gentle: short showers or baths in warm (tepid) water with a non-soap cleanser, sponge baths with tepid water in place of full-body bathing, and patting dry afterwards rather than scrubbing (T@31131 11/06).",
+   "Patients avoid factors that trigger allergic reactions and tight clothing, and the slide advises staying in areas with a moderate temperature and low humidity, although slide 20 lists low humidity among AD triggers.",
+   "Weeping lesions are dried with cool tap water compresses for 5-20 minutes, 4-6 times daily, but compresses are not used with a TCI (T@62649 11/06).",
+   "Short, smooth, clean fingernails and cotton gloves or socks on the hands at night prevent injury to the affected area from scratching."
+  ],
+  "said": "Dr. Patel asked which medication compresses are not used with, and the answer was TCIs (T@62649 11/06).",
+  "cite": "slide 51; slide 20; T@31131 11/06; T@62240 11/06; T@62649 11/06",
+  "notes": "Conflict within the deck: slide 51 says remain in areas with low humidity; slide 20 (triggers, per guide.js) lists extreme temperatures and low humidity as environmental triggers. No reason given for the TCI-compress rule. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 52,
+  "kind": "content",
+  "title": "Topical medication counseling",
+  "lines": [
+   "Hands are washed before and after application, and an emollient goes on within 3 minutes after bathing while the skin is still damp, so the moisturizer traps the moisture (slide 31).",
+   "The medication is a thin layer over the affected areas, and a few minutes may pass between the emollient and the medication (T@63910 11/06).",
+   "A topical steroid is applied 1-2 times daily to the lesions to relieve itching and is not used longer than 7 days.",
+   "Improvement can be seen in 24-48 hours with the steroid, compared with 1-8 weeks for a TCI (slide 38), and lesions may get worse, especially in the winter and summer months."
+  ],
+  "said": "In her counseling poll Dr. Patel asked for the steps from beginning to end, and her answer for when to seek help was 7 days (T@67283–68043, T@68450 11/06).",
+  "cite": "slide 52; slides 31, 38; T@63496 11/06; T@63910 11/06; T@64280 11/06; T@67283–68043 11/06; T@68450 11/06",
+  "notes": "Slide 52 says do not use longer than 7 days; slide 36 says seek assistance at 7 days and do not apply longer than 2 weeks. No reason given in the sources for worsening in winter and summer. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 53,
+  "kind": "content",
+  "title": "Medication access",
+  "lines": [
+   "High out-of-pocket costs, limited insurance formularies and insurer requirements such as prior authorization and step therapy can be a significant barrier to AD care; dupilumab, for example, needs prior authorization (T@47208 11/06).",
+   "When a prior authorization is denied, an appeal and a peer-to-peer conversation are the next step to obtain coverage.",
+   "Manufacturer patient assistance programs and grant foundations can provide the medication to patients with limited or no insurance coverage."
+  ],
+  "said": "Dr. Patel said a denial is not accepted as the end, and the PCP writes the appeal statement (T@65928, T@66410 11/06).",
+  "cite": "slide 53; T@47208 11/06; T@65928 11/06; T@66410 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 54,
+  "kind": "content",
+  "title": "Adult case: counseling and follow-up",
+  "lines": [
+   "The 21-year-old with moderate, subacute atopic dermatitis from slide 49 is now on hydrocortisone 1%, a thin layer twice daily for 3-7 days.",
+   "The counseling answers Dr. Patel accepted for him were to apply a thin layer to the affected areas, rub it in until it disappears, let it air dry, wash hands before and after, and seek help at 7 days.",
+   "She then widened the question to the steps from beginning to end, how long to watch the symptoms before returning to the provider, how long the medication is not to be used, and the daily non-drug care.",
+   "The time limits behind those answers are 7 days to seek assistance and no application longer than 2 weeks (slide 36)."
+  ],
+  "said": "",
+  "cite": "slide 54; slides 36, 49",
+  "notes": "Slide 54 repeats slide 49. Checked: removed the link to the PollEv polls and their T@ cites (T@67283–68043, T@68450): no site text ties those polls to slide 54. Lines 2-3 now follow guide.js 'Same case: counseling answers (Patel Dermatitis slide 54)', which gives no T@ cite; the composed emollient-steroid sequence from slides 35 and 52 was replaced by those accepted answers."
+ },
+ {
+  "deck": "p5",
+  "page": 55,
+  "kind": "skip",
+  "title": "Diaper dermatitis section title",
+  "lines": [],
+  "cite": "slide 55",
+  "notes": "Section divider: diaper dermatitis / incontinence-associated dermatitis, lecturer name and title. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 56,
+  "kind": "content",
+  "title": "Causes of diaper dermatitis",
+  "lines": [
+   "Diaper dermatitis has six contributing causes: occlusion from the diaper, moisture, microbes, GI tract proteolytic enzymes and bile salts, mechanical chafing and friction, and alkaline skin pH.",
+   "The friction comes from the diaper rubbing on the skin (T@69369 11/06).",
+   "Skin whose pH becomes more alkaline is more prone to a dermatitis reaction (T@69369 11/06), which is why breastfeeding, by maintaining pH, is linked to fewer rashes (slide 57)."
+  ],
+  "cite": "slide 56; slide 57; T@68962 11/06; T@69369 11/06",
+  "notes": "No reason given in the sources for how occlusion, moisture, microbes or enzymes damage the skin. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 57,
+  "kind": "content",
+  "title": "Preventing diaper rash in infants",
+  "lines": [
+   "Newborns are changed every 2 hours and infants every 3 to 4 hours.",
+   "Disposable diapers are linked to fewer episodes of rash, and cloth diapers carry more risk (T@69757 11/06).",
+   "The area is cleaned with every change, with no difference between cloth, water, mild soap or an alcohol-free wet wipe, and dried before the barrier cream is applied.",
+   "Breastfeeding is linked to fewer episodes of rash because of pH maintenance, which relates to the alkaline skin pH listed as a cause on slide 56."
+  ],
+  "said": "Dr. Patel said she will not test the newborn and infant age definitions (T@71019 11/06).",
+  "cite": "slide 57; T@69757 11/06; T@71019 11/06; T@71459 11/06",
+  "notes": "Checked: added the site-text reason for disposable diapers (q7_L05.js, T@69757)."
+ },
+ {
+  "deck": "p5",
+  "page": 58,
+  "kind": "content",
+  "title": "Signs and severity",
+  "lines": [
+   "Diaper dermatitis appears as erythema in patches on the buttocks, upper thighs, abdomen and genital region, red to bright red, shiny and wet-looking.",
+   "Severity is graded from (A) slight through mild, moderate and moderate to severe to (E) severe, by how far the redness spreads past the crease (T@71811–72172 11/06).",
+   "Lichenification is not a sign of diaper dermatitis (T@72543 11/06), unlike chronic atopic dermatitis (slide 24)."
+  ],
+  "cite": "slide 58; T@71811–72172 11/06; T@72543 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 59,
+  "kind": "content",
+  "title": "Incontinence dermatitis in adults",
+  "lines": [
+   "Adults who are incontinent can develop the same dermatitis, and their cleansing routine uses bath oil or a pH neutral cleansing foam with a patting motion and a soft cloth.",
+   "Prevention also includes skin hydration and barrier cream application.",
+   "Pressure sore prevention is added because adults in diapers are often bedridden (T@72967–73399 11/06), and good nutrition covers protein and vitamin status."
+  ],
+  "cite": "slide 59; T@72900 11/06; T@72967–73399 11/06; T@73399 11/06",
+  "notes": "No reason given in the sources for the nutrition point. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 60,
+  "kind": "content",
+  "title": "GLOBIAD categories",
+  "lines": [
+   "The Ghent Global IAD Categorisation Tool (GLOBIAD) sorts incontinence-associated dermatitis by the main finding: category 1 is persistent redness and category 2 is skin loss.",
+   "Each category is split into A, without clinical signs of infection, and B, with them; white scaling suggests a fungal infection and satellite lesions (pustules around the lesion) suggest a Candida albicans infection (T@73805 11/06).",
+   "Skin loss may present as erosion, denudation or excoriation, and in patients with darker skin tones the redness may look paler or darker than normal skin, or purple."
+  ],
+  "cite": "slide 60; T@73805–74169 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 61,
+  "kind": "content",
+  "title": "Therapy goals",
+  "lines": [
+   "Treatment of diaper and incontinence dermatitis has four goals: relieve the symptoms, get rid of the dermatitis, prevent secondary infection and prevent recurrences.",
+   "Fungal and bacterial infections are the most common complication, secondary to an untreated or improperly treated rash (slide 67).",
+   "Preventing recurrences depends on the caregiver following the education given (T@74574 11/06)."
+  ],
+  "cite": "slide 61; slide 67; T@74169–74574 11/06; T@74574 11/06",
+  "notes": "Checked: line 2 'matters because' (a link no source states) rewritten to what slide 67 states."
+ },
+ {
+  "deck": "p5",
+  "page": 62,
+  "kind": "content",
+  "title": "ABCDE mnemonic",
+  "lines": [
+   "A = Air: the diaper area is allowed to air dry frequently, with diaper-free time.",
+   "B = Barrier: a barrier skin protectant is applied liberally with each diaper change to prevent and treat the dermatitis; C = Cleansing: gentle cleansing with a soft cloth and warm water, or a baby wipe when stool is present.",
+   "D = Diaper: the diaper is changed frequently (every 2 hours) and as soon as it is soiled, using absorbent disposable diapers if the caregiver can afford them.",
+   "E = Education: parents and caregivers learn diaper hygiene and the pharmacotherapy, and their understanding is verified to ensure adherence; the same routine applies to adults with incontinence dermatitis (T@72900 11/06)."
+  ],
+  "said": "Dr. Patel asked the class to remember A B C D E for diaper dermatitis treatment (T@74574 11/06); her case answer was ABCDE with changes every 2 hours (T@82496 11/06).",
+  "cite": "slide 62; T@72900 11/06; T@74574 11/06; T@82496 11/06",
+  "notes": "Slide 62 says every 2 hours; slide 57 gives every 2 hours for newborns and every 3 to 4 hours for infants. Her case answer (5-month-old) was every 2 hours. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 63,
+  "kind": "content",
+  "title": "OTC treatment: skin protectants",
+  "lines": [
+   "Drug treatment of diaper dermatitis follows the ABCDE mnemonic and adds a skin protectant, which provides a physical barrier and lubrication to the skin.",
+   "The FDA has approved 17 ingredients for the treatment of infant diaper dermatitis.",
+   "The protectant is applied liberally to the diaper or perineal area at every diaper change or incontinence care: the old product with any adherents is removed gently and the red areas are completely covered with new product.",
+   "It can be continued after the rash heals to prevent recurrence."
+  ],
+  "cite": "slide 63; T@76607–76969 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 64,
+  "kind": "content",
+  "title": "Skin protectant products",
+  "lines": [
+   "Zinc oxide 1-40% is a common and excellent protectant that is usually thick and tacky, and petrolatum 30-100% serves as an ointment base.",
+   "Combination products mix these with other ingredients: Desitin (zinc oxide, petrolatum, mineral oil), Boudreaux's Butt Paste, Dr Smith's ointment and Burt's Bees Baby Diaper Rash Ointment all contain zinc oxide.",
+   "A & D Ointment (lanolin and petrolatum) is the one product on the slide without zinc oxide."
+  ],
+  "said": "Dr. Patel called zinc oxide the most recommended and effective ingredient (T@76969 11/06), and a zinc oxide protectant was her answer for the infant case (T@81725 11/06).",
+  "cite": "slide 64; T@76969 11/06; T@81725 11/06",
+  "notes": "'Dr Smith's ointment' is a product name on the slide, not Dr. Smith the professor. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 65,
+  "kind": "content",
+  "title": "Cautions: not for self-care",
+  "lines": [
+   "The diaper area is a significant portion of a baby's total body surface area, and many topical products can lead to systemic side effects.",
+   "Topical antifungals (miconazole), topical antibacterials, topical anesthetics (benzocaine, lidocaine) and hydrocortisone or any other topical corticosteroid are not used as self-care products for diaper dermatitis.",
+   "The steroid rule is the main difference from atopic dermatitis, where hydrocortisone 1% is the OTC treatment (T@78569 11/06); slide 35 also lists treatment of diaper dermatitis among the topical corticosteroid contraindications."
+  ],
+  "cite": "slide 65; slide 35; T@77778–78569 11/06; T@78569 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 66,
+  "kind": "content",
+  "title": "Follow-up at 7 days",
+  "lines": [
+   "Self-care for diaper dermatitis is checked at 7 days.",
+   "If the rash has improved but has not healed after 7 days, treatment continues until it heals.",
+   "If it has not healed, has not improved, or has worsened after 7 days, the patient is referred to a physician; lesions present > 7 days and no improvement in 7 days are also exclusions on slide 68."
+  ],
+  "said": "Dr. Patel said the 7 days apply here as well (T@78569 11/06), and her answer for the infant case's follow-up was 7 days (T@82081–82496 11/06).",
+  "cite": "slide 66; slide 68; T@78569 11/06; T@78960 11/06; T@82081–82496 11/06",
+  "notes": "Checked: 'the child' changed to 'the patient' (slide 66 covers diaper and incontinence dermatitis)."
+ },
+ {
+  "deck": "p5",
+  "page": 67,
+  "kind": "content",
+  "title": "Complications: infection",
+  "lines": [
+   "Fungal and bacterial infections are the most common complication of diaper and incontinence-associated dermatitis, caused by Candida albicans and Staphylococcus aureus.",
+   "These cutaneous infections are secondary to an untreated or improperly treated rash.",
+   "A secondary infection excludes self-treatment (slide 68), and in the GLOBIAD tool white scaling or satellite lesions point to a fungal or Candida infection (slide 60)."
+  ],
+  "cite": "slide 67; slides 60, 68; T@78960–79359 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 68,
+  "kind": "content",
+  "title": "Exclusions for self-treatment",
+  "lines": [
+   "Self-treatment is excluded when lesions are present > 7 days or have not improved in 7 days, are complicated by a secondary infection, are part of or caused by another disease, appear outside the diaper region, or may be linked to a urinary tract infection (painful urination) or disfigurement of the penis or vulva.",
+   "Skin findings that exclude it are broken skin (ulceration, blistering or peeling), an onion-skin-like appearance or bullae, oozing, blood, vesicles or pus, and chronic or frequently recurrent lesions.",
+   "Findings in the whole patient exclude it too: constitutional symptoms (fever, diarrhea, nausea, vomiting, swollen inguinal lymph nodes, rapid pulse, rash or lesions elsewhere), significant behavioral changes such as lethargy or incessant crying, and comorbid conditions such as HIV infection, organ transplantation, immunosuppressive therapy or hepatitis with skin manifestations.",
+   "Any one of these means referral to the provider instead of an OTC product (T@80580 11/06)."
+  ],
+  "said": "Dr. Patel asked the class to know this list of exclusions for self-treatment (T@80993 11/06).",
+  "cite": "slide 68; T@80580 11/06; T@80993 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 69,
+  "kind": "content",
+  "title": "Infant diaper dermatitis case",
+  "lines": [
+   "A father reports that his five-month-old is fussy, with red, wet skin lesions in the diaper area that have intensified over the past week; only the usual body cream has been used, he uses Baby Aveeno lotion for irritated skin, and there is no past medical history and no medication.",
+   "The case gives none of the slide 68 exclusions, such as fever, broken skin or rash outside the diaper area, so self-care fits.",
+   "The first-line treatment is a skin protectant containing zinc oxide, with the ABCDE measures including diaper changes every 2 hours, and follow-up at 7 days."
+  ],
+  "said": "Her PollEv answers were a zinc oxide skin protectant (T@81725 11/06), follow-up at 7 days (T@82081–82496 11/06) and ABCDE with changes every 2 hours (T@82496 11/06).",
+  "cite": "slide 69; slides 62, 64, 66, 68; T@81725 11/06; T@82081–82496 11/06; T@82496 11/06",
+  "notes": "The slide photo shows red papules at the edge of the rash; no source comments on the picture, so it is not described. Checked: added the slide's Baby Aveeno lotion detail; no fact changed."
+ },
+ {
+  "deck": "p5",
+  "page": 70,
+  "kind": "skip",
+  "title": "References",
+  "lines": [],
+  "cite": "slide 70",
+  "notes": "Reference list. Checked: no change."
+ }
+]

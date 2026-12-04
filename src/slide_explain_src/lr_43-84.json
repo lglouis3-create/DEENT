@@ -1,0 +1,519 @@
+[
+ {
+  "deck": "lr",
+  "page": 43,
+  "kind": "content",
+  "title": "Cold sore: HSV-1 pathway",
+  "lines": [
+   "Cold sores, also called fever blisters, are herpes simplex labialis (HSL), caused by herpes simplex virus 1 (HSV-1); HSV-2 is associated with genital sores, which belong to the infectious disease module.",
+   "The virus enters the body through the skin or mucous membranes and spreads by direct contact; the fluid in the vesicles holds live virus.",
+   "After the first infection the virus settles in nerves near the spine and lies dormant (latent).",
+   "When a stimulus reactivates it, the virus travels along the nerves back to the skin and forms new blisters, causing another outbreak."
+  ],
+  "cite": "slide 43",
+  "notes": "The slide's last bullets (latent, reactivate, triggered by stimulus) are faded animation text; the course materials state the same facts (Diseases card, guide). 'Same patient returns' sentence rests on the figure's third panel. Checked: last sentence now follows the figure caption ('causing another outbreak') instead of the added 'why they return in the same patient' clause."
+ },
+ {
+  "deck": "lr",
+  "page": 44,
+  "kind": "content",
+  "title": "Triggers of cold sores",
+  "lines": [
+   "Cold sore outbreaks are triggered by stimuli, which reactivate the latent virus.",
+   "The triggers named in the course materials are ultraviolet light, stress, fatigue, cold, windburn, fever, injury, menstruation, dental work, infections and immunosuppression.",
+   "Avoiding triggers is part of the non-drug care: sunscreen or an SPF lip protectant for the sun, and a scarf for cold and wind."
+  ],
+  "cite": "slide 44",
+  "notes": "The trigger list is not printed on this picture; it comes from the site's guide and Diseases card (handout pp. 8-9). Checked: first sentence no longer describes what the slide prints; third sentence restated as the guide's non-drug care instead of an inference."
+ },
+ {
+  "deck": "lr",
+  "page": 45,
+  "kind": "content",
+  "title": "Cold sore presentation and stages",
+  "lines": [
+   "A cold sore sits outside the mouth, at the junction of the oral mucosa and the skin of the lip and nose.",
+   "Symptoms begin before any lesion: 2-48 hours of burning, itching, tingling or numbness (the prodrome).",
+   "The initial lesion is small red fluid-filled vesicles, 1-3 mm across, that merge into a larger area with an inflamed red border; in the mature lesion the burst vesicles form a crust.",
+   "A lesion that never crusts, or whose red border persists, suggests a secondary infection, for which triple antibiotic ointment is considered."
+  ],
+  "cite": "slide 45; slide 47",
+  "notes": "Details of each stage (prodrome 2-48 hours, 1-3 mm vesicles) come from the site's Diseases card (handout p. 9); the slide shows only the headings and two photos. Checked: 'changes the treatment to' softened to what the sources state."
+ },
+ {
+  "deck": "lr",
+  "page": 46,
+  "kind": "skip",
+  "title": "Assess section divider",
+  "lines": [],
+  "cite": "slide 46",
+  "notes": "Section divider (PPCP wheel listing the Assess subtopics: HSL vs RAS, treatment goals, candidates for self-care). Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 47,
+  "kind": "content",
+  "title": "Canker sore vs cold sore",
+  "lines": [
+   "Location separates the two first: canker sores (RAS) are inside the mouth, and cold sores (HSL) are outside it, at the junction of the oral mucosa and the skin of the lip and nose.",
+   "A minor canker sore is an oval, flat ulcer with red tissue around it, found anywhere except the gingiva, hard palate and vermilion border; a major one is a ragged gray or yellow crater-like ulcer on the lips, soft palate or throat; herpetiform ulcers are small and come in crops anywhere inside the mouth.",
+   "A cold sore is red fluid-filled vesicles that may merge and are crusted when mature.",
+   "The diagnosis decides the product: docosanol is for cold sores, while canker sores get pain relief (anesthetic, debriding agent, protectant or rinse)."
+  ],
+  "said": "Dr. Lam said location comes first (canker sores inside the mouth, cold sores outside or around the lips), then the look: gray, round or oval ulcers versus red fluid-filled vesicles; that is what is needed to tell them apart (T@73857 11/20).",
+  "cite": "slide 47; T@73857 11/20",
+  "notes": "The header bar places 'HSL' between the Herpetiform and Recurrent columns; the site's guide lists herpetiform as a canker sore (RAS) type, and the cell text ('similar to minor RAS') agrees, so herpetiform is explained as RAS. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 48,
+  "kind": "content",
+  "title": "Cold sore treatment goals",
+  "lines": [
+   "The four goals are to shorten the active infection, relieve pain and irritation while the sores heal, prevent secondary infection and curtail the spread of the lesions.",
+   "Each goal matches a part of the plan: docosanol shortens the infection, analgesics relieve pain, triple antibiotic ointment treats a secondary infection, and clean lesions and handwashing limit spread.",
+   "Cold sores are self-limiting and heal within 10-14 days."
+  ],
+  "cite": "slide 48; slide 59",
+  "notes": "Checked: removed the inference 'so treatment changes how long and how badly it lasts, not whether it heals'."
+ },
+ {
+  "deck": "lr",
+  "page": 49,
+  "kind": "content",
+  "title": "Cold sore exclusions to self-care",
+  "lines": [
+   "A patient with no previous diagnosis of a cold sore is referred, because the pharmacist does not have the scope of practice to diagnose the condition.",
+   "Lesions present more than 14 days, an increased frequency of outbreaks, an immunocompromised patient, and signs of systemic infection (fever, swollen lymph nodes, rash) also exclude self-care.",
+   "The slide also lists recurrence; in class Dr. Lam called an outbreak once a month reoccurring, while her second case, with one outbreak a year earlier and already seen by a doctor, was a self-care candidate."
+  ],
+  "said": "On first-time lesions Dr. Lam said the patient needs to see the doctor because pharmacists do not have the scope to diagnose it yet (T@75232 11/20).",
+  "cite": "slide 49; T@75232 11/20; T@83449 11/20",
+  "notes": "Slide prints 'Recurrence' with no time frame; the site keys only once-a-month outbreaks as recurrence (her words) and treats the once-a-year case as a candidate. Reasons for the other exclusions: no reason given in the sources. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 50,
+  "kind": "content",
+  "title": "Cold sore non-drug care",
+  "lines": [
+   "Avoiding triggers relieves irritation: sunscreen or an SPF lip protectant for the sun, and a scarf for cold and wind.",
+   "Keeping the involved skin moist stops it from cracking; cracked skin lets bacteria in, and moist skin heals without delay.",
+   "Keeping the lesions clean with gentle washing with mild soap prevents infection, and frequent handwashing curtails spread because the virus passes by direct contact."
+  ],
+  "cite": "slide 50; T@76482 11/20; T@84454 11/20",
+  "notes": "Checked: removed 'prevents outbreaks' (not stated for this slide)."
+ },
+ {
+  "deck": "lr",
+  "page": 51,
+  "kind": "content",
+  "title": "Cold sore drug therapy",
+  "lines": [
+   "Topical docosanol is first line, with a topical anesthetic added if the patient needs pain relief.",
+   "Docosanol is first line because it reduces both the duration and the severity of the symptoms; an anesthetic only relieves pain.",
+   "Triple antibiotic ointment is reserved for a suspected secondary bacterial infection."
+  ],
+  "said": "Dr. Lam said docosanol reduces the duration and the severity of the symptoms, which is why it is the first-line treatment (T@78410 11/20).",
+  "cite": "slide 51; T@78410 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 52,
+  "kind": "content",
+  "title": "Goals of cold sore drugs",
+  "lines": [
+   "Topical analgesics or anesthetics, systemic analgesics and the topical antiviral all relieve pain.",
+   "Only the topical antiviral, docosanol, also reduces the duration of the lesion.",
+   "An analgesic relieves pain only and does not shorten the lesion; Dr. Lam called it a plus or minus, used if needed."
+  ],
+  "said": "Dr. Lam said a topical or systemic analgesic only relieves the pain and is a plus or minus, used if needed (T@78159 11/20).",
+  "cite": "slide 52; T@78159 11/20",
+  "notes": "Checked: removed the inferred 'which is why it is an optional add-on'; restated with the site's wording."
+ },
+ {
+  "deck": "lr",
+  "page": 53,
+  "kind": "content",
+  "title": "Docosanol 10% (Abreva)",
+  "lines": [
+   "Docosanol 10% (Abreva) is the topical antiviral for cold sores; it prevents viral replication by inhibiting fusion of the virus with the host cell membrane.",
+   "It is applied at the first sign of infection, the burning or tingling of the prodrome, even before the lesion appears.",
+   "It is used up to 5 times a day until the lesion heals, for 10 days total."
+  ],
+  "said": "Dr. Lam said to start it at the first symptom, before the lesion, and repeated the directions: first sign, 5 times a day, 10 days total (T@78853 11/20; T@79161 11/20).",
+  "cite": "slide 53; T@78853 11/20; T@79161 11/20",
+  "notes": "Checked: first sentence no longer names where each fact is written; facts unchanged (slide and handout per the guide)."
+ },
+ {
+  "deck": "lr",
+  "page": 54,
+  "kind": "content",
+  "title": "Topical analgesics for cold sores",
+  "lines": [
+   "Benzocaine, dibucaine, dyclonine, benzyl alcohol, camphor and menthol relieve burning, itching and pain but do not shorten the infection.",
+   "Camphor above 3% and menthol above 1% are contraindicated because at higher concentrations they irritate the skin; Vicks rub, with about 5% camphor, is not used on a cold sore.",
+   "The product is applied after meals, and the patient avoids eating or drinking for at least 30 minutes afterward."
+  ],
+  "said": "Dr. Lam called the camphor 3% and menthol 1% limits the key point of this slide and gave Vicks rub (about 5% camphor) as a product not to use (T@79683 11/20; T@80206 11/20).",
+  "cite": "slide 54; T@79683 11/20; T@80129 11/20; T@80206 11/20",
+  "notes": "Slide prints 'dyclonide HCl'; the site's guide and handout give dyclonine HCl. The 30-minute wait is printed with no reason given in the sources. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 55,
+  "kind": "content",
+  "title": "Systemic analgesics",
+  "lines": [
+   "Aspirin and other NSAIDs, or acetaminophen, are taken by mouth for cold sore pain.",
+   "Their role is pain relief only; they do not change how long the lesion lasts.",
+   "Aspirin is not held in the mouth against the lesion."
+  ],
+  "cite": "slide 55; T@78159 11/20",
+  "notes": "No reason given in the sources for not holding aspirin in the mouth. Checked: 'swallowed' replaced with the sources' wording."
+ },
+ {
+  "deck": "lr",
+  "page": 56,
+  "kind": "content",
+  "title": "Triple antibiotic ointment",
+  "lines": [
+   "OTC triple antibiotic ointment, 3-4 times a day, is considered when a secondary bacterial infection is suspected.",
+   "The sign is a lesion that does not mature: it does not crust over and stays red.",
+   "The patient also follows up with the primary care provider."
+  ],
+  "said": "Dr. Lam said a lesion that does not crust and is still red may have a secondary infection, and triple antibiotic can then be recommended (T@80662 11/20).",
+  "cite": "slide 56; T@80662 11/20",
+  "notes": "Reason for the PCP follow-up (last sentence) is an inference from the referral list; the slide states only 'also follow up with PCP'. The photo of Advil, Tylenol and Aleve belongs to the systemic analgesics topic. Checked: deleted the writer's inferred reason for the PCP follow-up."
+ },
+ {
+  "deck": "lr",
+  "page": 57,
+  "kind": "content",
+  "title": "Complementary therapies",
+  "lines": [
+   "Tea tree oil, lysine and zinc are complementary products patients may ask about for cold sores.",
+   "There is not enough data to support them, and the guidelines do not recommend them to prevent or treat cold sores."
+  ],
+  "cite": "slide 57",
+  "notes": "Checked: deleted the inference 'therefore not offered in place of docosanol'."
+ },
+ {
+  "deck": "lr",
+  "page": 58,
+  "kind": "content",
+  "title": "Do not recommend topical steroids",
+  "lines": [
+   "Topical steroids are not recommended for cold sores.",
+   "The herpes virus does not respond to corticosteroids.",
+   "Topical steroids are highly astringent, and Dr. Lam said this irritates the skin further."
+  ],
+  "said": "Dr. Lam said herpes viruses do not respond to corticosteroids (T@81817 11/20); in her case she marked hydrocortisone 1% ointment as not appropriate for that reason (T@84763 11/20).",
+  "cite": "slide 58; T@81817 11/20; T@84763 11/20",
+  "notes": "Checked: removed the inferred 'so a steroid does not treat the lesion'; 'highly astringent' is printed on the slide; added T@84763 to cite (used in said)."
+ },
+ {
+  "deck": "lr",
+  "page": 59,
+  "kind": "content",
+  "title": "Cold sore follow-up",
+  "lines": [
+   "Herpes simplex labialis is self-limiting: healing occurs within 10-14 days.",
+   "If the symptoms have resolved, no further treatment is needed.",
+   "A lesion that has not healed in 14 days is one of the reasons to refer to the PCP."
+  ],
+  "cite": "slide 59; slide 60",
+  "notes": "Checked: removed 'falls outside that course'."
+ },
+ {
+  "deck": "lr",
+  "page": 60,
+  "kind": "content",
+  "title": "When to refer to the PCP",
+  "lines": [
+   "The patient is referred when the lesions do not heal in 14 days, recur despite appropriate self-care, or self-treatment does not relieve the discomfort.",
+   "Signs of systemic illness (fever, malaise, rash or swollen lymph glands) and symptoms that change or worsen are also reasons to refer."
+  ],
+  "cite": "slide 60; slide 59",
+  "notes": "The tie between each item and the 10-14 day course is drawn from slide 59; no item-by-item reason given in the sources. Checked: deleted the unsupported sentence tying each item to the 10-14 day course."
+ },
+ {
+  "deck": "lr",
+  "page": 61,
+  "kind": "skip",
+  "title": "Algorithm for HSL",
+  "lines": [],
+  "cite": "slide 61",
+  "notes": "The page shows only the linked title 'Algorithm for HSL' and the citation; the algorithm itself is not in the deck picture. Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 62,
+  "kind": "content",
+  "title": "Case 1: which condition",
+  "lines": [
+   "A 42-year-old has an uncomfortable sore on her lip that comes when she is stressed, usually once a month, and is crusted with fluid-filled pustules.",
+   "The location on the lip, the stress trigger, and the crusted fluid-filled lesion point to herpes simplex labialis (cold sore), answer A.",
+   "A canker sore (RAS) would be inside the mouth, and tooth hypersensitivity and toothache are tooth pain, not a lip lesion."
+  ],
+  "said": "Dr. Lam said this is the type of question that will be on the exam (T@82982 11/20).",
+  "cite": "slide 62; T@82982 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 63,
+  "kind": "skip",
+  "title": "Case 1 poll results",
+  "lines": [],
+  "cite": "slide 63",
+  "notes": "Poll results screen for the question on page 62 (0% shown); no new content. Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 64,
+  "kind": "content",
+  "title": "Case 1: self-care candidate?",
+  "lines": [
+   "The patient is not a candidate for self-care.",
+   "Her lesion has been present for a month, beyond the 14-day exclusion.",
+   "Outbreaks about once a month also count as recurrence in Dr. Lam's terms, a second exclusion, so she is referred to a provider."
+  ],
+  "cite": "slide 64; slide 49; T@83449 11/20",
+  "notes": "The site keys the answer on the more-than-14-days exclusion; once-a-month recurrence rests on Dr. Lam's wording (T@83449 11/20). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 65,
+  "kind": "content",
+  "title": "Case 2: self-care candidate?",
+  "lines": [
+   "A 21-year-old with a known history of HSL has a small, red, painful lesion outside the lower lip, triggered by cold, windy weather.",
+   "She is a candidate for self-care: this is not her first cold sore, her last one was a year ago, and a provider has already seen her and advised an OTC product."
+  ],
+  "cite": "slide 65; T@83449 11/20",
+  "notes": "Checked: deleted the third sentence: the case gives no lesion duration or immune status, so 'none of the exclusions apply' went beyond the sources."
+ },
+ {
+  "deck": "lr",
+  "page": 66,
+  "kind": "content",
+  "title": "Case 2: choose the products",
+  "lines": [
+   "The same patient, now a self-care candidate, needs a plan, and the question asks for every appropriate recommendation.",
+   "The answer follows the cold sore plan: avoid her trigger, start docosanol, add an analgesic only for pain, and leave out anything the slides say not to recommend."
+  ],
+  "cite": "slide 66",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 67,
+  "kind": "content",
+  "title": "Case 2 answers",
+  "lines": [
+   "A scarf when outside is appropriate, because cold and wind are her trigger.",
+   "Docosanol 10% five times a day until the lesion heals is appropriate as first line.",
+   "Hydrocortisone 1% ointment is not appropriate, because the herpes virus does not respond to corticosteroids; camphor 5% gel is not appropriate, because camphor must not exceed 3%.",
+   "Benzocaine 5% gel, a thin layer 3-4 times after a meal, is acceptable, since a topical analgesic is an optional add-on for pain."
+  ],
+  "cite": "slide 67; T@84763 11/20; T@84847 11/20; T@84973 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 68,
+  "kind": "skip",
+  "title": "Case 2 poll results",
+  "lines": [],
+  "cite": "slide 68",
+  "notes": "Poll results screen for the question on page 67 (0% shown); no new content. Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 69,
+  "kind": "skip",
+  "title": "Case 2 poll results",
+  "lines": [],
+  "cite": "slide 69",
+  "notes": "Repeat of the poll results screen on page 68; no new content. Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 70,
+  "kind": "skip",
+  "title": "Xerostomia title",
+  "lines": [],
+  "cite": "slide 70",
+  "notes": "Section title page for dry mouth (xerostomia). Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 71,
+  "kind": "skip",
+  "title": "Collect section divider",
+  "lines": [],
+  "cite": "slide 71",
+  "notes": "Section divider (PPCP wheel listing the Collect subtopics: risk factors and possible etiologies, clinical presentation). Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 72,
+  "kind": "content",
+  "title": "Dry mouth risk factors",
+  "lines": [
+   "Disease states (Sjögren's syndrome, diabetes mellitus, depression, Crohn's disease), radiation therapy of the head and neck, and older patients on multiple medicines are risk factors for dry mouth.",
+   "The medicine classes are antihistamines, decongestants, antihypertensives, diuretics, antidepressants, antipsychotics and sedatives.",
+   "These medicines dry the mouth either through anticholinergic activity or by depleting the volume of salivary flow; tiotropium, a long-acting muscarinic agent, is Dr. Lam's example of the anticholinergic route.",
+   "The list answers the question a patient brings to the pharmacist: which of my medicines might be causing my dry mouth."
+  ],
+  "said": "Dr. Lam said the question a pharmacist gets is which current medicine might be causing the dry mouth, and those are the medicines listed here (T@85778 11/20).",
+  "cite": "slide 72; T@85778 11/20; T@86781 11/20",
+  "notes": "The site's guide says the handout adds Sjögren syndrome and Crohn disease, but this slide picture prints both under Disease states; the guide line may need correcting. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 73,
+  "kind": "content",
+  "title": "Poll: drugs causing dry mouth",
+  "lines": [
+   "The poll asks which of diphenhydramine, citalopram, tiotropium, clonidine and bupropion can induce dry mouth.",
+   "Dr. Lam confirmed diphenhydramine (an anticholinergic antihistamine), tiotropium (a long-acting muscarinic agent), clonidine (an antihypertensive) and citalopram (an antidepressant).",
+   "Bupropion is on the handout list of medicines that cause dry mouth, but Dr. Lam did not address it aloud."
+  ],
+  "said": "Dr. Lam said diphenhydramine is usually the answer for a drug-induced dry mouth (T@86316 11/20).",
+  "cite": "slide 73; slide 72; T@86509 11/20; T@86316 11/20",
+  "notes": "The poll prints 'Tioprotium', a misspelling of tiotropium. Bupropion's status is not keyed aloud. Checked: bupropion is not printed on slide 72 (classes only); it is on the poll and the handout list."
+ },
+ {
+  "deck": "lr",
+  "page": 74,
+  "kind": "skip",
+  "title": "Dry mouth poll results",
+  "lines": [],
+  "cite": "slide 74",
+  "notes": "Poll results screen for the question on page 73 (0% shown); no new content. Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 75,
+  "kind": "skip",
+  "title": "Dry mouth poll results",
+  "lines": [],
+  "cite": "slide 75",
+  "notes": "Repeat of the poll results screen on page 74; no new content. Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 76,
+  "kind": "content",
+  "title": "Dry mouth presentation",
+  "lines": [
+   "A dry mouth makes talking, chewing and swallowing difficult and goes with stomatitis and dry lips.",
+   "It also presents with plaque accumulation, halitosis, thrush, loss of appetite and taste, and an increased risk of dental caries.",
+   "Dr. Lam said these patients get many cavities, and reducing the risk of dental decay is one of the treatment goals."
+  ],
+  "cite": "slide 76; slide 78; T@87365 11/20",
+  "notes": "Slide prints 'Thrust'; the site reads it as thrush (candidiasis is on the slide 79 exclusion list). No source explains how low saliva causes each sign; the link to plaque and caries is stated as the slides and site text pair them. Checked: removed the inferred causal link from low saliva to the signs ('Less saliva also means') and 'The caries risk is why'."
+ },
+ {
+  "deck": "lr",
+  "page": 77,
+  "kind": "skip",
+  "title": "Assess section divider",
+  "lines": [],
+  "cite": "slide 77",
+  "notes": "Section divider (PPCP wheel listing the Assess subtopics: treatment goals, exclusion to self-care). Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 78,
+  "kind": "content",
+  "title": "Dry mouth treatment goals",
+  "lines": [
+   "The slide gives two goals: relieve the discomfort of dry mouth and reduce the risk of dental decay.",
+   "The handout and Dr. Lam add a first goal: remove the offending agent where possible, since a medicine is often the cause.",
+   "Artificial saliva serves the relief goal only; it is replacement therapy, not a cure."
+  ],
+  "cite": "slide 78; T@87490 11/20; T@89225 11/20",
+  "notes": "Checked: 'replaces moisture but does not cure the cause' restated as the sources word it."
+ },
+ {
+  "deck": "lr",
+  "page": 79,
+  "kind": "content",
+  "title": "Dry mouth exclusions to self-care",
+  "lines": [
+   "Sjögren's syndrome or a salivary gland stone, bleeding and swelling with or without trauma, and loose, eroded or decayed teeth exclude self-care.",
+   "So do mouth soreness from poor-fitting dentures or reduced denture wearing time, fever with swollen lymph nodes, candidiasis, gingivitis or periodontitis, and severe tooth pain triggered or worsened by hot, cold or chewing.",
+   "A patient with any of these is referred rather than treated with artificial saliva."
+  ],
+  "said": "Dr. Lam did not read this list aloud; she said it is for the class to look at (T@87605 11/20).",
+  "cite": "slide 79; T@87605 11/20",
+  "notes": "No reason given in the sources for the individual exclusions. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 80,
+  "kind": "skip",
+  "title": "Plan section divider",
+  "lines": [],
+  "cite": "slide 80",
+  "notes": "Section divider (PPCP wheel with Plan highlighted, listing non-pharm and pharm). The page heading prints 'Assess', but the highlighted wedge and bullets are the Plan step. Checked: no change (picture confirms skip)."
+ },
+ {
+  "deck": "lr",
+  "page": 81,
+  "kind": "content",
+  "title": "Dry mouth non-drug care",
+  "lines": [
+   "The first step removes what reduces salivation: tobacco, alcohol including alcohol mouth rinses, caffeine and hot, spicy food.",
+   "If a needed medicine contributes and cannot be stopped, the patient takes it one hour before meals, because eating increases salivary gland output.",
+   "Discomfort is relieved by good oral hygiene, sugar-free gum to stimulate the salivary glands, more water (especially fluoridated), a humidifier to add moisture, and a very soft toothbrush to minimize tissue abrasion."
+  ],
+  "said": "Dr. Lam explained the timing: a meal increases salivary gland output, so the medicine is taken one hour before the meal (T@88551 11/20).",
+  "cite": "slide 81; T@87871 11/20; T@88551 11/20; T@89018 11/20; T@89173 11/20",
+  "notes": "The substances list (tobacco, alcohol, caffeine, spicy food) and the one-hour rule come from the site's guide and handout; the slide prints only 'Discontinue medications and other substances that reduce salivation' and 'If medications contribute'. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 82,
+  "kind": "content",
+  "title": "Artificial saliva products",
+  "lines": [
+   "Artificial saliva is replacement therapy, sold as sprays, gels, gums and toothpaste; it relieves the discomfort but is not a cure.",
+   "Its ingredients include isomalt, xylitol, glucose oxidase, sorbitol, sodium carboxymethylcellulose and sodium monofluorophosphate.",
+   "The two starred ingredients contain sodium, so a patient on a sodium-restricted diet, such as one with poorly controlled blood pressure or heart failure, avoids those products."
+  ],
+  "said": "Dr. Lam said artificial saliva only relieves the discomfort and is not a cure, more of a band-aid (T@89225 11/20).",
+  "cite": "slide 82; T@89225 11/20; T@89910 11/20; T@90130 11/20",
+  "notes": "Slide places the 1/2-inch direction under 'Gums'; the site's Diseases card applies it to gels. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 83,
+  "kind": "content",
+  "title": "Using artificial saliva",
+  "lines": [
+   "Artificial saliva can be used at any time, at least after meals and before bed.",
+   "A 1/2-inch length of product is placed on the tongue and spread thoroughly through the mouth.",
+   "Patients on a low-sodium diet avoid the sodium-containing products."
+  ],
+  "cite": "slide 83; T@89910 11/20",
+  "notes": "Title prints 'salvia' for saliva. As on slide 82, the 1/2-inch direction sits under 'Gums' on the slide; the site's guide and Diseases card give it for the gel. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 84,
+  "kind": "content",
+  "title": "Dry mouth follow-up",
+  "lines": [
+   "The patient is evaluated after 5-7 days of self-treatment.",
+   "If the mouth dryness has lessened, the patient continues artificial saliva, fluoride products and the non-drug measures.",
+   "If the dryness worsens or new symptoms or complications develop, the patient is referred to the PCP to find the cause; the handout says referral to dental."
+  ],
+  "cite": "slide 84",
+  "notes": "Referral destination: slide and speech say PCP; the handout (p. 15) says dental, per the site's Diseases card. Both given. Checked: no change"
+ }
+]

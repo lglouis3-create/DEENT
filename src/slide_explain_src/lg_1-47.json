@@ -1,0 +1,597 @@
+[
+ {
+  "deck": "lg",
+  "page": 1,
+  "kind": "skip",
+  "title": "Glaucoma title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Lam, course. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives: Collect, Assess",
+  "lines": [
+   "The Collect objective asks the student to pick out, from a patient case, the risk factors and possible causes of primary open-angle glaucoma (POAG), including drugs that can induce it.",
+   "The Assess objective asks for the treatment goal of POAG, which is to reduce intraocular pressure (IOP), and for a judgment of whether the patient is meeting it.",
+   "Dr. Lam said she writes her exam questions from these learning objectives."
+  ],
+  "said": "Dr. Lam said her exam questions come from her learning objectives (T@37477 11/19) and that the drugs that can induce glaucoma are a very common question (T@43926 11/19); she said she will not test the risk factors (T@43047 11/19).",
+  "cite": "slide 2; T@37477 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives: Plan, Implement, Follow up",
+  "lines": [
+   "The Plan objectives ask the student to choose the drug, dose, frequency, route and duration for POAG, to solve a medication-related problem, and to know each drug's brand and generic name, class, route, frequency, duration and ADRs.",
+   "The Implement objective asks for counseling points, such as eye-drop administration, the wait between drops and storage.",
+   "The Follow up objective asks for a monitoring plan: IOP for efficacy, measured by the eye doctor 2-4 weeks after therapy starts and every 3-4 months once the target IOP is achieved, and side effects for safety."
+  ],
+  "said": "Dr. Lam said there is one essay question on her exam (T@57176 11/19), at least one question on recognizing the sequence of drugs (T@84448 11/19), and that the dosing must be memorized (T@48434 11/19).",
+  "cite": "slide 3; slide 86; T@37477 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 4,
+  "kind": "content",
+  "title": "Sig abbreviations",
+  "lines": [
+   "GTT is a drop; OD is the right eye, OS the left eye and OU both eyes.",
+   "QD, BID, TID and QID are once, twice, three and four times a day; QAM is in the morning, and QPM and QHS are in the evening.",
+   "Dr. Lam's case prescriptions are written in these abbreviations, so each sig is read for the eye and the frequency and checked against the drug's usual frequency: Combigan 1 gtt OU TID does not fit, because Combigan is dosed BID."
+  ],
+  "said": "Dr. Lam said the abbreviation list itself will not be on the test, but she will use these abbreviations in the prescriptions on her exam (T@40715 11/19; T@40553 11/19).",
+  "cite": "slide 4; T@40715 11/19; T@40553 11/19",
+  "notes": "Checked: replaced the unsupported OD-versus-both-eyes example with the Combigan TID example from the site's sig practice table (reference.js, slide 69)."
+ },
+ {
+  "deck": "lg",
+  "page": 5,
+  "kind": "content",
+  "title": "Day-supply practice question",
+  "lines": [
+   "Trusopt 2% (dorzolamide), 1 gtt OU TID, uses 1 drop in each of two eyes three times a day, which is 6 drops a day.",
+   "At 0.05 mL per drop, a 10 mL bottle holds 200 drops.",
+   "200 drops divided by 6 drops a day gives 33 days, rounded to the nearest whole number as the question asks."
+  ],
+  "said": "Dr. Lam said the day-supply calculation is not going to be on her exam (T@42583 11/19).",
+  "cite": "slide 5; T@42583 11/19",
+  "notes": "Checked: recomputed: 2 drops x 3 = 6 drops/day; 10 mL / 0.05 mL = 200 drops; 200/6 = 33.3, rounded to 33 days; matches reference.js (T@42583 11/19, the answer she gave). No change."
+ },
+ {
+  "deck": "lg",
+  "page": 6,
+  "kind": "skip",
+  "title": "Collect section divider",
+  "lines": [],
+  "cite": "slide 6",
+  "notes": "Section divider (PPCP wheel, Collect highlighted, listing risk factors and drug-induced glaucoma). Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 7,
+  "kind": "content",
+  "title": "Risk factors for POAG",
+  "lines": [
+   "Risk of primary open-angle glaucoma increases with older age, and a family history of glaucoma, being non-Hispanic white in the US, high IOP, type 2 diabetes and myopia add to it.",
+   "Thinner central corneal thickness and lower ocular perfusion pressure are also listed.",
+   "A patient may carry several of these at once, and age is the largest factor that cannot be changed."
+  ],
+  "said": "Not tested: Dr. Lam said she will not test the risk factors, but students should recognize that a patient may have multiple risk factors that raise the risk of glaucoma (T@43047 11/19).",
+  "cite": "slide 7; T@43047 11/19; T@43205 11/19",
+  "notes": "No reason given in the sources for why each factor raises risk. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 8,
+  "kind": "content",
+  "title": "Drugs that induce glaucoma",
+  "lines": [
+   "Corticosteroids and anticholinergics are the two drug groups that can induce or worsen glaucoma.",
+   "Among corticosteroids, the ophthalmic form carries the highest risk because it is applied to the eye itself, systemic steroids come next, and nasal or inhaled steroids carry the lowest risk because little is absorbed and little reaches the eye; the rise tends to occur with chronic use.",
+   "Anticholinergics produce mydriasis; examples are atropine eye drops and oral antihistamines such as diphenhydramine (Benadryl), while SSRIs have less anticholinergic activity.",
+   "A pharmacist who finds one of these drugs on a glaucoma patient's list discusses it with the prescriber."
+  ],
+  "said": "Dr. Lam said the drugs that can induce glaucoma are a very common exam question (T@43926 11/19); Dr. Smith covered the mechanism, and Dr. Lam covers the formulation (T@44111 11/19).",
+  "cite": "slide 8; T@43926 11/19; T@44339 11/19; T@44571 11/19; T@44656 11/19; T@44966 11/19; T@45149 11/19",
+  "notes": "Mechanism lines (outflow through the trabecular meshwork for corticosteroids, mydriasis for anticholinergics) come from the handout as quoted in the site text. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 9,
+  "kind": "content",
+  "title": "Poll: drugs that worsen IOP",
+  "lines": [
+   "Prednisolone eye drops worsen IOP because they are an ophthalmic corticosteroid, the highest-risk formulation.",
+   "Fluticasone nasal spray is a corticosteroid with minimal systemic absorption, but a rise can still occur with chronic use, and diphenhydramine is an anticholinergic antihistamine.",
+   "Sertraline is an SSRI with less anticholinergic activity, and hydrochlorothiazide and atorvastatin are neither corticosteroids nor anticholinergics, so these three are not flagged."
+  ],
+  "said": "Dr. Lam accepted prednisolone eye drops, fluticasone nasal spray and diphenhydramine as the answer to this select-all question (T@45819 11/19).",
+  "cite": "slides 9-11; T@45819 11/19; T@44656 11/19; T@45149 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 10,
+  "kind": "skip",
+  "title": "Poll results",
+  "lines": [],
+  "cite": "slide 10",
+  "notes": "Poll results screen for the question on page 9 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 11,
+  "kind": "skip",
+  "title": "Poll results",
+  "lines": [],
+  "cite": "slide 11",
+  "notes": "Repeat of the poll results screen on page 10; no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 12,
+  "kind": "content",
+  "title": "Clinical presentation of POAG",
+  "lines": [
+   "Primary open-angle glaucoma is asymptomatic until substantial visual field loss occurs.",
+   "Efficacy of glaucoma drops is monitored by IOP, which the eye doctor measures; pharmacists do not measure it.",
+   "Eye pain, halos and headache point instead to angle-closure glaucoma."
+  ],
+  "said": "The slide is marked FYI; Dr. Lam said open-angle glaucoma tends to be asymptomatic and that, if anything, patients complain of visual disturbances or visual loss (T@46345 11/19).",
+  "cite": "slide 12; T@46345 11/19; T@92885 11/19",
+  "notes": "Checked: line 2 rewritten: the causal link from 'asymptomatic' to 'symptoms cannot show efficacy' is not stated in the sources; kept what T@92885 11/19 supports."
+ },
+ {
+  "deck": "lg",
+  "page": 13,
+  "kind": "skip",
+  "title": "Assess section divider",
+  "lines": [],
+  "cite": "slide 13",
+  "notes": "Section divider (PPCP wheel, Assess highlighted, listing the target IOP goal and the four medication checks, covered on pages 14-16). Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 14,
+  "kind": "content",
+  "title": "Goal of therapy and IOP target",
+  "lines": [
+   "The goal of glaucoma treatment is to reduce IOP.",
+   "The target IOP is set by an eye care professional (an ophthalmologist or optometrist), and the initial target for a high baseline IOP, above 22 mm Hg in the handout, is a 25-30% reduction.",
+   "Each drug class is compared with this target: the prostaglandin analogs lower IOP by about 33%, which meets the 25-30% goal."
+  ],
+  "said": "Dr. Lam said the only thing to know here is that the goal is to reduce IOP (T@47224 11/19), and that a patient's own IOP value need not be memorized because a pharmacist will not have it (T@43663 11/19; T@43712 11/19).",
+  "cite": "slide 14; T@47224 11/19; T@47338 11/19; T@47427 11/19",
+  "notes": "Checked: line 3 rewritten: 'a class that lowers IOP by 25-30% or more can reach it alone' is an inference; replaced with the guide's statement for prostaglandin analogs."
+ },
+ {
+  "deck": "lg",
+  "page": 15,
+  "kind": "content",
+  "title": "Medication problems: indication, effectiveness",
+  "lines": [
+   "Each drug is checked first for an indication: unnecessary therapy includes duplicate therapy, such as separate timolol with Combigan, which already contains timolol, and need for additional therapy includes an untreated condition.",
+   "Effectiveness covers a suboptimal drug, such as latanoprost when the more effective bimatoprost is available, and a dose too low.",
+   "Dose too low includes an inappropriate frequency, incorrect administration, interactions and an inappropriate duration, so the usual dose and frequency of each drug must be known to spot an underdose."
+  ],
+  "said": "Dr. Lam said she will test looking at each drug and deciding whether it is appropriate for the patient and effective (T@46542 11/19).",
+  "cite": "slide 15; T@46542 11/19; T@48050 11/19; T@48131 11/19; T@71578 11/19",
+  "notes": "Frequency inappropriate, duration inappropriate, incorrect administration and medication interaction are printed under both effectiveness (slide 15) and safety (slide 16). Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 16,
+  "kind": "content",
+  "title": "Medication problems: safety, adherence",
+  "lines": [
+   "Safety covers an adverse drug reaction, such as a reaction to the preservative benzalkonium chloride (BAK), and a dose too high, under which the slide lists dose too high, frequency inappropriate, duration inappropriate and medication interaction.",
+   "Adherence covers a patient who does not understand the instructions, prefers not to take the drug or forgets to take it, and cost covers a patient who cannot afford it or a more cost-effective drug being available.",
+   "Only about 33% of glaucoma patients are adherent to their eye drops, and each added drug or added daily dose lowers adherence further."
+  ],
+  "said": "Dr. Lam said adherence is hard to assess on an exam but very important in clinical practice (T@46793 11/19).",
+  "cite": "slide 16; T@48496 11/19; T@46952 11/19; T@47145 11/19; T@75564 11/19",
+  "notes": "Checked: removed the unsupported clause 'that raises exposure'."
+ },
+ {
+  "deck": "lg",
+  "page": 17,
+  "kind": "skip",
+  "title": "Plan section divider",
+  "lines": [],
+  "cite": "slide 17",
+  "notes": "Section divider (PPCP wheel, Plan highlighted, restating the Plan objectives of slide 3). Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 18,
+  "kind": "content",
+  "title": "The six glaucoma drug classes",
+  "lines": [
+   "The six classes, in Dr. Lam's order, are prostaglandin analogs, beta blockers, alpha-2 adrenergic agonists, carbonic anhydrase inhibitors (topical and oral), cholinergics and the Rho kinase inhibitor.",
+   "The order runs from the most to the least commonly prescribed class, and drugs are added in this sequence when the response is partial.",
+   "The usual dosing frequency rises from once daily for the first class to four times daily for the cholinergics, which is one reason the later classes are used less."
+  ],
+  "said": "Dr. Lam said at least one exam question tests recognizing the sequence of drugs (T@84448 11/19).",
+  "cite": "slide 18; slide 63; T@47757 11/19; T@84448 11/19; T@75575 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 19,
+  "kind": "content",
+  "title": "Prostaglandin analogs: drugs",
+  "lines": [
+   "Every prostaglandin analog ends in -prost: bimatoprost (Lumigan), latanoprost (Xalatan, Xelpros), latanoprostene bunod (Vyzulta), travoprost (Travatan Z) and tafluprost (Zioptan).",
+   "Latanoprostene bunod (Vyzulta) is a prodrug of latanoprost, and Rocklatan combines latanoprost with netarsudil, the Rho kinase inhibitor.",
+   "Bimatoprost has two indications that depend on the brand and concentration: Lumigan lowers IOP in glaucoma, and Latisse treats eyelash hypotrichosis."
+  ],
+  "cite": "slide 19; T@50818 11/19",
+  "notes": "Latisse strength: slide 19 prints 0.3%; the handout prints 0.03% (site text flags the conflict; no item uses the number). Slide prints 'Lantanoprost' as a misspelling of latanoprost. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 20,
+  "kind": "content",
+  "title": "Why prostaglandin analogs are first line",
+  "lines": [
+   "Prostaglandin analogs are dosed once daily, which supports adherence.",
+   "They reduce IOP by up to 33%, enough to meet the 25-30% target, with better 24-hour IOP control.",
+   "Generics have been on the market a long time and cost less, and the drugs are well tolerated.",
+   "Using a prostaglandin analog more than once a day decreases its efficacy, so a BID prescription is an error to clarify with the prescriber."
+  ],
+  "said": "Dr. Lam said increasing the frequency to more than once a day decreases the drug's efficacy (T@51238 11/19).",
+  "cite": "slide 20; T@51004 11/19; T@51238 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 21,
+  "kind": "content",
+  "title": "Prostaglandin analogs: side effects",
+  "lines": [
+   "The local side effects are blurred vision, stinging, increased pigmentation of the iris and eyelashes, eyelash growth and thickening, and foreign body sensation.",
+   "Blurred vision is the reason prostaglandin analogs are dosed at night.",
+   "The contraindications printed are macular edema and a history of herpetic keratitis."
+  ],
+  "said": "Not tested: Dr. Lam said she will not test the prostaglandin analog contraindications, which are given as full information (T@53365 11/19).",
+  "cite": "slide 21; T@53077 11/19; T@53365 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 22,
+  "kind": "content",
+  "title": "Prostaglandin analogs: intolerance",
+  "lines": [
+   "A patient who cannot tolerate the side effects is advised to talk with the ophthalmologist about changing the formulation, for example a solution to a gel, or switching to another drug class.",
+   "Multi-dose bottles contain a preservative, most commonly benzalkonium chloride (BAK), which can irritate the eye.",
+   "A patient who reacts to the preservative can use a preservative-free product, which comes in individual single-use containers and can cost a little more."
+  ],
+  "said": "Dr. Lam said students do not need to know which brands are preservative-free; her exam will state that a product is preservative-free as a hint (T@55407 11/19).",
+  "cite": "slide 22; T@54480 11/19; T@54891 11/19; T@55285 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 23,
+  "kind": "content",
+  "title": "Prostaglandin analogs: inadequate response",
+  "lines": [
+   "When IOP does not reach the goal, the pharmacist first checks compliance and eye administration technique, because a drop that does not reach the eye looks like a drug that does not work.",
+   "Arthritis can make squeezing the bottle hard, and without eyelid closure the drug leaves the eye too quickly.",
+   "Once both are confirmed, the drug is switched within the class or another agent is added; latanoprost has lower efficacy than bimatoprost, so bimatoprost is the in-class switch."
+  ],
+  "cite": "slide 23; T@55958 11/19; T@71578 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 24,
+  "kind": "content",
+  "title": "Case: bimatoprost BID",
+  "lines": [
+   "Ms. Lopez, 68, newly diagnosed with POAG, brings a prescription for bimatoprost 0.01% ophthalmic solution, 1 drop OU BID.",
+   "Bimatoprost is a prostaglandin analog, and prostaglandin analogs are dosed once daily.",
+   "Twice daily dosing of a prostaglandin analog decreases its efficacy, so the BID frequency is the error in this prescription."
+  ],
+  "cite": "slide 24; slide 20; T@57782 11/19; T@58193 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 25,
+  "kind": "content",
+  "title": "Case question: name the problem",
+  "lines": [
+   "The medication-related problem is an inappropriate frequency, listed under effectiveness.",
+   "The frequency is too high, not too low, and the higher frequency decreases efficacy instead of adding to it.",
+   "The pharmacist contacts the provider, explains, clarifies the frequency and obtains a new once-daily prescription."
+  ],
+  "said": "Dr. Lam said this is the pattern of her essay question: identify the problem and give the justification (T@58023 11/19).",
+  "cite": "slide 25; T@57882 11/19; T@58193 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 26,
+  "kind": "content",
+  "title": "Problem list for the case: indication, effectiveness",
+  "lines": [
+   "Indication and effectiveness are the first two of the four medication checks applied to the Ms. Lopez prescription.",
+   "Bimatoprost BID fits effectiveness, under dose too low: frequency is inappropriate, because dosing a prostaglandin analog more than once daily decreases its efficacy.",
+   "The indication category does not fit, since the patient has newly diagnosed POAG and needs the drug."
+  ],
+  "cite": "slide 26; slide 15; T@58193 11/19",
+  "notes": "Frequency inappropriate is printed under both effectiveness and safety; the site files key the case to effectiveness. Checked: line 1 rewritten: it only said where the list is repeated."
+ },
+ {
+  "deck": "lg",
+  "page": 27,
+  "kind": "content",
+  "title": "Problem list for the case: safety, adherence",
+  "lines": [
+   "Safety and adherence are the other two of the four medication checks applied to the same prescription.",
+   "Frequency inappropriate also appears under safety (dose too high), but the effect Dr. Lam named for a BID prostaglandin analog is lower efficacy, not a side effect.",
+   "Adherence does not fit, because the patient has not missed doses; the prescription itself is written wrong."
+  ],
+  "cite": "slide 27; slide 16; T@58193 11/19",
+  "notes": "Frequency inappropriate printed under both effectiveness and safety; site text keys the case to effectiveness. Checked: line 1 rewritten: it only said where the list is repeated."
+ },
+ {
+  "deck": "lg",
+  "page": 28,
+  "kind": "content",
+  "title": "Poll: pharmacist response",
+  "lines": [
+   "The keyed response is that the prescription is incorrect because the frequency is too frequent, and the pharmacist contacts the provider.",
+   "Dispensing as written would pass on the error, and changing to 2 drops alters the amount per dose, which is not the problem.",
+   "The frequency is not too low, because BID is more often than the once-daily frequency of a prostaglandin analog."
+  ],
+  "cite": "slide 28; T@57882 11/19; T@58193 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 29,
+  "kind": "skip",
+  "title": "Poll results",
+  "lines": [],
+  "cite": "slide 29",
+  "notes": "Poll results screen for the question on page 28 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 30,
+  "kind": "skip",
+  "title": "Poll results",
+  "lines": [],
+  "cite": "slide 30",
+  "notes": "Repeat of the poll results screen on page 29; no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 31,
+  "kind": "content",
+  "title": "Beta blockers: IOP reduction",
+  "lines": [
+   "Ophthalmic beta blockers are the adjunctive or alternative class, second in the sequence after prostaglandin analogs.",
+   "They reduce IOP by 20-30%, slightly less than the up to 33% of the prostaglandin analogs."
+  ],
+  "cite": "slide 31; T@58319 11/19",
+  "notes": "No reason given in the sources for the size of the IOP reduction. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 32,
+  "kind": "content",
+  "title": "Beta blockers: drugs and dosing",
+  "lines": [
+   "Beta blockers end in -olol: timolol (Timoptic, Istalol), betaxolol (Betoptic, Betoptic-S), carteolol 1% (Ocupress) and levobunolol 0.25% and 0.5% (Betagan), each 1 drop into the affected eye(s) BID.",
+   "Timoptic XE gel is dosed once daily and has fewer systemic effects than the solution.",
+   "Timolol is the most dispensed beta blocker because it comes as a once-daily gel and in combination products: with dorzolamide (Cosopt, Cosopt PF) and with brimonidine (Combigan).",
+   "Betaxolol lowers IOP less than timolol and levobunolol, so it is rarely used; its suspension (Betoptic-S) has fewer systemic effects than the solution."
+  ],
+  "cite": "slide 32; T@58687 11/19; T@59262 11/19; T@59520 11/19",
+  "notes": "Slide prints 'Bextaxolol' as a misspelling of betaxolol. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 33,
+  "kind": "content",
+  "title": "Beta blockers: side effects",
+  "lines": [
+   "Local side effects are stinging on application (most notable with betaxolol solution), dry eyes, blepharitis and blurred vision.",
+   "Drug absorbed into the circulation can cause systemic effects: bradycardia, hypotension and bronchospasm.",
+   "Bronchospasm and bradycardia underlie the precautions for asthma or COPD and for bradycardia or heart block."
+  ],
+  "said": "Not tested: Dr. Lam said she will not test the incidence of bronchospasm with beta blockers (T@66494 11/19).",
+  "cite": "slide 33; T@59520 11/19",
+  "notes": "Checked: line 3 rewritten: it only pointed to slide 34; now states the link the guide gives (T@61081, T@61290 11/19)."
+ },
+ {
+  "deck": "lg",
+  "page": 34,
+  "kind": "content",
+  "title": "Beta blockers: precautions",
+  "lines": [
+   "Asthma and COPD are precautions because absorbed drug can cause spasm in the lungs.",
+   "Bradycardia and 2nd or 3rd degree heart block are precautions because the drug slows an already slow heart further, and uncompensated cardiac failure is also listed.",
+   "With oral beta-blocker therapy the drop can still be used, but its effect adds to the oral drug, so blood pressure and heart rate are checked when the drop is started.",
+   "The concern is greatest in uncontrolled disease, where a small absorbed amount can worsen it; the handout notes less risk with betaxolol and carteolol."
+  ],
+  "cite": "slide 34; T@60379 11/19; T@61081 11/19; T@61290 11/19; T@61552 11/19",
+  "notes": "Handout prints 'less risk with betaxolol and carteolol' with no reason given in the sources. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 35,
+  "kind": "content",
+  "title": "Beta blockers: intolerance",
+  "lines": [
+   "A patient who cannot tolerate a beta blocker can change formulation (solution to gel), switch to another agent, or switch class.",
+   "A reaction to the preservative is managed with a preservative-free product, such as Cosopt PF (dorzolamide/timolol) or certain timolol products."
+  ],
+  "said": "Not tested: Dr. Lam said she will not test which timolol products are preservative-free; if she did, the question would say preservative-free timolol (T@62601 11/19).",
+  "cite": "slide 35; T@54480 11/19",
+  "notes": "Checked: deleted 'PF ... keeps the same drugs' (inference not stated in the sources)."
+ },
+ {
+  "deck": "lg",
+  "page": 36,
+  "kind": "content",
+  "title": "Beta blockers: inadequate response",
+  "lines": [
+   "For an inadequate or partial response, compliance is confirmed first.",
+   "The concentration is then increased if a higher strength exists, for example timolol 0.25% to 0.5%.",
+   "A patient who does not respond to one agent is switched to another drug class."
+  ],
+  "cite": "slide 36; T@63080 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 37,
+  "kind": "content",
+  "title": "Case: forgets the evening dose",
+  "lines": [
+   "Three months later, Ms. Lopez uses Timoptic 1 drop OU BID and Travatan Z 1 drop OU daily and forgets the evening Timoptic dose.",
+   "The problem is adherence (the patient forgets to take), caused by the BID frequency of the timolol solution.",
+   "Timoptic XE gel contains the same drug, timolol, dosed once daily, so it removes the evening dose."
+  ],
+  "said": "Dr. Lam said this question tests whether students remember the frequency of the drugs (T@64545 11/19).",
+  "cite": "slide 37; slide 32; T@64545 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 38,
+  "kind": "content",
+  "title": "Poll: once-daily alternative",
+  "lines": [
+   "The keyed answer is to change Timoptic to Timoptic XE gel, because the gel is dosed once daily.",
+   "Betaxolol is also BID, and Combigan and Cosopt are BID combination products, so none of them removes the evening dose.",
+   "The Combigan and Cosopt options also discontinue Travatan Z, the once-daily prostaglandin analog."
+  ],
+  "cite": "slide 38; slide 32; slide 69; T@64545 11/19; T@64706 11/19",
+  "notes": "Checked: line 3 reduced to what the poll options state; removed the reasoning clause 'which is not the problem'."
+ },
+ {
+  "deck": "lg",
+  "page": 39,
+  "kind": "skip",
+  "title": "Poll results",
+  "lines": [],
+  "cite": "slide 39",
+  "notes": "Poll results screen for the question on page 38 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 40,
+  "kind": "skip",
+  "title": "Poll results",
+  "lines": [],
+  "cite": "slide 40",
+  "notes": "Repeat of the poll results screen on page 39; no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 41,
+  "kind": "content",
+  "title": "Alpha-2 agonists: IOP reduction",
+  "lines": [
+   "Alpha-2 adrenergic agonists are the third class, adjunctive or alternative therapy, and reduce IOP by 18-27%, below the beta blockers.",
+   "By the third class a patient is already using two drugs, so frequency rises, compliance falls and the later drugs tend to come in combination products.",
+   "Alpha-2 agonists are also used for surgical purposes, as 1 drop before a procedure."
+  ],
+  "cite": "slide 41; T@68295 11/19; T@68806 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 42,
+  "kind": "content",
+  "title": "Alpha-2 agonists: drugs and dosing",
+  "lines": [
+   "Brimonidine (Alphagan P) is 1 drop into the affected eye(s) BID, and apraclonidine (Iopidine) is 1 drop BID or TID; apraclonidine has a higher incidence of side effects, which stop when it is discontinued (handout).",
+   "Brimonidine comes in combination with timolol (Combigan, BID) and with brinzolamide (Simbrinza, TID).",
+   "Brimonidine 0.025% (Lumify) is an OTC product for ocular redness, not for glaucoma, and is not a substitute for the prescription drop.",
+   "Rebound redness after stopping is a concern with the OTC redness use, so that use is temporary, while rebound with glaucoma use is quite low."
+  ],
+  "cite": "slide 42; T@69314 11/19; T@70330 11/19",
+  "notes": "Slide prints 'Brimonide' for brimonidine in the Lumify line. Simbrinza: a later slide (51) printed dorzolamide; Dr. Lam's 11/20 email calls that a typo; slide 42 correctly says brinzolamide. Checked: notes: slide 51 is later in the deck, not earlier; lines unchanged."
+ },
+ {
+  "deck": "lg",
+  "page": 43,
+  "kind": "content",
+  "title": "Alpha-2 agonists: side effects",
+  "lines": [
+   "Local side effects are the most common: lid edema, eye discomfort, foreign-object sensation and itching.",
+   "Systemic side effects are dizziness, fatigue, somnolence, dry mouth and a slight reduction in blood pressure or heart rate.",
+   "The handout lists drowsiness as most common and a blood pressure change under 10%."
+  ],
+  "cite": "slide 43",
+  "notes": "Handout facts as quoted in the site text; no reason given in the sources for the local effects. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 44,
+  "kind": "content",
+  "title": "Alpha-2 agonists: precautions",
+  "lines": [
+   "Absorbed drug causes vasoconstriction, so cardiovascular and kidney disease are precautions: vessels in these patients are often already constricted, and blood flow to the heart and kidneys falls further.",
+   "A history of stroke is a precaution because vasoconstriction lowers blood flow to the brain.",
+   "The 'certain drugs' are antihypertensives, monoamine oxidase inhibitors and tricyclic antidepressants (handout); with antihypertensives the effect can add or the antihypertensive effect can weaken, though the incidence is very low.",
+   "Dr. Lam said to tell the patient to check blood pressure while on the drug."
+  ],
+  "cite": "slide 44; T@72404 11/19; T@72782 11/19; T@73261 11/19",
+  "notes": "In the T@72404 sentence Dr. Lam called the class 'alpha one adrenergic'; the slides title it alpha-2 (recorded in site text). Checked: line 4 rewritten without the 'not a ban' phrasing and 'can be dispensed', which no source states."
+ },
+ {
+  "deck": "lg",
+  "page": 45,
+  "kind": "content",
+  "title": "Alpha-2 agonists: intolerance",
+  "lines": [
+   "Intolerance means the side effects are the problem, so each step lowers exposure: reduce the concentration if a lower one exists, or decrease the frequency.",
+   "Decreasing the frequency applies only to apraclonidine, which is dosed BID or TID, so TID can drop to BID; brimonidine is BID only.",
+   "Otherwise the patient switches to another agent of a different class, and the drug that is not tolerated is removed."
+  ],
+  "cite": "slide 45; T@73674 11/19; T@85666 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 46,
+  "kind": "content",
+  "title": "Alpha-2 agonists: inadequate response",
+  "lines": [
+   "For an inadequate or partial response, compliance is confirmed first, because a missed dose looks the same as a drug that does not work.",
+   "The concentration is then increased if possible, or the next class is added.",
+   "A patient with a partial response who tolerates the drugs keeps them and has the next class added, here the topical carbonic anhydrase inhibitor."
+  ],
+  "cite": "slide 46; T@73838 11/19; T@85514 11/19; T@85590 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 47,
+  "kind": "content",
+  "title": "Case: OTC brimonidine",
+  "lines": [
+   "Ms. Lopez now uses bimatoprost 0.01% 1 gtt OU in the evening, timolol 0.5% 1 gtt OU twice daily and brimonidine 0.1% 1 gtt OU BID, one drug from each of the first three classes.",
+   "The OTC brimonidine product (Lumify 0.025%) is formulated and indicated for ocular redness, not for glaucoma.",
+   "It is not efficacious for glaucoma and is not a therapeutic substitute, so it cannot replace her prescription brimonidine."
+  ],
+  "said": "Dr. Lam's stated reason is lack of efficacy for glaucoma, not danger (T@74606 11/19).",
+  "cite": "slide 47; slide 42; T@69314 11/19; T@74606 11/19",
+  "notes": "Checked: no change."
+ }
+]

@@ -1,0 +1,458 @@
+[
+ {
+  "deck": "p8o",
+  "page": 1,
+  "kind": "skip",
+  "title": "Outdoor Exposure title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Patel, school. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 2,
+  "kind": "skip",
+  "title": "Poll Everywhere join page",
+  "lines": [],
+  "cite": "slide 2",
+  "notes": "Housekeeping: instructions to open the polling app; the join address is painted over. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 3,
+  "kind": "content",
+  "title": "Learning objectives",
+  "lines": [
+   "Objective 1 asks the student to tell which exposure the patient has (insect bite, sting, plant dermatitis, lice, scabies, envenomated snake bite or rabies exposure) from the typical signs, symptoms and history.",
+   "Objectives 2 to 4 ask whether the patient is a self-care candidate, how the treatment goals shape the recommendation, and which non-drug measures to recommend.",
+   "Objective 5 asks for the best treatment with its specifics: dosing frequency and maximum days of use for each active ingredient, length of treatment, expected time to relief, common adverse effects, and contraindications and drug interactions.",
+   "Objectives 6 and 7 ask for monitoring and follow-up advice and for counseling on what the patient does after an outdoor exposure."
+  ],
+  "said": "Dr. Patel said she writes her exam questions from these objectives (T@962 11/12). Her lectures are 70% of Exam 2, plus 5 questions each from Dr. Sikazwe and Dr. Smith on Exam 1 material (T@1377 11/12), at 4 to 5 questions per lecture hour (T@1239 11/12).",
+  "cite": "slide 3; T@962 11/12; T@1377 11/12; T@1239 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 4,
+  "kind": "skip",
+  "title": "Lecture outline",
+  "lines": [],
+  "cite": "slide 4",
+  "notes": "Agenda page: OTC topical medications, then the conditions (plant dermatitis, insect bites and stings, lice and scabies, snake bite, rabies); each is explained on its own slides. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 5,
+  "kind": "content",
+  "title": "Fingertip units for adults",
+  "lines": [
+   "One fingertip unit (FTU) is about 0.5 g of cream, and the adult chart gives the number of FTUs needed to cover each body area once, for example 2 for one foot including toes and 8 for one leg including the foot.",
+   "The quantity to dispense is FTUs × 0.5 g × applications a day × days, rounded up to an available tube size.",
+   "In Dr. Patel's worked case, hydrocortisone 1% cream twice a day for 3 days on both feet is 4 FTU, or 2 g per application, 12 g in total, so the 15 g tube is dispensed.",
+   "The chart is for adults only."
+  ],
+  "said": "Dr. Patel said the fingertip-unit calculation has come back three times and to practice it with the adult chart only (T@1737 11/12); her fill-in-the-blank items are calculations (T@96227 11/12).",
+  "cite": "slide 5; T@1650 11/12; T@1737 11/12; T@96227 11/12",
+  "notes": "Site rule (Louis): elbows and knees are 1 FTU each, as the chart prints. Checked: added T@96227 to cite (it was in said only)."
+ },
+ {
+  "deck": "p8o",
+  "page": 6,
+  "kind": "skip",
+  "title": "Section divider: plant contact dermatitis",
+  "lines": [],
+  "cite": "slide 6",
+  "notes": "Section divider. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 7,
+  "kind": "content",
+  "title": "Urushiol sensitivity",
+  "lines": [
+   "Between 50 and 70% of people are sensitive to urushiol, the oil of poison ivy, oak and sumac, and the sensitivity tends to run in families.",
+   "A person must first be sensitized by contact with the plant oil; a later exposure then produces contact dermatitis.",
+   "Whether a person reacts can have a genetic basis, but how severe the reaction is differs from patient to patient, so the same exposure can give a mild rash in one patient and a severe one in another.",
+   "The recommendation therefore follows the patient's own signs rather than the exposure alone."
+  ],
+  "said": "Dr. Patel said the severity of the reaction is patient-specific (T@2805 11/12).",
+  "cite": "slide 7; T@2805 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 8,
+  "kind": "content",
+  "title": "Urushiol: sensitization and elicitation",
+  "lines": [
+   "Urushiol, an oily liquid, enters the skin within 10 minutes of contact and binds epidermal proteins to form an antigen; this is the sensitization phase.",
+   "On continued or later exposure a hypersensitivity reaction occurs; this is the elicitation phase.",
+   "The rash may appear 2 to 48 hours after exposure, depending on the patient, and continues for 1 to 3 weeks.",
+   "Because the oil is in the skin within minutes but the rash appears hours to 2 days later, a patient may arrive with a rash from a contact several days earlier."
+  ],
+  "said": "Dr. Patel said the 2-to-48-hour onset depends on the patient (T@3101 11/12).",
+  "cite": "slide 8; T@3101 11/12",
+  "notes": "Checked: line 2: removed 'the immune system reacts to that antigen' (slide and guide say only that a hypersensitivity reaction occurs)."
+ },
+ {
+  "deck": "p8o",
+  "page": 9,
+  "kind": "content",
+  "title": "Preventing plant dermatitis",
+  "lines": [
+   "Urushiol can be carried from the plant, the hands or objects to other parts of the body, it stays active for several years in dead, dried plants and contaminated objects, and pets often carry it to people.",
+   "Protective clothing and gloves keep the oil off the skin; Dr. Patel made clothing the main prevention for anyone hiking or gardening, and gloves apply to dead plants too.",
+   "After exposure the urushiol is removed as soon as possible: rinse with large volumes of water, wash with soap and water including under the nails, or use Tecnu, Zanfel or Dial Ultra dishwashing soap."
+  ],
+  "said": "Dr. Patel called prevention with clothing the main step (T@3279 11/12) and said to rinse the skin immediately after contact (T@3811 11/12).",
+  "cite": "slide 9; T@3279 11/12; T@3811 11/12",
+  "notes": "Checked: removed the inferred 'which is why' link and the 'because it enters the skin within 10 minutes' reason (neither stated by the slide or site text for this step)."
+ },
+ {
+  "deck": "p8o",
+  "page": 10,
+  "kind": "content",
+  "title": "Plant dermatitis signs and symptoms",
+  "lines": [
+   "Early lesions are multiple small blisters (vesicles) in a line where the skin brushed against the plant, especially if the plant was damaged.",
+   "The symptoms usually appear in the order itching, erythema, then vesicles and papules.",
+   "The fluid in the vesicles does not contain antigenic material.",
+   "Inhaling smoke from burning poison ivy, oak or sumac may cause severe respiratory symptoms, and some extremely allergic patients may have an anaphylactic reaction."
+  ],
+  "said": "Dr. Patel said most patients have the three main symptoms, but an extremely allergic patient could have anaphylaxis (T@4537 11/12).",
+  "cite": "slide 10; T@4537 11/12",
+  "notes": "The slide states that vesicles contain no antigen but gives no consequence; no reason given in the sources. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 11,
+  "kind": "content",
+  "title": "Plant dermatitis treatment goals",
+  "lines": [
+   "The goals are to treat the inflammation, relieve itching and excessive scratching, clear the debris that oozing, crusting and scaling vesicle fluid leaves, and minimize medication adverse effects.",
+   "Itch is relieved with topical calamine, emollients or anesthetics, cool soaks or baths, or oral antihistamines; topical corticosteroids fit any presentation, while oral corticosteroids are reserved for severe cases.",
+   "The rash resolves in 1 to 3 weeks with or without treatment; Dr. Patel said consistency is key, so the treatment is kept up through the course of the rash."
+  ],
+  "said": "Dr. Patel said consistency is key with treating plant dermatitis (T@5341 11/12) and described oral corticosteroids as the option for severe presentations.",
+  "cite": "slide 11; T@5341 11/12",
+  "notes": "Checked: line 3: removed the inferred 'relieves symptoms during that time'; kept the guide's reading of her consistency statement."
+ },
+ {
+  "deck": "p8o",
+  "page": 12,
+  "kind": "content",
+  "title": "Topical OTCs: hydrocortisone, anesthetics, antihistamines",
+  "lines": [
+   "Dr. Patel's instruction was to choose each product by reading its category, the condition and the comment (with age) together.",
+   "Topical hydrocortisone treats pruritus and inflammation in bites and stings, wet or dry plant dermatitis, atopic dermatitis and very mild psoriasis, but it is not used on a child under 2 years old.",
+   "Topical anesthetics (pramoxine, benzocaine, dibucaine, lidocaine) relieve pain and itch by numbing the skin in bites and stings, dry plant dermatitis and sunburn; they are not used under an occlusive dressing or on broken skin, and the 'caines' can cause methemoglobinemia.",
+   "Topical diphenhydramine 0.5 to 2% is for bites and stings only and is avoided in chickenpox, plant dermatitis, sunburn and broken, oozing skin.",
+   "These products have limited studies for these indications and lack strong evidence."
+  ],
+  "said": "Dr. Patel said to pay attention to which medication falls under which category (T@6746 11/12).",
+  "cite": "slide 12; T@6746 11/12",
+  "notes": "No reason given in the sources for the under-2 hydrocortisone limit, for avoiding topical anesthetics under occlusion or on broken skin, or for the methemoglobinemia; the lines state them as the slide does. Checked: line 1 attributed to Dr. Patel as the guide does; last line no longer a sentence about the slide."
+ },
+ {
+  "deck": "p8o",
+  "page": 13,
+  "kind": "content",
+  "title": "Counterirritants, astringents, topical antibiotics",
+  "lines": [
+   "Antipruritics or counterirritants (phenol, camphor, menthol, benzyl alcohol, calamine) relieve pain and itch in bites, stings and dry plant dermatitis, come in many combination products, and are not used on broken skin or a wound.",
+   "Astringents (aluminum acetate, witch hazel) suit wet or weeping plant or atopic dermatitis: they reduce inflammation by vasoconstriction, cool and dry the skin by evaporation, and slow oozing, weeping or bleeding.",
+   "Topical antibiotics (bacitracin, neomycin, polymyxin B sulfate, mupirocin) prevent or treat infection in minor burns and cuts, and the patient contacts a provider if there is no improvement after 7 days.",
+   "Dry lesions take a counterirritant and wet, weeping lesions an astringent, as Dr. Patel tied each type to the skin it fits."
+  ],
+  "said": "Dr. Patel tied astringents to wet, weeping plant dermatitis (T@6406 11/12).",
+  "cite": "slide 13; T@6406 11/12",
+  "notes": "Conflict: slide 13 lists calamine as a counterirritant, slides 25 and 39 as a skin protectant; benzyl alcohol is a counterirritant here and a local anesthetic on slide 39 and in class (T@24974 11/12). Items do not key the class question on these. Checked: last line rewritten literally (was 'the product follows the skin')."
+ },
+ {
+  "deck": "p8o",
+  "page": 14,
+  "kind": "content",
+  "title": "Reducing itch in plant dermatitis",
+  "lines": [
+   "Itch is reduced with a colloidal oatmeal bath or an oral antihistamine.",
+   "For the bath, a cup is sprinkled into fast-running bath water and the patient soaks 15 to 20 minutes twice a day, then pats the skin dry rather than wiping; the tub becomes very slippery.",
+   "Topical antihistamines and topical antibiotics are not used for this itch.",
+   "An oral antihistamine is preferred because it is systemic and treats the whole body, and plant dermatitis can spread beyond the spot that touched the plant."
+  ],
+  "said": "Dr. Patel said topical antihistamines and topical antibiotics are not used to treat the itching (T@7173 11/12).",
+  "cite": "slide 14; T@7173 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 15,
+  "kind": "content",
+  "title": "Astringent soaks",
+  "lines": [
+   "Aluminum acetate (Burow's solution) and aluminum sulfate/calcium acetate (Domeboro) are the astringents for plant dermatitis.",
+   "They reduce weeping and decrease itch, so they belong to the wet form, where the vesicles ooze along the line of lesions.",
+   "They are used as a soak or a wet dressing that the patient prepares at home, so counseling covers how to make the soak or wet wrap."
+  ],
+  "said": "Dr. Patel said patients have to soak and make a wet wrap for themselves (T@7525 11/12).",
+  "cite": "slide 15; T@7525 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 16,
+  "kind": "content",
+  "title": "Plant dermatitis: when to refer",
+  "lines": [
+   "The patient is referred to a physician if there is no improvement after 7 days, symptoms get worse, the rash covers a large area of the face or the eyelids swell, the rash involves the genitalia, or a secondary infection appears.",
+   "Oozing and fever are the signs of a possible secondary infection.",
+   "Symptoms lasting up to 3 weeks are expected and are not by themselves a reason to refer, whereas no improvement at 7 days is."
+  ],
+  "said": "Dr. Patel said no benefit after 7 days means referral (T@7630 11/12) and called signs of possible infection a straight referral (T@8031 11/12).",
+  "cite": "slide 16; T@7630 11/12; T@8031 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 17,
+  "kind": "content",
+  "title": "Patient care process",
+  "lines": [
+   "The patient care process runs Collect, Assess, Plan, Implement, then Follow-up (monitor and evaluate), around patient-centered care with collaboration, communication and documentation.",
+   "The next slide's poison ivy case applies these steps: Dr. Patel's question there is what the patient needs treated before a product is chosen."
+  ],
+  "cite": "slide 17",
+  "notes": "Wheel figure only; the step list is from the Dermatitis guide (DT 28). Checked: line 2 reduced to what the guide states (decide what the patient needs treated before choosing a product); removed the invented 'collects the history ... plans the product' steps."
+ },
+ {
+  "deck": "p8o",
+  "page": 18,
+  "kind": "content",
+  "title": "Case: poison ivy itch",
+  "lines": [
+   "The patient hiked through poison ivy 2 days ago and has vesicles and papules on red skin of the legs and ankles; the vesicles are not open and there is no weeping; she has hypertension and takes lisinopril 10 mg at bedtime.",
+   "Her problem is itching, so the recommendation is an oral antihistamine, and any oral antihistamine is appropriate.",
+   "A product for weeping lesions does not fit because there is no weeping, and a topical antihistamine is not used in plant dermatitis.",
+   "When the lesions do weep, the best product to reduce the weeping is aluminum acetate, the answer to her second poll."
+  ],
+  "said": "Dr. Patel asked what the patient needs treated and answered itching (T@8896 11/12); she said any oral antihistamine is appropriate (T@9933 11/12).",
+  "cite": "slide 18; T@8896 11/12; T@9933 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 19,
+  "kind": "skip",
+  "title": "Section divider: insect bites",
+  "lines": [],
+  "cite": "slide 19",
+  "notes": "Section divider. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 20,
+  "kind": "content",
+  "title": "Insect bites versus stings",
+  "lines": [
+   "Bites are nonvenomous (mosquitoes, fleas, bedbugs, ticks, chiggers, most spiders) and cause local mild pruritus, erythema and papules.",
+   "Stings are venomous and contain allergenic proteins (bees, wasps, yellow jackets, hornets, fire ants) and cause pain, pruritus and irritation.",
+   "Mosquitoes, fleas and ticks are marked as disease vectors."
+  ],
+  "said": "Dr. Patel said to pay attention to which insects fall under bites and which under stings (T@10123 11/12).",
+  "cite": "slide 20; T@10123 11/12",
+  "notes": "Checked: line 3: removed the inferred 'which is why a bite from them raises the question of a transmitted disease'."
+ },
+ {
+  "deck": "p8o",
+  "page": 21,
+  "kind": "content",
+  "title": "Preventing insect bites",
+  "lines": [
+   "Bites are prevented with insect repellents (DEET, picaridin, IR3535, oil of lemon eucalyptus, PMD, permethrin) and by avoiding contact with the insects.",
+   "Contact is reduced by covering the skin, cuffing pant legs into socks, avoiding habitat areas, keeping pets free of pests, and removing standing water and wood piles; Dr. Patel said standing water such as ponds increases contact with insects and that pets are treated too."
+  ],
+  "said": "Dr. Patel called prevention the main tool (T@10556 11/12) and said she will not ask which ingredients are in repellents (T@11557 11/12).",
+  "cite": "slide 21; T@10556 11/12; T@11557 11/12",
+  "notes": "Checked: line 2: replaced the unsupported 'where the insects live' with the guide's lecture point on standing water and pets."
+ },
+ {
+  "deck": "p8o",
+  "page": 22,
+  "kind": "content",
+  "title": "Insect repellent table",
+  "lines": [
+   "The Medical Letter table lists each repellent's formulations, duration of protection and comments on pregnancy and children.",
+   "DEET is described as a highly effective broad-spectrum repellent, safe in pregnant women and children over 2 months; picaridin and IR3535 carry the same over-2-months note, while oil of lemon eucalyptus and PMD are avoided in children under 3 years.",
+   "Permethrin is for clothing and gear and is avoided on exposed skin."
+  ],
+  "said": "Dr. Patel said patients need to know there are many FDA-approved repellent ingredients (T@11630 11/12), and that she will not ask for specific ingredients (T@11557 11/12).",
+  "cite": "slide 22; T@11630 11/12; T@11557 11/12",
+  "notes": "Reference table; the age and pregnancy notes are read from the slide picture, not stressed in the site text. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 23,
+  "kind": "content",
+  "title": "Insect bite treatment goals",
+  "lines": [
+   "The four goals are to relieve symptoms, prevent secondary bacterial infection, minimize medication adverse effects, and identify and eradicate transmissible diseases.",
+   "The fourth goal depends on knowing which type of bite or sting it was, because that decides how the patient is treated; saving a removed tick applies this."
+  ],
+  "said": "Dr. Patel said treating correctly depends on knowing what type of bite or sting it was (T@11908 11/12).",
+  "cite": "slide 23; T@11908 11/12",
+  "notes": "Checked: removed a sentence part that only pointed to the next slide."
+ },
+ {
+  "deck": "p8o",
+  "page": 24,
+  "kind": "content",
+  "title": "Insect bites: non-drug measures",
+  "lines": [
+   "An ice pack applied promptly to the bite reduces swelling, itching and pain.",
+   "The patient avoids scratching and keeps fingernails trimmed, and does not wear rough, irritating clothing over the bite.",
+   "A tick is removed with tweezers by grasping its head and pulling gently, the area is cleaned with rubbing alcohol to disinfect the skin, and the tick is kept in a plastic bag.",
+   "The saved tick lets the provider identify it and treat any tick-borne disease accordingly."
+  ],
+  "said": "Dr. Patel said to save the tick so the provider can address the right disease (T@12449 11/12).",
+  "cite": "slide 24; T@12449 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 25,
+  "kind": "content",
+  "title": "Insect bite treatment choices",
+  "lines": [
+   "Any one or a combination of skin protectants (petrolatum, calamine), hydrocortisone, topical anesthetics (pramoxine, benzocaine), topical counterirritants (camphor, menthol) and oral antihistamines treats a bite.",
+   "Skin protectants can be used in children under 2 years, whereas corticosteroids are not recommended in that age group.",
+   "For a child under 2 with a bite, the skin protectant is therefore the listed choice, and hydrocortisone stays an option for older patients."
+  ],
+  "said": "Dr. Patel said corticosteroids are not recommended in children under 2 (T@12917 11/12).",
+  "cite": "slide 25; T@12917 11/12",
+  "notes": "Calamine is a skin protectant here and a counterirritant on slide 13. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 26,
+  "kind": "content",
+  "title": "Mosquito-borne diseases",
+  "lines": [
+   "Prevention is the key: DEET or another repellent, protective clothing, and removing standing water where mosquitoes breed.",
+   "Malaria (Plasmodium species) is the worldwide risk, relevant for patients traveling to certain parts of the world, who are given prevention.",
+   "In the U.S. mosquitoes carry neuro-invasive and febrile viral diseases: West Nile, dengue, chikungunya, Zika, St. Louis encephalitis, La Crosse encephalitis, Eastern equine encephalitis and yellow fever; Dr. Patel said West Nile is the most common in the U.S."
+  ],
+  "said": "Dr. Patel said students do not need to know the types of mosquitoes (T@13776 11/12).",
+  "cite": "slide 26; T@13776 11/12",
+  "notes": "West Nile 'most common' is from the guide's lecture summary without its own T@ cite. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 27,
+  "kind": "content",
+  "title": "Flea-borne diseases",
+  "lines": [
+   "Murine typhus (Rickettsia typhi) occurs in Texas, carried by fleas on cats, rodents and opossums; incubation is 6 to 14 days, symptoms are headache, fever, nausea and body aches, and 5 or 6 days after the first symptoms a rash starts on the trunk and spreads to the arms and legs.",
+   "Murine typhus is treated with doxycycline, and left untreated it may last for several months.",
+   "Bubonic plague (Yersinia pestis) occurs in the Southwest U.S., carried by fleas on rodents and pets (cats, dogs), and is treated with streptomycin, ciprofloxacin, levofloxacin, moxifloxacin, doxycycline or aminoglycosides.",
+   "Dr. Patel's point was matching each flea-borne disease to its antibiotic, which the slide prints in bold, not the doses."
+  ],
+  "said": "Dr. Patel said to understand which antibiotic treats which flea-borne disease and that the lines are bolded for a reason (T@15107 11/12; T@15185 11/12); doses for these diseases are not asked (T@15070 11/12).",
+  "cite": "slide 27; T@15107 11/12; T@15185 11/12; T@15070 11/12",
+  "notes": "Slide prints 'Rickettsiae typhi'; lines use Rickettsia typhi as the site text does. Checked: last line reworded to state her point directly."
+ },
+ {
+  "deck": "p8o",
+  "page": 28,
+  "kind": "content",
+  "title": "Tick-borne diseases",
+  "lines": [
+   "Ticks transmit Lyme disease, rickettsial spotted fevers, tularemia and ehrlichiosis; Lyme disease and the rickettsial infections were named the most common.",
+   "Symptoms appear 2 to 14 days after the bite: fever, headache, myalgias or a rheumatoid reaction, and rash; Dr. Patel described the early illness as cold-like or flu-like with a rash.",
+   "The four-panel drawing shows the tick grasped with tweezers at the skin, pulled upward, and the area then washed; Dr. Patel said the tick is kept so the clinicians know exactly what is being treated."
+  ],
+  "said": "Dr. Patel said to keep the tick so the clinicians know exactly what they are treating (T@15510 11/12).",
+  "cite": "slide 28; T@15510 11/12",
+  "notes": "The four-panel removal picture has no caption; the 'grasp close to the skin, pull straight up' reading is from the drawing, consistent with slide 24. Checked: line 2: 'so ... looks cold-like' was an inference, now attributed to Dr. Patel as the guide does; line 3: drawing described only as pictured (grasp at the skin, upward arrow, washing in panel 4); 'straight up' and 'clean' replaced by 'upward' and 'washed'."
+ },
+ {
+  "deck": "p8o",
+  "page": 29,
+  "kind": "content",
+  "title": "Lyme disease prophylaxis and treatment",
+  "lines": [
+   "Lyme disease (Borrelia burgdorferi) is high risk when the bite is from an Ixodes (black-legged) tick, in a highly endemic area, and the tick was attached for more than 36 hours.",
+   "Prophylaxis is given within 72 hours of detaching the tick: doxycycline 200 mg by mouth once in adults, 4.4 mg/kg up to 200 mg once in children.",
+   "The erythema migrans rash of early localized disease is treated with doxycycline 100 mg BID for 10 days, amoxicillin 500 mg TID for 14 days or cefuroxime axetil 500 mg BID for 14 days; azithromycin 500 mg daily for 7 days is second line, the shortest course, for when allergy or resistance rules out the first three.",
+   "A patient with the rash may already be past 72 hours and is still treated; neurologic and cardiac disease take 14 to 21 days, and arthritic disease oral antibiotics for 28 days."
+  ],
+  "said": "Dr. Patel said to pay attention to the hours (T@16022 11/12) and that azithromycin is the shortest course, 7 days (T@17265 11/12).",
+  "cite": "slide 29; T@16022 11/12; T@17265 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 30,
+  "kind": "content",
+  "title": "STARI and rickettsial spotted fevers",
+  "lines": [
+   "Southern tick-associated rash illness (STARI), from the Lone Star tick (Amblyomma americanum), has no IDSA antibiotic recommendation.",
+   "Doxycycline is the recommended treatment for all suspected rickettsial infections (Rocky Mountain, Gulf Coast, Pacific Coast spotted fevers and rickettsial pox): adults 100 mg BID, children 2.2 mg/kg daily in two divided doses (max 100 mg/dose), for 7 days.",
+   "The slide says treatment continues for at least 3 days after the fever subsides and there is clinical improvement; in class Dr. Patel spoke of a traveler prescribed doxycycline for at least 3 days after a possible contact (T@18453 11/12)."
+  ],
+  "said": "Dr. Patel said doxycycline is the recommended treatment (T@18108 11/12).",
+  "cite": "slide 30; T@18108 11/12; T@18453 11/12",
+  "notes": "Conflict: slide '3 days after the fever subsides' vs lecture reading about travel (T@18453; question file header cites T@18488). Site keys the slide. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 31,
+  "kind": "content",
+  "title": "Insect bite follow-up",
+  "lines": [
+   "The patient is referred to a physician if symptoms persist after 7 days of treatment, worsen during treatment, or a secondary infection develops.",
+   "Fever, joint pain, lymph node enlargement and neurologic symptoms are the listed signs of a secondary infection.",
+   "The 7-day limit matches plant dermatitis, and any symptom that has worsened over time is also a referral."
+  ],
+  "said": "Dr. Patel called each of these findings a straight referral (T@19119 11/12).",
+  "cite": "slide 31; T@19119 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 32,
+  "kind": "content",
+  "title": "Case: bedbug bites",
+  "lines": [
+   "A 23-year-old man has very itchy bedbug bites on the lower legs and torso, no medical history, no medications, and a neomycin allergy that worsened a rash; he wants an OTC product.",
+   "The goal is itch relief, so oral diphenhydramine, an oral antihistamine, is the choice, as in the poison ivy case.",
+   "Neosporin is ruled out by the neomycin allergy, and witch hazel acts more on inflammation than on itch.",
+   "Self-care lasts at most 7 days, the same limit as in atopic dermatitis and bites, after which the patient is referred."
+  ],
+  "said": "Dr. Patel asked which other lecture used a 7-day referral and said to note these durations (T@20213 11/12; T@20435 11/12).",
+  "cite": "slide 32; T@20087 11/12; T@20213 11/12; T@20435 11/12",
+  "notes": "Site text gives T@20435 (slide-by-slide guide) and T@20438 (deck heading) for the same quote. The key letter was not said in class; oral diphenhydramine follows her reasoning. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 33,
+  "kind": "content",
+  "title": "Case: the hunter",
+  "lines": [
+   "A 24-year-old man has felt ill with flu-like symptoms and muscle aches for a couple of days, and a rash on his leg began several days after a hunting trip to Minnesota about 10 days ago.",
+   "Two days of rest and fluids have not helped.",
+   "The answer is immediate medical referral: Dr. Patel tied it to the duration, about 10 days, and to his symptoms of feeling ill, muscle aches and a rash, beyond the 7-day self-care limit."
+  ],
+  "said": "Dr. Patel pointed to the duration as the key term in the case (T@21107 11/12).",
+  "cite": "slide 33; T@21107 11/12",
+  "notes": "The site text does not name the disease behind the case; none is named here. Checked: line 3: removed the link to slide 31's secondary-infection signs, which the site text does not make; kept her stated reasons (duration and symptoms, 7 days)."
+ },
+ {
+  "deck": "p8o",
+  "page": 34,
+  "kind": "skip",
+  "title": "Section divider: insect stings",
+  "lines": [],
+  "cite": "slide 34",
+  "notes": "Section divider. Checked: no change."
+ }
+]

@@ -1,0 +1,458 @@
+[
+ {
+  "deck": "p8o",
+  "page": 35,
+  "kind": "content",
+  "title": "Bee sting first aid",
+  "lines": [
+   "The treatment goals for a bee sting are to relieve itching and pain and to keep medication adverse effects to a minimum.",
+   "The stinger is removed first, without squeezing it, and the area is washed with soap and water.",
+   "Ice or a cold pack slows absorption and reduces pain and swelling.",
+   "After first aid, a sting is treated with the same drugs as an insect bite, and an oral analgesic is considered when a topical product does not relieve the pain."
+  ],
+  "said": "Dr. Patel said removing the stinger comes first if possible and that the analgesic step means an oral product (T@21776 11/12).",
+  "cite": "slide 35; T@21776 11/12",
+  "notes": "Slide says ice slows absorption; 'of the venom' follows from the sting context. No reason given in the sources for not squeezing the stinger. Checked: removed 'of the venom' (inference not on the slide)."
+ },
+ {
+  "deck": "p8o",
+  "page": 36,
+  "kind": "content",
+  "title": "Stings: emergency and referral",
+  "lines": [
+   "A patient with a history of a severe reaction, or one who develops hives, dizziness, nausea or vomiting, or difficulty breathing at any time after a bee, wasp or scorpion sting, needs emergency care immediately.",
+   "These signs, with loss of consciousness, swelling of the tongue, inability to swallow and rapid swelling of the throat tissues in the picture, mark anaphylaxis, which can come on very quickly.",
+   "Some patients do not know they are severely allergic, so a severe reaction is sent to emergency care even without a prior history.",
+   "A sting treated with topical products is triaged to a provider if symptoms worsen or do not improve after 7 days, the same 7-day limit as for bites."
+  ],
+  "said": "Dr. Patel said some patients do not even know they are severely allergic to bees (T@22408 11/12).",
+  "cite": "slide 36; T@22408 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 37,
+  "kind": "content",
+  "title": "Wasp sting case in a child",
+  "lines": [
+   "A 7-year-old was stung on the right thigh by a yellow and black flying insect; the thigh hurts, itches and is swollen and bright red, and the swelling kept growing after the stinger was scraped off and ice was applied.",
+   "Hives have appeared away from the sting site, and he has asthma and seasonal allergic rhinitis and takes loratadine and montelukast.",
+   "Hives after a sting are on the emergency list of the referral slide, so the answer is immediate referral to the emergency room.",
+   "A local anesthetic, a topical antihistamine or an Epsom salt soak treats the sting site only and does not address hives away from it."
+  ],
+  "said": "Dr. Patel pointed to hives and swelling as the key words in this case (T@23898 11/12).",
+  "cite": "slide 37; T@23898 11/12",
+  "notes": "Checked: 'hives spreading beyond it' -> 'hives away from it' (slide: hives distal to the site)."
+ },
+ {
+  "deck": "p8o",
+  "page": 38,
+  "kind": "content",
+  "title": "Sting non-drug measures",
+  "lines": [
+   "An ice pack applied promptly reduces swelling, itching and pain at the sting.",
+   "Avoiding scratching, keeping fingernails trimmed and not wearing rough clothing over the area are the same measures as for insect bites.",
+   "A honeybee stinger and venom sac are removed by grasping the stinger before all the venom is injected, and the area is then cleaned with rubbing alcohol to disinfect the skin.",
+   "After a sting the patient is also checked for the emergency symptoms of the referral slide."
+  ],
+  "said": "Dr. Patel added that after a sting the pharmacist checks that the patient is not having any emergency symptoms (T@24559 11/12).",
+  "cite": "slide 38; T@24559 11/12",
+  "notes": "No reason given in the sources for avoiding scratching or rough clothing. Slide 35 says do not squeeze the stinger; slide 38 says grasp the stinger. Not a direct conflict (the site text reads it as removal without squeezing). Purpose of 'before all venom is injected' is stated; no further mechanism given. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 39,
+  "kind": "content",
+  "title": "Bite and sting OTC counseling",
+  "lines": [
+   "Local anesthetics and counterirritants are applied to the bite area 3 to 4 times daily, are not used in children younger than 2 years and are not used longer than 7 days.",
+   "The local anesthetics, pramoxine or benzyl alcohol, are less likely to cause sensitization or adverse effects; menthol and camphor are the counterirritants.",
+   "Skin protectants (zinc oxide or calamine) reduce irritation or inflammation, may be used in a bacterial infection and are applied as needed up to 4 times daily.",
+   "Skin protectants are the class that can be applied to children younger than 2 years.",
+   "For the counterirritants Dr. Patel added cleaning the area, applying the product and letting it dry."
+  ],
+  "cite": "slide 39; T@24974 11/12",
+  "notes": "Conflict: benzyl alcohol is a counterirritant on slide 13 and a local anesthetic on slide 39 and in the lecture (T@24974); calamine is a counterirritant on slide 13 and a skin protectant here. Site keys local anesthetic for benzyl alcohol in bite/sting questions. Checked: removed 'chosen here because' (causal link not in sources)."
+ },
+ {
+  "deck": "p8o",
+  "page": 40,
+  "kind": "content",
+  "title": "Bites and stings: hydrocortisone cautions",
+  "lines": [
+   "A patient in whom a vector-borne disease is suspected is referred to the prescriber rather than treated for the bite alone.",
+   "Hydrocortisone is not used on scabies, bacterial infections or fungal infections, because a steroid can mask or worsen these disorders."
+  ],
+  "cite": "slide 40",
+  "notes": "Conflict: slide 51 lists topical steroids for itch after scabies treatment; Dr. Patel leaned on an oral antihistamine (T@36085 11/12 in the site text). Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 41,
+  "kind": "skip",
+  "title": "Pediculosis section divider",
+  "lines": [],
+  "cite": "slide 41",
+  "notes": "Section divider: 'Pediculosis'. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 42,
+  "kind": "content",
+  "title": "Pediculosis: three lice",
+  "lines": [
+   "Head lice (Pediculus humanus capitis) are the most common cause of infestation; they spread by head-to-head contact or shared personal items, are found within 0.16 inches (4 mm) of the scalp and are most common in school children.",
+   "Body lice (Pediculus humanus corporis) live in the seams of clothing and can transmit infections such as typhus and trench fever.",
+   "Phthirus pubis lives in the pubic area and spreads by sexual contact or shared bedding or clothing.",
+   "Treatment aims to kill adult and nymph lice and remove the eggs and nits, and it may need to be repeated in 7 days because the first round may not cure the infestation."
+  ],
+  "said": "Dr. Patel stressed that there are three different lice, each found in a different place, and that the first round of treatment may not cure it (T@27208 11/12).",
+  "cite": "slide 42; T@27208 11/12",
+  "notes": "Slide labels Phthirus pubis 'Body Lice' (it is the pubic louse in the site text). Conflict: repeat in 7 days here; slide 47 says 7 to 10 days (site keys 7 to 10 days for counseling). Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 43,
+  "kind": "content",
+  "title": "Lice: non-drug treatment",
+  "lines": [
+   "Careful visual inspection of the hair for nits and combing with an FDA-approved nit comb are the first non-drug measures listed.",
+   "The AirAllé device applies heat to the hair and scalp, which dehydrates the eggs and the lice.",
+   "Avoiding direct physical contact with an infested person, not sharing combs, brushes, towels, caps and hats, and cleaning shared sports equipment before and after use address the two ways head lice spread, head-to-head contact and shared personal items.",
+   "Clothing, bedding, hairbrushes and combs are washed in hot water, and the whole home is cleaned thoroughly and regularly, not only the patient's own space."
+  ],
+  "said": "Dr. Patel said a child with lice is best kept home from school the next day, and that the contact warning extends to family members (T@28137 11/12).",
+  "cite": "slide 43; T@27948 11/12; T@28137 11/12",
+  "notes": "Checked: removed 'remove nits and lice by hand' (not stated); replaced figurative 'cut off the routes' with the transmission routes slide 42 states."
+ },
+ {
+  "deck": "p8o",
+  "page": 44,
+  "kind": "content",
+  "title": "Lice: who should not self-treat",
+  "lines": [
+   "Self-treatment needs live lice to be seen, so a patient with no live lice seen is excluded.",
+   "Hypersensitivity to chrysanthemums, ragweed or a pediculicide ingredient, a secondary skin infection in the infested area, lice of the eyelids or eyebrows, pregnancy or breast-feeding, and active tumors also exclude self-care.",
+   "Age limits differ by product: no pyrethrin treatment (for example RID, A-200) under 2 years of age, and no permethrin (Nix) under 2 months.",
+   "A patient who meets any exclusion is referred rather than treated with an OTC product."
+  ],
+  "said": "Dr. Patel told students to pay attention to the age category when deciding on OTC lice treatment (T@33447 11/12).",
+  "cite": "slide 44; T@33447 11/12",
+  "notes": "No reason given in the sources for the individual exclusions (allergy, eyelids, pregnancy, tumors). Conflict: slide 44 says not under 2 years / 2 months; slide 45 says older than 2 years / 2 months; exactly 2 is covered by neither (site keys the greater-than ages). Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 45,
+  "kind": "content",
+  "title": "Head lice pediculicides",
+  "lines": [
+   "The three OTC products stay on the hair 10 minutes: pyrethrins plus piperonyl butoxide (RID, A-20, Pronto) for patients older than 2 years and not allergic to chrysanthemums, and permethrin (Nix) and dimethicone 100% (LiceMD) for patients older than 2 months.",
+   "Ivermectin 0.5% (Sklice), benzyl alcohol 5% (Ulesfia) and spinosad 0.9% (Natroba) are for patients older than 6 months and cost more, which makes them less common choices.",
+   "Malathion 0.5% (Ovide) is Rx only, stays on 8 to 12 hours and is for patients older than 2 years.",
+   "A conditioner or combination shampoo/conditioner is not used before the lice medicine, the hair is not re-washed for 1 to 2 days after it is removed, and the same product is not used more than 2 to 3 times if it is ineffective."
+  ],
+  "said": "Dr. Patel said to highlight the age restriction for each of these products (T@30350 11/12) and that the first three are the most common (T@30227 11/12).",
+  "cite": "slide 45; T@30350 11/12; T@30227 11/12",
+  "notes": "Slide prints 'A-20' (slide 44 prints A-200). No reason given in the sources for the conditioner and re-wash warnings. Conflict: 2 to 3 times here vs referral after 2 rounds on slide 47. Checked: said: 'first three' remark now carries its own site cite T@30227 11/12 instead of T@30350."
+ },
+ {
+  "deck": "p8o",
+  "page": 46,
+  "kind": "content",
+  "title": "Lice wetting and occlusive agents",
+  "lines": [
+   "Wetting and occlusive agents include Cetaphil cleanser dried with a hair dryer (the Nuvo method), dimethicone lotion (Nix Ultra, LiceMD), Lycelle and the homeopathic Natrum muriaticum (Vamousse, Licefree).",
+   "These products dehydrate the lice and the eggs on the scalp, which kills them, and are then removed.",
+   "The slide notes that Pharmacist's Letter says to avoid the homeopathic Natrum muriaticum products."
+  ],
+  "cite": "slide 46; T@30800 11/12",
+  "notes": "The CDC life-cycle figure (egg, three nymph stages, adult) is shown without discussion in the site text. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 47,
+  "kind": "content",
+  "title": "Lice counseling and follow-up",
+  "lines": [
+   "The pyrethrin/piperonyl butoxide shampoo or ivermectin lotion is applied to wet the dry hair and scalp, left on a full 10 minutes and rinsed with water.",
+   "A nit comb is then run through the hair in segments to remove all dead lice and eggs, and the process is repeated in 7 to 10 days if lice or nits are seen, because one round may not cure the infestation.",
+   "Significant skin irritation or exposure of the eyes to the product needs medical attention.",
+   "Live head lice after 2 treatment rounds one week apart mean referral to the primary care provider for a prescription product, and the pharmacist checks the response after about a week."
+  ],
+  "said": "Dr. Patel said counseling the patient on these steps would be most important and gave the repeat as 7 to 10 days (T@34163 11/12; T@34463 11/12).",
+  "cite": "slide 47; T@34163 11/12; T@34463 11/12",
+  "notes": "Conflict: repeat in 7 days on slide 42 vs 7 to 10 days here; slide 45 allows a product 2 to 3 times vs referral after 2 rounds here. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 48,
+  "kind": "content",
+  "title": "Lice case: shared helmet",
+  "lines": [
+   "A boy whose scalp itches, with scratch marks and no sign of bacterial infection, shared a helmet at T-ball, and his mother saw moving grey-white bugs, so live lice are seen and he can self-treat.",
+   "No resistance to pyrethrins or permethrin is reported in the community, so a first-line OTC product fits.",
+   "In the poll he is 10 years old, and permethrin, a first-line agent whose age limit he meets, is the answer over malathion, lindane or referral.",
+   "The follow-up poll asks for counseling the mother on how to use the product: application, time on the hair, removal of eggs and lice, and when to repeat."
+  ],
+  "said": "Dr. Patel told students to pay attention to the age category in this case (T@33447 11/12).",
+  "cite": "slide 48; T@33447 11/12",
+  "notes": "Age 10 is from the poll (PollEv 11/12) as given in the site text, not on the slide. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 49,
+  "kind": "skip",
+  "title": "Fatal bites and parasites divider",
+  "lines": [],
+  "cite": "slide 49",
+  "notes": "Section divider: 'Fatal bites and parasites'. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 50,
+  "kind": "content",
+  "title": "Scabies: cause and risk",
+  "lines": [
+   "Scabies is a contagious parasitic skin infection caused by the arachnid mite Sarcoptes scabiei; the impregnated female is responsible for the infestation.",
+   "The mite needs prolonged physical contact to transfer, and it can live up to 72 hours in clothing or bedding.",
+   "Inflammation and itching appear often on the fingers, wrists, buttocks, armpits and skin folds.",
+   "People with weakened immune systems and the elderly are at high risk of secondary infection, and outbreaks occur in nursing homes and hospitals."
+  ],
+  "cite": "slide 50",
+  "notes": "No reason given in the sources for the nursing home and hospital outbreaks beyond the slide's risk statement. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 51,
+  "kind": "content",
+  "title": "Scabies treatment and itch",
+  "lines": [
+   "Treatment kills the mites and eggs with permethrin 5% cream (Elimite), crotamiton 10% lotion or cream, sulfur 5-10% ointment, lindane 1% lotion, or oral ivermectin 200 mcg/kg/dose given twice one week apart.",
+   "None of these is first, second or third line; the choice depends on the patient and the severity.",
+   "Itching can last 4 weeks after treatment because of a hypersensitivity reaction that follows once the mites are killed.",
+   "Oral antihistamines and topical steroids are the options for that itch, and Dr. Patel leaned on the oral antihistamine."
+  ],
+  "said": "Dr. Patel said there isn't a first, second or third line for scabies (T@35653 11/12) and that most likely she leans on the oral antihistamine for the itch (T@36103 11/12).",
+  "cite": "slide 51; T@35653 11/12; T@36103 11/12",
+  "notes": "Conflict: slide 40 says no hydrocortisone on scabies; slide 51 lists topical steroids for post-treatment itch. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 52,
+  "kind": "content",
+  "title": "Venomous spiders in Texas",
+  "lines": [
+   "A brown recluse (Loxosceles reclusa) bite causes fever, blood in the urine, rash and joint pain within 48 hours, then tissue necrosis that may need surgical intervention.",
+   "A black widow (Latrodectus mactans) bite causes abdominal pain that feels like appendicitis, pain in the muscles or the soles of the feet, alternating salivation and dry mouth, paralysis of the diaphragm, seizures, profuse sweating and swollen eyelids.",
+   "Dr. Patel said surgery is the worst case for a brown recluse bite if the venom stays in the body, and that the black widow is worse."
+  ],
+  "said": "Dr. Patel said what each type of spider looks like is pretty important to understand (T@36481 11/12).",
+  "cite": "slide 52; T@36481 11/12",
+  "notes": "Checked: removed 'appearance matters for identifying the bite' (purpose not in sources; repeated the said line); stated her worst-case remark from the site text."
+ },
+ {
+  "deck": "p8o",
+  "page": 53,
+  "kind": "content",
+  "title": "Spider bite first aid",
+  "lines": [
+   "The bite is cleaned with soap and water, a cold pack is applied, and the limb is elevated to reduce swelling.",
+   "Acetaminophen may be given for pain; Dr. Patel recommended Tylenol over ibuprofen.",
+   "The spider is killed or captured in a sealed container if possible, and the spider and the patient go to the emergency room; Dr. Patel said a picture of the spider shows whether it was venomous, so the patient is treated appropriately.",
+   "Antivenom (Latrodectus mactans, equine) is reserved for severe black widow bites."
+  ],
+  "said": "Dr. Patel said Tylenol over ibuprofen (T@37545 11/12).",
+  "cite": "slide 53; T@37545 11/12",
+  "notes": "Conflict: slide says capture the spider in a sealed container; in class she said to take a picture if you can (T@37573 11/12 in the site text). No reason given in the sources for acetaminophen over ibuprofen. Elevation here contrasts with the snake bite limb position (slide 56). Checked: attributed the identification reason to Dr. Patel as the site text does."
+ },
+ {
+  "deck": "p8o",
+  "page": 54,
+  "kind": "content",
+  "title": "Venomous snakes in Texas",
+  "lines": [
+   "Texas pit vipers are Agkistrodon (copperheads, water moccasins) and Crotalus (rattlesnakes); their venom has 50 types of toxic compounds, and up to 30% of pit viper bites are dry bites that deliver no venom.",
+   "The Texas coral snake belongs to the Elapidae; about 60% of coral snake bites are dry, and its fang marks are often difficult to find.",
+   "Snakebites cause an average of 2-3 deaths per year (0.2%).",
+   "Prevention eliminates rock, brush and wood piles and areas of tall grass near homes, uses thick work gloves and boots, and controls insect and rodent populations; on hikes Dr. Patel added avoiding rocks and dead plants and wearing boots or socks that cover the legs and ankles."
+  ],
+  "said": "Dr. Patel said that for snakes prevention is key (T@38138 11/12).",
+  "cite": "slide 54; T@38138 11/12",
+  "notes": "No reason given in the sources for each prevention measure. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 55,
+  "kind": "content",
+  "title": "Pit viper bite: systemic effects",
+  "lines": [
+   "In a North American snakebite registry, pit viper bites from rattlesnakes, copperheads, cottonmouths and unspecified pit vipers caused systemic effects: vomiting, diarrhea, hypotension, tachycardia, angioedema, neurotoxicity, rhabdomyolysis, bleeding and respiratory failure.",
+   "Rattlesnake bites (n = 256) have the highest count for most effects in the table, with vomiting in 32 (12.5%) and neurotoxicity and bleeding in 21 (8.2%) each.",
+   "A snake bite is therefore not limited to local swelling and itching; Dr. Patel said its effects can reach the heart and bloodstream very quickly, which is why the bitten limb is not moved."
+  ],
+  "said": "Dr. Patel gave only the general idea: the effects can be severe and are not just swelling and itching (T@38725 11/12).",
+  "cite": "slide 55; T@38725 11/12; T@42598 11/12",
+  "notes": "Table numbers are reference; she did not ask for them (site text). Checked: 'account for most of these events' -> 'highest count for most effects' (what the table shows); 'reach the circulation' -> her wording 'heart and bloodstream' (T@42598)."
+ },
+ {
+  "deck": "p8o",
+  "page": 56,
+  "kind": "content",
+  "title": "Snake bite first aid",
+  "lines": [
+   "The patient is kept calm and still, and no bitten body part is walked on or moved, because the venom's effects can reach the heart and bloodstream very quickly.",
+   "The snake is identified from a photo, not captured, as a pit viper (Crotalidae, Agkistrodon), a coral snake (Elapidae) or a non-venomous type.",
+   "Jewelry and tight clothing are removed from the limb, the bite is washed with soap and water, and the bitten area is immobilized even with or slightly lower than the heart.",
+   "Envenomation is checked by marking the leading edge of swelling and tenderness and by initial labs (PT, Hgb, platelets, fibrinogen), pain is treated, and poison control (1-800-222-1222) is called before transport to a medical facility."
+  ],
+  "said": "Dr. Patel said no body part is ambulated (T@38954 11/12) and called immobilizing the biggest thing to remember (T@39310 11/12).",
+  "cite": "slide 56; T@38954 11/12; T@42598 11/12; T@39310 11/12",
+  "notes": "Conflict: slide says even with or slightly lower than the heart; in class she said lower than the heart, then that elevating the leg is fine if seated (site text). Spider (slide 53) is captured; snake is photographed, not captured. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 57,
+  "kind": "content",
+  "title": "Snake bite medical care",
+  "lines": [
+   "In the medical facility the patient gets a tetanus injection, and antibiotics are considered to cover the gram-negative organisms that live in a snake's mouth.",
+   "A coral snake bite gets no antivenin, only supportive care.",
+   "A pit viper bite is scored to decide whether antivenin is needed, because many bites are dry and symptoms usually evolve over several hours.",
+   "Mild or moderate envenomation gets supportive therapy; severe envenomation gets antivenin if available, supportive therapy and monitoring for compartment syndrome, with a call to surgery."
+  ],
+  "said": "Dr. Patel said supportive therapy is the biggest key (T@40824 11/12).",
+  "cite": "slide 57; T@40824 11/12",
+  "notes": "No reason given in the sources for withholding antivenin in coral snake bites. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 58,
+  "kind": "content",
+  "title": "Pit viper severity grading",
+  "lines": [
+   "Minimal envenomation has swelling, erythema or ecchymosis confined to the bite site, no systemic signs and no coagulation or other laboratory abnormality.",
+   "Moderate envenomation has swelling beyond the bite site, non-life-threatening systemic signs (nausea/vomiting, mild hypotension, perioral paresthesias, myokymia) and a mildly abnormal coagulation profile without significant bleeding.",
+   "Severe envenomation has rapid swelling of the entire body part, markedly severe systemic signs (systolic pressure < 80 mm Hg, altered sensorium, tachycardia, tachypnea, respiratory distress) and abnormal coagulation with bleeding (INR, aPTT, fibrinogen, platelet count < 20,000/µL).",
+   "The grade decides the care on slide 57: supportive therapy for mild or moderate envenomation, and antivenin if available, supportive therapy and monitoring for compartment syndrome for severe envenomation."
+  ],
+  "cite": "slide 58",
+  "notes": "Site text: she said moderate means mild abnormal signs with no significant bleeding but a possible risk of clots; no T@ given there, so not quoted. 'Minimal' mapped to the 'mild or moderate' row of slide 57 as the site's grading item does. Checked: used slide 57's own wording ('mild or moderate') instead of 'minimal and moderate'."
+ },
+ {
+  "deck": "p8o",
+  "page": 59,
+  "kind": "content",
+  "title": "Snakebite treatment protocol",
+  "lines": [
+   "The protocol starts with the snakebite severity score: if antivenin is not warranted the patient is monitored, and if it is, 4 to 6 vials of CroFab are given, the same loading dose for adults and children.",
+   "The score is assessed hourly; if it increases the loading dose is repeated, and if it is stable or decreased maintenance begins at 2 vials every 6 hours for 3 doses.",
+   "Providers follow the protocol in the hospital, with clinical pharmacists helping and administering the medications."
+  ],
+  "said": "Dr. Patel said this protocol is just for reference (T@42049 11/12).",
+  "cite": "slide 59; T@42049 11/12",
+  "notes": "Not tested per the site text ('just for reference'). Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 60,
+  "kind": "content",
+  "title": "Rabies in Texas, 2022",
+  "lines": [
+   "The Texas map shows laboratory-confirmed rabies in all animal species in 2022, with skunks, bats, foxes, raccoons and other animals among the positive cases.",
+   "Dr. Patel said rabies is common in Texas; the slide also carries the logo of the Texas Oral Rabies Vaccination Program."
+  ],
+  "said": "Dr. Patel said rabies is common in Texas (T@42672 11/12).",
+  "cite": "slide 60; T@42672 11/12",
+  "notes": "Map only; no further explanation in the sources. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 61,
+  "kind": "content",
+  "title": "Clinical stages of human rabies",
+  "lines": [
+   "Rabies has an incubation period of 20-90 days with no symptoms, then a prodrome of 2-10 days with fever, malaise, anorexia, nausea, vomiting, and paresthesias, pain or pruritus at the wound site.",
+   "Acute neurologic disease follows: encephalitic (80%) for 2-7 days with anxiety, agitation, hyperactivity, bizarre behavior, hallucinations, autonomic dysfunction and hydrophobia, or paralytic (20%) for 2-10 days with flaccid paralysis progressing to quadriparesis.",
+   "Coma and death follow within 0-14 days, and recovery is rare."
+  ],
+  "said": "Dr. Patel said the rabies incubation period differs between patients (T@42719 11/12).",
+  "cite": "slide 61; T@42719 11/12",
+  "notes": "Conflict: the question file header notes her spoken account of the stage durations does not match the slide (T@42731 11/12); the slide's numbers are given here. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 62,
+  "kind": "content",
+  "title": "Rabies: exposure and first steps",
+  "lines": [
+   "Humans contract rabies from an animal that carries it, usually through saliva; a bite (raccoons, bats, foxes, skunks, cats, dogs) is most common, and a non-bite exposure through scratches, abrasions, open wounds or mucous membranes is rare.",
+   "The wound is washed first with soap and water, or povidone-iodine if available.",
+   "The patient is referred as soon as possible after exposure for post-exposure prophylaxis; the slide calls this a medical urgency, not an emergency, and untreated rabies is fatal.",
+   "Rabies vaccine and RHIG are never given at the same site or in the same syringe, and RHIG is not given to previously immunized patients."
+  ],
+  "said": "Dr. Patel called rabies a medical urgency, not necessarily an emergency (T@43815 11/12), and stressed that untreated rabies is fatal (T@44130 11/12).",
+  "cite": "slide 62; T@43815 11/12; T@44130 11/12",
+  "notes": "No reason given in the sources for the separate site/syringe rule or for omitting RHIG in immunized patients. Slide prints RHIG; slide 63 prints HRIG. Checked: removed causal 'urgency rather than emergency, because fatal' (inverted logic)."
+ },
+ {
+  "deck": "p8o",
+  "page": 63,
+  "kind": "content",
+  "title": "Rabies post-exposure prophylaxis",
+  "lines": [
+   "A patient not previously vaccinated gets wound cleansing with soap and water (irrigated with povidone-iodine if available), human rabies immune globulin 20 IU/kg infiltrated around and into the wounds with any remainder IM away from the vaccine site, and vaccine.",
+   "The vaccine (HDCV or PCECV) is 1 mL IM in an unaffected deltoid on days 0, 3, 7 and 14, and immunosuppressed patients get a fifth dose on day 28.",
+   "A previously vaccinated patient gets wound cleansing and vaccine 1 mL in the deltoid on days 0 and 3 only, with no HRIG.",
+   "The two groups therefore differ both in the immune globulin and in the number of vaccine doses."
+  ],
+  "said": "Dr. Patel pointed out that the duration differs between the two groups of patients (T@44900 11/12).",
+  "cite": "slide 63; T@44900 11/12",
+  "notes": "The footnote defines previously vaccinated as pre-exposure vaccination with HDCV, PCECV or rabies vaccine adsorbed (RVA); the unvaccinated regimen applies to all age groups. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 64,
+  "kind": "content",
+  "title": "Conclusions: outdoor exposures",
+  "lines": [
+   "The approach to any outdoor exposure starts by identifying the primary problem from the patient history and the signs and symptoms.",
+   "The Pharmacist's Patient Care Process then sets the assessment and plan, where the patient's age and the key facts of the case decide the product or the referral.",
+   "The patient and family are counseled on prevention as well as on the treatment plan, because all of these conditions can be prevented."
+  ],
+  "said": "Dr. Patel said to use the pharmacist patient care plan to provide the recommendation and that all of this can be prevented (T@45324 11/12; T@45585 11/12).",
+  "cite": "slide 64; T@45324 11/12; T@45585 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 65,
+  "kind": "content",
+  "title": "Poison control",
+  "lines": [
+   "The poison control center is a 24/7 hotline at 1-800-222-1222 that gives supportive care for envenomations as well as regular overdoses.",
+   "It offers treatment suggestions and monitoring support, and the number is nationwide.",
+   "It is the call made in snake bite first aid before transport to a medical facility."
+  ],
+  "said": "Dr. Patel asked the class whether they remembered this phone number (T@45749 11/12).",
+  "cite": "slide 65; T@45749 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 66,
+  "kind": "skip",
+  "title": "References",
+  "lines": [],
+  "cite": "slide 66",
+  "notes": "Reference list. Checked: no change."
+ },
+ {
+  "deck": "p8o",
+  "page": 67,
+  "kind": "skip",
+  "title": "Questions and contact page",
+  "lines": [],
+  "cite": "slide 67",
+  "notes": "Closing 'Questions?' page with Dr. Patel's name and title. Checked: no change."
+ }
+]

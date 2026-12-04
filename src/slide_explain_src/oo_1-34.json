@@ -1,0 +1,465 @@
+[
+ {
+  "deck": "oo",
+  "page": 1,
+  "kind": "skip",
+  "title": "Deck title",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: Otic/Oral/Ophthalmic, DEENT Med. Chem. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives in the PPCP frame",
+  "lines": [
+   "Under Assess, the objectives ask the student to name the therapeutic target of each otic, oral and ophthalmic drug and to classify each drug both pharmacologically and chemically.",
+   "Under Plan, the student describes the chemical and pharmacological basis of drug action (CBDA), the pharmacokinetic (ADMET) properties of a class or drug and how patient factors alter them, and drug interactions.",
+   "The physicochemical properties and functional groups of a structure are tied to therapeutic decisions through the structure-activity relationships (SARs) of each chemical class.",
+   "Dr. Sikazwe said he would emphasize chemical classification, the chemical basis of drug action and ADME for these three disease areas, with a few SAR slides."
+  ],
+  "said": "He said his questions come only from what he assigned (T@544 11/18) and that more material on a topic means more questions on it (T@1341 11/18); the ophthalmic part has the most material.",
+  "cite": "slide 2; T@544, T@1341 11/18",
+  "notes": "Objectives page; not on the Exam 3 reading list but frames every assigned slide. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 3,
+  "kind": "skip",
+  "title": "Readings",
+  "lines": [],
+  "cite": "slide 3",
+  "notes": "Reading list (lecture slides, literature, Foye 9th ed. Chapter 30). Site text: Dr. Sikazwe said the readings are the lecture slides (T@2065 11/18); Foye is support only. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 4,
+  "kind": "skip",
+  "title": "Otic disorders divider",
+  "lines": [],
+  "cite": "slide 4",
+  "notes": "Section divider. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 5,
+  "kind": "content",
+  "title": "Impacted ear wax and cerumenolytics",
+  "lines": [
+   "Cerumen (ear wax) is dead skin cells that build up in the ear canal, and its normal role is to keep the skin of the canal from drying out.",
+   "Cerumen becomes a problem only when there is too much of it and it is impacted, packed tightly in the canal.",
+   "Cerumenolytics act on the wax itself: they soften, liquify, hydrate or disintegrate it.",
+   "Once the wax is disrupted, the ear canal can be irrigated and the wax washed out."
+  ],
+  "cite": "slide 5; T@3119, T@3409, T@3801, T@4008 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 6,
+  "kind": "content",
+  "title": "Cerumenolytics by preparation",
+  "lines": [
+   "Cerumenolytic preparations are grouped by what carries the agent: water based, oil based, and neither water nor oil based.",
+   "The red marks pick out the four agents in current use: Colace (docusate sodium) and hydrogen peroxide solution in the water based group, olive oil in the oil based group, and Debrox (carbamide peroxide) in the nonwater, nonoil group; Dr. Sikazwe called the others historical.",
+   "The nonwater, nonoil agents are mostly dissolved in glycerol or propylene glycol.",
+   "Hydrogen peroxide solution and carbamide peroxide sit in different groups, although both deliver hydrogen peroxide."
+  ],
+  "cite": "slide 6; T@4413, T@4722, T@5129 11/18",
+  "notes": "No reason given in the sources for why the other agents are historical. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 7,
+  "kind": "content",
+  "title": "Docusate sodium: anionic surfactant",
+  "lines": [
+   "Docusate sodium (Colace, also a stool softener) is an anionic surfactant: two long branched hydrocarbon tails are lipophilic, and the sulfonate group, drawn as its sodium salt, is the charged hydrophilic head.",
+   "Oil and water do not mix, so water alone cannot enter ear wax; the tails dissolve in the wax while the head stays in the water.",
+   "This lowers the surface tension between water and cerumen, water seeps into the wax, and the wax emulsifies and can be rinsed out.",
+   "Because the molecule is ionic and applied onto the wax, it is not absorbed well through lipid membranes, so systemic exposure is not a concern.",
+   "Docusate works by a physical effect on the wax and makes no gas."
+  ],
+  "said": "Dr. Sikazwe said that if nothing else is remembered, docusate is an ionic molecule (T@7361 11/18).",
+  "cite": "slide 7; T@5973, T@6156, T@6740, T@7229, T@7361 11/18",
+  "notes": "The slide text writes -SO3H; the drawing shows the sulfonate anion with Na+. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 8,
+  "kind": "content",
+  "title": "Carbamide peroxide (Debrox)",
+  "lines": [
+   "Carbamide peroxide (Debrox) is a 1:1 complex of urea and hydrogen peroxide, formulated in glycerol or propylene glycol.",
+   "In the ear the complex dissociates slowly to urea and hydrogen peroxide; the hydrogen peroxide is the active ingredient, and urea stabilizes it so it does not effervesce all at once.",
+   "Catalase, an enzyme present in ear wax, breaks hydrogen peroxide down to oxygen and two molecules of water.",
+   "The oxygen bubbles inside the wax and physically breaks it apart, so a chemical release ends in a mechanical effect.",
+   "Docusate makes no gas and acts by lowering surface tension; carbamide peroxide needs catalase and acts by oxygen bubbling."
+  ],
+  "said": "For carbamide peroxide he asked the class to know what it releases and, ultimately, how it works (T@9987 11/18).",
+  "cite": "slide 8; T@7805, T@8437, T@9061, T@9220, T@9617 11/18",
+  "notes": "The slide draws only O2 as the catalase product; the two waters are from the lecture as given in the site text. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 9,
+  "kind": "content",
+  "title": "Review: group the cerumenolytics",
+  "lines": [
+   "The question asks for the cerumenolytic agents grouped by preparation: water based, oil based, and nonwater/nonoil based.",
+   "Water based: acetic acid, Colace (docusate sodium), hydrogen peroxide, sodium bicarbonate and sterile saline.",
+   "Oil based: almond oil, arachis oil, Earex, olive oil and mineral oil (liquid petrolatum).",
+   "Nonwater, nonoil based: Audax (choline salicylate, glycerine) and Debrox (carbamide peroxide)."
+  ],
+  "said": "For carbamide peroxide he asked the class to be able to say what it releases and, ultimately, how it works (T@9987 11/18).",
+  "cite": "slide 9; slide 6; T@9987 11/18",
+  "notes": "Review question slide. Page 9 falls outside the reading range 5-8 as listed, but it only restates slide 6. Checked: line 1 no longer only points to slide 6; said: removed the claim that the review came 'after this question' and the docusate review, which T@9987 does not carry (the site cites that docusate question to T@9904 without attributing it to him)."
+ },
+ {
+  "deck": "oo",
+  "page": 10,
+  "kind": "content",
+  "title": "Otitis: three sites (FYI)",
+  "lines": [
+   "Otitis is inflammation or infection of the ear, named by the part involved: otitis externa (outer ear canal infection), acute otitis media (AOM, middle ear infection) and otitis interna or labyrinthitis (inner ear inflammation).",
+   "Pharmacotherapy uses topical and systemic antibiotics, analgesics, anti-inflammatory agents and antifungals.",
+   "The mechanisms target the components of the disease."
+  ],
+  "said": "Dr. Sikazwe called slides 10 to 13 FYI and said they will not be on the exam (T@10332 11/18). Not on Dr. Sikazwe's Exam 3 reading list (slides 5-8; 15-21; 27-31; 33-48, emailed 11/20).",
+  "cite": "slide 10; T@10332 11/18",
+  "notes": "No reason given in the sources beyond the slide's 'target the disease components'. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 11,
+  "kind": "content",
+  "title": "Ototoxicity (FYI)",
+  "lines": [
+   "Ototoxicity is hearing loss, vertigo and tinnitus caused by degeneration of the cells of the inner ear.",
+   "The listed drugs that can cause it include diuretics (furosemide, ethacrynic acid, bumetanide), antibiotics (the aminoglycosides such as gentamicin and tobramycin, erythromycin, vancomycin), salicylates, NSAIDs and chemotherapeutic agents (cisplatin, carboplatin, vincristine), a group in which the slide also lists chloroquine phosphate and quinine sulfate."
+  ],
+  "said": "FYI only; Dr. Sikazwe said slides 10 to 13 will not be on the exam (T@10332 11/18). Not on Dr. Sikazwe's Exam 3 reading list (slides 5-8; 15-21; 27-31; 33-48, emailed 11/20).",
+  "cite": "slide 11; T@10332 11/18",
+  "notes": "No reason given in the sources for why each listed drug damages inner ear cells. Checked: 'quinine-type agents' is not a slide category; chloroquine and quinine are listed under chemotherapeutic agents."
+ },
+ {
+  "deck": "oo",
+  "page": 12,
+  "kind": "content",
+  "title": "Tinnitus: sounds and causes (FYI)",
+  "lines": [
+   "Tinnitus is ringing, buzzing, hissing, grinding or roaring sound in the ear.",
+   "The figure shows sound waves passing the ear canal and tympanic membrane to hair cells inside the cochlea, which signal through the auditory nerve; damaged hair cells are drawn beside healthy ones.",
+   "Causes listed are loud noises, inner ear infections and xenobiotic toxicity, for example aminoglycoside antibiotics.",
+   "Alcohol, caffeine and some NSAIDs exacerbate tinnitus."
+  ],
+  "said": "FYI only; not on the exam (T@10332 11/18). Not on Dr. Sikazwe's Exam 3 reading list (slides 5-8; 15-21; 27-31; 33-48, emailed 11/20).",
+  "cite": "slide 12; T@10332 11/18",
+  "notes": "No reason given in the sources for how alcohol, caffeine or NSAIDs worsen tinnitus. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 13,
+  "kind": "content",
+  "title": "Tinnitus treatment (FYI)",
+  "lines": [
+   "No drug is FDA approved for tinnitus.",
+   "Agents tried experimentally or off label range from anesthetics such as lidocaine to vitamins.",
+   "Noise suppression devices are listed with two question marks, as an open question."
+  ],
+  "said": "FYI only; not on the exam (T@10332 11/18). Not on Dr. Sikazwe's Exam 3 reading list (slides 5-8; 15-21; 27-31; 33-48, emailed 11/20).",
+  "cite": "slide 13; T@10332 11/18",
+  "notes": "No reason given in the sources for the off-label agents. Checked: line 3 reworded so its subject is the devices."
+ },
+ {
+  "deck": "oo",
+  "page": 14,
+  "kind": "skip",
+  "title": "Oral disorders divider",
+  "lines": [],
+  "cite": "slide 14",
+  "notes": "Section divider. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 15,
+  "kind": "content",
+  "title": "Tooth decay, gingivitis, pain: goals",
+  "lines": [
+   "Toothpastes, rinses and foams for tooth decay, gingivitis and pain each serve one or more goals: remineralize enamel, suppress bacteria, neutralize acid, numb pain.",
+   "Remineralizing answers the loss of calcium and phosphate from enamel; suppressing bacteria answers the acid that plaque bacteria make.",
+   "When the mineral loss cannot be slowed, a filling physically replaces what is gone; Dr. Sikazwe called that restorative treatment, not pharmacotherapy."
+  ],
+  "cite": "slide 15; T@14815, T@15457 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 16,
+  "kind": "content",
+  "title": "Causes of tooth decay",
+  "lines": [
+   "Bacteria form plaque on teeth and gums and convert sugars into acids; Dr. Sikazwe named lactic acid and propionic acid, both drawn on the slide.",
+   "The acids lower the pH of saliva, and the lower pH erodes enamel, which leads to cavities.",
+   "Acid drinks lower saliva pH in the same way, smoking alters saliva pH and promotes bacterial growth, and substance use (meth, crack cocaine) goes with poor oral hygiene, so bacteria accumulate.",
+   "The response follows the causes: go after the bacteria, go after the acids by raising pH, and address the habits."
+  ],
+  "cite": "slide 16; T@16559, T@16808, T@18172 11/18",
+  "notes": "The substance-use reason (patients cannot keep up oral hygiene) is from the site guide text without its own T@ cite. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 17,
+  "kind": "content",
+  "title": "Fluoride makes fluorapatite",
+  "lines": [
+   "Enamel is hydroxyapatite, Ca10(PO4)6(OH)2, which is vulnerable to acid erosion.",
+   "Fluoride toothpastes and gels supply fluoride ions from sodium fluorophosphate (Na2PO3F), tin fluoride (SnF2) or sodium fluoride (NaF).",
+   "The fluoride ions replace the hydroxyl groups, converting hydroxyapatite to fluorapatite, Ca10(PO4)6F2, which is more resistant to acid erosion.",
+   "The erosion comes from chronic acid exposure, not from one day, so fluoride has to be used as a daily habit."
+  ],
+  "cite": "slide 17; T@18811, T@19041, T@19345, T@19653 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 18,
+  "kind": "content",
+  "title": "Fluoride: mineralization and fluorosis",
+  "lines": [
+   "Fluoride ions do two good things for enamel: they form fluorapatite from hydroxyapatite, and they enhance mineral deposition by recruiting calcium and phosphate ions from saliva onto the enamel.",
+   "Too much fluoride (the slide prints >2 mg/L) causes enamel fluorosis.",
+   "Fluorosis is mainly a concern in children, whose enamel is not fully developed; it starts as white spots and turns brown as stains are incorporated, the progression from mild to severe in the photographs.",
+   "For children, less toothpaste on the brush is better."
+  ],
+  "said": "Dr. Sikazwe called the 2 mg/L figure a number from old literature (T@21524 11/18). On 11/19 he called this slide a summary (T@1639 11/19) and said fluorosis is the item he added (T@1828 11/19).",
+  "cite": "slide 18; T@20704, T@20898, T@21524, T@22357 11/18; T@1639, T@1828 11/19",
+  "notes": "Checked: said: the summary statement is cited at T@1639 11/19 in the site text, not T@1828; both cites given."
+ },
+ {
+  "deck": "oo",
+  "page": 19,
+  "kind": "content",
+  "title": "Non-fluoride toothpastes",
+  "lines": [
+   "Non-fluoride toothpastes serve a patient who reacts to fluoride or worries about fluorosis.",
+   "Sodium bicarbonate (NaHCO3) is an abrasive whose grit removes plaque and a pH elevating agent that neutralizes acid, which prevents acid erosion.",
+   "The other three are reactive remineralizers that put mineral back into enamel: nanohydroxyapatite (10% nHA, 50-1000 nm crystals) bonds directly to hydroxyapatite; calcium sodium phosphosilicate (CSPS), a bioactive glass, reacts with oral fluids to deposit crystalline hydroxycarbonate apatite (HCA); amorphous calcium phosphate (ACP) releases Ca2+ and PO4 ions on contact with saliva."
+  ],
+  "said": "His practice question 1 asks for every non-fluoride toothpaste ingredient and how each works (practice questions, email 11/20).",
+  "cite": "slide 19; T@22908, T@23353, T@23652, T@24026, T@24562 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 20,
+  "kind": "content",
+  "title": "Mouth rinses and benzocaine",
+  "lines": [
+   "Each rinse ingredient answers a goal: fluoride promotes remineralization and prevents caries, and sodium bicarbonate raises saliva pH, which lowers the growth of acidic bacteria.",
+   "Carbamide peroxide 10% (Gly-Oxide) is used for canker sores because it releases hydrogen peroxide, an oxidizing agent with antiseptic effect; Listerine combines thymol, eucalyptol, methyl salicylate and menthol, and Dr. Sikazwe tied the methyl salicylate to an anti-inflammatory action.",
+   "Benzocaine (gels such as Anbesol, or combination agents) is an anesthetic that carries an aromatic amine; Cyps add a hydroxyl to that nitrogen to give benzocaine hydroxyamine.",
+   "The hydroxyamine metabolite has been implicated in methemoglobinemia, which impairs the oxygen-carrying capacity of blood; the slide calls it rare but a concern, so these products are not for frequent, everyday use."
+  ],
+  "said": "He said to know the term methemoglobinemia (T@26907 11/18) and that it is the pharmacist who points out that benzocaine products are not for daily use (T@27038 11/18).",
+  "cite": "slide 20; T@24998, T@25223, T@25786, T@26577, T@26907, T@27038 11/18",
+  "notes": "Guide text cites the second statement as T@27037; walkthrough as T@27038. Same passage. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 21,
+  "kind": "content",
+  "title": "Chlorhexidine and cetylpyridinium",
+  "lines": [
+   "Chlorhexidine gluconate is a biguanide salt: its two biguanide groups, one on each side of a six-carbon link, are highly basic, so they are ionized and positively charged at physiological pH.",
+   "Cetylpyridinium chloride is a pyridinium salt: the ring nitrogen has four bonds and a permanent positive charge.",
+   "The bacterial cell wall is made of negatively charged phospholipids, so both cations bind it electrostatically; the charged head stays on the surface while the lipophilic tail inserts into the wall, holes form, the contents leak out and the bacteria die (lysis at high concentration).",
+   "The same charge limits absorption: a swallowed amount stays ionic down the gut and is not absorbed much, so systemic toxicity is not the main concern."
+  ],
+  "cite": "slide 21; T@27672, T@28311, T@28753, T@29264, T@29693, T@30042, T@30847, T@31109 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 22,
+  "kind": "content",
+  "title": "Metal amalgam fillings",
+  "lines": [
+   "Fillings restore a cavity once mineral loss cannot be reversed.",
+   "Metal amalgams are about 50% mercury, 35% silver, 13% tin, 2% copper and less than 0.1% zinc, with percentages varying slightly among manufacturers.",
+   "They are now less common because of environmental and toxicity concerns: the high mercury content raises metal toxicity, and removed or discarded dental material can get into the water supply."
+  ],
+  "said": "Not on Exam 3: his emailed reading list (11/20) has oral disorders slides 15-21, and slides 22-24 are not on it.",
+  "cite": "slide 22; T@32893, T@33256 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 23,
+  "kind": "content",
+  "title": "Bis-GMA resin fillings",
+  "lines": [
+   "The most common filling resin is Bis-GMA, a polymer of bisphenol A (BPA) and glycidyl methacrylate (GMA).",
+   "The dentist places the mixture on the tooth and shines light (hv), which causes rapid polymerization to a hardened polymer that binds to enamel.",
+   "In the mouth the resin is slowly metabolized to Bis-HPPP: the two ester groups of Bis-GMA are cleaved and hydroxyl groups remain where the methacrylate groups were.",
+   "As the resin loses material, the patient has to return for a touch-up."
+  ],
+  "said": "Not on Exam 3: slides 22-24 are not on his emailed reading list (11/20).",
+  "cite": "slide 23; T@34064, T@34149, T@35129 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 24,
+  "kind": "content",
+  "title": "Teeth whitening mechanisms",
+  "lines": [
+   "Whiteners remove stains by several mechanisms, ranging from hydrogen peroxide (oxidizes stains) to abrasives to surfactants.",
+   "Carbamide peroxide is the example: a 10% solution releases about 3% hydrogen peroxide, an oxidizing agent that bleaches out stains (oxidation of organic chromophores in the table).",
+   "Abrasives work by mechanical removal of extrinsic stains, enzymes (papain, bromelain) by hydrolysis of peptide bonds in stain proteins, and surfactants by removing hydrophobic compounds from the tooth surface."
+  ],
+  "said": "He said he would not ask the whole table and would probably focus on the carbamide peroxide example (T@36238 11/18). Not on Exam 3: slides 22-24 are not on his emailed reading list (11/20).",
+  "cite": "slide 24; T@35778, T@36238 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 25,
+  "kind": "content",
+  "title": "Poll: alkaline toothpaste",
+  "lines": [
+   "The poll asks which major active ingredient an alkaline or basic toothpaste contains: carbamide peroxide, sodium fluoride, sodium bicarbonate or none of the above.",
+   "The answer is sodium bicarbonate, because it raises saliva pH and neutralizes acid (slides 19 and 20).",
+   "Sodium fluoride acts by forming fluorapatite, and carbamide peroxide by releasing hydrogen peroxide, so neither is the basic ingredient."
+  ],
+  "cite": "slide 25; T@36805 11/18",
+  "notes": "Poll slide; page 25 is outside the reading list (slides 15-21 and 27-31). Line 3 contrasts the distractors from slides 17 and 20. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 26,
+  "kind": "skip",
+  "title": "Ophthalmic disorders divider",
+  "lines": [],
+  "cite": "slide 26",
+  "notes": "Section divider (Glaucoma/Dry Eye/Allergic Conjunctivitis). Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 27,
+  "kind": "content",
+  "title": "Ophthalmic drug functional groups",
+  "lines": [
+   "Each glaucoma drug class is recognized by one functional group: the imidazoline (five-membered ring with two nitrogens) marks the alpha 2 agonists, and the aryloxypropanolamine (aromatic ring, oxygen, three-carbon chain with an alcohol and an amine) marks the beta antagonists.",
+   "The sulfonamide (sulfur with two oxygens bonded to a nitrogen and a carbon) marks the carbonic anhydrase inhibitors; the sulfone has the same SO2 but bonded to two carbons, with no nitrogen.",
+   "The ester (carbonyl bonded to a second oxygen) and the carbamate (carbonyl with an oxygen on one side and a nitrogen on the other) go with the cholinergic drugs; in both pairs the nitrogen is the difference.",
+   "The prostaglandin (cyclopentane with two chains) marks the prostaglandin receptor agonists, and the four-ring steroid skeleton is the eighth structure."
+  ],
+  "said": "He said students need to know what these groups look like (T@37948 11/18) and that a question could simply ask which chemical class a drug belongs to (T@38954 11/18).",
+  "cite": "slide 27; T@37793, T@37948, T@38529, T@38954 11/18; T@34428 11/19",
+  "notes": "Steroid ring has no stated class pairing in the site text for this slide (steroid slides were cut on 11/19), so only its shape is given. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 28,
+  "kind": "content",
+  "title": "Glaucoma: raised IOP and drug classes",
+  "lines": [
+   "The problem in glaucoma is raised intraocular pressure (IOP): the eye continuously produces aqueous humor, and when outflow is blocked or meets resistance (the clogged trabecular meshwork in the figure) the pressure rises and damages the optic nerve.",
+   "The disease is progressive and becomes irreversible, so the aim is to manage and contain it.",
+   "Every drug class therefore lowers aqueous humor production, raises outflow, or both.",
+   "Alpha 2 agonists, beta antagonists and prostaglandin receptor agonists act on receptors, and Dr. Sikazwe called the prostaglandin receptor agonists the first line agents at present; cholinergic agents act on cholinergic receptors, directly or by inhibiting acetylcholinesterase; carbonic anhydrase inhibitors and Rho kinase inhibitors act on enzymes, and cannabinoids are listed with an asterisk."
+  ],
+  "said": "He gave a pressure figure in lecture but said not to expect questions on it (site guide, 11/18).",
+  "cite": "slide 28; T@39159, T@39342, T@40532, T@41676, T@42073, T@42156, T@42305 11/18",
+  "notes": "No reason given in the sources for the asterisk on cannabinoids. Checked: line 4: cholinergic agents were said to act on receptors like the adrenergic agents; the indirect ones inhibit acetylcholinesterase (site guide, slide 28 table, T@42073 11/18); sentence rewritten."
+ },
+ {
+  "deck": "oo",
+  "page": 29,
+  "kind": "content",
+  "title": "Eye drug entry: cornea vs conjunctiva",
+  "lines": [
+   "A drug in an eye drop enters through the cornea or the conjunctiva.",
+   "The cornea is a lipid/water/lipid sandwich: a drug must pass tightly packed cells, dissolve in a lipid layer, move into a water layer and dissolve in a lipid layer again, so less drug enters this way.",
+   "The conjunctiva, the film over the white of the eye that folds into the eyelid, has a larger surface, so more drug enters, and the majority of drugs enter there.",
+   "The conjunctiva also carries influx and efflux transporters and esterase/CYP enzymes, so a prodrug can be given and activated there."
+  ],
+  "cite": "slide 29; T@43102, T@43878, T@43945, T@44030, T@44571, T@44299 11/18",
+  "notes": "Checked: added T@44299 (prodrug activation in the conjunctiva, as cited in the site guide) to cite; no change to lines."
+ },
+ {
+  "deck": "oo",
+  "page": 30,
+  "kind": "content",
+  "title": "Eye drug ADME",
+  "lines": [
+   "Lipophilic drugs enter the eye by the cornea, and hydrophilic drugs by the conjunctiva.",
+   "The chart labels the corneal route as primary for small, lipophilic drugs and the conjunctival and scleral route as the route of large, hydrophilic drugs; in class Dr. Sikazwe called the conjunctiva the primary route for large hydrophilic drugs.",
+   "Less than 10% of a topical dose is absorbed into the eye, while more than 50% is absorbed systemically, mainly through the conjunctiva and the nose, with minor routes through the lacrimal drainage system, pharynx and eyelid skin.",
+   "For the beta antagonists, Dr. Sikazwe said the aim is to keep the drug out of the systemic circulation, because they cause other side effects once they are in the body (T@5015, T@5074 11/19)."
+  ],
+  "cite": "slide 30; T@43878, T@45117, T@45167, T@45386 11/18; T@5015, T@5074 11/19",
+  "notes": "Slide chart marks only the corneal route 'Primary'; lecture calls the conjunctiva primary for large hydrophilic drugs (T@45167 11/18). The guide treats these as compatible (each drug type has its preferred route); the walkthrough notes the wording difference. Line 4 links to the 11/19 statement that beta antagonists cause side effects once in the body (T@5074 11/19). Checked: line 1: removed the reason 'because the cornea's lipid layers favor small lipophilic molecules', which no source states; line 4: removed the inferred link from the >50% systemic share to side effects and stated his beta antagonist point with the site's cite T@5015, T@5074 11/19."
+ },
+ {
+  "deck": "oo",
+  "page": 31,
+  "kind": "content",
+  "title": "Alpha 2 agonists: imidazolines",
+  "lines": [
+   "Alpha 2 agonists activate the alpha 2 adrenergic receptor, which lowers intraocular fluid production and raises outflow, acting on both sides of the pressure problem.",
+   "All three are imidazolines joined to an aromatic ring through an NH; clonidine is the prototype, and its ClogP of 1.5 makes it lipophilic enough to enter the brain and cause CNS effects such as hypotension, which makes it less desirable for glaucoma.",
+   "Apraclonidine (Iopidine) is the amine analog of clonidine: the added NH2 lowers ClogP to 0.87, so it does not get into the brain well; its half-life is about 8 hours.",
+   "Brimonidine (Alphagan products), with a bromine and a nitrogen-containing fused ring (ClogP 1.2), is the most potent of the series, about 1000-fold more potent than apraclonidine and clonidine and highly selective for alpha 2, so a tiny drop is enough; its half-life of about 3 to 4 hours means more frequent instillation."
+  ],
+  "said": "He called brimonidine the most potent of the series (T@48068 11/18).",
+  "cite": "slide 31; T@46069, T@46578, T@47324, T@47709, T@48068, T@48347, T@48829 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 32,
+  "kind": "content",
+  "title": "Alpha agonist SAR: the X link",
+  "lines": [
+   "The minimum structure with activity is an aryl imidazoline core: an aromatic ring joined through a one-atom link, X, to an imidazoline ring.",
+   "The link atom decides the receptor: X = CH2 gives alpha 1 receptor agonists, and an amine link gives alpha 2 receptor agonists.",
+   "Clonidine, apraclonidine and brimonidine on slide 31 all carry an NH link, which matches the alpha 2 rule."
+  ],
+  "said": "Not on his assigned pages: slide 32 falls between his reading ranges 27-31 and 33-48 (site guide). He taught it on 11/18 as the minimum structure with activity (T@49759 11/18).",
+  "cite": "slide 32; T@49759, T@50419 11/18",
+  "notes": "Slide prints X=NH2; the linker in the drugs is NH (site guide: 'X is NH (the slide writes NH2)'). Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 33,
+  "kind": "content",
+  "title": "Beta antagonists: aryloxypropanolamines",
+  "lines": [
+   "Beta 1 and beta 2 receptors in the ciliary body drive aqueous humor production when activated, so beta antagonists, which block them, lower aqueous humor production.",
+   "Timolol (Timoptic products), betaxolol (Betoptic products), levobunolol (Betagan products) and carteolol (Ocupress) all carry the aryloxypropanolamine chain drawn in green: ring, oxygen, three carbons with an alcohol, and a secondary amine with a branched alkyl group.",
+   "Timolol and carteolol (LogP 1.4) are the less lipophilic pair, and betaxolol (2.5) and levobunolol (2.2) the more lipophilic pair; all four reach the eye, and systemic absorption is unwanted because of side effects elsewhere in the body.",
+   "Their duration of action is 12 to 24 hours, so drops are not needed often; they were once first line, but the prostaglandins are first line now."
+  ],
+  "said": "He said to make sure the three carbons can be counted (T@3813 11/19).",
+  "cite": "slide 33; T@2958, T@3184, T@3377, T@4031, T@4279, T@5074 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 34,
+  "kind": "content",
+  "title": "Beta antagonist SAR",
+  "lines": [
+   "Aryloxypropanolamines (ring, oxygen, three-carbon chain) are more potent than arylethanolamines, which lack the oxygen and have a two-carbon chain, as in Molecule X.",
+   "Most aryloxypropanolamines block both beta 1 and beta 2 receptors.",
+   "The carbon carrying the OH is chiral, and the S isomers are the more active ones.",
+   "A true para substitution, groups at ring positions 1 and 4 as numbered on betaxolol, tends to give better beta 1 selectivity; the slide states that most p-aryloxypropanolamines are beta 1 antagonists."
+  ],
+  "said": "He said a SAR question should be simple and straightforward (T@7390 11/19) and that the long bonds in the drawings are exaggerated and add no carbons (T@6215 11/19).",
+  "cite": "slide 34; T@5949, T@6886, T@7099 11/19",
+  "notes": "Slide wording 'are beta 1 antagonists' vs lecture 'tend to have better beta 1 selectivity' (T@7099 11/19); both given. Checked: no change."
+ }
+]

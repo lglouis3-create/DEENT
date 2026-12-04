@@ -1,0 +1,732 @@
+[
+ {
+  "deck": "p7",
+  "page": 1,
+  "kind": "skip",
+  "title": "Scaly dermatoses title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Patel, school. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives 1 to 5",
+  "lines": [
+   "Objective 1 asks the student to carry out the Patient-Centered Care / STEPS process in the interview of a patient with a skin condition.",
+   "Objective 2 asks the student to tell the conditions apart from their typical signs, symptoms and history; for dandruff, seborrheic dermatitis and psoriasis the appearance and location of the scale are what separate them.",
+   "Objectives 3 to 5 ask whether the patient can treat himself or herself, what the treatment goals are, and which non-drug measures to recommend.",
+   "Rosacea and psoriatic arthritis are named in objective 2; rosacea is not taught in this deck, and psoriatic arthritis appears as a comorbidity of psoriasis."
+  ],
+  "cite": "slide 2",
+  "notes": "Rosacea: site text says it is not taught in this deck. Lecture remark that the treatments overlap so presentation decides the plan has no T@ in site text; not attributed. Checked: objective 1 restated in the slide's words (the collect-assess-plan steps are the slide 29 wheel, not named on this slide)."
+ },
+ {
+  "deck": "p7",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives 6 and 7",
+  "lines": [
+   "Objective 6 asks for a treatment recommendation built from six parts: dosing frequency and maximum days of use, topical versus oral therapy, time to onset, length of treatment, common adverse effects, and contraindications and drug interactions.",
+   "For a medication, Dr. Patel spelled this out as the drug name, dose, frequency and duration, how it differs from the other options, counseling and education, side effects, contraindications and interactions.",
+   "Objective 7 asks for follow-up advice: what to check and when once treatment has started, for example contacting a psoriasis patient in 1 to 2 weeks."
+  ],
+  "cite": "slide 3; slide 48",
+  "notes": "Follow-up example from slide 48 (site text). Checked: sentence 2 (study inference about learning each drug) replaced by what the site text says she spelled out."
+ },
+ {
+  "deck": "p7",
+  "page": 4,
+  "kind": "content",
+  "title": "Fingertip units for adults",
+  "lines": [
+   "The table gives the number of fingertip units (FTU) of cream needed for each adult body area, and one FTU is about 0.5 g.",
+   "Multiplying the FTU for an area by 0.5 g gives the amount to dispense: both soles at 1.5 FTU need about 0.75 g, and one leg including the foot at 8 FTU needs about 4 g.",
+   "Elbows and knees are 1 FTU each, the scalp is 3 and the trunk is 14 (7 FTU each side).",
+   "Dr. Patel said this chart was introduced in the dermatitis lecture and that it comes back; the adult chart is the one she asked for."
+  ],
+  "said": "Dr. Patel asked the class to know this chart, adults only (T@76480 11/10).",
+  "cite": "slide 4; T@76480 11/10",
+  "notes": "Fourth sentence: link to psoriasis topicals is a framing from site text (chart introduced in dermatitis, 'comes back'); no explicit reason given for repeating it beyond that. Checked: sentence 4 reason (psoriasis plaques on the same areas) was unsupported; replaced by the site-text statement."
+ },
+ {
+  "deck": "p7",
+  "page": 5,
+  "kind": "skip",
+  "title": "Section divider: scaly dermatoses",
+  "lines": [],
+  "cite": "slide 5",
+  "notes": "Section title with photos; lists dandruff, seborrheic dermatitis, psoriasis. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 6,
+  "kind": "content",
+  "title": "Three scaly dermatoses compared",
+  "lines": [
+   "Dandruff stays on the scalp as thin white or grey flakes; seborrheic dermatitis spreads to the face and trunk with yellow, oily scales on red skin; psoriasis forms discrete, symmetrical red plaques with sharp borders and silvery white scales on the scalp, elbows, knees, trunk and legs.",
+   "Inflammation and epidermal hyperplasia (thickening of the epidermis) are absent in dandruff and present in the other two, which is why dandruff is called non-inflammatory.",
+   "Epidermal turnover rises in the same order: dandruff slowest, seborrheic dermatitis second, psoriasis fastest.",
+   "The slide prints 2, 3 and 8 times faster than normal; in class Dr. Patel gave 2, 3 and 5, and the ranking is what is tested."
+  ],
+  "said": "Dr. Patel said she will not ask whether psoriasis turnover is 8 or 5 times normal (T@83726 11/10).",
+  "cite": "slide 6; T@77761–78433 11/10; T@83726 11/10",
+  "notes": "Conflict: slide 8x vs lecture 5x for psoriasis turnover; key is the ranking. Site text cites the same quote at T@83726 (q13, objective header) and T@83918 (slide-by-slide guide); T@83726 used. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 7,
+  "kind": "content",
+  "title": "FDA-approved OTC ingredients",
+  "lines": [
+   "The chart lists the OTC strength (%) of each ingredient for each of the three conditions; coal tar (0.5 - 5), ketoconazole shampoo (1), salicylic acid (1.8 - 3) and selenium sulfide (1) have the same strength for all three.",
+   "Two cells say no: hydrocortisone 1% is not used for dandruff (0.5 to 1 for seborrheic dermatitis and psoriasis), and sulfur is not used for psoriasis (2 to 5 for dandruff and seborrheic dermatitis).",
+   "Pyrithione zinc comes as a rinse-off product or as a residual product that stays on the skin, and the residual product is listed at lower strengths (0.1 – 0.25) than the rinse-off one.",
+   "The chart shows FDA-approved efficacy, so an ingredient still sold, such as sulfur, is marked no where it is not effective."
+  ],
+  "said": "Dr. Patel said hydrocortisone 1% is not effective in dandruff (T@83062 11/10).",
+  "cite": "slide 7; slide 6; T@83062 11/10",
+  "notes": "No reason given in the sources for why hydrocortisone is not effective in dandruff or why residual pyrithione zinc strengths are lower. Checked: sentence 1 'similar strengths' generalization replaced by the slide's equal-strength rows; said trimmed to the cited statement."
+ },
+ {
+  "deck": "p7",
+  "page": 8,
+  "kind": "content",
+  "title": "Dandruff: what it is",
+  "lines": [
+   "Dandruff is a chronic scalp condition of accelerated epidermal turnover and abnormal keratinization, with Malassezia fungi present.",
+   "The slide calls it non-inflammatory yet says it causes mild inflammation; the fungus drives the shedding, flaking and itching, and the inflammation comes afterward from scratching, not from the start.",
+   "It affects 1 to 3% of the population, starts at puberty, peaks in adulthood and has no gender preference."
+  ],
+  "said": "Dr. Patel explained that the inflammation in dandruff is secondary to scratching, not present from the start (T@84589 11/10).",
+  "cite": "slide 8; T@84375 11/10; T@84589 11/10",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 9,
+  "kind": "content",
+  "title": "Dandruff: goals and approach",
+  "lines": [
+   "The goals are to slow the turnover of scalp skin, lower the number of Malassezia fungi, and reduce visible scaling and itching.",
+   "Severity decides the product: intermittent dandruff with mild inflammation is mild and takes a non-medicated shampoo daily or every other day.",
+   "Daily dandruff with moderate to severe inflammation takes an OTC medicated shampoo (pyrithione zinc, selenium sulfide or coal tar), left on the scalp 3 to 5 minutes and rinsed well.",
+   "The medicated shampoo is used daily for 1 week, then 2 to 3 times weekly for 2 to 3 weeks, then once weekly for control."
+  ],
+  "said": "Dr. Patel said she will make the right answer clear on the exam and pointed to the keywords of the case (T@82425–82872 11/10).",
+  "cite": "slide 9; T@80418–81060 11/10; T@81060 11/10",
+  "notes": "Checked: said reworded to the site text; cite hyphen changed to the en dash the site uses."
+ },
+ {
+  "deck": "p7",
+  "page": 10,
+  "kind": "content",
+  "title": "Case 1: white flakes",
+  "lines": [
+   "A young man has intermittent white flakes on dark clothing, no itch, no oily skin or hair and a scalp that does not look inflamed.",
+   "Thin white flakes confined to the scalp with no oiliness or inflammation fit dandruff, and the organism behind dandruff is Malassezia.",
+   "Intermittent flakes with no inflammation match the mild presentation on slide 9, so a non-medicated shampoo is the recommendation.",
+   "A medicated shampoo would be chosen only for daily dandruff with moderate to severe inflammation."
+  ],
+  "said": "In class Dr. Patel stressed that the flakes are intermittent, not daily, which makes the case mild (T@82442 11/10).",
+  "cite": "slide 10; slide 9; T@81752 11/10; T@82442 11/10",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 11,
+  "kind": "content",
+  "title": "Seborrheic dermatitis: overview",
+  "lines": [
+   "Seborrheic dermatitis is a chronic inflammatory disorder of the areas where sebaceous (oil) glands are active, and it is greatest on the scalp, face and chest.",
+   "Like dandruff it involves Malassezia and accelerated epidermal proliferation, but with inflammation present; its turnover is the second fastest of the three scaly dermatoses.",
+   "It has no specific cure and is neither harmful nor contagious.",
+   "It affects infants, in whom it may persist up to 30 months of age, and 1 to 3% of adolescents and adults, men more than women."
+  ],
+  "said": "Dr. Patel asked the class to think of cradle cap when they think of seborrheic dermatitis (T@85604 11/10).",
+  "cite": "slide 11; T@85030 11/10; T@85604 11/10; T@85719 11/10",
+  "notes": "Checked: causal 'so' between gland activity and location removed (slide lists both)."
+ },
+ {
+  "deck": "p7",
+  "page": 12,
+  "kind": "content",
+  "title": "Seborrheic dermatitis: infants versus adults",
+  "lines": [
+   "In infants the condition is greasy or dry scaling of the scalp only, called cradle cap.",
+   "In adolescents and adults it is yellow, greasy scale in patches or plaques, with exudate and crusting, on red, inflamed skin.",
+   "In adults the lesions are on the head, ears and face (often with itching and stinging), the chest, mid-upper trunk, gluteal crease and the skin folds (intertriginous areas).",
+   "In people with darker pigmentation it may present as hypopigmentation."
+  ],
+  "said": "Dr. Patel said that in infants it is only on the scalp (T@90696 11/10).",
+  "cite": "slide 12; T@90224 11/10; T@90696 11/10",
+  "notes": "Checked: removed 'follow the oily areas' and 'rather than redness' (not in the sources)."
+ },
+ {
+  "deck": "p7",
+  "page": 13,
+  "kind": "content",
+  "title": "Seborrhea: risk and triggers",
+  "lines": [
+   "Malassezia, a yeast-like fungus, grows in the sebum along with bacteria; slide 11 places the condition where oil glands are active.",
+   "The other listed risks and triggers are physical stress, fatigue and travel, zinc deficiency, change of season (worse in cold weather), HIV infection or AIDS, and Parkinson disease.",
+   "Slide 6 gives the exacerbating factors of seborrheic dermatitis as immunosuppression, neurologic conditions, environmental factors and stress."
+  ],
+  "cite": "slide 13; slide 6; T@86334–86988 11/10",
+  "notes": "No reason given in the sources for why each trigger (zinc deficiency, Parkinson disease, HIV) worsens the condition; only grouped with slide 6 categories. Checked: removed the writer's mapping of each trigger onto the slide 6 categories."
+ },
+ {
+  "deck": "p7",
+  "page": 14,
+  "kind": "content",
+  "title": "Seborrheic dermatitis: goals and approach",
+  "lines": [
+   "The goals are to reduce inflammation and the epidermal turnover rate and to minimize or eliminate visible redness (erythema) and scaling.",
+   "The general approach is to loosen and remove scale and crust, inhibit yeast (Malassezia) colonization, reduce redness and itching, and control secondary infection.",
+   "Perfumes, aftershave, ointments and soaps are avoided, the same irritant avoidance taught for atopic dermatitis."
+  ],
+  "cite": "slide 14",
+  "notes": "No T@ in site text for the atopic dermatitis comparison; stated as site-text fact without attribution. Checked: deleted the sentence that only said where the next steps are; 'follows from the disease' removed."
+ },
+ {
+  "deck": "p7",
+  "page": 15,
+  "kind": "content",
+  "title": "Removing scales and crust",
+  "lines": [
+   "Scale is softened before it is removed, with mineral oil or olive oil or with a cream containing salicylic acid or sulfur.",
+   "Removing scale and crust is the first item of the general approach on slide 14.",
+   "The slide says seborrheic skin should be washed more often than twice daily; in class Dr. Patel said to wash it often, then exfoliate the skin twice a day (T@88339 11/10).",
+   "This differs from atopic dermatitis and acne, where the skin is not to be dried out by washing.",
+   "Dishwashing liquid may be used on tough scale, because a thick plaque can need a harsher soap."
+  ],
+  "cite": "slide 15; T@87666 11/10; T@88339 11/10",
+  "notes": "Conflict: slide says wash more often than twice daily; in class she said wash it often, then exfoliate twice a day (T@88339 11/10, from q13 header). Site key: slide wording. Reason for frequent washing in seborrheic skin: no reason given in the sources beyond the contrast with atopic dermatitis and acne. Checked: slide-vs-lecture washing frequency now stated in lines with the site's T@88339; 'before the antifungal steps' ordering removed; dishwashing reason added from site text."
+ },
+ {
+  "deck": "p7",
+  "page": 16,
+  "kind": "content",
+  "title": "Decreasing fungal growth",
+  "lines": [
+   "Because Malassezia drives the condition, the scalp is washed with an OTC antifungal shampoo: ketoconazole shampoo first line; selenium sulfide, pyrithione zinc, ciclopirox or coal tar shampoo second line.",
+   "The shampoo is left on hair, scalp and affected areas for 3 to 5 minutes, rinsed and may be repeated: daily for 1-2 weeks, then 2-3 times a week for 4 weeks, then once weekly if there is improvement after 4 weeks.",
+   "If the disorder worsens or symptoms persist longer than 7 days, a health care provider should be consulted; this is the self-care limit for seborrheic dermatitis.",
+   "On the face and body antifungal creams are used, and ultraviolet light therapy is another option."
+  ],
+  "said": "In the adult case Dr. Patel named first line as the key term: an adult with seborrheic dermatitis gets ketoconazole shampoo (T@94640–95306 11/10).",
+  "cite": "slide 16; T@88961–89612 11/10; T@89612 11/10",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 17,
+  "kind": "content",
+  "title": "Reducing redness and itching",
+  "lines": [
+   "Corticosteroids reduce the redness and itching: a lotion for the scalp and creams for other body parts, from mild to potent.",
+   "The product follows the location of the lesions, and the corticosteroid age limits taught for atopic dermatitis apply here as well.",
+   "Moisturizing emollients are applied after washing.",
+   "In therapy-resistant cases ketoconazole shampoo and a corticosteroid lotion often must be combined."
+  ],
+  "cite": "slide 17; T@91542–92113 11/10",
+  "notes": "No reason given in the sources for lotion on the scalp versus cream elsewhere. Age-limit point is from the site's slide-by-slide guide (no own T@). Checked: removed the unsupported causal clause (redness from inflammation, so) and the 'yeast and inflammation together' gloss."
+ },
+ {
+  "deck": "p7",
+  "page": 18,
+  "kind": "content",
+  "title": "Seborrheic dermatitis in infants",
+  "lines": [
+   "Cradle cap is treated by removing the scale daily: massage the scalp with baby oil or vegetable oil, then shampoo with a non-medicated shampoo and use a soft bristle brush.",
+   "Salicylic acid 3 – 5% in olive oil or a water-soluble base is kept for severe cases, because an infant scalp has a thin, not fully developed skin layer that absorbs more and is irritated more easily.",
+   "On the face the infant is washed with a mild soap or cleanser and given a facial emollient; corticosteroids are not suggested.",
+   "Ketoconazole shampoo is also not recommended in infants."
+  ],
+  "said": "Dr. Patel said ketoconazole is not recommended for infants (T@90863 11/10).",
+  "cite": "slide 18; T@92719–93319 11/10; T@90863 11/10; T@95994 11/10",
+  "notes": "Salicylic acid reason (thin infant skin) is in the site's slide-by-slide guide without its own T@; stated without attribution. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 19,
+  "kind": "content",
+  "title": "Case 2: adult with greasy scale",
+  "lines": [
+   "A 35-year-old man has itching, redness and scaling of the scalp, eyebrows and external auditory canal, with only temporary relief from OTC dandruff shampoos.",
+   "On exam he has greasy scaling of the scalp and redness with yellowish scales in the nasolabial creases.",
+   "Greasy, yellowish scale on red skin and involvement beyond the scalp (face, ears) point to seborrheic dermatitis, not dandruff.",
+   "For an adult with seborrheic dermatitis the first-line medicated shampoo is ketoconazole."
+  ],
+  "said": "Dr. Patel pointed to the key terms greasy, scaling and yellowish scales, together with the location (T@94640 11/10).",
+  "cite": "slide 19; slide 16; T@94640 11/10",
+  "notes": "Site text cites this quote at T@94797 (slide-by-slide guide) and T@94640 (q13); T@94640 used. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 20,
+  "kind": "content",
+  "title": "Case discussion: infant scalp",
+  "lines": [
+   "A mother asks whether the scaly scalp of an infant a couple of weeks old is dangerous and what to do.",
+   "Scaling of the scalp alone in an infant is cradle cap, the infant form of seborrheic dermatitis, which is neither harmful nor contagious (slide 11).",
+   "Treatment is non-drug: massage the scalp with baby oil, then a non-medicated shampoo and a soft brush.",
+   "Ketoconazole shampoo and hydrocortisone are not used in infants, and salicylic acid is kept for severe cases."
+  ],
+  "said": "Dr. Patel identified the picture as an example of cradle cap (T@95306 11/10).",
+  "cite": "slide 20; slides 11, 18; T@95306 11/10; T@95994 11/10",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 21,
+  "kind": "content",
+  "title": "Psoriasis: who gets it",
+  "lines": [
+   "Psoriasis affects 3% of the US population and is a common chronic inflammatory disease involving both adaptive and innate immunity, with T-lymphocyte-mediated inflammation.",
+   "It can begin at any adult age, with peak onset at 20-30 and 50-60 years; it is infrequent in children (<0.2%) and has no gender preference.",
+   "Plaque type is more than 80% of psoriasis, meaning more than 80% of patients with psoriasis have the plaque type, which makes it the most common form.",
+   "Its inflammation resembles that of atopic dermatitis but with a stronger immune response."
+  ],
+  "cite": "slide 21; T@3146–4077 11/11",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 22,
+  "kind": "content",
+  "title": "Clinical presentation figure",
+  "lines": [
+   "The photos show skin thickening and redness, characteristic of psoriasis, on the trunk, extremities, intergluteal fold and toenails of one patient (panels A to C).",
+   "Panel D shows a second patient with psoriatic arthritis, including fingernail involvement.",
+   "Psoriasis ranges from mild to severe; the severe example covers large areas with large plaque-type lesions, and the scale can look white or silvery."
+  ],
+  "cite": "slide 22",
+  "notes": "No T@ in site text for her description of this figure; stated as site-text facts without attribution. Checked: sentence 1 matched to the figure caption (trunk, not back)."
+ },
+ {
+  "deck": "p7",
+  "page": 23,
+  "kind": "content",
+  "title": "Psoriasis pathophysiology",
+  "lines": [
+   "Psoriasis is an immune-mediated inflammatory condition: T cells and dendritic cells are activated in the dermis.",
+   "Activated immune cells overproduce proinflammatory cytokines and release chemokines and antimicrobial peptides (AMPs), which keep the cycle going.",
+   "The cytokines drive keratinocyte hyperproliferation, which thickens the epidermis and produces the silvery scale.",
+   "This immune cell activation in the dermis drives the silvery scale, the inflammation and the keratinocyte overgrowth, and psoriasis has the fastest skin turnover of the three scaly dermatoses."
+  ],
+  "cite": "slide 23; slide 6",
+  "notes": "Site text: she left the detailed mechanism to Dr. Smith and Dr. Sikazwe and asked only that students know immune cell activation, including T cells, occurs in the dermis (no T@). Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 24,
+  "kind": "content",
+  "title": "Predisposing and precipitating factors",
+  "lines": [
+   "Psoriasis has multiple genetic factors and can be set off by injury to the skin (for example a horsefly bite) or by a viral or streptococcal skin infection.",
+   "Alcohol, cigarette smoking, obesity or metabolic syndrome and psychogenic stress can worsen it.",
+   "Medications that may worsen psoriasis are lithium, NSAIDs, antimalarials such as chloroquine, beta-adrenergic blockers, fluoxetine and withdrawal of corticosteroids.",
+   "This list matters at the counter: a psoriasis patient asking for an OTC pain reliever such as ibuprofen is asking for an NSAID that can worsen the condition."
+  ],
+  "cite": "slide 24; T@5207–5483 11/11; T@5483 11/11",
+  "notes": "The drug list is similar to the one in the dermatitis lecture (site text). No reason given in the sources for how each drug worsens psoriasis. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 25,
+  "kind": "content",
+  "title": "Possible comorbidities",
+  "lines": [
+   "Psoriasis extends beyond the skin: psoriatic arthritis is a common condition that occurs over time.",
+   "Cardiovascular disease (myocardial infarction, stroke, peripheral vascular disease), metabolic syndrome and renal disease are also associated.",
+   "Malignancy (T-cell lymphoma) is linked to the activated T-cell immune system, and inflammatory bowel disease (Crohn disease, ulcerative colitis) reflects the inflammation the body is producing.",
+   "Psychological illness (anxiety and depression) and renal disease are also on the list."
+  ],
+  "cite": "slide 25; T@5787–6333 11/11",
+  "notes": "Reasons for lymphoma and IBD are from the site's slide-by-slide guide (no own T@). Checked: removed the unsupported link of anxiety/depression to quality of life (slide 27)."
+ },
+ {
+  "deck": "p7",
+  "page": 26,
+  "kind": "content",
+  "title": "Plaque psoriasis: lesions and extent",
+  "lines": [
+   "Plaques are erythematous, red-violet, at least 0.5 cm in diameter, well demarcated from normal skin and typically covered by silver, flaking scale.",
+   "Skin involvement is either single lesions at predisposed areas such as knees and elbows or generalized over a wide body surface area (BSA).",
+   "BSA sets severity: mild ≤5%; moderate BSA or PASI ≥8%; severe by the rule of tens, PASI ≥10 or DLQI ≥10 or BSA ≥10% (in some phototherapy trials BSA ≥20% was the lower limit).",
+   "Patients usually have several plaques, and plaques close together look larger."
+  ],
+  "said": "In class Dr. Patel first gave 20% for severe, then corrected it to 10% and told the class to follow the slide (T@10484 11/11).",
+  "cite": "slide 26; slide 31; T@6626 11/11; T@10484 11/11",
+  "notes": "Conflict (resolved by her): severe 20% said first (T@7390 11/11), corrected to 10%. Last sentence: site text says plaques close together look larger; 'raises the BSA' is an inference, reviewer may trim. Checked: 'raises the BSA' inference removed."
+ },
+ {
+  "deck": "p7",
+  "page": 27,
+  "kind": "content",
+  "title": "Itch and quality of life",
+  "lines": [
+   "Pruritus affects more than 50% of patients with psoriasis and may be severe enough to need treatment to limit irritation and constant scratching.",
+   "Psoriasis can also be physically debilitating and socially isolating, and it lowers the patient's quality of life.",
+   "Of the skin conditions taught in the course, psoriasis has the biggest impact on mental, physical and social health."
+  ],
+  "cite": "slide 27; T@7708 11/11; T@8160 11/11",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 28,
+  "kind": "content",
+  "title": "Psoriasis: goals of treatment",
+  "lines": [
+   "Treatment aims to minimize or eliminate plaques and scales, relieve pruritus and excoriations, and reduce the frequency of flare-ups.",
+   "Flare-ups are a goal because psoriasis is chronic and returns depending on its triggers.",
+   "The plan also covers associated conditions (hypertension, dyslipidemia, diabetes, depression), lifestyle factors (stress, smoking, obesity) and counseling on stress reduction and smoking cessation; stress, smoking and obesity are also triggers on slide 24.",
+   "Therapy should be cost-effective, avoid or minimize adverse effects of topical and systemic drugs, and maintain or improve quality of life."
+  ],
+  "cite": "slide 28; slide 24; T@8262 11/11",
+  "notes": "Reason for flare-up goal is from site text (no own T@). Linking lifestyle goals to slide 24 triggers is from the slides themselves. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 29,
+  "kind": "content",
+  "title": "Patient care process for psoriasis",
+  "lines": [
+   "The wheel shows the five steps of patient care: collect, assess, plan, implement, and follow-up (monitor and evaluate).",
+   "Patient-centered care sits at the center, surrounded by collaborate, communicate and document.",
+   "These are the same five steps as the patient-centered care process taught in the dermatitis lecture."
+  ],
+  "cite": "slide 29; slides 30-31",
+  "notes": "Checked: removed 'apply at every step' and the mapping of collect/assess onto slides 30-31 (inferences)."
+ },
+ {
+  "deck": "p7",
+  "page": 30,
+  "kind": "content",
+  "title": "Factors to consider before treatment",
+  "lines": [
+   "Six factors shape a psoriasis plan: age and sex, socioeconomic status, severity of disease, location of lesions, comorbidities, and past or current treatment.",
+   "Age weighs heavily, and socioeconomic status matters because the systemic and biologic drugs cost more than the options taught before.",
+   "Location changes the product (for example lesions on the face need low-potency steroids, slide 36), and what the patient has tried and is on now decides what comes next."
+  ],
+  "said": "Dr. Patel said age is a large factor (T@9650 11/11).",
+  "cite": "slide 30; slide 36; T@9650 11/11",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 31,
+  "kind": "content",
+  "title": "Psoriasis: type and severity",
+  "lines": [
+   "Assessment records the type of psoriasis, plaque being the most common, and its severity.",
+   "Severity is set mainly by body surface area (BSA): mild ≤5%, moderate ≥8%, severe BSA ≥10%, PASI ≥10% or DLQI ≥10%.",
+   "Because mild ends at 5% and moderate starts at 8%, a BSA in between takes both names: a BSA of 7% is mild to moderate, and 9% falls between moderate and severe.",
+   "PASI, PGA, PSI, itch scales and DLQI are other measures of symptoms and involvement, but BSA is the most common measure to calculate."
+  ],
+  "said": "Dr. Patel said she only wants students to know the BSA (T@10661 11/11), and that the severe cut-off has been corrected to 10%, following the slide (T@10484 11/11).",
+  "cite": "slide 31; T@10231 11/11; T@10484 11/11; T@10661 11/11; T@34825–35074 11/11",
+  "notes": "Site text cites 'only want you to know the BSA' at T@10661 (guide) and T@10673 (q13); T@10661 used. Slide 26 vs 31 wording of moderate (BSA or PASI ≥8%) differs slightly; key ≥8%. Checked: sentence 4 matched to the site text's reason for BSA."
+ },
+ {
+  "deck": "p7",
+  "page": 32,
+  "kind": "content",
+  "title": "Body surface area chart",
+  "lines": [
+   "The figure gives the share of body surface for each area: in an adult the head is 9% (front and back), the back 18%, the chest 18%, each arm 9%, the perineum 1% and each leg 18%.",
+   "In a child the head is 18% and each leg 13.5%, while back, chest, arms and perineum keep the adult values.",
+   "The provider takes the area covered by psoriasis as a proportion of the whole body; the larger the area covered, the higher the BSA and the more severe the class on slide 31."
+  ],
+  "cite": "slide 32; slide 31; T@10671 11/11",
+  "notes": "No reason given in the sources for why the child's head and legs differ from the adult's. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 33,
+  "kind": "content",
+  "title": "Healthy lifestyle for every patient",
+  "lines": [
+   "Every psoriasis patient is advised to reduce stress, exercise regularly, manage weight aiming for a BMI of 18.5-24.9, moderate alcohol and stop smoking.",
+   "Stress, alcohol, smoking and obesity are also listed as triggers of psoriasis on slide 24.",
+   "Without these lifestyle changes, drugs alone do not give patients much improvement, so a patient who smokes is started on a cessation plan."
+  ],
+  "said": "Dr. Patel said she could not stress this enough: without non-drug lifestyle changes patients do not see much improvement (T@12014 11/11).",
+  "cite": "slide 33; slide 24; T@11707 11/11; T@12014 11/11",
+  "notes": "Site text cites this quote at T@12014 (guide) and T@12024 (q13); T@12014 used. BMI value is on the slide only. Checked: removed 'so these measures remove causes of flares' (inference)."
+ },
+ {
+  "deck": "p7",
+  "page": 34,
+  "kind": "content",
+  "title": "Non-drug skin care",
+  "lines": [
+   "Non-drug treatment of the skin is moisturizers or emollients, oatmeal baths, and sunscreen (SPF 30+ with UVA protection).",
+   "Moisturizers, emollients and oatmeal baths are used as in atopic dermatitis, and the skin is protected from the sun.",
+   "Moisturizers are added at every step of the treatment algorithms on slides 35 and 37."
+  ],
+  "cite": "slide 34; slides 35, 37; T@12577 11/11",
+  "notes": "No reason given in the sources for how oatmeal baths or emollients help psoriasis specifically. Checked: sentence 3 trimmed to what the algorithm slides show."
+ },
+ {
+  "deck": "p7",
+  "page": 35,
+  "kind": "content",
+  "title": "Algorithm: mild-to-moderate psoriasis",
+  "lines": [
+   "Mild and moderate psoriasis are treated as one group, and the algorithm starts with topical agents.",
+   "If topical agents are inadequate, phototherapy is added; if that is inadequate, a systemic agent is added to the topical agents.",
+   "At every step moisturizers are used freely, and once the disease is controlled therapy continues, stepped down to the lowest dose or potency that keeps control.",
+   "In class Dr. Patel stressed only topical first and systemic last, and called photochemotherapy the absolute last line (T@28274 11/11); the slide's topical-plus-phototherapy step was not spoken."
+  ],
+  "said": "Dr. Patel said topical agents are always used first, systemic agents last, and non-drug therapy is always recommended (T@12746–13117 11/11).",
+  "cite": "slide 35; T@12746–13117 11/11; T@13117 11/11",
+  "notes": "Conflict: slide's second step (topical + phototherapy) was not spoken in class; she called photochemotherapy the absolute last line (T@28274 11/11). Site key: topical first, systemic last. Checked: slide-vs-lecture conflict now stated in lines."
+ },
+ {
+  "deck": "p7",
+  "page": 36,
+  "kind": "content",
+  "title": "Topical therapy options",
+  "lines": [
+   "Corticosteroids are applied 2 to 4 times daily, cream or lotion by day and ointment at night, with low potency for the face and skin folds and duration limited (≤ 4 weeks) along with surface area.",
+   "Calcipotriene, a vitamin D3 analogue, is applied once or twice daily as an ointment or twice daily as a cream or foam; the retinoids tazarotene and adapalene once daily at bedtime.",
+   "Anthralin goes only on thick plaques for 2 hours or less and is wiped off, with zinc oxide around the edges to protect normal skin; coal tar is applied in the evening and washed off in the morning.",
+   "Salicylic acid comes as a shampoo for scalp lesions, and the calcineurin inhibitor pimecrolimus is applied to intertriginous areas.",
+   "No topical is better than another for choosing, but corticosteroids have been shown to be the most effective; the choice depends on what the patient has tried and is on now."
+  ],
+  "said": "Dr. Patel said corticosteroids have been shown to be the most effective topical (T@13906 11/11), and that after about a month on a steroid with potency stepped up she looks to other options (T@14093 11/11).",
+  "cite": "slide 36; T@13398 11/11; T@13549 11/11; T@13906 11/11; T@14093 11/11",
+  "notes": "Site text cites the 'most effective' quote at T@13906 (guide objective 6) and T@13916 (q13); T@13906 used. Reason for low potency on face and skin folds and for the 4-week limit: no reason given in the sources. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 37,
+  "kind": "content",
+  "title": "Algorithm: moderate-to-severe psoriasis",
+  "lines": [
+   "A moderate patient who has tried the topical agents, or a severe patient, starts a systemic agent, most likely methotrexate, with or without a topical agent or phototherapy.",
+   "A biologic is considered early if comorbidities exist, for example psoriatic arthritis.",
+   "If that is inadequate, the next step is a more potent systemic agent or a biologic (less commonly 2 or more systemic agents in rotation); after that, a biologic if not already used, with or without other agents.",
+   "The slide marks the topical agent as optional (+/-), but in class Dr. Patel said the topical continues when a systemic is added, and moisturizers are added at every step."
+  ],
+  "said": "Dr. Patel said the systemic agent would most likely be methotrexate (T@14941 11/11), which tends to be first line because it is the most affordable (T@17093 11/11).",
+  "cite": "slide 37; T@14941 11/11; T@14941–15451 11/11; T@17093 11/11",
+  "notes": "Conflict: slide +/- topical vs lecture 'topical always continued' (site key: continued). Also she said systemic options are not first, second and third line, yet called methotrexate first line (site text, slide 39 entry). Checked: cite hyphen changed to the en dash the site uses."
+ },
+ {
+  "deck": "p7",
+  "page": 38,
+  "kind": "content",
+  "title": "Systemic options: apremilast, tofacitinib, acitretin",
+  "lines": [
+   "Apremilast (Otezla), a PDE-4 blocker, is titrated to a maximum of 30 mg BID over the first week, given once daily in renal impairment, and should show a response by week 4; its ADRs are N/V/D, depression and weight loss.",
+   "Tofacitinib (Xeljanz), a Janus kinase (JAK) inhibitor, is used for psoriatic arthritis after failure on methotrexate; it is immunosuppressive, is not used with biologic DMARDs, potent immunosuppressants or live vaccines, and carries a high risk of serious invasive infections (TB, fungal, viral, bacterial) and increased thrombosis and lymphoma risk.",
+   "Since Sept 2021 tofacitinib has a black box warning for serious cardiac events such as heart attack or stroke, cancer, blood clots and death, and lymphocytes, neutrophils, hemoglobin, liver enzymes and lipids are monitored.",
+   "Acitretin, an oral retinoid, is not immunosuppressive and reaches maximum response in 3 to 6 months; patients do not drink alcohol, and women of reproductive age should not be pregnant or plan pregnancy within 3 years after stopping it."
+  ],
+  "said": "Dr. Patel said acitretin is not an option for a woman of reproductive age (T@16375 11/11).",
+  "cite": "slide 38; T@15679 11/11; T@15754 11/11; T@15912–16004 11/11; T@16375 11/11; T@16471 11/11",
+  "notes": "No reason given in the sources for the 3-year pregnancy window or for the apremilast titration. The choice among these depends on age, safety profile and immune status (site text, no own T@). Checked: removed 'because it is immunosuppressive' causal link; infection list and black box wording matched to the slide."
+ },
+ {
+  "deck": "p7",
+  "page": 39,
+  "kind": "content",
+  "title": "Methotrexate, cyclosporine, abatacept",
+  "lines": [
+   "Methotrexate and cyclosporine are oral DMARDs that suppress T cells and cytokines; methotrexate treats psoriasis and psoriatic arthritis and takes 3-6 weeks to act.",
+   "Methotrexate is given with folic acid 1-5mg daily to decrease nausea, bone marrow suppression and hepatic toxicity; CBC and LFTs are screened, it is contraindicated in pregnancy, cirrhosis and blood dyscrasias, and hepatotoxicity risk rises with DM, obesity, alcoholism and > 4 Gm total cumulative dose.",
+   "Cyclosporine is not recommended for prolonged use (< 4 months) because it is nephrotoxic; it is dosed on actual body weight, has many interactions (CYP 3A4 and 2C9 inhibitor, major 3A4 substrate), is contraindicated in systemic malignancy and untreated HTN or infections, and carries increased risk for the elderly (hypertension).",
+   "Abatacept (Orencia) blocks T-cell activation, is given by SubQ injection, needs TB screening, and interacts with live vaccines; the slide also lists COPD.",
+   "The choice follows the patient's safety profile: a patient with cirrhosis needs a drug that does not risk worsening hepatotoxicity, so methotrexate is avoided."
+  ],
+  "said": "Dr. Patel said she does not want students to know the cyclosporine dosing (T@17897 11/11), and that hepatotoxicity is the most common problem with methotrexate, so CBC and LFTs are monitored (T@17408 11/11).",
+  "cite": "slide 39; T@17093 11/11; T@17243 11/11; T@17408 11/11; T@17744 11/11; T@17897 11/11; T@18135 11/11; T@18926 11/11",
+  "notes": "Site text cites the dosing quote at T@17887 (guide) and T@17897 (q13, objective header); T@17897 used. Checked: DM folded into the hepatotoxicity list as printed; elderly/hypertension item of the slide added."
+ },
+ {
+  "deck": "p7",
+  "page": 40,
+  "kind": "content",
+  "title": "Biologics: key points",
+  "lines": [
+   "Biologics are specialty medicines that need specific counseling and close monitoring.",
+   "They lower the body's normal inflammatory and immune response, so the risk of infection rises: no live vaccines, screen for TB before and during therapy with a PPD annually, and stop therapy during an active infection, including flu, cold and COVID.",
+   "Common adverse effects are injection-site reaction, headache, rhinitis and upper respiratory infection.",
+   "Serious effects are infections (contraindicated in active infection or sepsis), hypersensitivity reactions, lymphoma and other malignancies, and worsening or new heart failure with the TNF-alpha inhibitors."
+  ],
+  "said": "Dr. Patel explained that lowering inflammation also lowers the body's immune response, so infections rise (T@20273 11/11).",
+  "cite": "slide 40; T@19564 11/11; T@19631 11/11; T@19762 11/11; T@20054 11/11; T@20273 11/11",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 41,
+  "kind": "content",
+  "title": "TNF-alpha inhibitors",
+  "lines": [
+   "The TNF-alpha inhibitors are adalimumab (Humira), etanercept (Enbrel), infliximab (Remicade), golimumab (Simponi) and certolizumab (Cimzia); dosing follows the package inserts.",
+   "Tuberculosis testing (PPD) is performed on all patients and repeated yearly, hepatitis B screening is recommended, and CBC and LFTs are monitored.",
+   "They are not used with live vaccines, in patients with or with first-degree relatives with a demyelinating disease or multiple sclerosis (MS), or in congestive heart failure patients.",
+   "Heart failure is excluded because TNF-alpha inhibitors can cause new or worsening heart failure (slides 40 and 43)."
+  ],
+  "said": "Dr. Patel repeated on purpose that congestive heart failure patients are completely contraindicated for TNF-alpha inhibitors (T@22238 11/11), told the class to know exactly what is bolded on the slide (T@22407 11/11), and named Humira, Enbrel and Remicade as the most commonly prescribed (T@21588 11/11).",
+  "cite": "slide 41; slides 40, 43; T@21588 11/11; T@22088 11/11; T@22238 11/11; T@22407 11/11",
+  "notes": "Site text cites the heart failure quote at T@22238 (slide-by-slide guide) and T@22212 (q13, objective header); T@22238 used. Link of the immune suppression to TB/hepatitis B screening is from slides 40 and 43. Checked: removed causal 'because they suppress the immune response' before TB/hepatitis B screening (no source gives it for screening)."
+ },
+ {
+  "deck": "p7",
+  "page": 42,
+  "kind": "content",
+  "title": "Interleukin inhibitors",
+  "lines": [
+   "Ustekinumab (Stelara) blocks IL-12 and IL-23; it is avoided in active TB and not given with live vaccines, and PPD, CBC, signs of infection, Crohn symptoms and levels of cyclosporine and warfarin are monitored because it interacts with both drugs.",
+   "Tildrakizumab (Ilumya), risankizumab (Skyriza) and guselkumab (Tremfya) block IL-23 and are avoided in active TB and with live vaccines.",
+   "Secukinumab (Cosentyx), ixekizumab (Taltz) and brodalumab (Siliq) block IL-17A; Cosentyx is avoided in Crohn disease, and Siliq carries a black box warning for increased suicide risk and requires a REMS program.",
+   "Drugs in one class have slightly different cautions, and because interleukin drugs act on inflammation, inflammatory bowel disease appears more often with this class."
+  ],
+  "said": "Dr. Patel asked for the generic name, the brand name and the class of each biologic (T@23699 11/11) and anything bolded (T@23923 11/11); she named Skyriza as the most commonly prescribed IL-23 drug (T@22983 11/11).",
+  "cite": "slide 42; T@22521–22800 11/11; T@22983 11/11; T@23480 11/11; T@23613 11/11; T@23699 11/11; T@27655 11/11",
+  "notes": "Conflict: in class she called the Cosentyx Crohn caution a black box warning; the slide lists the black box under brodalumab (Siliq). Site key: the slide. Doses on the slide were not stressed and are not repeated here. IBD reason is from the site's slide-by-slide guide (no own T@). Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 43,
+  "kind": "content",
+  "title": "Biologic safety by class",
+  "lines": [
+   "All biologics carry serious infections including tuberculosis, malignancies and lymphomas, and anaphylaxis.",
+   "Anti-TNFs add heart failure worsening, demyelinating disease, hepatitis B reactivation, cytopenias and lupus-like syndrome; anti-ILs add inflammatory bowel disease and depression worsening.",
+   "Before and during therapy latent tuberculosis is screened and monitored, live vaccines are avoided, and hepatitis B is tested before starting and monitored for reactivation; liver function and lipids are checked at the clinician's discretion.",
+   "Patients on a biologic can still be vaccinated, but not with a live vaccine."
+  ],
+  "said": "Dr. Patel said patients can be vaccinated on a biologic, just not with a live vaccine (T@25389 11/11).",
+  "cite": "slide 43; T@24121–24848 11/11; T@24770 11/11; T@25389 11/11",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 44,
+  "kind": "content",
+  "title": "Photochemotherapy: efficacy and side effects",
+  "lines": [
+   "Photochemotherapy pairs oral psoralens with UVA light and has an efficacy of 90%; a skin biopsy of a lesion is needed first to confirm the diagnosis of psoriasis.",
+   "The effect goes beyond the epidermis into the dermis, where psoriasis forms, which is why the side effects are severe: serious burns, blistering, peeling, itching, nausea, a potential increase in certain cancers (basal cell, melanoma) and photoaging.",
+   "Because of the UV radiation and these effects, it is the absolute last line of psoriasis treatment."
+  ],
+  "said": "Dr. Patel called photochemotherapy the absolute last line (T@28274 11/11) and said it goes beyond the epidermis, which is why the side effects are quite severe (T@28847 11/11).",
+  "cite": "slide 44; T@28274–28462 11/11; T@28847 11/11",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 45,
+  "kind": "content",
+  "title": "Photochemotherapy: mechanism",
+  "lines": [
+   "PUVA stands for psoralen plus ultraviolet A light.",
+   "Psoralen cross-links with DNA in the presence of UVA light, which changes the immune response in the skin and in lymphocytes.",
+   "Because the treatment acts in the dermis, where the process of psoriasis takes place, and carries severe side effects (slide 44), it is reserved for patients with severe, refractory psoriasis."
+  ],
+  "cite": "slide 45; slide 44; T@28554–28847 11/11",
+  "notes": "Checked: no substantive change; wording aligned to site text."
+ },
+ {
+  "deck": "p7",
+  "page": 46,
+  "kind": "content",
+  "title": "Integrative and alternative medicine",
+  "lines": [
+   "Integrative options include traditional Chinese medicine; herbal therapies such as aloe vera, Hypericum perforatum (St. John's wort) topical cream, which is photosensitizing, and Mahonia aquafolium (barberry) 10% topical.",
+   "Fish oil and curcumin are adjuvant therapy, and a gluten-free diet may benefit some individuals.",
+   "Mind and body therapies are stress reduction or meditation and hypnosis, which may benefit some individuals; stress is also a psoriasis trigger on slide 24.",
+   "These are used along with drug therapy, not in place of it."
+  ],
+  "cite": "slide 46; slide 24",
+  "notes": "No T@ in site text for her remarks on this slide; site text says she grouped them as options used along with drug therapy. No reason given in the sources for how fish oil, curcumin or barberry act. Checked: removed 'since' causal link between stress trigger and benefit."
+ },
+ {
+  "deck": "p7",
+  "page": 47,
+  "kind": "content",
+  "title": "Cost of psoriasis treatment",
+  "lines": [
+   "The cost of moderate to severe psoriasis therapy includes the drug, its administration, monitoring, adverse effects, failed treatment and days off work.",
+   "These costs can be significant ($1000s), even with insurance, and are driven by the systemic and biologic drugs; topical products are usually more affordable.",
+   "Dr. Patel said cost matters in choosing therapy because these medicines cost more than the options taught earlier, which is why socioeconomic status is a factor on slide 30.",
+   "Specialty pharmacies and dermatology clinical pharmacists help with prior authorizations, manufacturer coupons and assistance programs."
+  ],
+  "cite": "slide 47; slides 28, 30",
+  "notes": "No T@ in site text for her remarks on this slide; stated as site-text facts without attribution. Checked: sentence 3 rewritten to the site-text reason."
+ },
+ {
+  "deck": "p7",
+  "page": 48,
+  "kind": "content",
+  "title": "Monitor and evaluate",
+  "lines": [
+   "The patient or caregiver is contacted in 1-2 weeks for follow-up.",
+   "Monitoring for efficacy and adverse effects is put in place, for example follow-up lab tests such as the CBC and LFTs needed with methotrexate and biologics.",
+   "Preventive measures, including continued maintenance therapy, are reinforced.",
+   "The patient is connected to other health resources (for example a psychologist for stress reduction therapy) and care is coordinated with caregivers and other health professionals."
+  ],
+  "said": "Dr. Patel gave 1 to 2 weeks for psoriasis follow-up (T@36225 11/11).",
+  "cite": "slide 48; slides 39-41; T@31466 11/11; T@36225 11/11",
+  "notes": "Conflict: slide 51 says follow-up a week after self-treatment begins; slide 48 and lecture say 1-2 weeks; site key 1-2 weeks. Checked: removed reason clause (chronic, flares) borrowed from slide 28."
+ },
+ {
+  "deck": "p7",
+  "page": 49,
+  "kind": "content",
+  "title": "Patient education",
+  "lines": [
+   "Patients and caregivers are fully informed of the benefits and risks of each treatment option.",
+   "Many resources exist because psoriasis has no cure and many treatments; two are www.aad.org and www.psoriasis.org.",
+   "Education covers what is tried first for mild to moderate and for moderate to severe patients, and the cautions and contraindications of the biologics."
+  ],
+  "said": "Dr. Patel told the class to know exactly what would be tried first for a mild to moderate patient (T@33667 11/11).",
+  "cite": "slide 49; T@33667 11/11",
+  "notes": "Site text cites this quote at T@33667 (guide slide-by-slide) and T@33701 (guide objective header); T@33667 used. Checked: no change"
+ },
+ {
+  "deck": "p7",
+  "page": 50,
+  "kind": "content",
+  "title": "Psoriasis case: elbow plaques",
+  "lines": [
+   "A 52-year-old woman has two plaques of about 2 cm on the ulnar surface of each elbow with whitish silvery scales, new over the past week; she takes enalapril/HCTZ, has no known drug allergies and has a BSA of 7%.",
+   "Silvery scale on sharply bordered plaques at the elbows fits plaque psoriasis (slides 6 and 26), and a BSA of 7% lies between mild (≤5%) and moderate (≥8%), so she has mild to moderate psoriasis.",
+   "Mild to moderate psoriasis starts with topical agents, and 15 years ago coal tar and steroid creams gave her good results, so a topical corticosteroid is the most appropriate OTC recommendation."
+  ],
+  "said": "Dr. Patel answered topical corticosteroids, because mild to moderate patients get topical agents first (T@35288 11/11).",
+  "cite": "slide 50; slides 24, 31, 35; T@34825–35074 11/11; T@35288 11/11",
+  "notes": "Checked: deleted the enalapril/HCTZ comparison against slide 24 (the writer's own comparison; no source discusses her antihypertensives)."
+ },
+ {
+  "deck": "p7",
+  "page": 51,
+  "kind": "content",
+  "title": "Conclusions",
+  "lines": [
+   "Mild to moderate scaly dermatoses can often be managed effectively with topical non-prescription products.",
+   "Products are chosen from the patient's history, the prior response to treatment, and the risks and benefits of each option.",
+   "Patients are taught how to apply topical therapy and how to take oral therapy.",
+   "The slide puts follow-up a week after self-treatment begins; for psoriasis slide 48 and Dr. Patel in class give 1 to 2 weeks (T@36225 11/11)."
+  ],
+  "cite": "slide 51; slide 48; T@36225 11/11",
+  "notes": "Conflict: slide 51 'a week' vs slide 48 and lecture '1-2 weeks' (T@36225 11/11); site key 1-2 weeks for psoriasis. Checked: cite added to the conflict line."
+ },
+ {
+  "deck": "p7",
+  "page": 52,
+  "kind": "skip",
+  "title": "Questions slide",
+  "lines": [],
+  "cite": "slide 52",
+  "notes": "Closing 'Questions?' slide with Dr. Patel's name and school. Checked: no change"
+ }
+]

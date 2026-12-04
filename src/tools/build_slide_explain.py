@@ -37,8 +37,11 @@ def main(dirs):
             if not re.search(r'\bslides?\s+\d', cite): errs.append(f'{where}: cite names no slide: {cite!r}')
             text = ' '.join(lines + [e.get('said', '') or '', e.get('title', '') or ''])
             compare = re.search(r'\b(?:said|in class)\b', text, re.I)      # a slide set against the lecture
+            # study-advice words are checked in the explanation itself; the 'said' line may quote the professor
+            # ("she said to remember the cut-off is 6 months"), which reports the lecture
+            own = ' '.join(lines + [e.get('title', '') or ''])
             for b in BAD[1:] if compare else BAD:
-                if re.search(b, text, re.I): errs.append(f'{where}: matches {b!r}')
+                if re.search(b, text if b in BAD[:2] else own, re.I): errs.append(f'{where}: matches {b!r}')
             for off, date in re.findall(r'T@\s?(\d+)(?:\s*[–-]\s*@?\d+)?\s+(\d{1,2}/\d{1,2})', cite + ' ' + (e.get('said') or '')):
                 if date in tlen and tlen[date] is not None and int(off) >= tlen[date]:
                     errs.append(f'{where}: T@{off} {date} is past the end of the transcript')

@@ -1,0 +1,733 @@
+[
+ {
+  "deck": "lo",
+  "page": 1,
+  "kind": "skip",
+  "title": "Ophthalmic disorders title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name and Dr. Lam. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives: Collect, Assess (dry eye)",
+  "lines": [
+   "The Collect objectives ask the student to pick out, from a patient case, the risk factors and possible causes of dry eye disease and to describe how it presents.",
+   "The Assess objectives ask for the treatment goals and a judgment of whether the patient is meeting them, a diagnosis from the subjective and objective findings, and a decision between self-treatment and triage to another health care professional.",
+   "In Dr. Lam's cases this means telling dry eye apart from allergic, bacterial and viral conjunctivitis and then deciding whether the patient can be treated in the pharmacy."
+  ],
+  "said": "Dr. Lam described the theme of her questions as differential diagnosis, deciding whether the patient can be treated, and how to treat the patient (T@42865 11/20).",
+  "cite": "slide 2; T@42865 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives: Plan, Implement (dry eye)",
+  "lines": [
+   "The Plan objectives ask for non-drug measures for dry eye, an initial regimen, a plan for medication-related problems, and each drug's brand and generic names, class, route, frequency, duration and ADRs.",
+   "The Implement objective asks for counseling points on purpose, administration and efficacy and safety monitoring.",
+   "For the prescription dry eye drugs, the pharmacist's part is dispensing, checking that the dose is correct and telling the patient what to expect, rather than choosing the drug."
+  ],
+  "said": "Dr. Lam said pharmacists are rarely in the conversation about which patient needs which prescription drug, but are often involved in dispensing it, double-checking the dose and counseling (T@13168 11/20).",
+  "cite": "slide 3; T@13168 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 4,
+  "kind": "content",
+  "title": "Dry eye: definition",
+  "lines": [
+   "Keratoconjunctivitis sicca is the name for severe chronic dry eye syndrome; inflammation reduces tear production.",
+   "Dry eye is an ocular surface disease that arises from two problems: abnormal meibomian gland physiology and tear underproduction.",
+   "The meibomian glands at the eyelid margin make the lipid layer of the tear film."
+  ],
+  "said": "Dr. Lam did not cover the pathophysiology further because Dr. Smith had already covered it (T@1307 11/20).",
+  "cite": "slide 4; T@1307 11/20",
+  "notes": "Meibomian gland and inflammation facts are from the Diseases card (dz_parts/part_E.json), which draws them from Dr. Smith's eye slides, not from this deck. Checked: line 3 reworded to what the site text states (meibomian glands make the lipid layer); the inferred clause 'so abnormal gland function affects that layer' removed."
+ },
+ {
+  "deck": "lo",
+  "page": 5,
+  "kind": "skip",
+  "title": "Collect section divider",
+  "lines": [],
+  "cite": "slide 5",
+  "notes": "Section divider (PPCP wheel, 'Collect': risk factors, clinical presentation). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 6,
+  "kind": "content",
+  "title": "Risk factors for dry eye",
+  "lines": [
+   "Older age, female sex and environments with dry or dusty air, or heating and air-conditioning that lower humidity, raise the risk of dry eye.",
+   "Drugs are the most common cause, usually with frequent or chronic use: preservatives such as benzalkonium chloride (BAK) irritate the ocular surface, and drugs with anticholinergic properties (antihistamines, certain antidepressants) lower tear production.",
+   "Diuretics, decongestants, oral contraceptives or hormone-replacement agents, and systemic or inhaled corticosteroids are the other drug groups listed.",
+   "A medication review for a patient with gritty eyes therefore includes the inactive ingredients of every eye product, where the preservative is listed."
+  ],
+  "said": "Dr. Lam told the class to look at the inactive ingredients when a patient brings in medications for review (T@3556 11/20). The handout labels comorbidities, deficiencies and surgery FYI.",
+  "cite": "slide 6; T@3004 11/20; T@3556 11/20",
+  "notes": "Comorbidities, deficiencies and surgery/treatment are printed on the slide; the site text marks them FYI in the handout and gives no detail. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 7,
+  "kind": "content",
+  "title": "Dry eye: clinical presentation",
+  "lines": [
+   "A dry eye looks normal (white sclera) or mildly red.",
+   "The patient describes a foreign body sensation, a sandy or gritty feeling.",
+   "Excessive tearing is printed as a sign, and the handout says it often shows first.",
+   "The gritty feeling separates dry eye from allergic conjunctivitis, which itches, and from bacterial or viral conjunctivitis, which crusts."
+  ],
+  "cite": "slide 7; handout",
+  "notes": "No reason given in the sources for why a dry eye tears excessively. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 8,
+  "kind": "skip",
+  "title": "Assess section divider",
+  "lines": [],
+  "cite": "slide 8",
+  "notes": "Section divider (PPCP wheel, 'Assess': treatment goals, exclusion to self-care). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 9,
+  "kind": "content",
+  "title": "Dry eye: goals of treatment",
+  "lines": [
+   "Treatment of dry eye has three goals: alleviate dryness, relieve irritation and prevent damage to the eye.",
+   "Artificial tears, the first-line product, lubricate the eye; they do not make the eye produce more tears (T@9444 11/20)."
+  ],
+  "cite": "slide 9; T@9444 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 10,
+  "kind": "content",
+  "title": "Dry eye: candidate for self-care",
+  "lines": [
+   "Every patient with a first episode of suspected dry eye is referred to an ophthalmologist or optometrist, especially with pain or visual disturbance.",
+   "The reason is that the eye doctor decides whether the dry eye is mild or severe (T@5336 11/20).",
+   "While the patient waits for the appointment, the pharmacist can still recommend OTC artificial tears."
+  ],
+  "said": "Dr. Lam said every patient whose dry eye symptoms are new needs to be referred to an eye doctor, and that OTC products can be recommended while they wait (T@5102 11/20; T@5640 11/20). She said mild versus severe dry eye is not tested (T@5395 11/20).",
+  "cite": "slide 10; T@5102 11/20; T@5336 11/20; T@5640 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 11,
+  "kind": "content",
+  "title": "Dry eye: exclusions for self-treatment",
+  "lines": [
+   "Eye pain, ocular trauma, chemical exposure, heat exposure (not sun), blurred vision not caused by an eye ointment, light sensitivity and signs of eyelid infection (red, thickened, scaling lids) exclude self-treatment; a stye is the one eyelid exception.",
+   "Trauma, chemical and heat exposure damage the eye, and artificial tears, the only OTC option, cannot treat damage (T@6147 11/20).",
+   "Intense eye pain can be angle-closure glaucoma, which is treated with surgery, not with drops (T@6344 11/20)."
+  ],
+  "said": "Dr. Lam said anything that looks like damage to the eye is something artificial tears cannot solve (T@6147 11/20).",
+  "cite": "slide 11; T@6147 11/20; T@6344 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 12,
+  "kind": "skip",
+  "title": "Plan section divider",
+  "lines": [],
+  "cite": "slide 12",
+  "notes": "Section divider (PPCP wheel, 'Plan': non-drug therapy, initial regimen, drug details). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 13,
+  "kind": "content",
+  "title": "Dry eye: non-drug therapy",
+  "lines": [
+   "One group of measures reduces evaporation of the tear film: avoiding dry or dusty places, using a humidifier, moving the workstation away from heating and air-conditioning vents, limiting long computer-screen use and wearing eye protection outdoors.",
+   "The other group improves eyelid (lipid) function: warm compresses, eyelid hygiene and stopping any offending agent, for example switching to preservative-free drops.",
+   "Each measure is matched to the cause found in the history, because removing the cause treats the problem while the products only relieve symptoms."
+  ],
+  "said": "Dr. Lam said the aim is to find what causes the problem and remove it, and that everything else is a band-aid (T@8830 11/20). She said she will test what to recommend over the counter and the non-drug measures (T@6948 11/20).",
+  "cite": "slide 13; T@8830 11/20; T@6948 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 14,
+  "kind": "content",
+  "title": "Artificial tears: first line",
+  "lines": [
+   "Artificial tears are first-line treatment for dry eye; they lubricate the eye but do not make it produce more tears.",
+   "Products vary in their components and viscosity; a more viscous product stays in contact longer and resists dilution by tears better (handout).",
+   "Preservative-free products are preferred, particularly in moderate to severe disease or in patients sensitive to preservatives.",
+   "The dose is 1-2 drops once or twice a day, which can rise to 3-4 times daily or hourly, and therapy is chronic, continued as long as the patient's response requires."
+  ],
+  "said": "Dr. Lam said there is no limit on how long a patient can use artificial tears (T@10376 11/20).",
+  "cite": "slide 14; handout; T@9444 11/20; T@10376 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 15,
+  "kind": "content",
+  "title": "Bland ointments and gels",
+  "lines": [
+   "A bland ointment (petrolatum, mineral oil, lanolin) is retained on the eye longer than drops because its viscosity is higher (T@10588 11/20).",
+   "Its side effects are blurry vision and hypersensitivity; for hypersensitivity the patient changes to a single-use or preservative-free product.",
+   "It is used PRN, twice daily or every few hours, often at bedtime, because the blur does not matter during sleep (T@11240 11/20).",
+   "A gel is better tolerated than an ointment and blurs vision less."
+  ],
+  "said": "Dr. Lam said an exam item may describe a patient who wants something that lasts longer than artificial tears, and the answer is either to continue the drops or to use the ointment with its counseling point (T@11878 11/20; T@12073 11/20).",
+  "cite": "slide 15; T@10588 11/20; T@11240 11/20; T@11878 11/20; T@12073 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 16,
+  "kind": "content",
+  "title": "Supplements for dry eye",
+  "lines": [
+   "Omega fatty acids and antioxidants are taken as supplements for dry eye.",
+   "The handout says omega fatty acid inhibits proinflammatory cytokine production and T-lymphocyte proliferation, and antioxidants prevent oxidative cellular injury.",
+   "The evidence for them is weak, and supplements are poorly regulated, so the amount a patient actually takes is unknown."
+  ],
+  "said": "Dr. Lam said there is little literature on OTC and nutritional supplements for dry eye (T@12897 11/20).",
+  "cite": "slide 16; handout; T@12897 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 17,
+  "kind": "content",
+  "title": "Prescription drugs for dry eye",
+  "lines": [
+   "The prescription options are topical cyclosporine (an immunomodulator), lifitegrast (an LFA-1 antagonist), topical corticosteroids, topical secretagogues and varenicline nasal spray.",
+   "Cyclosporine is a calcineurin inhibitor that blocks IL-2 production; lifitegrast blocks LFA-1 binding to ICAM-1; varenicline is a nicotinic receptor agonist that increases tear production.",
+   "These drugs are not first line; the pharmacist dispenses them, checks the dose and counsels the patient on what to expect."
+  ],
+  "cite": "slide 17; T@13168 11/20",
+  "notes": "Mechanisms are from the Diseases card (dz_parts/part_E.json). Topical secretagogues: no drug or reason given in the sources beyond varenicline. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 18,
+  "kind": "content",
+  "title": "Topical cyclosporine (Restasis, Cequa)",
+  "lines": [
+   "Topical cyclosporine is dosed 1 drop in each eye BID, and the expected length of therapy is about 6 months or longer.",
+   "It increases tear production in patients whose tear production is suppressed by ocular inflammation from keratoconjunctivitis sicca.",
+   "Common side effects are burning, stinging, itching and foreign body sensation; these come from trials in patients with dry eye, so some may be symptoms of the dry eye itself (T@14044 11/20)."
+  ],
+  "cite": "slide 18; T@14044 11/20; T@13596 11/20",
+  "notes": "Interval between doses: the handout says about 12 hours apart; Dr. Lam said an 8 to 12 hour difference (T@13596 11/20). The slide prints only the headings; facts come from the handout and lecture via the site text. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 19,
+  "kind": "content",
+  "title": "Lifitegrast (Xiidra)",
+  "lines": [
+   "Lifitegrast, an LFA-1 antagonist, is dosed 1 drop in each eye BID, with an expected length of therapy of about 12 weeks.",
+   "Its common side effects are dysgeusia (taste distortion), irritation and decreased visual acuity.",
+   "The taste changes because some of the drug drains out of the eye, so eyelid closure after the drop is counseled (T@14775 11/20).",
+   "Contact lenses come out before the drop and go back in after 15 minutes."
+  ],
+  "cite": "slide 19; T@14775 11/20",
+  "notes": "Slide prints only the headings; facts come from the handout and lecture via the site text. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 20,
+  "kind": "content",
+  "title": "Topical corticosteroids for dry eye",
+  "lines": [
+   "Loteprednol, fluorometholone, dexamethasone and prednisolone are the topical corticosteroids used.",
+   "They are used for a very short time, because chronic topical corticosteroid use causes side effects, glaucoma among them (T@15348 11/20); the handout says usually up to two weeks.",
+   "They are contraindicated in ocular hypertension, cataracts and active infection."
+  ],
+  "said": "Dr. Lam said the only thing to know is that they are used for a very, very short time, since she did not give dosing (T@15107 11/20).",
+  "cite": "slide 20; handout; T@15107 11/20; T@15348 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 21,
+  "kind": "content",
+  "title": "Varenicline nasal spray (Tyrvaya)",
+  "lines": [
+   "Varenicline nasal spray is dosed 1 spray in each nostril BID, with an expected length of therapy of about 4 weeks.",
+   "Its common side effects are cough, sneezing and throat irritation, which are nasal effects because the drug is given as a nasal spray (T@15805 11/20)."
+  ],
+  "cite": "slide 21; T@15805 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 22,
+  "kind": "content",
+  "title": "Varenicline: priming and TEAR",
+  "lines": [
+   "Before first use the pump is primed 7 times into the air, away from the face, and the spray is never aimed into the eye or mouth.",
+   "TEAR: tilt the tip toward the ear on the same side, elevate the tongue to the roof of the mouth, administer by pressing the applicator down completely, and resist inhaling the mist, which prevents the cough."
+  ],
+  "cite": "slide 22; handout; T@16231 11/20; T@44594 11/20",
+  "notes": "Shaking: Dr. Lam first said to shake it (T@16231 11/20), then corrected herself to do not shake, pump it 7 times (T@44594 11/20); the handout says do not shake. Tilt and tongue wording differ between handout and speech ('tilt towards the ear, away from the nostril'; tongue 'to the back of your mouth', T@16231 11/20). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 23,
+  "kind": "content",
+  "title": "Cyclosporine compounding problem",
+  "lines": [
+   "The prescription asks for 10 mL of cyclosporine 2% in corn oil from a cyclosporine 10% solution, so corn oil is the 0% diluent.",
+   "The 10% stock supplies all the drug: 10 mL at 2% needs 2 mL of the 10% solution, and the remaining 8 mL is corn oil."
+  ],
+  "said": "Not tested on Exam 3: Dr. Lam said these calculations are not on Exam 3 (T@20034 11/20).",
+  "cite": "slide 23; T@20034 11/20",
+  "notes": "The numeric answer (2 mL and 8 mL) is computed from the slide's numbers; no source in the site text states it. Checked: arithmetic recomputed from the slide: drug needed = 10 mL x 2% = 0.2 g; volume of 10% stock = 0.2 g / 10 g per 100 mL = 2 mL (check: C1V1 = C2V2, 10% x V = 2% x 10 mL, V = 2 mL); corn oil = 10 mL - 2 mL = 8 mL. Answer 2 mL and 8 mL is right; kept. No other change."
+ },
+ {
+  "deck": "lo",
+  "page": 24,
+  "kind": "content",
+  "title": "Day supply of the cyclosporine",
+  "lines": [
+   "With 1 drop = 0.05 mL (20 drops per mL), the 10 mL bottle holds 200 drops.",
+   "The instruction 1 gtt OS BID uses 2 drops a day in the left eye, so the bottle lasts 100 days."
+  ],
+  "said": "Not tested on Exam 3: Dr. Lam said these calculations are not on Exam 3 (T@20034 11/20).",
+  "cite": "slide 24; T@20034 11/20",
+  "notes": "The numeric answer (200 drops, 100 days) is computed from the slide's numbers; no source in the site text states it. Checked: arithmetic recomputed from the slide: 10 mL x 20 drops/mL = 200 drops (equivalently 10 mL / 0.05 mL per drop = 200); 1 gtt OS BID = 1 drop x 2 times a day = 2 drops a day (OS = left eye, Lam Glaucoma slide 4 in the site text); 200 / 2 = 100 days. Answer 200 drops, 100 days is right; kept. No other change."
+ },
+ {
+  "deck": "lo",
+  "page": 25,
+  "kind": "skip",
+  "title": "Conjunctivitis section title",
+  "lines": [],
+  "cite": "slide 25",
+  "notes": "Section title page ('Conjunctivitis'). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 26,
+  "kind": "content",
+  "title": "Conjunctivitis, pink eye",
+  "lines": [
+   "Conjunctivitis, commonly called pink eye, is inflammation of the conjunctiva.",
+   "Its causes are allergic, bacterial and viral, and only allergic conjunctivitis is treated in the pharmacy, because there is no OTC antibiotic or antiviral eye product (T@21540 11/20; T@22972 11/20)."
+  ],
+  "cite": "slide 26; T@21540 11/20; T@22972 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 27,
+  "kind": "skip",
+  "title": "Assess section divider (conjunctivitis)",
+  "lines": [],
+  "cite": "slide 27",
+  "notes": "Section divider (PPCP wheel titled 'Assess' listing clinical presentation, candidate for self-care, treatment goals; the highlighted wedge reads 'Collect'). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 28,
+  "kind": "content",
+  "title": "Bacterial and viral conjunctivitis",
+  "lines": [
+   "Bacterial conjunctivitis is acute (tearing, lid crusting) or chronic (lid crusting); viral conjunctivitis is adenoviral (tearing, lid crusting upon awakening) or herpetic (tearing).",
+   "Lid crusting marks bacterial or viral disease because the crust is a byproduct of the bacteria or the virus (T@22009 11/20).",
+   "Tearing occurs in every type of conjunctivitis because it is the body's way of getting rid of whatever is in the eye (T@21143 11/20).",
+   "Treatment is symptomatic and the patient is referred to a provider, because no OTC antibiotic or antiviral exists (T@22972 11/20)."
+  ],
+  "said": "Dr. Lam told the class to memorize the difference between allergic, bacterial and viral conjunctivitis, mainly the itch (T@22420 11/20). The Condition column is labelled FYI.",
+  "cite": "slide 28; T@21143 11/20; T@22009 11/20; T@22972 11/20; T@22420 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 29,
+  "kind": "content",
+  "title": "Allergic conjunctivitis presentation",
+  "lines": [
+   "All three allergic forms itch: seasonal (itching, tearing, red eyes), vernal or spring (itching, mucous discharge, red eyes) and giant papillary (itching, contact lens intolerance, mucous discharge, red eyes).",
+   "Itching separates allergic conjunctivitis from bacterial and viral disease, because the allergen causes histamine release and mast cell degranulation (T@21906 11/20).",
+   "Allergic conjunctivitis gets symptomatic relief with the agents on the following slides, and it is the type the pharmacist can treat."
+  ],
+  "said": "Dr. Lam said the main thing is the itchiness the patient complains of (T@22586 11/20).",
+  "cite": "slide 29; T@21906 11/20; T@21540 11/20; T@22586 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 30,
+  "kind": "content",
+  "title": "Conjunctivitis: exclusions for self-treatment",
+  "lines": [
+   "The exclusion list for conjunctivitis is the same as for dry eye: eye pain, ocular trauma, chemical exposure, heat exposure (not sun), blurred vision not due to an eye ointment, light sensitivity, and eyelid infection except a stye.",
+   "Any of these sends the patient to a provider, because damage or infection cannot be treated with OTC eye products."
+  ],
+  "cite": "slide 30; T@6147 11/20; T@22972 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 31,
+  "kind": "content",
+  "title": "Treatment goals for conjunctivitis",
+  "lines": [
+   "The four goals are to remove or avoid the allergen, limit or reduce the severity of the allergic reaction, provide symptomatic relief and protect the ocular surface.",
+   "Artificial tears wash the allergen out and protect the ocular surface, and the dual-acting drop provides symptom relief and reduces the itch (T@40364 11/20; T@40623 11/20)."
+  ],
+  "cite": "slide 31; slide 36; T@40364 11/20; T@40623 11/20",
+  "notes": "Checked: line 2 rewrote the inferred one-to-one mapping of measures to goals (allergen avoidance -> goal 1, dual-acting agent -> goals 2 and 3) into what the site text states about tears and the dual-acting drop; T@26972 (prophylactic use) removed from cite as it does not support this page."
+ },
+ {
+  "deck": "lo",
+  "page": 32,
+  "kind": "skip",
+  "title": "Plan section divider (conjunctivitis)",
+  "lines": [],
+  "cite": "slide 32",
+  "notes": "Section divider (PPCP wheel, 'Plan': non-drug therapy, treatment plan, drug details). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 33,
+  "kind": "content",
+  "title": "Non-drug measures: allergic conjunctivitis",
+  "lines": [
+   "Avoiding the offending allergen is the core measure: checking the pollen count, keeping doors and windows closed, running the air conditioning, using air filters and hypoallergenic bedding, and wearing sunglasses outdoors.",
+   "Washing clothes often and bathing or showering before bed remove allergen that the patient carries, for example pet dander (T@24910 11/20).",
+   "Cold compresses 3-4 times a day help reduce redness and itching (handout)."
+  ],
+  "said": "Dr. Lam matched the measure to the cause: when pet dander is the trigger, washing clothes frequently is one thing the patient can do (T@24910 11/20).",
+  "cite": "slide 33; handout; T@24910 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 34,
+  "kind": "content",
+  "title": "Non-drug measure: viral or bacterial",
+  "lines": [
+   "For viral or bacterial conjunctivitis the only non-drug measure is a cold compress.",
+   "Cold compresses reduce the inflammation and give some relief while the patient waits to see the eye doctor (T@25526 11/20)."
+  ],
+  "cite": "slide 34; T@25526 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 35,
+  "kind": "content",
+  "title": "First line: tears plus dual-acting agent",
+  "lines": [
+   "First-line treatment is artificial tears plus an ophthalmic dual-acting agent, an antihistamine (H1 receptor antagonist) that also stabilizes mast cells.",
+   "The tears wash out the allergen, and the dual-acting drop relieves symptoms and reduces the itch (T@40364 11/20; T@40623 11/20).",
+   "Bacterial and viral conjunctivitis are still referred to a provider, with symptomatic treatment only."
+  ],
+  "cite": "slide 35; T@40364 11/20; T@40623 11/20",
+  "notes": "The slide title reads 'allergic/viral/bacterial conjunctivitis', but the site text and the dual-acting agent apply the first line to allergic conjunctivitis; bacterial and viral go to a provider (slide 28). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 36,
+  "kind": "content",
+  "title": "Role of artificial tears",
+  "lines": [
+   "In conjunctivitis, artificial tears wash the allergen out, give some symptom relief and protect the ocular surface.",
+   "They do not heal the eye faster and do not reduce viral or bacterial activity.",
+   "Bacterial and viral conjunctivitis are referred to a provider, because there is no OTC antibiotic or antiviral eye product (T@22972 11/20)."
+  ],
+  "cite": "slide 36; handout; T@40623 11/20; T@22972 11/20",
+  "notes": "Checked: removed the inferred link 'which is why infection still needs a provider'; added the referral reason as the site text states it with its T@22972 cite."
+ },
+ {
+  "deck": "lo",
+  "page": 37,
+  "kind": "content",
+  "title": "Ophthalmic dual-acting agents",
+  "lines": [
+   "Olopatadine (Pataday), alcaftadine and ketotifen fumarate are OTC; azelastine, bepotastine and epinastine are Rx; pheniramine is sold in combination with naphazoline (Naphcon-A).",
+   "Olopatadine comes in several strengths dosed once or twice daily, from age 2; alcaftadine is once daily, one strength, onset within 3 minutes, from age 2; ketotifen is 1 drop BID 8-12 hours apart, from age 3.",
+   "They can be started before the allergy season, because preventing mast cell degranulation takes time (T@26972 11/20).",
+   "Pheniramine/naphazoline (Naphcon-A) adds a decongestant, so it carries the decongestant's limits, and the product can dilate the pupil (an anticholinergic effect); reading the active ingredients shows which product fits the goal."
+  ],
+  "said": "Dr. Lam said she would focus on the OTC products because they are the ones often used (T@27165 11/20). Which Pataday strength is once or twice daily is not studied (T@27562 11/20), and she rarely sees the Rx agents dispensed (T@28491 11/20).",
+  "cite": "slide 37; T@26972 11/20; T@27165 11/20; T@28840 11/20; T@29242 11/20",
+  "notes": "The slide misspells alcaftadine ('Alcafatadine') and naphazoline ('Naphazolize'). Checked: line 4: pupil dilation attributed to the Naphcon-A product, as the site text does, rather than to pheniramine alone."
+ },
+ {
+  "deck": "lo",
+  "page": 38,
+  "kind": "content",
+  "title": "Ophthalmic cetirizine",
+  "lines": [
+   "Ophthalmic cetirizine 0.24% blocks histamine alone and does not stabilize mast cells, so it is not dual-acting.",
+   "For that reason Dr. Lam keeps it for mild allergic conjunctivitis (T@29575 11/20), and its frequent dosing is a disadvantage."
+  ],
+  "cite": "slide 38; handout; T@29395 11/20; T@29575 11/20; T@29723 11/20",
+  "notes": "Dosing: the handout says 1 drop BID about 8 hours apart; Dr. Lam said it requires 4 times a day dosing (T@29723 11/20). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 39,
+  "kind": "content",
+  "title": "Ophthalmic decongestants",
+  "lines": [
+   "Naphazoline, tetrahydrozoline and brimonidine 0.025% (Lumify), all OTC, reduce redness by local vasoconstriction and have no effect on the allergic response.",
+   "Beyond 72 hours they cause rebound conjunctival hyperemia (redness that returns), allergic conjunctivitis, allergic blepharitis, epithelial xerosis (abnormal dryness), and they may precipitate angle-closure glaucoma.",
+   "Absorbed drug can raise blood pressure, a caution in hypertension, cardiovascular disease and diabetes.",
+   "Brimonidine 0.025% is not for glaucoma and is not a substitute for the 0.1-0.2% prescription strength."
+  ],
+  "said": "Dr. Lam said a decongestant reduces redness and that is all it does (T@30078 11/20), that students only need to recognize which products are decongestants (T@31416 11/20), and that OTC Lumify cannot be used for glaucoma (T@31626 11/20).",
+  "cite": "slide 39; handout; T@30078 11/20; T@30980 11/20; T@31416 11/20; T@31626 11/20; T@31818 11/20",
+  "notes": "Duration: slide 39 lists problems beyond 72 hours and Dr. Lam said it can only be used for 3 days (T@31818 11/20); the handout gives brimonidine four times daily for 4 weeks. Rebound: Dr. Lam said the drug causes too much constriction (T@30980 11/20). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 40,
+  "kind": "content",
+  "title": "Second-generation oral antihistamines",
+  "lines": [
+   "Loratadine (Claritin), fexofenadine (Allegra) and cetirizine (Zyrtec) are added when symptoms persist with topical antihistamine/mast cell stabilizer use, or when systemic symptoms accompany the eye symptoms.",
+   "The handout notes that oral antihistamines can dry the eye and harm the ocular surface."
+  ],
+  "said": "Dr. Lam said to use an oral antihistamine if the patient is not responding to the ophthalmic solutions (T@32498 11/20).",
+  "cite": "slide 40; handout; T@32498 11/20",
+  "notes": "Slide 40 gives two criteria (systemic symptoms; persistence on topical agents); speech and handout give only non-response to ophthalmic solutions. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 41,
+  "kind": "content",
+  "title": "Medical referral at 72 hours",
+  "lines": [
+   "A patient whose symptoms do not resolve after 72 hours of appropriate treatment is referred.",
+   "Appropriate treatment means the recommended products were used correctly."
+  ],
+  "said": "Dr. Lam said that if the patient used the recommended products correctly and still has no benefit in 3 days, they should see a provider (T@32648 11/20).",
+  "cite": "slide 41; T@32648 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 42,
+  "kind": "content",
+  "title": "General ophthalmic considerations",
+  "lines": [
+   "This part applies to every eye product: assess the medication profile for medication-related problems and design a plan to resolve them.",
+   "The medication-related problems of eye products include irritation from preservatives, the order and timing of several products, contact lenses, administration technique and storage."
+  ],
+  "cite": "slide 42",
+  "notes": "Slide prints 'ASSESSS' (typo for ASSESS). Checked: line 2 rewritten from a sentence about what comes next in the deck into a statement of the problems themselves."
+ },
+ {
+  "deck": "lo",
+  "page": 43,
+  "kind": "content",
+  "title": "Preservatives",
+  "lines": [
+   "Preservatives prevent or reduce bacterial growth in multi-dose products; benzalkonium chloride (BAK) is the most common, with chlorhexidine, methylparaben, propylparaben, Purite and thimerosal.",
+   "Their side effect is ocular irritation, and a burning sensation may be the preservative; the fix is a preservative-free formulation in unit-dose dispensers (T@33594 11/20).",
+   "Preservative-free products cause less irritation but cost more and contaminate more easily, so the patient is counseled on strict hygiene and discards what is left of a single-use vial."
+  ],
+  "said": "Dr. Lam said the big counseling point is strict hygiene: wash the hands and do not touch the eyelid with the dropper (T@34146 11/20).",
+  "cite": "slide 43; handout; T@33594 11/20; T@33983 11/20; T@34146 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 44,
+  "kind": "content",
+  "title": "Waiting between eye products",
+  "lines": [
+   "Two solutions are separated by 5 minutes, because a second drop given too soon flushes away or dilutes the first (handout).",
+   "A solution and a suspension are separated by 5 minutes, solution first, because a suspension stays in the tear film longer (handout).",
+   "A solution and an ointment or gel-forming product are separated by at least 10 minutes, drops first, so the drops take effect before the ointment goes on (handout)."
+  ],
+  "said": "Dr. Lam said to identify the formulation first, because it decides the sequence and the wait between products (T@41604 11/20).",
+  "cite": "slide 44; handout; T@41604 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 45,
+  "kind": "content",
+  "title": "Order of application",
+  "lines": [
+   "Eye products go on in the order solution, then suspension, then ointment or gel-forming solution.",
+   "A gel-forming product such as timolol gel is placed with the ointments (T@41225 11/20).",
+   "The handout gives the reasons: a suspension stays in the tear film longer than a solution, and drops need time to take effect before an ointment goes on."
+  ],
+  "said": "Dr. Lam taught this sequence in two lectures in a row and said the likelihood of it appearing on the exam is very high (T@34316 11/20).",
+  "cite": "slide 45; handout; T@34316 11/20; T@41225 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 46,
+  "kind": "content",
+  "title": "Contact lenses and eye drops",
+  "lines": [
+   "Contact lenses trap drug and preservative against the surface of the eye, and the product can stick to the lens.",
+   "The patient removes the lenses before the drops and waits 15 minutes before reinserting them, which matters most for products with BAK preservative."
+  ],
+  "said": "Dr. Lam said not to put the drop in with the contact in, and to wait 15 minutes before putting the contact back (T@35692 11/20).",
+  "cite": "slide 46; handout; T@35656 11/20; T@35692 11/20",
+  "notes": "Handout wording on BAK and lenses can read as an instruction to use BAK drops; slide 46 and speech give the 15-minute wait. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 47,
+  "kind": "skip",
+  "title": "Implement section divider",
+  "lines": [],
+  "cite": "slide 47",
+  "notes": "Section divider (PPCP wheel, 'Implement': patient counseling, eye drop and eye ointment administration). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 48,
+  "kind": "content",
+  "title": "Eye drop administration",
+  "lines": [
+   "The patient washes the hands and removes contact lenses, tilts the head back and pulls the lower outer eyelid out to form a pouch.",
+   "Looking at the dropper, the patient places the drop without touching the tip to the eye and releases the lid slowly.",
+   "Closing the eyes gently and pressing the inside corners for 1 to 2 minutes reduces absorption into the body, and excess solution is blotted away."
+  ],
+  "cite": "slide 48; handout",
+  "notes": "1 to 2 minutes of closure is from the site text's technique summary for slides 48-49; slide 48 itself prints no time. Checked: 'prevents systemic absorption' changed to 'reduces absorption into the body', as the site text states."
+ },
+ {
+  "deck": "lo",
+  "page": 49,
+  "kind": "content",
+  "title": "Eye ointment administration",
+  "lines": [
+   "After hand washing and lens removal, the patient tilts the head back and pulls the lower outer lid down to make a pouch.",
+   "A 1/4 to 1/2 inch strip of ointment is placed inside the lower lid without touching the tube to the eye.",
+   "The lid is released slowly and the eyes stay closed for 1 to 2 minutes; an ointment goes on after any drops, at least 10 minutes later."
+  ],
+  "cite": "slide 49; slide 44",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 50,
+  "kind": "content",
+  "title": "Storage and expiration",
+  "lines": [
+   "Non-glaucoma eye drops are discarded 30 days after opening, whatever the manufacturer's expiration date, because the manufacturer cannot guarantee the product is still uncontaminated after 30 days of use (T@37048 11/20).",
+   "Solutions can be refrigerated after opening if the product allows, so the patient feels the cold and knows the drop reached the eye (T@38081 11/20).",
+   "Suspensions are not refrigerated, because a suspension is not stable at refrigerator temperature (T@38471 11/20)."
+  ],
+  "cite": "slide 50; T@37048 11/20; T@38081 11/20; T@38414 11/20; T@38471 11/20",
+  "notes": "Some glaucoma drops have their own storage rules (netarsudil, prostaglandin analogs; Lam Glaucoma slide 85). Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 51,
+  "kind": "content",
+  "title": "Case: itchy, watery eyes",
+  "lines": [
+   "A patient has itchy, watery eyes for a day, starting after yard work, with no nasal congestion; her history includes seasonal allergies and glaucoma, treated with Xalatan at bedtime and timolol gel each morning.",
+   "Itching after an outdoor allergen exposure points to allergic conjunctivitis; dry eye would feel gritty and bacterial or viral disease would crust.",
+   "The answer among dry eye, allergic, viral and bacterial conjunctivitis is allergic conjunctivitis."
+  ],
+  "said": "Dr. Lam's method: look at the symptoms first, itchy and watery eyes, and then the exposure (T@39379 11/20).",
+  "cite": "slide 51; slide 52; T@39379 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 52,
+  "kind": "skip",
+  "title": "Case poll: likely diagnosis",
+  "lines": [],
+  "cite": "slide 52",
+  "notes": "Poll screen for the question on page 51 (options dry eye, allergic, viral, bacterial conjunctivitis; no results shown); answer explained on page 51. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 53,
+  "kind": "content",
+  "title": "Case poll: intervention",
+  "lines": [
+   "For the itchy, watery-eyes patient the most appropriate intervention is Pataday plus artificial tear drops, the first-line pair.",
+   "The tears wash out the allergen and the dual-acting olopatadine relieves symptoms and reduces the itch (T@40364 11/20; T@40623 11/20).",
+   "Lumify plus ketotifen is wrong because Lumify is a decongestant for redness, alcaftadine plus Allegra is wrong because an oral antihistamine is added only if ophthalmic products fail, and physician referral is wrong because she has no exclusion criteria and allergic conjunctivitis is what the pharmacist can treat.",
+   "Using the antihistamine drop for now is acceptable in her glaucoma; the concern is chronic use of antihistamines with anticholinergic properties (T@42416 11/20)."
+  ],
+  "cite": "slide 53; T@40364 11/20; T@40623 11/20; T@42416 11/20",
+  "notes": "Reasons against the wrong options are those of the site's item LOD-068 (built on slide 53; T@40364 11/20); Dr. Lam's own comment on each wrong option is not in the site text. Checked: line 3 rewritten: removed the inferred reasons ('adds a decongestant that only reduces redness' kept in substance; 'skips the tears', 'before the drops have failed' and 'uncomplicated' removed) and replaced them with the reasons LOD-068 states."
+ },
+ {
+  "deck": "lo",
+  "page": 54,
+  "kind": "content",
+  "title": "Case poll: Pataday and timolol gel",
+  "lines": [
+   "Pataday is a solution and timolol gel is treated as an ointment, so Pataday goes first and timolol gel follows after 10 minutes (T@41225 11/20).",
+   "If she also uses artificial tears in the morning, either solution goes first, then 5 minutes, then the other solution, then 10 minutes before the timolol gel (T@41757 11/20).",
+   "The other options either put the gel first or use 5 minutes, which is the wait between two solutions, not before a gel."
+  ],
+  "said": "Dr. Lam asked what formulation timolol is, a gel, and said it is treated as an ointment (T@41225 11/20).",
+  "cite": "slide 54; T@41225 11/20; T@41757 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 55,
+  "kind": "content",
+  "title": "Case: gritty eyes",
+  "lines": [
+   "A man has a gritty feeling with some irritation that worsens at the end of each day, with visual disturbances; it is his first episode, and both eyes are mildly red with no lid swelling, nodules or signs of infection.",
+   "He takes Benadryl for seasonal allergic rhinitis, an antihistamine with anticholinergic properties, which is a drug risk factor for dry eye.",
+   "The gritty feeling, the mild irritation and the risk factor point to dry eye rather than allergic conjunctivitis (which itches) or infection (which crusts) (T@43228 11/20)."
+  ],
+  "cite": "slide 55; slide 56; T@43228 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 56,
+  "kind": "skip",
+  "title": "Case poll: likely diagnosis",
+  "lines": [],
+  "cite": "slide 56",
+  "notes": "Poll results screen for the question on page 55 (dry eyes keyed); answer explained on page 55. Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 57,
+  "kind": "content",
+  "title": "Case poll: therapy to start",
+  "lines": [
+   "Because this is his first episode, he is referred to his provider, and meanwhile an artificial tear solution is started.",
+   "The topical antihistamine, the ophthalmic decongestant and the oral second-generation antihistamine all treat an allergen, which is not his problem."
+  ],
+  "said": "Dr. Lam said all the other options are to treat an allergen (T@43654 11/20).",
+  "cite": "slide 57; T@43654 11/20; T@5102 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lo",
+  "page": 58,
+  "kind": "skip",
+  "title": "Closing title page",
+  "lines": [],
+  "cite": "slide 58",
+  "notes": "Repeat of the title page (lecture name and Dr. Lam) at the end of the deck. Checked: no change."
+ }
+]

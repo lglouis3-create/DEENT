@@ -1,0 +1,477 @@
+[
+ {
+  "deck": "ey",
+  "page": 38,
+  "kind": "content",
+  "title": "Prostaglandin agonist drugs",
+  "lines": [
+   "Bimatoprost, latanoprost, latanoprostene bunod, travoprost and tafluprost all act at the PGF2 alpha receptor on the ciliary muscle, so they share one mechanism: they relax the muscle and raise mainly uveoscleral outflow.",
+   "Latanoprostene bunod differs from the others: when it is metabolized it donates nitric oxide, which dilates blood vessels and adds to its mechanism; it is one of the newest drugs in the class.",
+   "The class seems more effective in hazel or brown eyes than in blue or green eyes; Dr. Smith said she does not know why."
+  ],
+  "said": "Dr. Smith described latanoprostene bunod as donating nitric oxide when metabolized (T@33151 11/17) and noted the better response in brown or hazel eyes (T@32259 11/17).",
+  "cite": "slide 38; T@33151 11/17; T@32259 11/17",
+  "notes": "The slide spells travoprost as 'Travaprost'. No reason given in the sources for the eye-colour difference (she said she does not know). Checked against guide.js Objective 5 drug table. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 39,
+  "kind": "content",
+  "title": "Prostaglandin agonist side effects",
+  "lines": [
+   "Prostaglandin agonists cause local eye effects: blurred vision, burning and stinging, eye pain, lid edema and ocular hyperemia (red eyes).",
+   "The effects specific to this class are increased brown pigmentation of the iris and eyelids, so brown eyes get browner, and hypertrichosis and hyperpigmentation of the lashes.",
+   "Lash thickening is sold as Latisse, a cosmetic use of this effect; hair growth also occurs in other areas.",
+   "Few systemic side effects occur with this class, unlike the beta blockers, whose absorbed drops act on the heart and lungs."
+  ],
+  "said": "Dr. Smith stressed that these drugs increase pigmentation of the iris and eyelids (T@33786 11/17).",
+  "cite": "slide 39; T@33786 11/17; T@33895 11/17; T@34112 11/17",
+  "notes": "No reason given in the sources for why prostaglandin agonists darken the iris or grow lashes. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 40,
+  "kind": "skip",
+  "title": "Section divider: Rho kinase inhibitor",
+  "lines": [],
+  "cite": "slide 40",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 41,
+  "kind": "content",
+  "title": "Rho kinase inhibitor mechanism",
+  "lines": [
+   "RhoA is a GTP-binding protein that regulates cell shape, motility, proliferation and apoptosis; in glaucoma RhoA may increase contractile tone and make the trabecular meshwork stiffer.",
+   "A Rho kinase inhibitor blocks RhoA kinase activity, so fewer fibrosis-related proteins are deposited in the meshwork and the meshwork becomes less stiff.",
+   "Inhibiting RhoA phosphorylation also relaxes tone and changes the permeability of the endothelial cells lining Schlemm's canal.",
+   "Lower resistance in the meshwork and Schlemm's canal lets more aqueous humor drain, so this class increases outflow rather than lowering production.",
+   "The slide says the drug relaxes tone; in class Dr. Smith said the effect is not a muscular relaxation (T@35770 11/17); both agree that the meshwork becomes less stiff."
+  ],
+  "said": "Dr. Smith described RhoA as making the meshwork stiffer (T@35578 11/17).",
+  "cite": "slide 41; T@35578 11/17; T@36417 11/17; T@35770 11/17",
+  "notes": "CONFLICT: slide says 'relaxing tone'; Dr. Smith said 'not a muscular relaxation' (T@35770 11/17); guide.js says use the slide wording, both agree the meshwork is less stiff. Checked: line 1 said RhoA kinase activity raises tone; the slide says RhoA does; line 3 rewritten without \"the slide\" as subject"
+ },
+ {
+  "deck": "ey",
+  "page": 42,
+  "kind": "content",
+  "title": "Rho kinase inhibitor drug",
+  "lines": [
+   "Netarsudil (Rhopressa) is the only Rho kinase inhibitor on the drug list, and it has not been on the market long.",
+   "Netarsudil inhibits the enzyme RhoA kinase, which makes it one of the glaucoma drugs that act on an enzyme rather than a receptor, along with the carbonic anhydrase inhibitors and echothiophate.",
+   "Its effect is on outflow: the stiffened trabecular meshwork softens and aqueous humor drains more easily."
+  ],
+  "cite": "slide 42; T@37485 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 43,
+  "kind": "content",
+  "title": "Rho kinase inhibitor side effects",
+  "lines": [
+   "The most common side effect of netarsudil is conjunctival hyperemia (53%), red eyes.",
+   "Hyperemia is an extension of the drug's own action: the drug relaxes vascular smooth muscle, which dilates the vessels of the conjunctiva.",
+   "About 20% of patients have other effects: corneal verticillata, which did not change vision and in most cases resolved when the drug was stopped; instillation site pain; and conjunctival hemorrhage."
+  ],
+  "said": "Dr. Smith singled out conjunctival hemorrhage, bloodshot eyes, as probably one of the worst of these effects (T@37103 11/17).",
+  "cite": "slide 43; T@36970 11/17; T@37103 11/17",
+  "notes": "The slide spells it 'verticillate'; the site uses 'verticillata'. No reason given in the sources for corneal verticillata. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 44,
+  "kind": "skip",
+  "title": "Section divider: Combination products",
+  "lines": [],
+  "cite": "slide 44",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 45,
+  "kind": "content",
+  "title": "Glaucoma combination products",
+  "lines": [
+   "Each combination puts two drugs with different mechanisms in one bottle, so a patient who needs two mechanisms uses fewer drops.",
+   "Timolol and dorzolamide (Cosopt) pair a beta blocker with a carbonic anhydrase inhibitor; timolol and brimonidine (Combigan) pair a beta blocker with an alpha-2 agonist; brinzolamide and brimonidine (Simbrinza) pair a carbonic anhydrase inhibitor with an alpha-2 agonist.",
+   "Those three combinations lower inflow by two routes, because every ingredient in them reduces aqueous humor production.",
+   "Latanoprost and netarsudil (Rocklatan) pair a prostaglandin agonist with a Rho kinase inhibitor, so it raises outflow by two routes: uveoscleral drainage and a softer trabecular meshwork."
+  ],
+  "cite": "slide 45; T@38186 11/17",
+  "notes": "The slide lists the four pairs without mechanisms; the classes come from each ingredient's own slide (guide.js Objective 5). Brand names from the drug chart via guide.js. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 46,
+  "kind": "skip",
+  "title": "Section divider: Allergic conjunctivitis",
+  "lines": [],
+  "cite": "slide 46",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 47,
+  "kind": "content",
+  "title": "Allergic conjunctivitis objectives",
+  "lines": [
+   "The first objective asks for the symptoms of allergic conjunctivitis: itching, redness, edema, watery eyes and inflammation.",
+   "The second asks how each drug class works: H1 inverse agonism, mast cell stabilization and alpha-2 agonist vasoconstriction.",
+   "The third asks which class treats which symptom, for example antihistamines for itch and alpha-2 agonists for redness.",
+   "The fourth asks for the side effects of the drugs taught; bacterial and viral conjunctivitis are not part of this lecture."
+  ],
+  "cite": "slide 47; T@39719 11/17",
+  "notes": "Objective content summarized from guide.js Objectives 7-10. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 48,
+  "kind": "content",
+  "title": "Histamine release from mast cells",
+  "lines": [
+   "On a first exposure, the immune response makes mast cells express IgE on their surface, shaped to recognize that antigen.",
+   "On the next exposure the antigen binds the IgE on the mast cell, and the storage granules release histamine and probably other inflammatory cytokines (degranulation).",
+   "Histamine then binds H1 receptors in the eye and produces itching, redness, edema and watery eyes; histamine plays a central role in immediate hypersensitivity and allergic responses.",
+   "Each drug class acts at a different point in this chain: mast cell stabilizers stop the release, H1 inverse agonists block histamine at the receptor, and alpha-2 agonists act on the vessels afterward."
+  ],
+  "said": "Dr. Smith called histamine release the biggest player in immediate hypersensitivity and other allergic responses (T@41777 11/17).",
+  "cite": "slide 48; T@41462 11/17; T@41660 11/17; T@41244 11/17; T@41777 11/17; T@44518 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: removed the \"so\" that made histamine's central role a conclusion from the eye symptoms; now as the slide states it"
+ },
+ {
+  "deck": "ey",
+  "page": 49,
+  "kind": "content",
+  "title": "Effects of histamine release",
+  "lines": [
+   "Histamine has receptors throughout the body, so its effect depends on where it lands: it causes itching and stimulates secretion from the nasal mucosa.",
+   "Histamine contracts the smooth muscle of the bronchi and gut through H1 receptors but markedly relaxes the smooth muscle of small blood vessels, which gives the red, inflamed conjunctiva in the picture.",
+   "Less prominent effects are edema and stimulation of sensory nerve endings; histamine is also a potent stimulus of gastric acid secretion.",
+   "In the CNS, H1 activation inhibits appetite and increases wakefulness; CNS penetration is one of the ways the ophthalmic antihistamines on slide 53 differ."
+  ],
+  "said": "For the eye, Dr. Smith said the effects she is most concerned about are the itchiness of the eyes and the mucosal secretions in the nose (T@43127 11/17); the CNS effects return in the systemic allergy lecture (T@42693 11/17).",
+  "cite": "slide 49; T@43127 11/17; T@42693 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 50,
+  "kind": "skip",
+  "title": "Section divider: Ophthalmic H1 inverse agonists",
+  "lines": [],
+  "cite": "slide 50",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 51,
+  "kind": "content",
+  "title": "How ophthalmic antihistamines work",
+  "lines": [
+   "As H1 inverse agonists these drugs bind the H1 receptor in the eye, lower the receptor's constitutive (baseline) activity and compete with histamine, so released histamine cannot bind and cause symptoms.",
+   "Most of them also stabilize mast cells, which keeps the mast cell from releasing histamine and other mediators and lowers cytokine secretion, adhesion molecule expression and eosinophil infiltration.",
+   "Stabilization involves both H1 receptor dependent and independent mechanisms, and how it works is still unclear.",
+   "Because stabilization acts before histamine is released, these drugs are started before exposure; itch is harder to stop once histamine is out, and the H1 inverse agonism covers any histamine that still escapes.",
+   "Drugs with both actions may be more effective in the topical treatment of allergic conjunctivitis."
+  ],
+  "said": "Dr. Smith told students to pay special attention to which drugs have mast cell stabilizing properties (T@48555 11/17), and said it is not known how these drugs stabilize mast cells (T@45806 11/17).",
+  "cite": "slide 51; T@44518 11/17; T@44898 11/17; T@45806 11/17; T@46386 11/17; T@46757 11/17; T@47308 11/17; T@47509 11/17; T@48555 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: added T@48555 11/17 (quoted in said) to cite"
+ },
+ {
+  "deck": "ey",
+  "page": 52,
+  "kind": "content",
+  "title": "What ophthalmic antihistamines treat",
+  "lines": [
+   "By blocking histamine at H1 and limiting its release, ophthalmic antihistamines reduce the symptoms histamine produces in the eye: edema, itch, inflammation and watery eyes.",
+   "Redness is not on this list; redness is the symptom the alpha-2 agonist vasoconstrictors treat.",
+   "The mast cell stabilizing drugs also lower inflammation through less cytokine release."
+  ],
+  "said": "Dr. Smith summarized the class as giving a reduction in edema, itchiness, inflammation and watery eyes (T@47759 11/17).",
+  "cite": "slide 52; T@47759 11/17; slide 56; slide 51",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 53,
+  "kind": "content",
+  "title": "Ophthalmic antihistamines, part 1",
+  "lines": [
+   "Alcaftadine is an H1 inverse agonist and mast cell stabilizer that also antagonizes H4 receptors; H4 receptors on eosinophils bring eosinophils into the allergic response, which may explain alcaftadine's superiority in allergic conjunctivitis.",
+   "Alcaftadine has very little anticholinergic activity and little CNS penetration, so it has a low incidence of side effects; azelastine, an older drug, has a little anticholinergic activity and penetrates the CNS.",
+   "Azelastine is an H1 inverse agonist and mast cell stabilizer that is also sold as a nasal spray for allergic rhinitis; bepotastine is an H1 inverse agonist and mast cell stabilizer.",
+   "Cetirizine is an H1 inverse agonist with no mast cell stabilization, so it is not suggested for prophylactic use.",
+   "Cetirizine has minimal anticholinergic effects and negligible CNS penetration, yet it can still cause drowsiness in sensitive people, which is unusual for a second-generation antihistamine."
+  ],
+  "said": "Dr. Smith asked which drug lacks mast cell stabilizing activity and answered cetirizine (T@51757 11/17); she called cetirizine 'kind of a weird one' for causing drowsiness (T@50735 11/17).",
+  "cite": "slide 53; T@49114 11/17; T@49687 11/17; T@49993 11/17; T@50735 11/17; T@51757 11/17; T@51830 11/17",
+  "notes": "Cetirizine is on this slide but not on the ophthalmic drug chart (guide.js Objective 8). Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 54,
+  "kind": "content",
+  "title": "Ophthalmic antihistamines, part 2",
+  "lines": [
+   "Epinastine, ketotifen and olopatadine are all H1 inverse agonists with mast cell stabilization, so each both blocks histamine at H1 and limits its release.",
+   "Epinastine is also an H2 receptor antagonist, which is thought to help reduce eyelid edema.",
+   "Olopatadine, like azelastine, is also sold as a nasal spray for allergic rhinitis."
+  ],
+  "cite": "slide 54; T@50999 11/17; T@51218 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: deleted the sentence about what the slide and lecture do not give (the site gives side effect details only for alcaftadine, azelastine and cetirizine)"
+ },
+ {
+  "deck": "ey",
+  "page": 55,
+  "kind": "skip",
+  "title": "Section divider: Alpha-2 agonists",
+  "lines": [],
+  "cite": "slide 55",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 56,
+  "kind": "content",
+  "title": "Ophthalmic alpha-2 agonists",
+  "lines": [
+   "These drugs are adrenergic receptor agonists that constrict blood vessels when applied to the eye or the nasal mucous membrane.",
+   "Constricting the dilated vessels of the conjunctiva reduces the redness of allergic eyes.",
+   "Narrower vessels also leak less fluid from the capillaries, so swelling (edema) falls as well.",
+   "The same vasoconstriction is why these drugs are also used for a stuffy nose."
+  ],
+  "said": "Dr. Smith said these drugs reduce the redness of itchy eyes (T@52675 11/17) and that there is not much difference between them for allergic conjunctivitis (T@53209 11/17).",
+  "cite": "slide 56; T@52675 11/17; T@52885 11/17; T@53675 11/17; T@52557 11/17; T@53209 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: added T@53209 11/17 (quoted in said) to cite"
+ },
+ {
+  "deck": "ey",
+  "page": 57,
+  "kind": "content",
+  "title": "Ophthalmic alpha-2 agonist drugs",
+  "lines": [
+   "Naphazoline (Clear Eyes), oxymetazoline (Ocuclear), tetrahydrozoline (Visine), brimonidine tartrate (Lumify) and phenylephrine (Altafrin) are the vasoconstrictor eye drops for allergic conjunctivitis, all OTC.",
+   "Because they share the vasoconstrictor action, there is not much difference between them for this use.",
+   "Brimonidine appears twice in the course: as Alphagan P (Rx) it lowers aqueous humor production in glaucoma, and as Lumify (OTC) it constricts eye vessels.",
+   "Phenylephrine is filed under alpha-1 agonists on slide 8, but under alpha-2 agonists for allergic conjunctivitis here and on the drug chart."
+  ],
+  "said": "Dr. Smith's Exam 3 hints say slides 8 and 9 need not be memorized, and she said there is not much difference between these drugs for allergic conjunctivitis (T@53209 11/17).",
+  "cite": "slide 57; T@53209 11/17; slide 8; slide 22",
+  "notes": "CONFLICT: phenylephrine is alpha-1 on slide 8 and alpha-2 on slide 57 and the drug chart; guide.js says the exam follows slide 57 and the chart. Brands and OTC status from the drug chart via guide.js. Checked: said: removed the sentence about what the guide follows; added her T@53209 statement already cited"
+ },
+ {
+  "deck": "ey",
+  "page": 58,
+  "kind": "skip",
+  "title": "Section divider: Antihistamine/alpha-2 agonist combinations",
+  "lines": [],
+  "cite": "slide 58",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 59,
+  "kind": "content",
+  "title": "Naphazoline/pheniramine combination",
+  "lines": [
+   "Naphazoline/pheniramine (Opcon-A, Naphcon-A, OTC) joins an alpha-2 agonist vasoconstrictor with an antihistamine in one drop.",
+   "Naphazoline constricts the eye's vessels and reduces redness and swelling, while pheniramine blocks histamine at the H1 receptor and reduces itch.",
+   "The product therefore treats both sets of symptoms, and a patient who wants both approaches uses one eye drop rather than two."
+  ],
+  "said": "Dr. Smith said it is much easier to use one eye drop rather than two (T@54340 11/17).",
+  "cite": "slide 59; T@54166 11/17; T@54340 11/17",
+  "notes": "The slide states no mast cell stabilization for pheniramine; in class Dr. Smith spoke of 'the antihistamine and mast cell stabilization' (T@54166 11/17). Kept to antihistamine action only. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 60,
+  "kind": "skip",
+  "title": "Section divider: Dry eye",
+  "lines": [],
+  "cite": "slide 60",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 61,
+  "kind": "content",
+  "title": "Dry eye objectives",
+  "lines": [
+   "The first objective asks what causes dry eye: inflammation in the lacrimal system that lowers tear production.",
+   "The second asks for the mechanism of each prescription drug taught: cyclosporine, loteprednol, lifitegrast and intranasal varenicline.",
+   "The third asks for the side effects of those drugs.",
+   "Lubricating drops (artificial tears) are the usual first step, but the lecture teaches the prescription drugs."
+  ],
+  "cite": "slide 61; T@55702 11/17; T@55892 11/17",
+  "notes": "The slide title misprints 'Dye Eye' for 'Dry Eye'. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 62,
+  "kind": "content",
+  "title": "What dry eye is",
+  "lines": [
+   "Dry eye, keratoconjunctivitis sicca, is inflammation in the lacrimal system, where the tear-producing glands are and perhaps along the ducts, that reduces tear production.",
+   "It is one of the most common eye complaints, with a prevalence between 7% and 33%; increasing age and female sex are the risk factors, and it does not seem to be familial.",
+   "Onset is often unpredictable but may correlate with environment, and constant allergen exposure may contribute to the inflammation.",
+   "Antihistamines, decongestants, antidepressants and hormone replacement therapy can cause dry eye, so the antihistamines and decongestants used for allergic eyes can cause it.",
+   "The eye may present with or without redness, so a patient with dry eye may not have the red eyes of allergic conjunctivitis; because the cause is inflammation, anti-inflammatory drugs are key to treatment."
+  ],
+  "said": "Dr. Smith said anti-inflammatory medications are really key for treating dry eye (T@58184 11/17) and that patients with dry eyes should not be expected to have red eyes (T@57358 11/17).",
+  "cite": "slide 62; T@56101 11/17; T@56189 11/17; T@56336 11/17; T@56550 11/17; T@56713 11/17; T@56886 11/17; T@57075 11/17; T@57358 11/17; T@57980 11/17; T@58184 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: \"worsen\" changed to \"cause\" (slide and site say these drugs cause dry eye); redness sentence reworded to what the slide and T@57358 state"
+ },
+ {
+  "deck": "ey",
+  "page": 63,
+  "kind": "skip",
+  "title": "Section divider: Calcineurin inhibitor",
+  "lines": [],
+  "cite": "slide 63",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 64,
+  "kind": "content",
+  "title": "Cyclosporine for dry eye",
+  "lines": [
+   "Cyclosporine is an immunosuppressant of the calcineurin inhibitor class, used topically in the eye.",
+   "In dry eye, ocular inflammation suppresses tear production; cyclosporine reduces that inflammation, so tear production increases."
+  ],
+  "cite": "slide 64; T@58677 11/17; T@56189 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 65,
+  "kind": "content",
+  "title": "T-cell activation and IL-2",
+  "lines": [
+   "Signal 1: the antigen held on MHC II of the antigen-presenting cell binds the T-cell receptor of the CD4+ T cell.",
+   "Signal 2: CD80/86 on the antigen-presenting cell binds CD28 on the T cell as a co-signal; signals 1 and 2 together start a cascade inside the T cell that leads to IL-2 transcription.",
+   "Signal 3: IL-2 leaves the T cell and binds CD25, the IL-2 receptor, which starts T-cell proliferation.",
+   "Calcineurin inhibitors act in that internal signal cascade, not at signal 1 or signal 2, so they stop IL-2 from being made and the T cells from multiplying."
+  ],
+  "said": "Dr. Smith placed the calcineurin inhibitors in the signal cascade (T@59177 11/17).",
+  "cite": "slide 65; T@59177 11/17; T@59579 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 66,
+  "kind": "content",
+  "title": "Calcineurin inhibitor mechanism",
+  "lines": [
+   "Cyclosporine binds cyclophilin, and tacrolimus (FK506) binds FKBP; each drug-protein complex then inhibits calcineurin.",
+   "Calcineurin is normally activated by calcium and calmodulin and dephosphorylates NFAT, turning inactive NFAT into active NFAT, a transcription factor.",
+   "Active NFAT enters the nucleus and switches on the IL-2 gene, so blocking calcineurin leaves NFAT inactive and IL-2 is not made.",
+   "Without IL-2, the signal needed for T-cell proliferation, the T-cell-driven inflammation falls; cyclosporine is the calcineurin inhibitor used for dry eye."
+  ],
+  "said": "Dr. Smith stated that cyclosporine binds cyclophilin and that complex inhibits calcineurin, while tacrolimus binds FKBP (T@60561 11/17).",
+  "cite": "slide 66; T@60561 11/17",
+  "notes": "Figure is Golan Fig 44-5 (copyright notice on the slide). Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 67,
+  "kind": "content",
+  "title": "Topical cyclosporine effects",
+  "lines": [
+   "Topical cyclosporine treats dry eye because inhibiting IL-2 production causes immunosuppression, which reduces inflammation in the eye.",
+   "Its side effects are local: ocular burning, instillation site pain, conjunctival hyperemia, discharge, epiphora, eye pain, foreign body sensation, pruritus, stinging and visual disturbances.",
+   "Visual disturbances occur because a swollen cornea cannot focus light well.",
+   "The drug is given topically rather than orally because oral cyclosporine is a significant immunosuppressant that exposes the patient to opportunistic infections."
+  ],
+  "said": "Dr. Smith said some of these ocular side effects are quite significant for patients (T@62246 11/17).",
+  "cite": "slide 67; T@62073 11/17; T@62246 11/17; T@62722 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 68,
+  "kind": "skip",
+  "title": "Section divider: Corticosteroid",
+  "lines": [],
+  "cite": "slide 68",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 69,
+  "kind": "content",
+  "title": "Loteprednol for dry eye",
+  "lines": [
+   "Loteprednol is a topical corticosteroid used for its anti-inflammatory properties to treat dry eye.",
+   "Corticosteroids act on gene expression: they decrease expression of inflammatory genes and increase expression of anti-inflammatory genes.",
+   "The lower immune response reduces the inflammation in the lacrimal system that lowers tear production.",
+   "The slide lists no side effects; Dr. Smith called it a pretty new product and said nothing more about it."
+  ],
+  "said": "Dr. Smith named loteprednol as the corticosteroid for dry eye (T@63810 11/17).",
+  "cite": "slide 69; T@63199 11/17; T@63442 11/17; T@63810 11/17; T@63689 11/17",
+  "notes": "Checked against the slide picture and guide.js Objectives 5-13. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 70,
+  "kind": "skip",
+  "title": "Section divider: LFA-1 antagonist",
+  "lines": [],
+  "cite": "slide 70",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 71,
+  "kind": "content",
+  "title": "Lifitegrast",
+  "lines": [
+   "LFA-1 is a protein on the surface of leukocytes that binds cell adhesion molecules such as ICAM-1, which helps white blood cells move to and adhere where inflammation is.",
+   "Lifitegrast, an LFA-1 antagonist, binds LFA-1 and blocks its interaction with ICAM-1, which may stop T cells adhering and secreting inflammatory cytokines; inflammation falls by this indirect route.",
+   "The dose is 1 drop in each eye twice daily, approximately every 12 hours.",
+   "Application site irritation (5% to 25%) and reduced visual acuity (5% to 25%) are its side effects, and the vision loss may limit use for some patients.",
+   "Patients remove contact lenses before the drop and reinsert them 15 minutes after instillation, because the drug can discolor contact lenses."
+  ],
+  "said": "Dr. Smith called lifitegrast an indirect method of reducing inflammation (T@64700 11/17) and said it will cause some discoloration of contacts (T@65788 11/17).",
+  "cite": "slide 71; T@64208 11/17; T@64389 11/17; T@64602 11/17; T@64700 11/17; T@65321 11/17; T@65635 11/17; T@65788 11/17",
+  "notes": "The slide spells the drug 'Lifetegrast' in one line. No reason given in the sources for the reduced visual acuity. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 72,
+  "kind": "skip",
+  "title": "Section divider: Nicotinic acetylcholine receptor agonist",
+  "lines": [],
+  "cite": "slide 72",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "ey",
+  "page": 73,
+  "kind": "content",
+  "title": "Intranasal varenicline",
+  "lines": [
+   "Varenicline is a nicotinic acetylcholine receptor agonist; sprayed into the nose, it binds heteromeric nicotinic receptor subtypes and activates the trigeminal parasympathetic pathway.",
+   "Activating that nerve pathway increases production of the basal tear film; this increase in basal tear film is how it treats dry eye.",
+   "Varenicline was first used for smoking cessation, where patients seemed to get help with dry eyes; in 2021 the FDA licensed a 0.03-mg intranasal spray for dry eye disease, given once in each nostril twice daily, about 12 hours apart.",
+   "Its rare side effects are acquired night blindness, retinal vascular disorder, subcapsular cataract and transient blindness; blurred vision and visual disturbance are infrequent.",
+   "Night blindness is a reason for the patient to stop the drug, and retinal vessel problems could cause vision loss."
+  ],
+  "said": "Dr. Smith said acquired night blindness is rare but can happen, and that it may be a side effect for which patients should stop using the drug (T@68262 11/17; T@68318 11/17).",
+  "cite": "slide 73; T@66865 11/17; T@67139 11/17; T@67614 11/17; T@68063 11/17; T@68262 11/17; T@68318 11/17; T@68496 11/17; T@68660 11/17",
+  "notes": "CONFLICT: slide lists blurred vision as infrequent; aloud Dr. Smith ran blurred vision into the rare list, then said regular visual disturbances are infrequent (T@68660 11/17); guide.js says the exam follows the slide. Checked: removed the unsupported clause that varenicline does not act on inflammation"
+ },
+ {
+  "deck": "ey",
+  "page": 74,
+  "kind": "skip",
+  "title": "Closing page: Questions?",
+  "lines": [],
+  "cite": "slide 74",
+  "notes": "Closing 'Questions?' page with no content. Checked: no change"
+ }
+]

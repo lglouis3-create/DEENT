@@ -1,0 +1,698 @@
+[
+ {
+  "deck": "p6",
+  "page": 1,
+  "kind": "skip",
+  "title": "Acne title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Patel, school."
+ },
+ {
+  "deck": "p6",
+  "page": 2,
+  "kind": "content",
+  "title": "Learning objectives",
+  "lines": [
+   "The first two objectives ask the student to classify the stage and severity of a patient's acne and to decide whether that patient can self-treat.",
+   "The middle objectives ask for non-drug and drug recommendations, telling OTC products from prescription-only ones, and applying the guideline algorithm to name the first-line agent for a severity.",
+   "The last objectives ask for a topical product chosen from the patient's symptoms and for counseling on use, side effects and expectations, meaning how soon results appear and which side effects are likely.",
+   "The treatment algorithm on slides 20 and 40 is taken from the AAD guidelines of care for the management of acne vulgaris (Zaenglein, 2016)."
+  ],
+  "said": "Dr. Patel said she writes her questions from the objectives she lists at the start of the lecture (T@2765 11/10), in multiple choice, select-all, fill-in-the-blank, calculation and matching formats (T@2398 11/10).",
+  "cite": "slide 2; T@2765 11/10; T@2398 11/10",
+  "notes": "Checked: line 4: removed the inference 'so a guideline-based answer follows that algorithm'; the AAD source is the citation printed under slides 20 and 40."
+ },
+ {
+  "deck": "p6",
+  "page": 3,
+  "kind": "content",
+  "title": "Acne vulgaris overview",
+  "lines": [
+   "Acne vulgaris is a very common chronic disease that varies in prevalence, age of onset, distribution, severity and age at resolution.",
+   "It is multifactorial: genetic, racial, hormonal, dietary and environmental factors act together.",
+   "It often begins during puberty and occurs at a younger age in girls than in boys; the slide prints \"12% age 25-58 vs 3% in males\".",
+   "Acne has no cure and is not contagious, so treatment aims at control of lesions rather than cure (slide 13)."
+  ],
+  "cite": "slide 3",
+  "notes": "The Guides say Dr. Patel's spoken percentages did not match the slide and that she gave puberty onset as 12 to 14 years; no T@ cite is given for either, so neither is stated here. Lines follow the slide. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 4,
+  "kind": "content",
+  "title": "Pathophysiology of acne",
+  "lines": [
+   "The cycle on the slide runs from increased sebum production to colonization of the follicle by P. acnes, then release of inflammatory mediators, then increased follicular keratinization, and back to more sebum.",
+   "Sebum is the skin oil made by the sebaceous gland, and androgen secretion is the hormone element that restarts the cycle.",
+   "The other elements listed are defects in epidermal keratinization, sebaceous function, bacterial growth, inflammation and immunity.",
+   "Each treatment later in the lecture is matched to one step of this cycle (slides 17 and 21)."
+  ],
+  "cite": "slide 4",
+  "notes": "Checked: line 2: 'drives sebum production' -> 'restarts the cycle' (Guides wording); line 4: removed the added inference 'so a drug is chosen by the step it interrupts'."
+ },
+ {
+  "deck": "p6",
+  "page": 5,
+  "kind": "content",
+  "title": "Lesion stages (drawings)",
+  "lines": [
+   "Non-inflammatory lesions are the normal follicle, the blackhead (open comedo) and the whitehead (closed comedo).",
+   "An open comedo is a completely clogged pore that is open at the surface, while a whitehead is closed under the skin.",
+   "Inflammatory lesions are the papule (raised and red), the pustule (raised with visible pus) and the nodule or cyst, which is larger, deeper and the worst stage.",
+   "Whether a patient's lesions are mainly non-inflammatory or inflammatory is the first step in grading severity on slides 7 and 8."
+  ],
+  "said": "Dr. Patel said the student should know exactly what stage of acne a patient has (T@8162 11/10).",
+  "cite": "slide 5; T@8162 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 6,
+  "kind": "content",
+  "title": "Lesion stages (photographs)",
+  "lines": [
+   "The same six labels appear here with a photograph of each lesion type.",
+   "Inflammation is very limited in the non-inflammatory group and increases from the papule through the pustule to the nodule and cyst."
+  ],
+  "cite": "slide 6",
+  "notes": "Checked: removed the unsupported sentence that the photographs show what a case stem describes in words."
+ },
+ {
+  "deck": "p6",
+  "page": 7,
+  "kind": "content",
+  "title": "Classification: Types 1 and 2",
+  "lines": [
+   "Type 1, mildly clear, has rare non-inflammatory lesions with no more than 1 small lesion.",
+   "Type 2, mild, has some non-inflammatory lesions, no more than a few inflammatory lesions (papules and pustules only, no nodules) and minimal scarring.",
+   "The two types differ by the amount of lesions, not the kind, and the guideline uses words such as rare, some and few because lesions on a face cannot be counted reliably."
+  ],
+  "said": "Dr. Patel said her exam cases use the same terms (some, many) and do not give lesion counts (T@14460 11/10; T@13918 11/10).",
+  "cite": "slide 7; T@14460 11/10; T@13918 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 8,
+  "kind": "content",
+  "title": "Classification: Types 3 and 4",
+  "lines": [
+   "Type 3, moderate, has many non-inflammatory lesions, some inflammatory lesions, no more than one nodule and possible mild scarring.",
+   "Type 4, severe, has many non-inflammatory and many inflammatory lesions, no more than a few nodular lesions and moderate to extensive scarring.",
+   "The words many, some and no more than one nodule separate moderate from severe.",
+   "In Case 2 (slide 46), papules and cysts on the cheek plus cystic lesions on the upper back and shoulders meant more than one cystic lesion, so the patient was classified as severe."
+  ],
+  "said": "Dr. Patel said these terms are how the difference between moderate and severe is defined (T@9543 11/10).",
+  "cite": "slide 8; T@9543 11/10; T@68494-69094 11/10",
+  "notes": "Wording difference only: slide 8 says 'no more than a few nodular lesions' for severe; the Guides report she described severe as few nodules and cysts with many lesions of both kinds. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 9,
+  "kind": "content",
+  "title": "Risk factors",
+  "lines": [
+   "Age 12 to 20 years is a risk factor because it coincides with the hormonal changes of puberty.",
+   "The other risk factors are oil-based skin products, a first-degree relative with acne, humidity and sweating, local skin friction and certain medications (slide 10).",
+   "In class Dr. Patel gave practical examples: skin products that are not washed off and build up, irritation from a cleanser or moisturizer, and fabric such as a rough sleeve rubbing the face."
+  ],
+  "cite": "slide 9",
+  "notes": "No reason given in the sources for how oil-based products, humidity or friction worsen acne, beyond the examples above. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 10,
+  "kind": "content",
+  "title": "Medications that cause acne",
+  "lines": [
+   "Drugs that can cause or worsen acne are grouped by class: hormones (corticosteroids, androgens, progesterone contraceptives), neuropsychotherapeutic drugs (TCAs, lithium, antiepileptics, aripiprazole, SSRIs) and vitamins B1, B6 and B12.",
+   "The remaining groups are the cytostatic agent dactinomycin, the immunomodulators cyclosporine and sirolimus, the antituberculosis drugs isoniazid, rifampin and ethionamide, and the halogens iodine, bromine and chlorine.",
+   "A multivitamin is acceptable, but excessive B vitamins have been linked to acne.",
+   "A patient taking one of these drugs has an exacerbating factor, which excludes self-treatment (slide 18)."
+  ],
+  "said": "Dr. Patel called the cytostatic, immunomodulating and TB drugs specialty drugs to keep in mind only when the patient takes them, and said slide 10 is all she needs students to know about exacerbating factors (T@18430 11/10).",
+  "cite": "slide 10",
+  "notes": "No reason given in the sources for how each drug causes acne. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 11,
+  "kind": "content",
+  "title": "Complications",
+  "lines": [
+   "The complications of acne are anxiety, depression and scarring from papules, pustules, nodules or cysts.",
+   "Scarring is the most common complication and the scars can last for life; abrasive procedures can treat them, but few patients have them done.",
+   "Anxiety and depression follow from the effect of acne on appearance in young patients during puberty, which is why mood is a monitoring item on slide 44."
+  ],
+  "cite": "slide 11; T@11709-11913 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 12,
+  "kind": "content",
+  "title": "Case 1: classify the acne",
+  "lines": [
+   "A 16-year-old with a school dance in a couple of months has acne only on her face, takes only occasional Motrin for headaches, shows no inflammation, has some open and closed comedones on the cheeks and chin, and wears heavy covering makeup.",
+   "Her acne is mild: no inflammatory lesions and only \"some\" comedones.",
+   "She is not mildly clear, which allows no more than one small lesion, and not moderate, which needs many non-inflammatory lesions as well as some inflammatory ones.",
+   "Her wish to \"cure\" the acne before the dance cannot be met, because acne has no cure; the aim is the best control possible."
+  ],
+  "said": "In the class poll, the answer was mild acne (T@12560-14612 11/10).",
+  "cite": "slide 12; T@12560-14612 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 13,
+  "kind": "content",
+  "title": "Treatment goals",
+  "lines": [
+   "The goals are to alleviate symptoms and psychologic suffering, reduce the number and severity of lesions, improve appearance, slow progression, limit duration and recurrence, and prevent long-term scarring and hyperpigmentation.",
+   "Slowing progression means preventing a relapse later in puberty or into the twenties.",
+   "Hyperpigmentation here is a scar left darker than the surrounding skin.",
+   "Cure is not among the goals because acne has no cure."
+  ],
+  "cite": "slide 13; T@11895 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 14,
+  "kind": "skip",
+  "title": "Patient care process",
+  "lines": [],
+  "cite": "slide 14",
+  "notes": "Section divider: the PPCP wheel (Collect, Assess, Plan, Implement, Follow-up). The Guides note Dr. Patel said the process applies to acne; slides 15-16 (collect), 40 (plan) and 44 (monitor) fall into its steps."
+ },
+ {
+  "deck": "p6",
+  "page": 15,
+  "kind": "content",
+  "title": "Considerations for management",
+  "lines": [
+   "The factors that change the treatment choice are the grade and lesion type, scarring, age, family history of persistent acne, adherence potential, treatment preferences, skin type or ethnic group, cost, response to previous therapy, and the psychologic effects of treating or not treating.",
+   "Classification is patient specific, and the first step is the severity.",
+   "Adherence and preference limit how many products are added: a patient who struggles to wash daily needs a simpler routine that starts with cleansing."
+  ],
+  "said": "Dr. Patel stressed asking what the patient has already tried (T@16964 11/10).",
+  "cite": "slide 15; T@16964 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 16,
+  "kind": "content",
+  "title": "Clinical evaluation",
+  "lines": [
+   "The evaluation collects a medical history and physical examination, medication and supplement use, social history (tobacco, vaping, illicit drugs), menstrual history and prior or current acne treatments.",
+   "Prior and current acne treatments decide the plan, because the algorithm on slide 40 moves to what the patient has not yet tried.",
+   "Menstrual history (age at menarche, regularity of menses, history of infertility) can also affect acne.",
+   "Open-ended questions are used to collect this history."
+  ],
+  "said": "Dr. Patel called prior and current acne treatments \"huge\" for deciding the treatment plan (T@17782 11/10).",
+  "cite": "slide 16; T@17782 11/10",
+  "notes": "Checked: line 3: removed the unsupported link 'points toward hormonal therapy on slides 34 and 46'."
+ },
+ {
+  "deck": "p6",
+  "page": 17,
+  "kind": "content",
+  "title": "Approach to acne treatment",
+  "lines": [
+   "Acne is approached as a chronic disease: exacerbating factors are identified and limited, and adverse drug reactions and antibiotic resistance are kept to a minimum.",
+   "No routine endocrine or microbiologic testing is recommended; the exception is a high suspicion of PCOS or another hormonal disorder, which Dr. Patel tied to irregular cycles and difficulty losing weight.",
+   "Treatment aims at the opposite of each pathogenic step of slide 4: reducing sebum production, suppressing P. acnes, reducing inflammation to prevent scarring, and decreasing hyperkeratinization."
+  ],
+  "said": "Dr. Patel said the exacerbating-factors table in the OTC handbook (Table 38-1) is for reference, and what she covered on slide 10 is all she needs students to know (T@18430 11/10).",
+  "cite": "slide 17; T@18430 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 18,
+  "kind": "content",
+  "title": "Exclusions for self-treatment",
+  "lines": [
+   "Severe acne, possible rosacea and exacerbating factors such as comedogenic drugs exclude a patient from self-treatment.",
+   "A patient who needs an acne-causing drug for another condition keeps that drug, so an OTC acne product is not the answer and the patient is referred.",
+   "Excluded patients go straight to dermatology rather than receiving a product recommendation."
+  ],
+  "cite": "slide 18; T@19247-19941 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 19,
+  "kind": "content",
+  "title": "Non-drug therapy for all patients",
+  "lines": [
+   "Every patient cleanses twice a day with a mild soap or non-soap cleanser, without abrasive products, devices or excessive cleansing.",
+   "A patient who wears makeup removes it with an oil-based cleanser first and a water-based cleanser after, which removes the makeup without stripping the epidermis.",
+   "Lesions are not popped, squeezed or picked, because that causes infection, worse lesions and scarring; ultraviolet light and laser masks sold in stores call for caution because patients do not know how often to use them.",
+   "Diet changes are low-glycemic foods, limited dairy (cow's milk, ice cream), a possible benefit from fish oil, probiotics and oral zinc, and a Mediterranean diet, together with staying well hydrated."
+  ],
+  "said": "Dr. Patel gave 4 to 8 glasses of water a day as the starting point for hydration (T@22017 11/10).",
+  "cite": "slide 19; T@20370 11/10; T@28136 11/10; T@22017 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 20,
+  "kind": "content",
+  "title": "Treatment algorithm (first view)",
+  "lines": [
+   "Every patient uses non-pharmacologic therapy, and the drug box is then chosen by severity: mildly clear, mild, moderate or severe.",
+   "Each severity column has a first-line box and, below it, a second-line box used when first line fails.",
+   "Moving right across the columns, therapy builds from benzoyl peroxide alone to topical combinations, then oral antibiotics, then hormonal agents and isotretinoin.",
+   "The same algorithm returns on slide 40, where each band is walked through."
+  ],
+  "cite": "slide 20",
+  "notes": "Dr. Patel's walk through the bands is given on page 40. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 21,
+  "kind": "content",
+  "title": "Pathogenesis and drug mechanisms",
+  "lines": [
+   "The figure places each drug against the process it acts on: P. acnes proliferation (benzoyl peroxide, topical or oral antibiotics, isotretinoin) and abnormal keratinization of the follicle (salicylic acid, benzoyl peroxide, topical retinoids, isotretinoin).",
+   "Abnormal sebum is treated with antiandrogens, isotretinoin, topical or oral antibiotics, corticosteroids and estrogens, and the inflammatory response with intralesional or oral corticosteroids and topical or oral antibiotics.",
+   "Successful pharmacologic therapy must address one of the four mechanisms involved in acne, and consistent long-term care is emphasized."
+  ],
+  "cite": "slide 21; T@23434 11/10",
+  "notes": "Conflict: the slide lists intralesional and oral corticosteroids for the inflammatory response; in class Dr. Patel said corticosteroids, both oral and topical (T@23434 11/10). The Guides key the slide wording. No reason given in the sources for why some drugs act on more than one process. Checked: deleted the sentence drawn from the figure's placement (isotretinoin against three processes, benzoyl peroxide against two, 'which is why each covers more of the cycle'); 'at least one of the four mechanisms' -> 'one of the four mechanisms' as the slide prints."
+ },
+ {
+  "deck": "p6",
+  "page": 22,
+  "kind": "content",
+  "title": "Definitions",
+  "lines": [
+   "A bactericidal agent destroys bacteria and prevents infection by inhibiting the growth or action of microorganisms.",
+   "A keratolytic agent thins the skin on and around the lesion, loosens and sheds the outer layer and softens keratin; because papules, pustules, nodules and cysts form below the epidermis, loosening the top layer lets the medicine reach the dermis.",
+   "A comedolytic agent lyses comedones, prevents new ones, and loosens the plug of cells and oil so it can be expelled from the pore.",
+   "These three properties are the rows by which the OTC products on slide 23 are compared."
+  ],
+  "cite": "slide 22",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 23,
+  "kind": "content",
+  "title": "Non-prescription topical products",
+  "lines": [
+   "Benzoyl peroxide is the only OTC agent that is bactericidal, keratolytic and comedolytic, and that is why it is the first-line OTC agent.",
+   "Retinoids and sulfur are keratolytic and comedolytic but not bactericidal, hydroxy acids are keratolytic and comedolytic only as beta hydroxy acids, and resorcinol is bactericidal and antifungal and keratolytic but not comedolytic, used at 3-8% combined with sulfur.",
+   "Benzoyl peroxide is used at 2.5-10% 1-2 times daily and causes drying, photosensitivity, contact allergy and bleaching of hair and clothing, so sunscreen is part of the advice.",
+   "Resorcinol causes skin irritation and skin color changes, and sulfur is malodorous and drying."
+  ],
+  "said": "Dr. Patel said benzoyl peroxide targets all three properties, which makes it the first-line agent (T@24800 11/10).",
+  "cite": "slide 23; T@24800 11/10",
+  "notes": "Checked: line 2: hydroxy acids are comedolytic only as beta hydroxy acids on the slide (was 'hydroxy acids ... comedolytic')."
+ },
+ {
+  "deck": "p6",
+  "page": 24,
+  "kind": "content",
+  "title": "Formulation by skin type",
+  "lines": [
+   "Oily to normal skin tolerates gels, solutions and lotions; normal skin also tolerates creams; normal to dry or sensitive skin tolerates lotions and creams.",
+   "Acne already means extra sebum, so oily skin gets the vehicles with the least oil.",
+   "Ointments and bars are not usually recommended for any skin type: an ointment is the thickest vehicle with the most oil, and a bar of soap left open by a sink or in a shower is not sanitary for the face.",
+   "The oil-based cleanser for makeup removal on slide 19 still applies in oily skin, because oil lifts the makeup and the water-based cleanser follows."
+  ],
+  "cite": "slide 24",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 25,
+  "kind": "content",
+  "title": "Topical treatments: guideline statements",
+  "lines": [
+   "Benzoyl peroxide is the preferred initial OTC topical agent, and combination therapy that acts on different parts of acne pathogenesis is used in most patients.",
+   "Topical retinoids combined with benzoyl peroxide or a topical antimicrobial are safe and effective, and topical antibiotics are never used as monotherapy.",
+   "Azelaic acid is an adjunct for post-inflammatory dyspigmentation, and its benefit for the acne itself is limited.",
+   "Topical dapsone 5% gel is recommended for inflammatory acne (females on the slide), and sulfur, nicotinamide, resorcinol, sodium sulfacetamide, aluminum chloride and zinc have limited evidence."
+  ],
+  "said": "Dr. Patel said acne is never treated with topical antibiotics alone (T@29298 11/10).",
+  "cite": "slide 25; T@29298 11/10; T@55730 11/10",
+  "notes": "Conflict: the slide says topical dapsone 5% for inflammatory acne in females; later in class, to a student, Dr. Patel said both genders, with low efficacy (T@55730 11/10). The Guides key 'females' for a recommendation question. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 26,
+  "kind": "content",
+  "title": "Benzoyl peroxide",
+  "lines": [
+   "Benzoyl peroxide is the most common OTC acne product and is recognized by FDA as safe and effective, at 2.5% to 10% OTC and up to 20% by prescription.",
+   "Combined with oral or topical antibiotics it prevents the development of P. acnes resistance, which is why it is paired with topical antibiotics.",
+   "Efficacy can show as soon as 5 days, judged by lesion severity and number; the most common side effect is skin irritation, more likely at higher strengths, and it stabilizes within 1-2 weeks.",
+   "Sun exposure during use raises the chance of burning, scarring and hyperpigmentation, so sunscreen follows the skincare routine."
+  ],
+  "cite": "slide 26",
+  "notes": "Conflict: slide 26 says benzoyl peroxide may be used alone for mild to moderate acne; the algorithm on slide 40, which Dr. Patel pointed to, uses it alone only for mild acne, with moderate acne starting on a topical combination. The Guides key the algorithm. Checked: line 2: 'topical antibiotics are always paired with it' -> 'it is paired with topical antibiotics' (Guides wording)."
+ },
+ {
+  "deck": "p6",
+  "page": 27,
+  "kind": "content",
+  "title": "OTC retinoids",
+  "lines": [
+   "FDA added adapalene to the OTC category in 2016 as Differin gel 0.1% and Effaclar gel 0.1%; prescription strength is 0.3%.",
+   "The retinoid is applied at night after washing, in a thin layer, because of photosensitivity, and it is separated from benzoyl peroxide (benzoyl peroxide in the morning) because using both together irritates the skin.",
+   "Efficacy can show as soon as 5 days; irritation is the most common side effect and stabilizes within 1-2 weeks, so a moisturizer and sunscreen are used with it.",
+   "FDA limits OTC use to persons over 12 years of age."
+  ],
+  "said": "Asked about the products the slide says not to combine, Dr. Patel said they may be used but separated (T@32038 11/10); she said patients who may be pregnant or are breastfeeding stop all retinoid products (T@31731 11/10).",
+  "cite": "slide 27; T@32038 11/10; T@31731 11/10",
+  "notes": "Two conflicts: (1) slide says do not use with sulfur, resorcinol, salicylic acid or vitamin C; in class 'You may, but separate it' (T@32038 11/10). (2) Slide calls it a lower-risk topical retinoid with no labeling to caution pregnant users; in class she said pregnant or breastfeeding patients stop all retinoids (T@31731 11/10). Also a small age difference: slide 'over 12', her words '12 years of age and over'. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 28,
+  "kind": "content",
+  "title": "Alpha hydroxy acids",
+  "lines": [
+   "Alpha hydroxy acids are glycolic, lactic and citric acid, and they exfoliate non-inflammatory lesions.",
+   "In high concentrations they are chemical peels used to reduce acne scarring, which are not OTC; Dr. Patel cautioned that peels can themselves cause pigmentation changes and scarring, so a peel does not suit every patient.",
+   "Glycolic acid is first applied in a trial form on a small area to check that sensitivity is not a concern, and peels are spaced 2-4 weeks apart.",
+   "Sunscreen is needed because photosensitivity increases."
+  ],
+  "cite": "slide 28",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 29,
+  "kind": "content",
+  "title": "Salicylic acid",
+  "lines": [
+   "Salicylic acid, a beta hydroxy acid, has limited efficacy data, and its side effects are drying and photosensitivity, so sunscreen is needed.",
+   "It is applied once or twice daily as a cleanser or a topical gel, with the gel on affected areas only, and its maximum effectiveness and duration of use is 4-6 weeks.",
+   "Salicylic acid was first line before benzoyl peroxide was studied; later data showed benzoyl peroxide to be more effective, so benzoyl peroxide is now preferred."
+  ],
+  "cite": "slide 29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 30,
+  "kind": "content",
+  "title": "Complementary therapy",
+  "lines": [
+   "Tea tree oil and frankincense oil are essential oils, and frankincense oil has shown an anti-inflammatory benefit.",
+   "Tea tree oil may irritate if applied directly, so it is added to a moisturizing lotion or gel vehicle rather than put straight on a lesion.",
+   "Natural products are not as effective as medications but may suit patients with sensitive skin."
+  ],
+  "cite": "slide 30",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 31,
+  "kind": "content",
+  "title": "Prescription topical agents",
+  "lines": [
+   "Topical retinoids (tretinoin 0.25-0.1%, adapalene 0.3%, tazarotene 0.05-0.1%, trifarotene 0.005%) reduce inflammation, normalize keratinocyte differentiation and diminish hyperproliferation; they cause photosensitivity, irritation and peeling and are applied to clean, dry skin away from eyes, mucous membranes and abrasions.",
+   "Topical antibiotics (clindamycin 1%, erythromycin 2%, minocycline foam 4%) reduce inflammation and decrease bacterial growth and colonization; they are not used as monotherapy but added to benzoyl peroxide to reduce resistance, with a 30-minute wait before shaving or cosmetics.",
+   "Azelaic acid 15-20% and dapsone 5-7.5% are topical anti-inflammatory agents that can cause hypersensitivity and hypopigmentation; dapsone carries a G6PD concern, with CBC and reticulocyte counts monitored.",
+   "Prescription adapalene 0.3% is a higher strength than OTC adapalene 0.1% (slide 27)."
+  ],
+  "cite": "slide 31",
+  "notes": "Conflict in speech only: Dr. Patel first said prescription Differin is 'a little bit higher' and then said it 'is lower'; slides 27 and 31 (0.1% OTC, 0.3% prescription) settle it as higher (Guides). No reason given in the sources for the G6PD concern with dapsone. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 32,
+  "kind": "content",
+  "title": "Prescription oral agents",
+  "lines": [
+   "Oral antibiotics for acne are doxycycline, minocycline, sarecycline, clindamycin, erythromycin, azithromycin and trimethoprim/sulfamethoxazole (limited use); doxycycline is the most commonly prescribed, then minocycline.",
+   "Several antibiotic options exist because side effects, allergies and resistance can rule out the first choices for a patient.",
+   "Oral hormonal agents are combined oral contraceptives and spironolactone (females) and flutamide, an androgen receptor blocker; their use depends on the patient, such as irregular menses or PCOS.",
+   "The oral retinoid is isotretinoin (slide 37)."
+  ],
+  "cite": "slide 32",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 33,
+  "kind": "content",
+  "title": "Oral antibiotics",
+  "lines": [
+   "Minocycline and doxycycline are tetracyclines, more effective at eradicating P. acnes, used over 12 years of age and dosed by weight at 50-100 mg BID or 100 mg daily.",
+   "Tetracyclines cause photosensitivity and fetal harm (avoided in pregnancy) and can permanently discolor teeth if used under 12 years, which is why the age rule is over 12 and not 12 and over.",
+   "Sarecycline is a tetracycline derivative for moderate to severe acne at 60 (33-54 kg), 100 (55-84 kg) or 150 mg (85-136 kg) daily; trimethoprim/sulfamethoxazole is limited to patients allergic to macrolides and tetracyclines and is not used with a sulfur allergy because it contains sulfur.",
+   "Macrolides are less commonly used because of resistance, and every oral antibiotic is used for the shortest possible time and re-evaluated at 3-4 months to limit bacterial resistance."
+  ],
+  "said": "Dr. Patel pointed out that the tetracycline age limit has no \"12 years and equal to\" (T@40268 11/10).",
+  "cite": "slide 33; T@39928 11/10; T@40268 11/10",
+  "notes": "Checked: line 3: dropped 'nonnodular' (slide prints 'Nonmodular'; the Guides give 'moderate to severe' only)."
+ },
+ {
+  "deck": "p6",
+  "page": 34,
+  "kind": "content",
+  "title": "Hormonal agents",
+  "lines": [
+   "Combined oral contraceptives are for women who also want contraception, who are over 14 years of age or more than 2 years past menarche, and who are non-smokers under 35 years of age.",
+   "Smokers and patients with a past DVT are excluded because COCs raise the risk of clots (slide 36); a COC also fits a patient with irregular menses.",
+   "Spironolactone and flutamide are other oral anti-androgenic agents, at 25-50 mg/day in 1 to 2 divided doses, maximum 200 mg/day, with gynecomastia and hyperkalemia as adverse effects."
+  ],
+  "said": "In her poll, the best COC candidate was a 22-year-old who does not want to be pregnant, not a patient with a past DVT, a 35-year-old smoker or a 12-year-old (T@45257-46636 11/10).",
+  "cite": "slide 34; T@45257-46636 11/10; T@44855-44957 11/10",
+  "notes": "Conflict: slide lists four FDA-approved COCs for acne (ethinyl estradiol with norgestimate, norethindrone acetate, drospirenone, drospirenone/levomefolate); in class Dr. Patel named three, ending at drospirenone (T@44855-44957 11/10). The Guides key three. The slide does not say which of spironolactone and flutamide the dose and ADRs belong to; the Guides report she said not to go to the maximum (no T@ cite). Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 35,
+  "kind": "content",
+  "title": "COC benefits",
+  "lines": [
+   "The benefits of a combined oral contraceptive are contraception, decreased hyper-androgen symptoms, and a decreased risk of colorectal, ovarian and endometrial cancers.",
+   "Combined oral contraceptives are used for acne in women who also want contraception, and the patient should be over 14 years of age or over 2 years since menarche and a non-smoker under 35 years of age (slide 34)."
+  ],
+  "cite": "slide 35",
+  "notes": "No reason given in the sources for how a COC decreases hyper-androgen symptoms. Checked: deleted the sentence linking decreased androgen effect to the sebum step of slide 21 (drawn from figure positions, no source states it) and the inference that contraception is a benefit only for a patient who wants it; replaced with the slide 34 candidate criteria."
+ },
+ {
+  "deck": "p6",
+  "page": 36,
+  "kind": "content",
+  "title": "COC increased risks",
+  "lines": [
+   "The increased risks of a combined oral contraceptive are venous thrombotic events, myocardial infarction, breast or cervical cancer, and osteoporosis or decreased bone mass.",
+   "Smoking already raises the chance of a clot, and a COC raises it further, so a smoker and a patient with a past DVT are not candidates.",
+   "This is the reason the candidate rules on slide 34 include non-smoker and under 35 years of age."
+  ],
+  "cite": "slide 36",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 37,
+  "kind": "content",
+  "title": "Isotretinoin",
+  "lines": [
+   "Isotretinoin (Accutane, Absorica) treats severe refractory nodular acne and acne causing significant physiological or psychological scarring, at 0.5-1 mg/kg/day in 2 divided doses for 15-20 weeks.",
+   "Its adverse effects include dry nose, eyes and mouth, inflammation of the lips, musculoskeletal and ophthalmic effects, headache, CNS effects and mood disorders including depression and suicidal ideation, so the benefit is weighed against these risks with the patient.",
+   "Its boxed warning is birth defects: it must not be used by women who are or may become pregnant, and it is dispensed as a 30-day supply with no refills so that pregnancy is rechecked before each fill under iPledge.",
+   "Lab monitoring is triglycerides, cholesterol, LFTs and CBC; Dr. Patel added LDL and HDL and said she starts at 0.5 and increases if needed."
+  ],
+  "said": "Dr. Patel called isotretinoin the absolute last-line agent because of the conditions it can cause and the limits on filling it.",
+  "cite": "slide 37",
+  "notes": "The 'absolute last line' statement and the added LDL/HDL are from the Guides without a T@ cite. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 38,
+  "kind": "content",
+  "title": "iPledge program (REMS)",
+  "lines": [
+   "All patients register with iPledge, understand the risk of birth defects, sign consent, and do not donate blood during use and for one month after.",
+   "Female patients of reproductive potential need two pregnancy tests at the start and one monthly, must not become pregnant for 1 month before and 1 month after use, use 2 forms of birth control 1 month before, during and after, and have a 7-day window to fill each prescription.",
+   "Male patients and females who cannot get pregnant have a 30-day window to fill, and an expired window voids the prescription.",
+   "No patient uses vitamin A supplements, tetracyclines, steroids, progestin-only contraceptives or St. John's wort, and the capsule is swallowed whole rather than opened into food."
+  ],
+  "said": "Dr. Patel repeated the two initial pregnancy tests and said she said it twice because it is a question (T@50121 11/10; T@49632 11/10).",
+  "cite": "slide 38; T@49632 11/10; T@50121 11/10",
+  "notes": "No reason given in the sources for the blood-donation ban or for the listed drug interactions. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 39,
+  "kind": "content",
+  "title": "iPledge outcomes",
+  "lines": [
+   "The figure plots pregnancies and pregnancy-related outcomes reported to FDA among isotretinoin patients from 1997 to 2017, with 2006 shaded as the year iPledge was implemented.",
+   "Reports peak at 768 in 2006 and are 250 in 2017, but the fall is not steady: 525 in 2007, 719 in 2008, 388 in 2009 and 471 in 2010.",
+   "Dr. Patel used the figure to show that more control by pharmacists, providers and patients reduces fetal defects, and that every patient needs the education because some have never been told the risks by the prescriber."
+  ],
+  "cite": "slide 39",
+  "notes": "Conflict: Dr. Patel said every year after 2006 shows a decrease; the figure falls overall but rises in 2008 and 2010 (Guides). Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 40,
+  "kind": "content",
+  "title": "Treatment algorithm by severity",
+  "lines": [
+   "Mildly clear acne gets non-drug therapy with or without benzoyl peroxide alone or essential oils; mild acne starts with a single topical (benzoyl peroxide preferred, or a topical retinoid), then a combination, adding one product at a time and never jumping straight to three, with topical dapsone as the last line.",
+   "Moderate acne starts with a topical combination containing benzoyl peroxide, adds an oral antibiotic once topicals have been tried, then changes the antibiotic or adds a COC or spironolactone (females only), with isotretinoin as the last line.",
+   "Severe acne starts with an oral antibiotic plus a topical combination, then isotretinoin, then a change of antibiotic, COC or spironolactone if not yet used.",
+   "For a case, the severity is found first, then what the patient has tried and what is left, with age and sex checked before a contraceptive or spironolactone."
+  ],
+  "said": "Dr. Patel said therapy never jumps straight to the combination of three (T@54915 11/10) and that a case answer depends on what the patient has tried and what is left to try (T@60607 11/10).",
+  "cite": "slide 40; T@54915 11/10; T@60607 11/10",
+  "notes": "Conflict: the slide prints oral isotretinoin in the severe first-line box; in her walk-through Dr. Patel put the oral antibiotic plus topical combination first and isotretinoin after it. The Guides key her order. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 41,
+  "kind": "content",
+  "title": "Counseling: chronic disease",
+  "lines": [
+   "Acne is treated as a chronic disease, so treatment continues rather than stopping when lesions improve.",
+   "Visible benefit takes 8 weeks or more of continuous therapy, which is why response is judged and monitored over 8 weeks or more (slides 44 and 47).",
+   "Consistency in both non-drug and drug treatment is required for that benefit."
+  ],
+  "cite": "slide 41",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 42,
+  "kind": "content",
+  "title": "Counseling: topical and oral",
+  "lines": [
+   "Before a topical product, the face is gently washed with mild soap, patted dry and left 20-30 minutes; a thin layer then goes on the affected area in the evening or at bedtime, away from eyes, ears, nostrils and mouth.",
+   "If stinging or irritation develops, use is temporarily stopped or made less frequent; hands are washed after applying, and products with high concentrations of alcohol, astringents or spices are avoided.",
+   "Oral tablets or capsules are swallowed whole with a full glass of water, optionally after eating to avoid GI upset, and patients are warned to take care when driving or operating machinery at night.",
+   "Daily sunscreen and other protective measures apply to both topical and oral therapy."
+  ],
+  "cite": "slide 42",
+  "notes": "The Guides say Dr. Patel advised the first oral dose at home at night so the patient learns how the drug affects them before driving; no T@ cite, not stated in lines. Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 43,
+  "kind": "content",
+  "title": "Shaving counseling",
+  "lines": [
+   "Men with acne use an electric or safety razor.",
+   "With a safety razor, the beard is softened with soap and warm water or shaving gel, and shaving is light and infrequent with a sharp blade, avoiding nicking lesions; an old or rusty blade carries bacteria and cuts the skin.",
+   "Strokes follow the direction of hair growth and each area is shaved only once, which decreases folliculitis; shaving against the grain increases pore blockage."
+  ],
+  "cite": "slide 43",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 44,
+  "kind": "content",
+  "title": "Efficacy monitoring",
+  "lines": [
+   "In the short term, lesion count should fall 10-25% within 4-8 weeks and more than 50% within 2-4 months, comedones resolve by 3-4 months, inflammatory lesions within a few weeks, and anxiety or depression come under control within 2-4 months.",
+   "In the long term, severity should not progress, acne-free periods should lengthen, and no further scarring or pigmentation should appear; failure on count or severity leads to referral for escalation or de-escalation of therapy.",
+   "Dermatitis, dryness, GI upset and photosensitivity are the safety end points, managed by alternate therapy, dose reduction, discontinuation or treatment of the reaction.",
+   "The patient checks daily, and the pharmacist every 4 to 8 weeks on therapy."
+  ],
+  "cite": "slide 44",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 45,
+  "kind": "content",
+  "title": "Case 1: first-line agent",
+  "lines": [
+   "The 16-year-old from slide 12 has mild acne with no inflammation and takes only ibuprofen, so she follows the mild band of the algorithm.",
+   "The most appropriate first-line agent is benzoyl peroxide applied twice a day to the affected areas.",
+   "Her non-drug counseling covers how to use benzoyl peroxide, diet and how to clean the skin (slide 19).",
+   "Here the wording is \"microcomedones and comedones\", where slide 12 says open and closed comedones; a microcomedone is a small bump with no whitehead or blackhead, and classification rests on the open or closed comedones."
+  ],
+  "said": "Dr. Patel pointed to \"first line\" as the keyword of the question (T@66568 11/10).",
+  "cite": "slide 45; T@66568 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 46,
+  "kind": "content",
+  "title": "Case 2: severe acne, next line",
+  "lines": [
+   "A 16-year-old has taken doxycycline 50 mg daily, an OTC topical retinoid and OTC benzoyl peroxide for 8 months, has irregular periods, is not sexually active nor planning a pregnancy, and has comedones on the forehead, nose and chin, papules and cysts on the cheek, and cystic lesions on the upper back and shoulders.",
+   "Her acne is severe because more than one cystic lesion is present, and she is already on a severe first-line combination (oral antibiotic, topical retinoid, benzoyl peroxide).",
+   "The next line is a combined oral contraceptive rather than spironolactone, because of her irregular periods.",
+   "If isotretinoin is chosen later, counseling covers its risks, its side effects and enrollment in iPledge."
+  ],
+  "said": "In her poll, \"Do not take medication with dairy products\" was not an isotretinoin counseling point (T@70350 11/10).",
+  "cite": "slide 46; T@68494-69094 11/10; T@69094-69647 11/10; T@70350 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 47,
+  "kind": "content",
+  "title": "Summary points",
+  "lines": [
+   "The plan starts from goals and outcomes for the patient and combines the smallest number of agents at the lowest possible doses for efficacy, safety, avoidance of resistance and adherence.",
+   "Non-drug methods are always used, the lowest strength is added first, and topical therapy comes before oral.",
+   "Response is monitored over 8 weeks or more, and regimens are tapered over time rather than stopped abruptly, because abrupt stopping can cause rebound acne and skin irritation.",
+   "Drug interactions and side effects are checked, along with sunscreen and moisturizer use."
+  ],
+  "cite": "slide 47; T@71629 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 48,
+  "kind": "content",
+  "title": "If there is no response",
+  "lines": [
+   "Non-drug causes of failure are exposure to acne-provoking agents, stress and diet, comedogenic cosmetics and the endocrine profile.",
+   "Drug-related causes are a vehicle that does not suit the skin type, the type and dose of oral antibiotic, P. acnes resistance, incorrect topical application and, in women, the contraceptive type.",
+   "Poor adherence is checked by the frequency of application or oral dosing and the patient's understanding, using open-ended questions.",
+   "Adverse events are handled by changing class or decreasing the dose, changing the formulation, avoiding overuse or changing the cleanser, and considering contact dermatitis and photosensitivity."
+  ],
+  "said": "Dr. Patel said to weigh these components when choosing a treatment option for an exam case (T@74057 11/10).",
+  "cite": "slide 48; T@74057 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 49,
+  "kind": "content",
+  "title": "Conclusion",
+  "lines": [
+   "Acne is a common problem that usually starts at puberty and may extend into adulthood.",
+   "Acne cannot be cured but can be managed.",
+   "The goals of treatment are reducing lesions, preventing scarring and maintaining healthy skin appearance."
+  ],
+  "cite": "slide 49",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p6",
+  "page": 50,
+  "kind": "skip",
+  "title": "References",
+  "lines": [],
+  "cite": "slide 50",
+  "notes": "Reference list (DiPiro, Tan et al., AAD guideline, Handbook of Nonprescription Drugs)."
+ },
+ {
+  "deck": "p6",
+  "page": 51,
+  "kind": "skip",
+  "title": "Questions page",
+  "lines": [],
+  "cite": "slide 51",
+  "notes": "Closing page: 'Questions?' and Dr. Patel's name and school."
+ }
+]
