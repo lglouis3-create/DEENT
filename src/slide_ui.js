@@ -740,7 +740,8 @@ const SLIDE_UI = (() => {
         <p class="slv-wait" hidden></p>
         <p class="slv-err" role="alert" hidden>The picture of this slide did not load. Check the connection, then press Try again. <button type="button" class="btn sm" data-slv="again">Try again</button></p></div>
       <div class="slv-bar"><button type="button" class="btn ghost" data-slv="prev">◂ Previous</button><button type="button" class="btn ghost" data-slv="next">Next ▸</button>
-        <span class="slv-sp"></span><a class="slv-full" target="_blank" rel="noopener">Open full size</a></div></div>
+        <span class="slv-sp"></span><a class="slv-full" target="_blank" rel="noopener">Open full size</a></div>
+      <div class="slv-ex" hidden></div></div>
       <button type="button" class="slv-rs" aria-label="Resize window. Arrow keys change the size." title="Resize window"></button>`;
     d.querySelector('.slv-t').setAttribute('aria-description', 'Drag to move the window. With focus here, the arrow keys move it.');
     document.body.appendChild(d);
@@ -913,6 +914,8 @@ const SLIDE_UI = (() => {
     (SLIDES.notes || []).forEach(r => { if (r[0] === V.deck && r[1] === V.page) msg.push(r[2]); });
     const note = q('.slv-note');
     note.textContent = msg.join(' '); note.hidden = !msg.length;
+    // the explanation of the slide on screen (slide_explain_ui.js), under the picture and its buttons
+    try { if (typeof SLIDE_EX !== 'undefined') SLIDE_EX.fill(q('.slv-ex'), V.deck, V.page); } catch (e) { console.error('slide_ui: explanation', e); }
     const img = q('.slv-img');
     d.style.setProperty('--slv-ar', String(k.ar || 1.3333));     // the box takes the slide's shape before the picture has data
     img.alt = k.label + ', ' + low + ' ' + cited + (title ? ': ' + title : '');
