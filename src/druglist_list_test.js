@@ -28,7 +28,7 @@ const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '
     console.log(`=== ${tag} ${w}px ===`);
     check(await q(() => document.querySelector('#v-drugs [data-dl="mode"][aria-checked="true"]').textContent) === 'List', `${tag}: the tab opens on List`);
     check(await q(() => [...document.querySelectorAll('#v-drugs [data-dl="mode"]')].map(x => x.textContent).join('|')) === 'List|Quiz me|Recall|Chart', `${tag}: mode switch is List | Quiz me | Recall | Chart`);
-    const act = await q(() => ({exam3: '3', exam4: 'all'})[COURSE.activeExam] || '12');   // Exam 4 is cumulative: the list opens on All
+    const act = await q(() => ({exam3: '3', exam4: '4'})[COURSE.activeExam] || '12');   // Exam 4 opens on its own chart; All is a chip
     check(await q(() => document.querySelector('[data-dl="uexam"][aria-pressed="true"]').dataset.k) === act, `${tag}: the exam chip starts on the active exam's list (${act})`);
     await click('[data-dl="uexam"][data-k="3"]');
     const all3 = await rows();

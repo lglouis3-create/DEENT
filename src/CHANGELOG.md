@@ -9,6 +9,7 @@ characters.
 Every update adds its bullets here in the same commit that makes the change.
 
 ## 2026-12-04 (night: slide explanations, exam fixes)
+- The Drug list opens on the Exam 4 chart (the new drugs); the All chip still shows every list.
 
 - The slide viewer now explains each slide under its picture: what it teaches and what the professor said in class.
 - Exam 4 decks of Dr. Smith, Dr. Lam and Dr. Sikazwe (pages 37-72) have an explanation for every teaching slide.
