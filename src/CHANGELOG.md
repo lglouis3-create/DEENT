@@ -11,6 +11,7 @@ Every update adds its bullets here in the same commit that makes the change.
 ## 2026-12-04 (night: slide explanations, exam fixes)
 - The Drug list opens on the Exam 4 chart (the new drugs); the All chip still shows every list.
 - Slide explanations now cover every deck for Exams 1 to 4, including Dr. Sikazwe's Exam 4 pages 1 to 36.
+- Four Exam 3 eye-chemistry questions (FKC-009, 014, 017, 020) marked a wrong option as right; fixed.
 
 - The slide viewer now explains each slide under its picture: what it teaches and what the professor said in class.
 - Exam 4 decks of Dr. Smith, Dr. Lam and Dr. Sikazwe (pages 37-72) have an explanation for every teaching slide.
