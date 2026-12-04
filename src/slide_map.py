@@ -349,7 +349,7 @@ def build(report):
                       f'{sum(1 for r in pairs if not r[1])} annotated page(s) unpaired')
         for line in look:
             report.append('  - look at: ' + line)
-        titles = [title_of(C[k], k + 1) for k in range(len(C))]
+        titles = [title_of(C[k], k + 1).replace('(Singular)', '(Singulair)') for k in range(len(C))]   # brand typo on Dr. Lam's slide (Louis, 2026-12-04)
         decks[did] = {'id': did, 'prof': prof, 'exam': exam, 'files': [afile], 'clean': cfile, 'label': label, 'unit': unit,
                       'pages': len(C), 'cited': len(A), 'ar': aspect(cp),
                       'map': (None if ident else {str(a): m[a] for a in range(1, len(A) + 1) if m[a] != a}),

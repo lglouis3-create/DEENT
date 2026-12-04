@@ -8,7 +8,17 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-04 (evening: Exam 4 search, topic drugs, stars)
+
+- Search finds the Exam 4 drugs (cough, cold, allergy, fever chart) and the eye drugs, and opens them in the Drug list.
+- Exam 4 topic pages list the drugs their questions name, each opening its Drug list card.
+- Guides, Reference and Tell apart show stars for Exam 4, with an Exam 4 chip in the starred view.
+- Three questions on corticosteroid side effects, from the earlier slide Dr. Smith's 11/24 deck refers back to.
+- 12 questions on Dr. Sikazwe's allergy and cough slides, on the points he stressed in his recorded 11/30 lecture.
+
 ## 2026-12-04 (later: the professors' Exam 4 emails)
+
+- Drug list: the brand names Singulair and Cepacol are spelled correctly (the chart misprints them).
 
 - Exam 4 practice papers have 60 questions, 30 new and 30 from Exams 1 to 3, as Dr. Patel's email states.
 - Exam 4 papers carry two fill-in-the-blank questions on mechanism of action, as Dr. Smith announced.

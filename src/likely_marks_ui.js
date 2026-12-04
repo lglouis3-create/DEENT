@@ -35,7 +35,7 @@ const LIKELY_MARKS_UI = (() => {
   const SPACE = {n: 0};
   const only = {guide: false, ref: false, tell: false, dz: false, drugs: false, gloss: false};   // page memory only
   const examSel = {guide: 0, ref: 0, tell: 0};   // which exam's folders the starred view shows (0 = every exam); page memory only (Louis, 2026-11-21)
-  const EXAMCHIPS = [[0, 'All exams'], [1, 'Exam 1'], [2, 'Exam 2'], [3, 'Exam 3']];
+  const EXAMCHIPS = [[0, 'All exams'], [1, 'Exam 1'], [2, 'Exam 2'], [3, 'Exam 3'], [4, 'Exam 4']];
 
   const CSS = `
 .lkstar{position:relative;z-index:0;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:44px;height:44px;min-width:44px;margin:-9px -1px -9px -9px;padding:0;vertical-align:middle;

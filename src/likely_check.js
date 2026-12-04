@@ -149,13 +149,13 @@ check(!lamSrc2.length, "Dr. Lam's 11/20 stars use her sources (lam-q2, lam-ex3b)
 // slides 65-72, at least one of them from the reading list.
 const ex4 = ids.filter(i => examOf(i) === 4);
 const EX4 = {Smith: {decks: ['CoughColdAllergyFever2026Students.pdf'], src: /^smith-(hint-ex4|obj-ex4|ex4-cue)$/, date: /11\/24/},
-             Sikazwe: {decks: ['f26DEENTACCFlu-FPImc.pdf'], src: /^sik-(q-ex4|ex4)$/, date: /12\/01/},
+             Sikazwe: {decks: ['f26DEENTACCFlu-FPImc.pdf'], src: /^sik-(q-ex4|ex4|rec-ex4)$/, date: /12\/01/},
              Lam: {decks: ['AllergicRhinitis.pdf', 'Lam_AllergicReactions_MotionSickness.pdf', 'Cough_Cold_Fever.pdf'], src: /^lam-(ex4|q4)$/, date: /12\/0[123]/}};
 const ex4Bad = ex4.filter(i => { const q = QB[i], e = EX4[q.prof], l = lecOf(q);
   return !e || !l || !e.decks.includes(l.deck) || q.lowYield || q.unassigned || optionalTopics.has(q.topic); });
 check(ex4.length > 0 && !ex4Bad.length, `the ${ex4.length} Exam 4 stars are Dr. Smith's, Dr. Sikazwe's or Dr. Lam's new-material questions, none lowYield, unassigned or optional`, ex4Bad.join(', '));
 const ex4Src = ex4.filter(i => { const e = EX4[QB[i].prof]; return !e || !e.src.test(L.items.find(y => y.id === i).source); });
-check(!ex4Src.length, "every Exam 4 star uses one of its professor's Exam 4 sources (smith-hint-ex4, smith-obj-ex4, smith-ex4-cue; sik-q-ex4, sik-ex4; lam-ex4, lam-q4)", ex4Src.join(', '));
+check(!ex4Src.length, "every Exam 4 star uses one of its professor's Exam 4 sources (smith-hint-ex4, smith-obj-ex4, smith-ex4-cue; sik-q-ex4, sik-ex4, sik-rec-ex4; lam-ex4, lam-q4)", ex4Src.join(', '));
 const ex4Ref = ex4.filter(i => { const e = EX4[QB[i].prof], r = String(L.items.find(y => y.id === i).ref);
   const ts = (r.match(/T@(\d+)/g) || []).map(t => +t.slice(2));
   if (!e || !(slidesIn(r).length || ts.length)) return true;

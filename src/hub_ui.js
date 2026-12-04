@@ -83,7 +83,7 @@ const HUB_UI = (() => {
   const figs = html => (typeof refFigures === 'function' ? refFigures(html) : html);
   const plain = s => String(s).replace(/<[^>]+>/g, '').replace(/&mdash;/g, '—').replace(/&ndash;/g, '–').replace(/&amp;/g, '&').replace(/&middot;/g, '·').replace(/\s+/g, ' ').trim();
   const dlOf = id => {
-    for (const L of [typeof DRUGLIST !== 'undefined' ? DRUGLIST : null, typeof DRUGLIST_EYE !== 'undefined' ? DRUGLIST_EYE : null]) {
+    for (const L of [typeof DRUGLIST !== 'undefined' ? DRUGLIST : null, typeof DRUGLIST_EYE !== 'undefined' ? DRUGLIST_EYE : null, typeof DRUGLIST_FCCA !== 'undefined' ? DRUGLIST_FCCA : null]) {
       const d = L && L.D && L.D.find(x => x.id === id); if (d) return d;
     }
     return null;

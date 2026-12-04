@@ -1,6 +1,6 @@
 {
  "meta": {
-  "source": "analysis of 2026-11-15 (stars_map_smith.json): comb = 0.5*percentile(question-derived score) + 0.5*percentile(transcript emphasis); Dr. Smith rows re-scored from her transcripts of 10/29, 10/30, 11/03 and her sun-exposure recording. Dr. Smith's eye rows (Exam 3, added 2026-11-18): same formula, comb = 0.5*(question-star score relative to the tab's best eye target; a star counts 1.3 minus its rank over the 41 eye stars) + 0.5*(transcript emphasis, 0 to 1, by the strength of her 11/13 and 11/17 cue words); lv 3 at 0.8, lv 2 at 0.6, else 1. Exam 3 rows of Dr. Lam, Dr. Sikazwe and Dr. Smith's objective pages (added 2026-11-22, each marked added): no transcript score; a target is starred from the starred Exam 3 practice questions that rest on it (the question's reading link, or its topic for the objective pages gobj-sm-* and gobj-sk3-*; Tell apart rows matched by reading each stem); lv 3 at 7 questions, lv 2 at 3, else 1, and at least lv 2 where one of them is the professor's own practice question; guide and reference sections need 2 linked questions (objective pages 1).",
+  "source": "analysis of 2026-11-15 (stars_map_smith.json): comb = 0.5*percentile(question-derived score) + 0.5*percentile(transcript emphasis); Dr. Smith rows re-scored from her transcripts of 10/29, 10/30, 11/03 and her sun-exposure recording. Dr. Smith's eye rows (Exam 3, added 2026-11-18): same formula, comb = 0.5*(question-star score relative to the tab's best eye target; a star counts 1.3 minus its rank over the 41 eye stars) + 0.5*(transcript emphasis, 0 to 1, by the strength of her 11/13 and 11/17 cue words); lv 3 at 0.8, lv 2 at 0.6, else 1. Exam 3 rows of Dr. Lam, Dr. Sikazwe and Dr. Smith's objective pages (added 2026-11-22, each marked added): no transcript score; a target is starred from the starred Exam 3 practice questions that rest on it (the question's reading link, or its topic for the objective pages gobj-sm-* and gobj-sk3-*; Tell apart rows matched by reading each stem); lv 3 at 7 questions, lv 2 at 3, else 1, and at least lv 2 where one of them is the professor's own practice question; guide and reference sections need 2 linked questions (objective pages 1). Exam 4 rows (added 2026-12-04, tools/likely_ex4.py): the Exam 3 rule; a question rests on the objective pages and the Reference section of its topic, and on a Tell apart row when its stem and options name both sides of the row.",
   "lecture": {
    "P1106": [
     "Patel",
@@ -52,10 +52,10 @@
    ]
   },
   "chosen": {
-   "guide": 60,
+   "guide": 102,
    "guideBlock": 56,
-   "reference": 15,
-   "tell": 36,
+   "reference": 31,
+   "tell": 67,
    "dzCard": 11,
    "dzTell": 8,
    "dzPair": 11,
@@ -1516,6 +1516,557 @@
     "quotes": [],
     "added": "2026-11-22",
     "title": "Fill in the blank · The mechanism of action words Dr. Smith can ask you to write"
+   },
+   "gobj-sca-7": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "SAB-001:smith-hint-ex4",
+     "SA2-030:smith-ex4-cue",
+     "SA2-029:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-2": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "SAB-002:smith-hint-ex4",
+     "SA2-009:smith-hint-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-3": {
+    "lv": 3,
+    "qStars": 12,
+    "ev": [
+     "SAB-002:smith-hint-ex4",
+     "SAB-007:smith-hint-ex4",
+     "SA2-010:smith-hint-ex4",
+     "SA2-011:smith-hint-ex4",
+     "SA2-014:smith-hint-ex4",
+     "SA2-009:smith-hint-ex4",
+     "SA2-017:smith-hint-ex4",
+     "SA1-017:smith-obj-ex4",
+     "SA1-018:smith-ex4-cue",
+     "SA1-034:smith-ex4-cue",
+     "SA2-015:smith-ex4-cue",
+     "SA2-018:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-5": {
+    "lv": 2,
+    "qStars": 6,
+    "ev": [
+     "SH-032:smith-obj-ex4",
+     "SH-033:smith-obj-ex4",
+     "SH-034:smith-obj-ex4",
+     "SA2-025:smith-obj-ex4",
+     "SAB-003:smith-ex4-cue",
+     "SA2-006:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-6": {
+    "lv": 2,
+    "qStars": 6,
+    "ev": [
+     "SH-032:smith-obj-ex4",
+     "SH-033:smith-obj-ex4",
+     "SH-034:smith-obj-ex4",
+     "SA2-025:smith-obj-ex4",
+     "SAB-003:smith-ex4-cue",
+     "SA2-006:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-8": {
+    "lv": 2,
+    "qStars": 6,
+    "ev": [
+     "SAB-004:smith-obj-ex4",
+     "SAB-005:smith-obj-ex4",
+     "SA2-032:smith-obj-ex4",
+     "SA2-039:smith-ex4-cue",
+     "SA2-041:smith-ex4-cue",
+     "SA2-037:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-9": {
+    "lv": 2,
+    "qStars": 6,
+    "ev": [
+     "SAB-004:smith-obj-ex4",
+     "SAB-005:smith-obj-ex4",
+     "SA2-032:smith-obj-ex4",
+     "SA2-039:smith-ex4-cue",
+     "SA2-041:smith-ex4-cue",
+     "SA2-037:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-ska-2": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KA1-017:sik-q-ex4",
+     "KA1-018:sik-q-ex4",
+     "KA1-020:sik-q-ex4",
+     "SKR-001:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-ska-4": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "KA1-031:sik-q-ex4",
+     "KA1-032:sik-q-ex4",
+     "KA1-033:sik-q-ex4",
+     "SKR-005:sik-rec-ex4",
+     "SKR-007:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-ska-6": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "SKR-009:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-4": {
+    "lv": 3,
+    "qStars": 10,
+    "ev": [
+     "SAB-007:smith-hint-ex4",
+     "SA2-010:smith-hint-ex4",
+     "SA2-011:smith-hint-ex4",
+     "SA2-014:smith-hint-ex4",
+     "SA2-017:smith-hint-ex4",
+     "SA1-017:smith-obj-ex4",
+     "SA1-018:smith-ex4-cue",
+     "SA1-034:smith-ex4-cue",
+     "SA2-015:smith-ex4-cue",
+     "SA2-018:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-scb-2": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "SBB-001:smith-obj-ex4",
+     "SBB-004:smith-obj-ex4",
+     "SB1-025:smith-obj-ex4",
+     "SBB-002:smith-ex4-cue",
+     "SBB-003:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-scb-3": {
+    "lv": 3,
+    "qStars": 10,
+    "ev": [
+     "SBB-001:smith-obj-ex4",
+     "SBB-004:smith-obj-ex4",
+     "SB1-025:smith-obj-ex4",
+     "SBB-002:smith-ex4-cue",
+     "SBB-003:smith-ex4-cue",
+     "SBB-005:smith-ex4-cue",
+     "SBB-006:smith-ex4-cue",
+     "SBB-007:smith-ex4-cue",
+     "SB2-018:smith-ex4-cue",
+     "SB2-015:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-scb-4": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "SBB-005:smith-ex4-cue",
+     "SBB-006:smith-ex4-cue",
+     "SBB-007:smith-ex4-cue",
+     "SB2-018:smith-ex4-cue",
+     "SB2-015:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-scb-6": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "SBB-008:smith-obj-ex4",
+     "SB2-029:smith-obj-ex4",
+     "SB2-032:smith-obj-ex4",
+     "SB1-057:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-sca-1": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "SA2-002:smith-hint-ex4",
+     "SA2-003:smith-hint-ex4",
+     "SA1-007:smith-ex4-cue",
+     "SA1-008:smith-ex4-cue",
+     "SA2-001:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-scb-5": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "SB2-026:smith-obj-ex4",
+     "SB2-023:smith-ex4-cue",
+     "SB2-022:smith-ex4-cue",
+     "SB2-025:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-scb-7": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "SB2-035:smith-ex4-cue",
+     "SB2-040:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-ska-3": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "KA1-023:sik-q-ex4",
+     "KA1-025:sik-q-ex4",
+     "KA1-027:sik-q-ex4",
+     "KA1-029:sik-q-ex4",
+     "KA1-026:sik-q-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-ska-8": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KA2-044:sik-ex4",
+     "KA2-040:sik-ex4",
+     "KT-008:sik-ex4",
+     "KA1-063:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-1": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "KT-009:sik-ex4",
+     "KB2-011:sik-ex4",
+     "KT-010:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-2": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "KB1-012:sik-ex4",
+     "KB1-014:sik-ex4",
+     "KT-013:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-3": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "KB1-021:sik-ex4",
+     "KB2-006:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-4": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KT-019:sik-q-ex4",
+     "KB1-038:sik-q-ex4",
+     "KB2-016:sik-q-ex4",
+     "KT-021:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-5": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "KB2-025:sik-q-ex4",
+     "KB2-015:sik-q-ex4",
+     "KT-026:sik-ex4",
+     "KB2-023:sik-ex4",
+     "KB2-027:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-6": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "KB1-057:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-7": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KB2-014:sik-q-ex4",
+     "KT-027:sik-ex4",
+     "KT-029:sik-ex4",
+     "KB2-031:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-skb-8": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KT-038:sik-q-ex4",
+     "KT-035:sik-ex4",
+     "KB2-037:sik-ex4",
+     "KT-037:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lna-2": {
+    "lv": 3,
+    "qStars": 8,
+    "ev": [
+     "LAS-010:lam-q4",
+     "LAS-011:lam-q4",
+     "LA1-010:lam-ex4",
+     "LA2-017:lam-ex4",
+     "LAN-002:lam-ex4",
+     "LA1-013:lam-ex4",
+     "LA1-015:lam-ex4",
+     "LA1-014:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lna-4": {
+    "lv": 3,
+    "qStars": 9,
+    "ev": [
+     "LAS-012:lam-q4",
+     "LAS-013:lam-q4",
+     "LAS-014:lam-ex4",
+     "LA1-040:lam-ex4",
+     "LT-023:lam-ex4",
+     "LT-024:lam-ex4",
+     "LT-027:lam-ex4",
+     "LT-029:lam-ex4",
+     "LT-038:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lna-3": {
+    "lv": 3,
+    "qStars": 15,
+    "ev": [
+     "LA1-019:lam-ex4",
+     "LT-013:lam-ex4",
+     "LA2-006:lam-ex4",
+     "LA1-035:lam-ex4",
+     "LA1-021:lam-ex4",
+     "LA2-025:lam-ex4",
+     "LT-017:lam-ex4",
+     "LA2-026:lam-ex4",
+     "LT-018:lam-ex4",
+     "LA2-031:lam-ex4",
+     "LA1-031:lam-ex4",
+     "LA2-011:lam-ex4",
+     "LA2-024:lam-ex4",
+     "LA1-025:lam-ex4",
+     "LA1-027:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lna-5": {
+    "lv": 2,
+    "qStars": 1,
+    "ev": [
+     "LAS-017:lam-q4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnb-3": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "LAC-002:lam-ex4",
+     "LA1-051:lam-ex4",
+     "LA2-034:lam-ex4",
+     "LRX-003:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnb-4": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "LAC-007:lam-ex4",
+     "LRX-004:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnb-6": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "LAC-011:lam-ex4",
+     "LAC-010:lam-ex4",
+     "LA2-058:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnb-7": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "LAC-011:lam-ex4",
+     "LAC-010:lam-ex4",
+     "LA2-058:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnc-2": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "LCT-001:lam-ex4",
+     "LC1-027:lam-ex4",
+     "LCC-018:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnc-4": {
+    "lv": 3,
+    "qStars": 9,
+    "ev": [
+     "LCS-006:lam-q4",
+     "LC2-034:lam-ex4",
+     "LCX-005:lam-ex4",
+     "LCC-021:lam-ex4",
+     "LCC-023:lam-ex4",
+     "LC1-065:lam-ex4",
+     "LCX-008:lam-ex4",
+     "LCX-002:lam-ex4",
+     "LCX-010:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnc-3": {
+    "lv": 2,
+    "qStars": 6,
+    "ev": [
+     "LCX-001:lam-ex4",
+     "LCS-015:lam-ex4",
+     "LCS-016:lam-ex4",
+     "LC2-019:lam-ex4",
+     "LCT-014:lam-ex4",
+     "LCS-019:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnc-8": {
+    "lv": 2,
+    "qStars": 6,
+    "ev": [
+     "LCX-001:lam-ex4",
+     "LCS-015:lam-ex4",
+     "LCS-016:lam-ex4",
+     "LC2-019:lam-ex4",
+     "LCT-014:lam-ex4",
+     "LCS-019:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnc-5": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "LC2-010:lam-q4",
+     "LCS-008:lam-q4",
+     "LC2-041:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-lnc-6": {
+    "lv": 3,
+    "qStars": 12,
+    "ev": [
+     "LCS-009:lam-q4",
+     "LC2-045:lam-q4",
+     "LC2-049:lam-ex4",
+     "LCX-012:lam-ex4",
+     "LC1-092:lam-ex4",
+     "LC2-051:lam-ex4",
+     "LCX-013:lam-ex4",
+     "LCX-016:lam-ex4",
+     "LCX-017:lam-ex4",
+     "LCX-018:lam-ex4",
+     "LCX-019:lam-ex4",
+     "LCX-020:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
    }
   },
   "guideBlock": {
@@ -4026,6 +4577,306 @@
     ],
     "quotes": [],
     "added": "2026-11-22"
+   },
+   "ref-ex4-mast-lt": {
+    "lv": 3,
+    "qStars": 9,
+    "ev": [
+     "SAB-001:smith-hint-ex4",
+     "SH-032:smith-obj-ex4",
+     "SH-033:smith-obj-ex4",
+     "SH-034:smith-obj-ex4",
+     "SA2-025:smith-obj-ex4",
+     "SAB-003:smith-ex4-cue",
+     "SA2-006:smith-ex4-cue",
+     "SA2-030:smith-ex4-cue",
+     "SA2-029:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-histamine": {
+    "lv": 3,
+    "qStars": 7,
+    "ev": [
+     "SAB-002:smith-hint-ex4",
+     "SA2-002:smith-hint-ex4",
+     "SA2-003:smith-hint-ex4",
+     "SA2-009:smith-hint-ex4",
+     "SA1-007:smith-ex4-cue",
+     "SA1-008:smith-ex4-cue",
+     "SA2-001:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-decon": {
+    "lv": 3,
+    "qStars": 16,
+    "ev": [
+     "LCX-001:lam-ex4",
+     "LCS-015:lam-ex4",
+     "LCS-016:lam-ex4",
+     "LC2-019:lam-ex4",
+     "LCT-014:lam-ex4",
+     "LCS-019:lam-ex4",
+     "SAB-004:smith-obj-ex4",
+     "SAB-005:smith-obj-ex4",
+     "SA2-032:smith-obj-ex4",
+     "SA2-039:smith-ex4-cue",
+     "SA2-041:smith-ex4-cue",
+     "SA2-037:smith-ex4-cue",
+     "KA2-044:sik-ex4",
+     "KA2-040:sik-ex4",
+     "KT-008:sik-ex4",
+     "KA1-063:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-ah-chem": {
+    "lv": 3,
+    "qStars": 14,
+    "ev": [
+     "KA1-023:sik-q-ex4",
+     "KA1-025:sik-q-ex4",
+     "KA1-027:sik-q-ex4",
+     "KA1-029:sik-q-ex4",
+     "KA1-031:sik-q-ex4",
+     "KA1-032:sik-q-ex4",
+     "KA1-033:sik-q-ex4",
+     "KA1-026:sik-q-ex4",
+     "KA1-017:sik-q-ex4",
+     "KA1-018:sik-q-ex4",
+     "KA1-020:sik-q-ex4",
+     "SKR-001:sik-rec-ex4",
+     "SKR-005:sik-rec-ex4",
+     "SKR-007:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-cough": {
+    "lv": 3,
+    "qStars": 16,
+    "ev": [
+     "LCX-005:lam-ex4",
+     "LCC-021:lam-ex4",
+     "LC1-065:lam-ex4",
+     "LCX-008:lam-ex4",
+     "LCX-002:lam-ex4",
+     "SBB-001:smith-obj-ex4",
+     "SBB-004:smith-obj-ex4",
+     "SB1-025:smith-obj-ex4",
+     "SBB-002:smith-ex4-cue",
+     "SBB-003:smith-ex4-cue",
+     "SBB-005:smith-ex4-cue",
+     "SBB-006:smith-ex4-cue",
+     "SBB-007:smith-ex4-cue",
+     "SB2-018:smith-ex4-cue",
+     "SB2-015:smith-ex4-cue",
+     "SKR-009:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-ah-gen": {
+    "lv": 3,
+    "qStars": 10,
+    "ev": [
+     "SAB-007:smith-hint-ex4",
+     "SA2-010:smith-hint-ex4",
+     "SA2-011:smith-hint-ex4",
+     "SA2-014:smith-hint-ex4",
+     "SA2-017:smith-hint-ex4",
+     "SA1-017:smith-obj-ex4",
+     "SA1-018:smith-ex4-cue",
+     "SA1-034:smith-ex4-cue",
+     "SA2-015:smith-ex4-cue",
+     "SA2-018:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-antipyretic": {
+    "lv": 3,
+    "qStars": 20,
+    "ev": [
+     "LCS-009:lam-q4",
+     "LC2-045:lam-q4",
+     "LC2-049:lam-ex4",
+     "LCX-012:lam-ex4",
+     "LC1-092:lam-ex4",
+     "LC2-051:lam-ex4",
+     "LCX-013:lam-ex4",
+     "LCX-016:lam-ex4",
+     "LCX-017:lam-ex4",
+     "LCX-018:lam-ex4",
+     "LCX-019:lam-ex4",
+     "LCX-020:lam-ex4",
+     "SBB-008:smith-obj-ex4",
+     "SB2-026:smith-obj-ex4",
+     "SB2-029:smith-obj-ex4",
+     "SB2-032:smith-obj-ex4",
+     "SB2-023:smith-ex4-cue",
+     "SB2-022:smith-ex4-cue",
+     "SB2-025:smith-ex4-cue",
+     "SB1-057:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-apap-od": {
+    "lv": 3,
+    "qStars": 7,
+    "ev": [
+     "KB2-025:sik-q-ex4",
+     "KB2-015:sik-q-ex4",
+     "SB2-035:smith-ex4-cue",
+     "SB2-040:smith-ex4-cue",
+     "KT-026:sik-ex4",
+     "KB2-023:sik-ex4",
+     "KB2-027:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-flu": {
+    "lv": 3,
+    "qStars": 8,
+    "ev": [
+     "KT-009:sik-ex4",
+     "KB2-011:sik-ex4",
+     "KT-010:sik-ex4",
+     "KB1-012:sik-ex4",
+     "KB1-014:sik-ex4",
+     "KT-013:sik-ex4",
+     "KB1-021:sik-ex4",
+     "KB2-006:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-pg-nsaid-chem": {
+    "lv": 3,
+    "qStars": 13,
+    "ev": [
+     "KT-019:sik-q-ex4",
+     "KB1-038:sik-q-ex4",
+     "KB2-016:sik-q-ex4",
+     "KT-038:sik-q-ex4",
+     "KB2-014:sik-q-ex4",
+     "KT-021:sik-ex4",
+     "KB1-057:sik-ex4",
+     "KT-027:sik-ex4",
+     "KT-029:sik-ex4",
+     "KB2-031:sik-ex4",
+     "KT-035:sik-ex4",
+     "KB2-037:sik-ex4",
+     "KT-037:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-ar-class": {
+    "lv": 3,
+    "qStars": 17,
+    "ev": [
+     "LAS-010:lam-q4",
+     "LAS-011:lam-q4",
+     "LAS-012:lam-q4",
+     "LAS-013:lam-q4",
+     "LA1-010:lam-ex4",
+     "LA2-017:lam-ex4",
+     "LAN-002:lam-ex4",
+     "LA1-013:lam-ex4",
+     "LA1-015:lam-ex4",
+     "LA1-014:lam-ex4",
+     "LAS-014:lam-ex4",
+     "LA1-040:lam-ex4",
+     "LT-023:lam-ex4",
+     "LT-024:lam-ex4",
+     "LT-027:lam-ex4",
+     "LT-029:lam-ex4",
+     "LT-038:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-ar-drugs": {
+    "lv": 3,
+    "qStars": 16,
+    "ev": [
+     "LAS-017:lam-q4",
+     "LA1-019:lam-ex4",
+     "LT-013:lam-ex4",
+     "LA2-006:lam-ex4",
+     "LA1-035:lam-ex4",
+     "LA1-021:lam-ex4",
+     "LA2-025:lam-ex4",
+     "LT-017:lam-ex4",
+     "LA2-026:lam-ex4",
+     "LT-018:lam-ex4",
+     "LA2-031:lam-ex4",
+     "LA1-031:lam-ex4",
+     "LA2-011:lam-ex4",
+     "LA2-024:lam-ex4",
+     "LA1-025:lam-ex4",
+     "LA1-027:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-anaph": {
+    "lv": 2,
+    "qStars": 6,
+    "ev": [
+     "LAC-002:lam-ex4",
+     "LA1-051:lam-ex4",
+     "LA2-034:lam-ex4",
+     "LRX-003:lam-ex4",
+     "LAC-007:lam-ex4",
+     "LRX-004:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-motion": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "LAC-011:lam-ex4",
+     "LAC-010:lam-ex4",
+     "LA2-058:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-uri": {
+    "lv": 3,
+    "qStars": 7,
+    "ev": [
+     "LCS-006:lam-q4",
+     "LCT-001:lam-ex4",
+     "LC1-027:lam-ex4",
+     "LCC-018:lam-ex4",
+     "LC2-034:lam-ex4",
+     "LCC-023:lam-ex4",
+     "LCX-010:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-fever": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "LC2-010:lam-q4",
+     "LCS-008:lam-q4",
+     "LC2-041:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
    }
   },
   "tell": {
@@ -5063,6 +5914,372 @@
     "quotes": [],
     "added": "2026-11-22",
     "label": "Preservative-free products by class"
+   },
+   "tell-ex4-antihistamines#r1": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "KA1-017:sik-q-ex4",
+     "LCX-001:lam-ex4",
+     "SA2-010:smith-hint-ex4",
+     "SA2-009:smith-hint-ex4",
+     "SKR-001:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "First generation vs second generation"
+   },
+   "tell-ex4-antihistamines#r4": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KA1-018:sik-q-ex4",
+     "LT-013:lam-ex4",
+     "LA1-025:lam-ex4",
+     "SKR-005:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Terfenadine vs fexofenadine ; loratadine vs desloratadine"
+   },
+   "tell-ex4-antihistamines#r6": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "SA2-010:smith-hint-ex4",
+     "SA2-009:smith-hint-ex4",
+     "SA1-017:smith-obj-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Antihistamine vs mast cell stabilizer vs dual acting agent"
+   },
+   "tell-ex4-antihistamines#r2": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "LT-013:lam-ex4",
+     "LA2-006:lam-ex4",
+     "LA1-025:lam-ex4",
+     "SA1-034:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Cetirizine, levocetirizine vs loratadine, fexofenadine"
+   },
+   "tell-ex4-decon#r5": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "LA2-031:lam-ex4",
+     "SA2-015:smith-ex4-cue",
+     "SA2-039:smith-ex4-cue",
+     "SA2-037:smith-ex4-cue",
+     "SB2-025:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Rebound congestion vs a cold getting worse"
+   },
+   "tell-ex4-ar#r1": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "LAS-010:lam-q4",
+     "LAS-011:lam-q4",
+     "SA2-029:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Seasonal vs perennial vs episodic"
+   },
+   "tell-ex4-decon#r3": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "SA2-032:smith-obj-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Alpha-1 vs alpha-2 agonism in the nose"
+   },
+   "tell-ex4-cough#r1": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "SB2-018:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Expectorant (guaifenesin) vs mucolytic (acetylcysteine, dornase alfa)"
+   },
+   "tell-ex4-antipyretics#r3": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "LC2-051:lam-ex4",
+     "SB2-026:smith-obj-ex4",
+     "SB2-023:smith-ex4-cue",
+     "SB2-022:smith-ex4-cue",
+     "SB2-025:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Aspirin vs ibuprofen"
+   },
+   "tell-ex4-antipyretics#r1": {
+    "lv": 3,
+    "qStars": 10,
+    "ev": [
+     "KB2-015:sik-q-ex4",
+     "LCS-009:lam-q4",
+     "LC2-045:lam-q4",
+     "LC2-041:lam-ex4",
+     "LCX-012:lam-ex4",
+     "LC2-051:lam-ex4",
+     "LCX-013:lam-ex4",
+     "SB2-029:smith-obj-ex4",
+     "SB2-032:smith-obj-ex4",
+     "SB1-057:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Acetaminophen vs ibuprofen"
+   },
+   "tell-ex4-antipyretics#r2": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "SB1-057:smith-ex4-cue",
+     "KB2-027:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Why acetaminophen is not anti-inflammatory"
+   },
+   "tell-ex4-antipyretics#r5": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "SB2-032:smith-obj-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Acetaminophen with alcohol : Smith vs Lam"
+   },
+   "tell-ex4-antipyretics#r7": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "SB2-035:smith-ex4-cue",
+     "SB2-040:smith-ex4-cue"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Phase I vs phase II vs phase III of acetaminophen poisoning"
+   },
+   "tell-ex4-antihistamines#r5": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "KA1-023:sik-q-ex4",
+     "KA1-025:sik-q-ex4",
+     "KA1-027:sik-q-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Ethanolamines vs ethylenediamines"
+   },
+   "tell-ex4-antihistamines#r3": {
+    "lv": 2,
+    "qStars": 1,
+    "ev": [
+     "KA1-020:sik-q-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Hydroxyzine vs cetirizine"
+   },
+   "tell-ex4-decon#r1": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "LA2-025:lam-ex4",
+     "KA2-040:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Pseudoephedrine vs phenylephrine"
+   },
+   "tell-ex4-flu#r1": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "KB2-011:sik-ex4",
+     "KT-010:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Amantadine vs rimantadine"
+   },
+   "tell-ex4-flu#r3": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "KB1-021:sik-ex4",
+     "KB2-006:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Oseltamivir vs baloxavir marboxil"
+   },
+   "tell-ex4-antipyretics#r6": {
+    "lv": 2,
+    "qStars": 3,
+    "ev": [
+     "KB2-025:sik-q-ex4",
+     "KT-026:sik-ex4",
+     "KB2-023:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Normal dose vs overdose acetaminophen metabolism"
+   },
+   "tell-ex4-antipyretics#r4": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "KB2-037:sik-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Ibuprofen vs naproxen"
+   },
+   "tell-ex4-ar#r3": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "LA1-015:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Mild vs moderate-severe"
+   },
+   "tell-ex4-ar#r2": {
+    "lv": 2,
+    "qStars": 2,
+    "ev": [
+     "LAS-010:lam-q4",
+     "LA1-014:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Intermittent vs persistent"
+   },
+   "tell-ex4-ar#r4": {
+    "lv": 3,
+    "qStars": 10,
+    "ev": [
+     "LAS-012:lam-q4",
+     "LAS-013:lam-q4",
+     "LAS-017:lam-q4",
+     "LAS-014:lam-ex4",
+     "LA1-040:lam-ex4",
+     "LT-023:lam-ex4",
+     "LT-024:lam-ex4",
+     "LT-027:lam-ex4",
+     "LT-029:lam-ex4",
+     "LA1-031:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Intranasal steroid vs oral antihistamine vs intranasal antihistamine"
+   },
+   "tell-ex4-decon#r2": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "LAS-012:lam-q4",
+     "LAS-013:lam-q4",
+     "LA2-025:lam-ex4",
+     "LA2-011:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Oxymetazoline vs pseudoephedrine"
+   },
+   "tell-ex4-ar#r6": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "LAS-014:lam-ex4",
+     "LA2-011:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Cromolyn vs ipratropium vs montelukast (nasal add-ons)"
+   },
+   "tell-ex4-anaph#r1": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "LAC-002:lam-ex4",
+     "LA2-034:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Epinephrine vs diphenhydramine plus famotidine vs corticosteroids"
+   },
+   "tell-ex4-anaph#r2": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "LA1-051:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Auto-injector vs in-hospital epinephrine"
+   },
+   "tell-ex4-anaph#r4": {
+    "lv": 1,
+    "qStars": 2,
+    "ev": [
+     "LAC-007:lam-ex4",
+     "LRX-004:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Thigh vs other sites"
+   },
+   "tell-ex4-cough#r2": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "LCC-023:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Codeine vs dextromethorphan"
+   },
+   "tell-ex4-cough#r3": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "LCC-023:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Guaifenesin with dextromethorphan"
+   },
+   "tell-ex4-uri#r1": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "LCX-001:lam-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Common cold vs allergic rhinitis"
    }
   },
   "dzCard": {

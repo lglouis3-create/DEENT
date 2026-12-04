@@ -6,7 +6,7 @@
      fig    keys of drawn figures (DIA)
      tell   ids of Tell apart sections (tell.js)
      ref    ids of Reference sections (reference.js)
-     drugs  ids of Drug list cards (druglist_data.js, druglist_eye.js)
+     drugs  ids of Drug list cards (druglist_data.js, druglist_eye.js, druglist_fcca.js)
    A tell or ref id may end in @1,3,4: only those rows (counted over the section's table rows, 1 = first) are shown.
    Written from the walkthroughs' own links (guide and topic), the slide numbers of the topic cards, and a read of each target;
    a piece that is not about the topic is left out. A topic with no entry has no hub (its card keeps its old buttons).

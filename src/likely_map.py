@@ -27,7 +27,9 @@ QSRC = {
     'patel-room': "a question she put to the room", 'smith-hints': "her Exam 1 hints", 'smith-cue': "a point she stressed",
     'smith-poll': "her in-class poll", 'smith-recall': "a recalled exam question", 'smith-obj-pp': "her learning objectives",
     'smith-obj-pc': "her learning objectives", 'smith-obj-sun': "her learning objectives", 'smith-room': "a question she put to the room",
-    'sik-poll': "his in-class poll", 'sik-cue': "a point he stressed", 'sik-room': "a question he put to the room",
+    'sik-poll': "his in-class poll",
+    'sik-q-ex4': "his own practice questions", 'sik-rec-ex4': "a point he stressed in the recorded lecture", 'sik-ex4': "a point he stressed", 'lam-q4': "her own cases", 'lam-ex4': "she said it would be tested",
+    'smith-hint-ex4': "her Exam 4 study hints", 'smith-obj-ex4': "her learning objectives", 'smith-ex4-cue': "a point she stressed", 'sik-cue': "a point he stressed", 'sik-room': "a question he put to the room",
 }
 WHO = {'lam': 'Dr. Lam', 'patel': 'Dr. Patel', 'smith': 'Dr. Smith', 'sik': 'Dr. Sikazwe'}
 

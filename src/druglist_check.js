@@ -794,6 +794,7 @@ d=pymupdf.open(sys.argv[1]); print(json.dumps([p.get_text() for p in d]))`, path
 console.log('=== Exam 4 list (druglist_fcca.js, Fever, Cough, Cold, and Allergy chart) ===');
 if (!FC) check(false, 'druglist_fcca.js defines DRUGLIST_FCCA');
 else {
+  const FIXED = {Singulair: 'Singular', Cepacol: 'Cepachol'};   // brand typos on the chart, shown corrected (Louis, 2026-12-04)
   const FD = FC.D, FT = FC.parseTargets(REFERENCE_HTML);
   const chartTxt = require('child_process').spawnSync('python3', ['-I', '-c', `import pymupdf,sys,json
 d=pymupdf.open(sys.argv[1]); print(json.dumps([p.get_text().replace(chr(0xf061), 'α') for p in d]))`, path.join(__dirname, 'decks', 'DrugChart_FCCA.pdf')], {encoding: 'utf8'});
@@ -822,22 +823,22 @@ d=pymupdf.open(sys.argv[1]); print(json.dumps([p.get_text().replace(chr(0xf061),
       const pairs = [['Drug', d.line], ['Rx/OTC', d.rx], ['Pharmacological Class', d.chartClass], ['Indication', d.chartUse]].concat(ch.no ? [] : [['Chemical Class', ch.cell || ch.t]]);
       for (const [k, v] of pairs) if (n(cell(k)) !== n(v)) bad.push(`${d.id} ${k}: "${v}" vs chart "${cell(k)}"`);
       if (!ch.no && ch.cell && !n(ch.cell).includes(n(ch.t).replace(/s$/, '').slice(0, 6))) bad.push(d.id + ': keyed chemical class not in its cell');
-      for (const br of d.brands) if (!n(d.line).replace(/- /g, '-').includes(n(br))) bad.push(d.id + ': brand ' + br + ' not in its line');
+      for (const br of d.brands) if (!FIXED[br] && !n(d.line).replace(/- /g, '-').includes(n(br))) bad.push(d.id + ': brand ' + br + ' not in its line');
     }
     check(!bad.length, 'every card\'s line, Rx/OTC, class, indication and chemical-class cell equals the chart\'s own cell, character for character; every brand is in its line', bad.slice(0, 6).join('; '));
   }
   if (chartPages) {
     const flat = t => t.replace(/\s+/g, '').toLowerCase();
     const pg = chartPages.map(flat);
-    const badB = []; for (const d of FD) for (const b of d.brands) if (!pg[d.page - 1].includes(flat(b))) badB.push(d.id + ':' + b);
-    check(!badB.length, 'every brand name is in the chart text of its page, as printed (Singular, Cepachol)', badB.join(', '));
+    const badB = []; for (const d of FD) for (const b of d.brands) if (!pg[d.page - 1].includes(flat(FIXED[b] || b))) badB.push(d.id + ':' + b);
+    check(!badB.length, 'every brand name is in the chart text of its page (Singulair and Cepacol as the chart\'s Singular and Cepachol)', badB.join(', '));
     const badL = FD.filter(d => !pg[d.page - 1].includes(flat(d.line.split('(')[0])));
     check(!badL.length, 'every card\'s generic is in the chart text of its page', badL.map(d => d.id).join(', '));
   } else console.log('  NOT RUN: chart text checks (pymupdf or src/decks/DrugChart_FCCA.pdf not available)');
   // spellings kept as printed, with the deck's spelling stated
   const mo = FD.find(d => d.id === 'fc-montelukast'), bz = FD.find(d => d.id === 'fc-benzocaine');
-  check(mo.brands[0] === 'Singular' && mo.notes.some(x => /Singulair/.test(x.t)) && bz.brands[0] === 'Cepachol' && bz.notes.some(x => /Cepacol/.test(x.t)),
-    'chart spellings kept ("Singular", "Cepachol"), each card stating the product\'s or deck\'s spelling');
+  check(mo.brands[0] === 'Singulair' && mo.notes.some(x => /Singular"/.test(x.t)) && bz.brands[0] === 'Cepacol' && bz.notes.some(x => /Cepachol/.test(x.t)),
+    'chart brand typos corrected (Singulair, Cepacol; Louis 2026-12-04), each card stating the chart\'s printing');
   // lecturer coverage: every 'taught' card names at least one deck, every cite names one of the five Exam 4 decks
   const covBad = [];
   for (const d of FD) {
