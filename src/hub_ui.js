@@ -197,7 +197,8 @@ const HUB_UI = (() => {
     </div>`;
   }
 
-  /* ids of the copied markup: prefix "hub-" (markers keep theirs: svgid_ui.js gives each figure its own) */
+  /* ids of the copied markup: prefix "hub-" (markers keep theirs: svgid_ui.js gives each figure its own);
+     the "On this page" buttons (data-g2jump, g2nav_ui.js) follow their headings */
   function prefixIds(root) {
     const els = [...root.querySelectorAll('.hub-pb [id]')].filter(e => !/^marker$/i.test(e.tagName));
     if (!els.length) return;
@@ -206,8 +207,8 @@ const HUB_UI = (() => {
     const fix = v => v.replace(/url\(#([^)]+)\)/g, (m, i) => map.has(i) ? `url(#${map.get(i)})` : m).replace(/^#(.+)$/, (m, i) => map.has(i) ? '#' + map.get(i) : m);
     root.querySelectorAll('.hub-pb *').forEach(e => {
       [...e.attributes].forEach(a => {
-        if (/^(href|xlink:href|for|aria-controls|aria-labelledby|aria-describedby|clip-path|mask|filter|fill|stroke)$/.test(a.name)) {
-          const v = a.name === 'for' || /^aria-/.test(a.name) ? a.value.split(/\s+/).map(x => map.get(x) || x).join(' ') : fix(a.value);
+        if (/^(href|xlink:href|for|data-g2jump|aria-controls|aria-labelledby|aria-describedby|clip-path|mask|filter|fill|stroke)$/.test(a.name)) {
+          const v = a.name === 'for' || a.name === 'data-g2jump' || /^aria-/.test(a.name) ? a.value.split(/\s+/).map(x => map.get(x) || x).join(' ') : fix(a.value);
           if (v !== a.value) e.setAttribute(a.name, v);
         }
       });

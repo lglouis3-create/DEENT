@@ -1,0 +1,74 @@
+# Browser checks: builds the drill and runs its checks in Chromium (Playwright) on every push and pull request,
+# so a broken page shows up here before a release goes to main. Two jobs: the kit core's checks
+# (src/run_checks.sh) and this course's own checks and browser tests. A check that cannot run on GitHub
+# (for example cite_check.py, which needs the lecture PDFs that are not in the repository) reports NOT RUN;
+# NOT RUN never counts as a pass. Run it by hand from the Actions tab with "Run workflow".
+name: Browser checks
+on:
+  push:
+    branches: [main, 'claude/**']
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: browser-checks-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  core:
+    name: Core checks (run_checks.sh)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0          # state_check.js reads the history
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright and Chromium
+        run: |
+          npm install -g playwright@1.63.0
+          npx -y playwright@1.63.0 install --with-deps chromium
+      - name: Build and run every check
+        working-directory: src
+        run: |
+          export NODE_PATH="$(npm root -g)"
+          ./run_checks.sh
+  course:
+    name: Course checks and browser tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Playwright and Chromium
+        run: |
+          npm install -g playwright@1.63.0
+          npx -y playwright@1.63.0 install --with-deps chromium
+      - name: Build
+        working-directory: src
+        run: python3 build.py --preview && python3 build.py
+      - name: Course checks and browser tests
+        working-directory: src
+        run: |
+          export NODE_PATH="$(npm root -g)"
+          fail=0
+          for c in slide_check.js links_check.js walk_check.js likely_check.js druglist_check.js dz_check.js blank_check.js atlas_check.js \
+                   druglist_list_test.js exam_all_test.js hub_test.js start_test.js modes_test.js likely_card_test.js likely_marks_test.js \
+                   atlas_fold_test.js search_test.js dz_test.js walk_test.js wide_test.js slide_test.js; do
+            out=$(timeout 1500 node "$c" 2>&1); code=$?
+            last=$(printf '%s\n' "$out" | grep -E '^(PASS|FAIL|NOT RUN|REPORT)' | tail -1)
+            [ -z "$last" ] && last="FAIL: $c stopped (exit $code)"
+            echo "$c: $last"
+            if [ $code -ne 0 ] && [ $code -ne 2 ]; then fail=1; printf '%s\n' "$out" | grep -E 'FAIL|Error' | head -20; fi
+          done
+          exit $fail

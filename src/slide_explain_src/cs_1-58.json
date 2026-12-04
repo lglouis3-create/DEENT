@@ -1,0 +1,762 @@
+[
+ {
+  "deck": "cs",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: course, year and lecturer only. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 2,
+  "kind": "content",
+  "title": "Drug classes in this lecture",
+  "lines": [
+   "Dr. Smith's cough, cold, allergy and fever lecture covers seven drug classes: H1 inverse agonists (antihistamines), the mast cell stabilizer, the leukotriene receptor antagonist, decongestants, antitussives, corticosteroids and the antipyretic/analgesics.",
+   "The classes differ from one another in mechanism, and each class holds several drugs on the Exam 4 drug table.",
+   "Mechanisms already taught in depth earlier in the course, such as those of the corticosteroids, are not taught again in this lecture."
+  ],
+  "said": "Dr. Smith asked students to keep the drug table open during the lecture and said she would point out drugs on it and talk about their effects in terms of the type of activity they have (T@4450 11/24).",
+  "cite": "slide 2; T@4450 11/24; T@4181 11/24",
+  "notes": "Checked: said: 'rather than one by one' not in transcript, reworded to what she said"
+ },
+ {
+  "deck": "cs",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives: antihistamines to decongestants",
+  "lines": [
+   "The antihistamine objectives ask for the location and function of each histamine receptor, the inverse-agonist mechanism, the side-effect differences between first and second generation drugs, and the non-allergy uses of first generation drugs.",
+   "The anticholinergic objectives ask why this class treats motion sickness and nausea/vomiting, and what side effects it causes.",
+   "The leukotriene receptor antagonist objectives ask how blocking leukotriene receptors treats allergic rhinitis and what side effects follow.",
+   "The decongestant objectives ask for the vessels, innervation and alpha receptors behind nasal congestion, and for a comparison of phenylethylamine and imidazoline sympathomimetics by mechanism and side effects."
+  ],
+  "said": "Dr. Smith said she rewrote these objectives to be more detailed because there are specific points in this lecture she wants students to catch (T@7425 11/24).",
+  "cite": "slide 3; T@7425 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 4,
+  "kind": "content",
+  "title": "Objectives: antitussives to analgesics",
+  "lines": [
+   "The antitussive objectives ask for the steps of the cough reflex, the mechanism and side effects of each antitussive, and the separate mechanisms of expectorants and mucolytics.",
+   "The corticosteroid objectives ask why these drugs treat allergy, how nuclear receptors work, and the common side effects.",
+   "The antipyretic/analgesic objectives ask for the general mechanisms of fever, pain and inflammation drugs, the mechanistic and indication differences between ibuprofen and acetaminophen, and their side effects and contraindications."
+  ],
+  "cite": "slide 4; T@7425 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 5,
+  "kind": "skip",
+  "title": "Section divider: Antihistamines",
+  "lines": [],
+  "cite": "slide 5",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 6,
+  "kind": "content",
+  "title": "Uses of the antihistamines",
+  "lines": [
+   "Second generation H1 inverse agonists are the drugs used for allergies, such as seasonal cedar allergy.",
+   "First generation H1 inverse agonists treat the cough that follows rhinorrhea: a runny nose produces post-nasal drip, the mucus running down the throat triggers a cough, and first generation drugs suppress it.",
+   "First generation drugs also treat motion sickness, nausea/vomiting, eating disorders, skin itching and sleeplessness, because they act on receptors other than H1 as well as on H1.",
+   "A first generation drug's usefulness for one of these purposes depends on how strongly it binds those other receptors, so not every first generation drug suits motion sickness."
+  ],
+  "said": "Dr. Smith called the first generation antihistamines drugs that are not clean: many of their miscellaneous uses come from their actions at other receptors (T@9490 11/24).",
+  "cite": "slide 6; T@8086 11/24; T@9490 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 7,
+  "kind": "content",
+  "title": "Where histamine is stored",
+  "lines": [
+   "Basophils carry histamine in granules through the blood, and mast cells, found in almost all tissues, store it as well; a mast cell already sensitized to an allergen can release histamine almost anywhere in the body.",
+   "In the central nervous system histamine acts as a neurotransmitter rather than an autacoid and takes part in neuroendocrine control, cardiovascular regulation, body temperature and weight regulation, and sleep and arousal.",
+   "Enterochromaffin-like cells in the stomach release histamine that activates acid production.",
+   "Mast cells and basophils explain the allergic response, the CNS histamine explains several antihistamine side effects, and the stomach histamine matters for acid reflux."
+  ],
+  "cite": "slide 7; T@10767 11/24; T@11472 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 8,
+  "kind": "content",
+  "title": "Antigen-triggered histamine release",
+  "lines": [
+   "A person exposed to an allergen becomes sensitized: the mast cells then carry IgE on their surface that recognizes that antigen, for example a pollen grain.",
+   "On the next exposure the antigen binds the IgE on the sensitized mast cell, the cell degranulates, and histamine is released from its storage granules.",
+   "Histamine released throughout the body produces the symptoms of immediate hypersensitivity and allergic reactions."
+  ],
+  "cite": "slide 8; T@12637 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 9,
+  "kind": "content",
+  "title": "Histamine release without antigen",
+  "lines": [
+   "Some stimuli release histamine from mast cells directly, with no IgE and no prior sensitization.",
+   "Thermal or mechanical stress of sufficient intensity, such as stroking the skin of a sensitive person, can release histamine.",
+   "The drugs listed (morphine, codeine, d-tubocurarine, guanethidine, succinylcholine, vancomycin) are mostly slightly basic compounds that release histamine from mast cells.",
+   "The itching some patients report with opioids such as morphine comes from this histamine release and is not a true allergic reaction."
+  ],
+  "cite": "slide 9; T@14545 11/24; T@15001 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 10,
+  "kind": "content",
+  "title": "Histamine receptor subtypes",
+  "lines": [
+   "Histamine acts on four G protein-coupled receptors: H1 (smooth muscle, endothelium, brain; Gq, raises IP3 and DAG), H2 (gastric mucosa, cardiac muscle, mast cells, brain; Gs, raises cAMP), H3 (presynaptic receptors in brain and other neurons; Gi, lowers cAMP) and H4 (eosinophils, neutrophils, mast cells, CD4 T cells; Gi, lowers cAMP).",
+   "H1 and H4 are the receptors that matter in the allergic response.",
+   "Histamine at H4 receptors on eosinophils activates them to release more cytokines, which eventually contributes to sensitizing mast cells."
+  ],
+  "said": "Dr. Smith said this Katzung table is shown for interest's sake and that the next slide (histamine effects) is the one to study (T@15899 11/24).",
+  "cite": "slide 10; T@15899 11/24; T@16664 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 11,
+  "kind": "content",
+  "title": "Effects of histamine in allergy",
+  "lines": [
+   "Histamine at H1 receptors on peripheral nerve endings causes pain and itching, and at H1 receptors in the bronchi it contracts the airway, which can start an asthma attack.",
+   "Histamine at H1 relaxes small blood vessels and contracts endothelial cells so fluid leaks out; in the nasal mucosa the dilated, leaky vessels give a stuffy nose, and in the eye they give red eyes and lid edema.",
+   "H1 activation also increases arachidonic acid release and prostaglandin synthesis, which adds inflammation, and increases mucus volume and viscosity from goblet cells, which gives a runny nose and post-nasal drip.",
+   "Histamine itself stimulates the cough reflex, in addition to the cough caused by post-nasal drip.",
+   "At H4 receptors histamine increases eosinophil chemotaxis."
+  ],
+  "said": "Dr. Smith told students to disregard the H3 column of this table, which she had meant to remove; the H1 and H4 effects are the ones to study (T@17265 11/24). Her poll on this slide tested that histamine at H1 increases pain and itching, constricts the airways and stimulates the cough reflex (T@103905 11/24).",
+  "cite": "slide 11; T@19880 11/24; T@17265 11/24; T@103905 11/24; T@18585 11/24",
+  "notes": "Slide still prints an H3 column (sleep/wake cycle, energy and endocrine homeostasis); Dr. Smith said in class to ignore it. Checked: added cite T@18585 for the bronchi and nasal vessel sentences"
+ },
+ {
+  "deck": "cs",
+  "page": 12,
+  "kind": "content",
+  "title": "H1 antihistamines as inverse agonists",
+  "lines": [
+   "H1 receptors in the tissues that produce allergy symptoms are constitutively active: they switch back and forth between an inactive and an active state even without histamine.",
+   "Histamine, a true agonist, shifts the balance toward the active state; an H1 antihistamine binds and stabilizes the inactive state, shifting the balance the other way.",
+   "By occupying the receptor the inverse agonist also competes with histamine for binding, so less histamine binds and its effects throughout the body decrease."
+  ],
+  "said": "Dr. Smith noted that marketed antihistamines lie on a continuum from antagonist to inverse agonist, and that calling them inverse agonists is the general description (T@22108 11/24).",
+  "cite": "slide 12; T@21627 11/24; T@22108 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 13,
+  "kind": "content",
+  "title": "Two mechanisms: inverse agonism and mast cell stabilization",
+  "lines": [
+   "H1 inverse agonism reduces the receptor's constitutive activity and keeps released histamine from binding, so histamine already released causes fewer symptoms.",
+   "Mast cell stabilization keeps mast cells from degranulating, so less histamine and fewer other mediators are released; it also has anti-inflammatory effects on cytokines, adhesion molecules and eosinophil infiltration, and its mechanism, H1-dependent and independent, is still unclear.",
+   "Not every antihistamine stabilizes mast cells: first generation drugs generally do so more than second generation drugs, and the eye drugs for allergic conjunctivitis do; the drug table marks which ones.",
+   "Because stabilization acts before histamine is released, a stabilizing drug is used prophylactically, taken before allergy season starts."
+  ],
+  "said": "Dr. Smith said students must be able to tell the two mechanisms apart, and that the drug table's listing of a drug as mast cell stabilizing is what she will test (T@24534 11/24; T@27911 11/24).",
+  "cite": "slide 13; T@24534 11/24; T@24948 11/24; T@23229 11/24",
+  "notes": "Checked: added cite T@23229 for the first vs second generation and eye-drug stabilization sentence"
+ },
+ {
+  "deck": "cs",
+  "page": 14,
+  "kind": "content",
+  "title": "First vs second generation antihistamines",
+  "lines": [
+   "Most first generation antihistamines are strongly sedating because they cross the blood-brain barrier and act at H1 receptors in the CNS.",
+   "First generation drugs also bind other receptors, including autonomic receptors, which causes side effects and some therapeutic uses.",
+   "Second generation drugs sedate less because they distribute poorly into the CNS, and they bind other receptors much less, so their side-effect profile is much smaller.",
+   "Some second generation drugs are metabolized by CYP3A4, so CYP3A4 inhibitors can cause drug interactions."
+  ],
+  "said": "Dr. Smith named fexofenadine as the second generation drug of most concern for a CYP3A4 interaction (T@27511 11/24). Her poll asked why first generation drugs are not generally used for systemic allergy; the answer was their many side effects (T@105548 11/24).",
+  "cite": "slide 14; T@26128 11/24; T@27511 11/24; T@105548 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 15,
+  "kind": "content",
+  "title": "First generation pharmacodynamics",
+  "lines": [
+   "Sedation comes from inverse agonism at H1 receptors in the CNS, and increased appetite (the use in eating disorders) also comes from central H1 action, since histamine reduces hunger.",
+   "The antinausea and antiemetic action is attributed to antimuscarinic effects, possibly an action at the brain's nausea center, and serotonin-receptor blockade.",
+   "Antimuscarinic action dries secretions such as a runny nose, adrenoreceptor blockade causes orthostatic hypotension as a side effect, and some first generation drugs also stabilize mast cells.",
+   "Local anesthesia comes from blockade of sodium channels in the nerves supplying the skin, which is why topical diphenhydramine relieves itch from bites or rashes."
+  ],
+  "said": "Dr. Smith said students should be able to explain why a first generation antihistamine helps with nausea, sleep or motion sickness (T@33283 11/24). She attributed the antiparkinsonism effect to serotonin-receptor antagonism (T@29810 11/24).",
+  "cite": "slide 15; T@29451 11/24; T@31128 11/24; T@31843 11/24",
+  "notes": "Dr. Smith attributed antiparkinsonism effects to serotonin antagonism (T@29810); the slide gives no mechanism for that item. Reported as said. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 16,
+  "kind": "content",
+  "title": "Receptors hit by first generation drugs",
+  "lines": [
+   "A first generation antihistamine acts as an inverse agonist at the H1 receptor, the action that blocks histamine's allergy symptoms.",
+   "The same drug acts as an antagonist at muscarinic receptors, alpha adrenoceptors and serotonin receptors; the figure shows no block at dopamine or H2 receptors.",
+   "Each of these off-target blocks explains a side effect or a non-allergy use: antimuscarinic drying and antinausea action, alpha-blocking hypotension, serotonin-blocking antinausea action."
+  ],
+  "cite": "slide 16; T@28928 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 17,
+  "kind": "content",
+  "title": "First generation side effects",
+  "lines": [
+   "Sedation results from inverse agonism at central H1 receptors: these drugs cross the blood-brain barrier readily and occupy 50% to 90% of the brain's H1 receptors.",
+   "In some young children the drugs cause paradoxical excitement instead (restlessness, tremors, euphoria, delirium, seizures), so a dose given to make a toddler sleep can make the child hyperactive.",
+   "Other nervous system effects are disturbed coordination, decreased cognition, increased appetite, euphoria and hallucinations with diphenhydramine and dimenhydrinate (abuse potential), and peripheral sodium channel blockade.",
+   "Muscarinic blockade gives anti-SLUDGE effects; alpha adrenoceptor antagonism gives hypotension or orthostatic hypotension, and tachycardia arises both from a direct H1 effect on the heart and as a reflex to that hypotension.",
+   "QT prolongation is also listed among the cardiovascular effects."
+  ],
+  "cite": "slide 17; T@34357 11/24; T@35302 11/24",
+  "notes": "No reason given in the sources for QT prolongation. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 18,
+  "kind": "content",
+  "title": "Sensitivity reactions to topical antihistamines",
+  "lines": [
+   "Topically applied antihistamines can cause sensitivity reactions, which occur most often with this route.",
+   "The drug acts as a hapten: the immune system sees it as non-self and mounts an IgE-mediated type I or a T-cell-mediated type IV reaction, giving inflammation and itching.",
+   "The ethylenediamine derivatives are the chemical class most often responsible."
+  ],
+  "said": "Dr. Smith described the reaction as uncommon and limited mainly to the ethylenediamine antihistamines (T@35732 11/24).",
+  "cite": "slide 18; T@35732 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 19,
+  "kind": "content",
+  "title": "Second generation side effects and fexofenadine",
+  "lines": [
+   "Second generation antihistamines cause no or low sedation because they do not cross the blood-brain barrier well, and they do not hit the other receptors that the first generation drugs block.",
+   "Orange, apple and grapefruit juice decrease fexofenadine's bioavailability by 40% because the juices compete with fexofenadine for the organic anion transporting polypeptide (OATP) that carries it from the gut.",
+   "In class Dr. Smith added that these fruits also inhibit CYP3A4 metabolism of fexofenadine; the slide gives only the OATP mechanism."
+  ],
+  "said": "Dr. Smith said the OATP and CYP3A4 interactions are the only drug interactions of concern for the second generation antihistamines (T@37511 11/24).",
+  "cite": "slide 19; T@37511 11/24; T@37228 11/24",
+  "notes": "Slide gives OATP competition only; Dr. Smith also attributed the fruit interaction to CYP3A4 inhibition (T@37228). Existing q53 header records the same (no item keys fexofenadine as a CYP3A4 substrate). Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 20,
+  "kind": "content",
+  "title": "Relative adverse effects of antihistamines",
+  "lines": [
+   "DiPiro's Table 78-1 compares antihistamines by sedation and anticholinergic effect.",
+   "First generation drugs such as diphenhydramine and promethazine rate high for sedation.",
+   "Among second generation drugs, cetirizine and levocetirizine cause low to moderate sedation, while fexofenadine and loratadine cause little or none.",
+   "A patient sensitive to drowsiness is better served by loratadine or fexofenadine than by cetirizine, so not every second generation product can be called non-drowsy."
+  ],
+  "said": "Dr. Smith assigned this table and asked which second generation antihistamine can cause drowsiness; the answer was cetirizine and levocetirizine (T@39401 11/24).",
+  "cite": "slide 20; T@39401 11/24; T@39797 11/24",
+  "notes": "The slide itself is only a link; content comes from the lecture's discussion of the linked table. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 21,
+  "kind": "skip",
+  "title": "Section divider: Mast Cell Stabilizer",
+  "lines": [],
+  "cite": "slide 21",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 22,
+  "kind": "content",
+  "title": "Cromolyn sodium",
+  "lines": [
+   "Cromolyn sodium is the mast cell stabilizer on the drug list and Dr. Smith called it a pure mast cell stabilizer.",
+   "Cromolyn is used for allergic rhinitis as a nasal spray, not orally."
+  ],
+  "cite": "slide 22; T@43708 11/24",
+  "notes": "Checked: removed unsupported 'no H1 inverse agonism' clause"
+ },
+ {
+  "deck": "cs",
+  "page": 23,
+  "kind": "content",
+  "title": "How cromolyn works",
+  "lines": [
+   "Cromolyn stabilizes mast cells, so activated mast cells do not release histamine, leukotrienes, cytokines and degradative enzymes; the exact mechanism is still unclear.",
+   "Because cromolyn acts before mediators are released, it prevents the allergic event rather than relieving symptoms.",
+   "Once histamine has been released, mast cell stabilization does nothing for the symptoms; cromolyn is used to prevent histamine release."
+  ],
+  "cite": "slide 23; T@43166 11/24",
+  "notes": "Checked: removed inferred 'started before exposure'; kept what she said"
+ },
+ {
+  "deck": "cs",
+  "page": 24,
+  "kind": "skip",
+  "title": "Section divider: Corticosteroids",
+  "lines": [],
+  "cite": "slide 24",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 25,
+  "kind": "content",
+  "title": "Corticosteroids for allergy",
+  "lines": [
+   "Corticosteroids treat allergic rhinitis, allergic conjunctivitis and type I hypersensitivity responses by decreasing inflammation.",
+   "Corticosteroids bind nuclear receptors and decrease expression of inflammatory cytokines while increasing expression of anti-inflammatory cytokines, which damps the immune response.",
+   "Because oral steroids are strong drugs with many side effects, they are kept for hives with a risk of anaphylaxis or for a severe allergic asthma attack, not for a simple stuffy nose."
+  ],
+  "said": "Dr. Smith did not reteach the corticosteroid mechanism and referred students to the earlier corticosteroid slides (T@44307 11/24).",
+  "cite": "slide 25; T@44307 11/24; T@45353 11/24",
+  "notes": "Mechanism detail is in Dr. Smith's earlier corticosteroid slides (Skin-PCol deck), as the slide says. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 26,
+  "kind": "skip",
+  "title": "Section divider: Leukotriene Receptor Antagonist",
+  "lines": [],
+  "cite": "slide 26",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 27,
+  "kind": "content",
+  "title": "Leukotriene pathway",
+  "lines": [
+   "Arachidonic acid is released from membrane phospholipids by phospholipase A2 and is metabolized either by lipoxygenase (LOX) to leukotrienes or by cyclooxygenase (COX) to prostaglandins, prostacyclin and thromboxane.",
+   "The leukotrienes LTC4 and LTD4 cause bronchoconstriction, increased bronchial reactivity, mucosal edema and mucus hypersecretion.",
+   "These leukotriene effects produce asthma and the nasal stuffiness and secretions of seasonal allergy, which is why blocking their receptor treats allergic rhinitis."
+  ],
+  "cite": "slide 27; T@46679 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 28,
+  "kind": "content",
+  "title": "Montelukast",
+  "lines": [
+   "Montelukast blocks the cysteinyl leukotriene receptor, so leukotrienes released from mast cells and eosinophils cannot bind it and keep the allergic response going.",
+   "Montelukast is approved for perennial allergic rhinitis from 6 months of age and for seasonal allergic rhinitis from 2 years, and is dosed orally once a day.",
+   "The serious adverse effects are mostly neuropsychiatric: aggression, agitation, anxiety, depression, nightmares, hallucinations, obsessive-compulsive disorder and suicidal thoughts and behavior.",
+   "These CNS effects are the reason use is watched by age and by how long in the year a child takes the drug; nightmares and obsessive behavior affect children, and suicidal thoughts are a concern in teenagers and adults."
+  ],
+  "cite": "slide 28; T@47357 11/24; T@47601 11/24; T@48175 11/24",
+  "notes": "Dr. Smith linked the age limits to the side effects (T@47601). Dr. Lam's montelukast ages differ (conflict recorded in the q52-q69 headers); this entry gives Dr. Smith's slide only. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 29,
+  "kind": "skip",
+  "title": "Section divider: Decongestants",
+  "lines": [],
+  "cite": "slide 29",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 30,
+  "kind": "content",
+  "title": "Why the nose gets stuffy",
+  "lines": [
+   "In a normal nasal mucosa the arterioles, capillary beds and venules are of normal diameter.",
+   "In inflamed mucosa the arterioles and venules dilate and more capillary beds open, so blood flow and tissue volume increase.",
+   "Histamine adds to the swelling by dilating vessels and contracting the cells around them so plasma fluid leaks into the tissue.",
+   "The swollen mucosa narrows the air passages, which is the stuffy nose that decongestants aim to reverse by constricting the vessels."
+  ],
+  "cite": "slide 30; T@50255 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 31,
+  "kind": "content",
+  "title": "Alpha receptors in the nasal mucosa",
+  "lines": [
+   "Alpha-1 receptor agonism constricts the venous vessels, which have erectile characteristics, on the outflow side of the nasal circulation.",
+   "Alpha-2 receptor agonism constricts the arterioles that supply nutrition to the nasal mucosa.",
+   "Constricting either set of vessels decreases the volume of the nasal mucosa and improves airflow, so both alpha-1 and alpha-2 agonists are used as decongestants.",
+   "Intense constriction of these vessels can cause structural damage to the mucosa, so decongestant use needs care."
+  ],
+  "cite": "slide 31; T@52074 11/24; T@52656 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 32,
+  "kind": "content",
+  "title": "Effects of alpha agonist decongestants",
+  "lines": [
+   "Constricting the nasal vessels reduces tissue swelling and widens the passages, so airflow improves.",
+   "Wider passages also drain better, so mucus produced in an allergy or a cold leaves the nose more easily.",
+   "Reduced blood flow to the mucus glands lowers their mucus secretion."
+  ],
+  "cite": "slide 32; T@53359 11/24; T@53915 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 33,
+  "kind": "content",
+  "title": "Approved uses of decongestants",
+  "lines": [
+   "Alpha agonist decongestants are FDA approved for nasal and Eustachian tube congestion and for cough associated with post-nasal drip.",
+   "The Eustachian tube runs from the ear to the back of the throat; when it is inflamed and swollen the ear cannot equilibrate during flying, and shrinking that swelling relieves the painful ear blockage."
+  ],
+  "cite": "slide 33; T@54632 11/24",
+  "notes": "No reason given in the sources for how decongestants relieve cough from postnasal drip. Checked: deleted inferred mechanism for the postnasal-drip cough indication (no source gives it)"
+ },
+ {
+  "deck": "cs",
+  "page": 34,
+  "kind": "content",
+  "title": "Older alpha-1 agonists",
+  "lines": [
+   "Epinephrine is used in surgery to reduce blood flow, was used for asthma (Primatene Mist, Bronkaid Mist) and is not common in OTC decongestants; ephedrine was banned in 2004 after its use as a weight-loss aid caused cardiac problems; phenylpropanolamine, a diet aid, was removed because of hemorrhagic stroke.",
+   "Oral phenylephrine has the least beta activity of the phenylethylamines and replaced pseudoephedrine in many products to keep them OTC.",
+   "The slide says oral phenylephrine has little effect on heart rate and blood pressure under 25 mg and that therapeutic doses do not seem as effective as pseudoephedrine.",
+   "In class Dr. Smith said oral phenylephrine came off the market about 3 or 4 years ago because it had less activity than the other agents and raised concern about increased heart rate and blood pressure."
+  ],
+  "cite": "slide 34; T@55421 11/24; T@55697 11/24",
+  "notes": "Conflict: the slide says phenylephrine has little effect on heart rate and blood pressure under 25 mg; Dr. Smith gave concern about increased heart rate and blood pressure as a reason for its removal (T@55697). Both given. The q55-q57 headers record the same point as not asked. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 35,
+  "kind": "content",
+  "title": "Pseudoephedrine",
+  "lines": [
+   "Pseudoephedrine is the oral alpha-1 agonist decongestant still on the market; it shrinks the nasal vessels, opens the airway and improves drainage.",
+   "Compared with ephedrine, pseudoephedrine is 1/4 as potent on the cardiovascular system and 1/2 as potent as a bronchodilator, so it still has both effects.",
+   "Pseudoephedrine has behind-the-counter status because it is an ingredient in making methamphetamine; the amount a person can buy at one time is controlled and buyers show identification proving they are 18."
+  ],
+  "cite": "slide 35; T@55999 11/24; T@56657 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 36,
+  "kind": "content",
+  "title": "Side effects of alpha-1 agonists",
+  "lines": [
+   "Oral alpha-1 agonists such as pseudoephedrine cause CNS effects: nervousness, irritability, insomnia and enhanced athletic performance.",
+   "Cardiovascular effects are increased blood pressure, increased heart rate and tachycardia, hypertension and ischemia.",
+   "Decreased appetite and piloerection are also listed.",
+   "Because of the cardiovascular effects, Dr. Smith said keeping older patients with stuffy noses away from oral decongestants might be wise, and noted that topical alpha-2 agonists exist."
+  ],
+  "cite": "slide 36; T@58091 11/24",
+  "notes": "No receptor-level reason given in the sources for each listed effect. Checked: softened 'advised' to her hedged wording"
+ },
+ {
+  "deck": "cs",
+  "page": 37,
+  "kind": "content",
+  "title": "Alpha-2 agonist nasal sprays",
+  "lines": [
+   "Oxymetazoline, xylometazoline and tetrahydrozoline are imidazoline alpha-2 agonists used topically; they constrict dilated vessels in the nasal mucosa, and oxymetazoline is not very selective and may also agonize alpha-1A receptors.",
+   "The nasal mucosa is highly vascular, so some spray is absorbed systemically, and the CNS depression these drugs can cause may come from alpha-2 receptor interaction.",
+   "Local effects are burning, stinging, dryness and sneezing, and long-term use can damage the nasal septum because rapid, strong vasoconstriction damages the tissue.",
+   "Rhinitis medicamentosa is rebound congestion after the spray is used longer than 3 days in a row and then stopped; its mechanism is uncertain (possibly receptor desensitization and mucosal damage), and alpha-1 selective agonists may be less likely to damage the mucosa."
+  ],
+  "said": "Dr. Smith said patients must be told not to use these nasal decongestants for more than 3 days in a row (T@59768 11/24). She described a dose of medicated oxymetazoline spray just before takeoff as a way to open a congested nose and Eustachian tube when flying (T@61454 11/24).",
+  "cite": "slide 37; T@58495 11/24; T@59109 11/24; T@59768 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 38,
+  "kind": "skip",
+  "title": "Section divider: Antitussives",
+  "lines": [],
+  "cite": "slide 38",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 39,
+  "kind": "content",
+  "title": "The cough reflex",
+  "lines": [
+   "Coughing expels mucus, cellular debris and foreign material from the airways.",
+   "Sensory receptors in the airways detect the material and send signals through vagal afferent fibers to the cough center in the medulla, which sends signals back down to the diaphragm and chest wall muscles.",
+   "Antitussives act at one of two places on this path: the sensory receptors in the airways or the cough center in the brain."
+  ],
+  "said": "Dr. Smith said the mechanisms of many antitussives are not fully worked out, so they are described as probable (T@63268 11/24).",
+  "cite": "slide 39; T@62690 11/24; T@63268 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 40,
+  "kind": "content",
+  "title": "How a cough is produced",
+  "lines": [
+   "The central cough center coordinates the cough: a deep inspiration, closure of the glottis, then forceful contraction of the chest wall, abdominal and diaphragm muscles against the closed glottis.",
+   "When the glottis opens, the air is expelled at a high expiratory flow rate.",
+   "A cough can be voluntary or involuntary; an involuntary cough, such as the reactive cough after a virus, cannot be suppressed at will."
+  ],
+  "cite": "slide 40; T@63610 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 41,
+  "kind": "content",
+  "title": "Oral antitussives: opioids and antihistamines",
+  "lines": [
+   "Codeine and hydrocodone act mainly on mu opioid receptors in the medullary cough center, so the brain does not send the cough signal to the muscles; a peripheral action on airway cough receptors is possible but uncertain.",
+   "The slide lists dextromethorphan as a delta opioid agonist and probably an NMDA receptor antagonist; in class Dr. Smith said NMDA antagonism is probably its main action, blocking the excitatory receptors in the cough center that relay the signal from the lungs.",
+   "First generation antihistamines suppress cough through H1 inverse agonism and muscarinic antagonism in the medullary cough center and the respiratory tract, which is why many of them appear in the cough section of the drug table."
+  ],
+  "cite": "slide 41; T@65005 11/24; T@65510 11/24; T@66687 11/24",
+  "notes": "Emphasis differs: the slide puts delta opioid agonism first for dextromethorphan; Dr. Smith said NMDA antagonism is probably the more significant action (T@65510). Both given. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 42,
+  "kind": "content",
+  "title": "Benzonatate",
+  "lines": [
+   "Benzonatate is an oral local anesthetic that blocks sodium channels: it reversibly stabilizes the neuronal membrane, lowers its sodium permeability and prevents depolarization, so nerve impulses are not started or conducted.",
+   "Blocking sodium channels in the nerves running from the lungs to the cough center keeps the cough signal from reaching the brain.",
+   "Benzonatate also anesthetizes stretch receptors in the respiratory passages and lungs, which dampens the involuntary cough reflex; it is often prescribed for patients whose coughing keeps them awake at night."
+  ],
+  "cite": "slide 42; T@67080 11/24; T@67760 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 43,
+  "kind": "content",
+  "title": "Side effects of oral antitussives",
+  "lines": [
+   "Codeine and hydrocodone cause nausea, drowsiness to sedation, dizziness and constipation; dextromethorphan causes nausea, drowsiness, dizziness and constipation, and extremely large doses produce intoxication with hallucinations, which makes it a drug of abuse.",
+   "Benzonatate causes drowsiness, dizziness, headache, nasal congestion and a vague chilly feeling, attributed to its action on nerve depolarization; the headache can be severe enough to limit use.",
+   "Diphenhydramine and promethazine cause drowsiness, sedation and anticholinergic effects; the drying effect may help a cough from post-nasal drip."
+  ],
+  "cite": "slide 43; T@69441 11/24; T@70277 11/24; T@70728 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 44,
+  "kind": "content",
+  "title": "Topical antitussives: local anesthetics",
+  "lines": [
+   "Topical antitussives such as menthol and camphor (Vicks products) and Cepacol sprays and lozenges are local anesthetics that block sodium channels.",
+   "Reversible stabilization of the neuronal membrane decreases sodium permeability and prevents depolarization, so nerve impulses are not started or conducted in the throat."
+  ],
+  "cite": "slide 44; T@71144 11/24",
+  "notes": "Product names come from the class discussion of the drug table (T@71144), not the slide. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 45,
+  "kind": "content",
+  "title": "Topical antitussive toxicity",
+  "lines": [
+   "Local anesthetic antitussives can irritate, redden or blister the skin and mucosa.",
+   "Because a throat spray or lozenge is swallowed, these OTC products can be toxic: a 2 g dose of menthol can be fatal, camphor above 10% can produce seizures, and 4 teaspoons of 5% camphor can be lethal in children.",
+   "Patients buying products with menthol or camphor need counseling to keep them out of children's reach."
+  ],
+  "cite": "slide 45; T@72672 11/24; T@73030 11/24; T@72860 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 46,
+  "kind": "content",
+  "title": "Demulcents",
+  "lines": [
+   "Demulcents, such as the honey or corn syrup in cough drops, form a soothing film over the mucous membrane of the throat and relieve minor pain, inflammation and throat itch.",
+   "The coating usually lasts no more than 30 minutes.",
+   "Demulcents are listed as antitussives but do not act on the cough reflex; they soothe the irritation that prompts the cough."
+  ],
+  "cite": "slide 46; T@73499 11/24; T@79967 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 47,
+  "kind": "content",
+  "title": "Guaifenesin, an expectorant",
+  "lines": [
+   "Guaifenesin's mechanism is unknown; it may increase the volume and reduce the viscosity of secretions in the trachea and bronchi, likely by bringing more water into the mucus.",
+   "Thinner mucus makes the cough reflex more efficient and the secretions easier to cough up or blow out, which is what an expectorant does.",
+   "Guaifenesin does not suppress cough; combined with dextromethorphan (for example a DM product), each drug works by its own mechanism.",
+   "Side effects are nausea/vomiting, dizziness, headache and rash, and its efficacy is questionable."
+  ],
+  "said": "Dr. Smith said she asks every year on exams about the mechanism of expectorants or mucolytics and that students often reverse them: an expectorant thins mucus by adding water so it can be expelled (T@78581 11/24).",
+  "cite": "slide 47; T@74454 11/24; T@75070 11/24; T@76421 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 48,
+  "kind": "content",
+  "title": "Mucolytics",
+  "lines": [
+   "Mucolytics break mucus apart, unlike guaifenesin, which only adds water to it.",
+   "Acetylcysteine treats cystic fibrosis congestion; its mechanism is not understood, but it may break disulfide bonds between mucopolysaccharide chains or depolymerize DNA in purulent mucus, lowering viscosity.",
+   "Dornase alfa, also for cystic fibrosis congestion, is a DNase enzyme that cleaves DNA; purulent mucus is made of highly polymerized DNA, so cleaving it lowers viscosity.",
+   "Expectorants and mucolytics are not true antitussives because they do not act on the cough center; they deal with the thick mucus that causes the cough."
+  ],
+  "said": "Dr. Smith stressed the distinction for the exam: mucolytics are 'lytics' that break mucus down, expectorants dilute it so it can be expelled (T@78818 11/24).",
+  "cite": "slide 48; T@77372 11/24; T@78035 11/24; T@79967 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 49,
+  "kind": "skip",
+  "title": "Section divider: Antipyretics",
+  "lines": [],
+  "cite": "slide 49",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 50,
+  "kind": "content",
+  "title": "Arachidonic acid cascade and drug targets",
+  "lines": [
+   "A stimulus that disturbs cell membranes activates phospholipase, which releases arachidonic acid from phospholipids; corticosteroids act as phospholipase inhibitors at this step.",
+   "Cyclooxygenase converts arachidonic acid to prostaglandins, thromboxane and prostacyclin, which lead to inflammation and pain; NSAIDs and aspirin inhibit cyclooxygenase.",
+   "Lipoxygenase converts arachidonic acid to leukotrienes, and leukotriene receptor antagonists block their action on bronchi and vessels.",
+   "NSAIDs such as ibuprofen act by stopping the cyclooxygenase pathway and so reduce the inflammatory prostaglandins and thromboxane."
+  ],
+  "cite": "slide 50; T@85002 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 51,
+  "kind": "content",
+  "title": "NSAID mechanism: aspirin vs ibuprofen",
+  "lines": [
+   "The anti-inflammatory activity of NSAIDs comes mostly from inhibition of prostaglandin biosynthesis.",
+   "Some NSAIDs also inhibit chemotaxis, down-regulate IL-1 production, decrease free radicals and superoxide and interfere with calcium-mediated intracellular events; these follow from making fewer prostaglandins, which lowers white blood cell activation and reactive oxygen species.",
+   "Aspirin irreversibly acetylates and blocks platelet COX, which is why it is used as an antiplatelet drug.",
+   "Ibuprofen inhibits COX reversibly and probably inhibits both COX-1 and COX-2; it is the only NSAID covered for fever in this course."
+  ],
+  "cite": "slide 51; T@85462 11/24; T@85897 11/24; T@86332 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 52,
+  "kind": "content",
+  "title": "Adverse effects of NSAIDs",
+  "lines": [
+   "NSAIDs affect many organs: CNS (headache, tinnitus, dizziness, rarely aseptic meningitis), cardiovascular (fluid retention, hypertension, edema, rarely MI and CHF), GI (pain, nausea, vomiting, rarely ulcers or bleeding), blood, liver, lungs (asthma), skin and kidneys (renal insufficiency or failure, hyperkalemia, proteinuria).",
+   "The cardiovascular and gastrointestinal effects are the most significant.",
+   "Patients with liver or kidney problems need their NSAID use watched."
+  ],
+  "said": "The ibuprofen slides were missing from the deck, and Dr. Smith gave them orally: ibuprofen is better tolerated than aspirin, but 5 to 15% of patients still have GI effects; vision changes mean stopping it and seeing an ophthalmologist; it can reduce aspirin's antiplatelet effect; aspirin allergy predicts ibuprofen allergy; and it is contraindicated after 20 weeks of gestation because of fetal nephrotoxicity (T@88413, T@88614, T@89176, T@90047, T@90502 11/24).",
+  "cite": "slide 52; T@86846 11/24; T@87051 11/24",
+  "notes": "The slide prints 'dysplasia' among GI effects (likely dyspepsia); left as printed. Ibuprofen-specific content was spoken, not on a slide. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 53,
+  "kind": "content",
+  "title": "Acetaminophen mechanism",
+  "lines": [
+   "Acetaminophen is a weak, nonselective inhibitor of COX-1 and COX-2 in peripheral tissues, and it binds the peroxide-binding site of COX rather than the site NSAIDs use.",
+   "High peroxide concentrations, which occur at inflamed sites, reduce its COX-inhibiting activity, so acetaminophen has no significant anti-inflammatory effect and is not an NSAID.",
+   "Acetaminophen raises the threshold to painful stimuli and has analgesic and antipyretic effects similar to aspirin.",
+   "In class Dr. Smith added that acetaminophen also inhibits COX-3 in the CNS, which may contribute to its effect on pain perception."
+  ],
+  "cite": "slide 53; T@91337 11/24; T@91870 11/24; T@91030 11/24",
+  "notes": "COX-3 point is spoken only (T@91870). Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 54,
+  "kind": "content",
+  "title": "Acetaminophen pharmacokinetics",
+  "lines": [
+   "Acetaminophen is given orally or rectally, and the slide gives peak blood concentrations in about 30-60 minutes (about 1 hour in class).",
+   "Acetaminophen is poorly bound to plasma proteins and has a half-life of 2-3 hours that renal function hardly affects.",
+   "Toxic doses or liver disease can increase the half-life twofold or more, which matters for dose adjustment and overdose."
+  ],
+  "cite": "slide 54; T@93108 11/24; T@93383 11/24",
+  "notes": "Minor wording difference: slide 'poorly bound to plasma proteins' and '30-60 minutes'; in class 'not bound' and 'about 1 hour' (T@93108). Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 55,
+  "kind": "content",
+  "title": "Acetaminophen side effects and overdose",
+  "lines": [
+   "The maximum daily dose is 4 g; within it, liver function tests may rise mildly and reversibly, and hemolytic anemia and methemoglobinemia are very rare.",
+   "Acetaminophen needs caution in any liver disease and is contraindicated with a history of alcoholism.",
+   "Doses above that cause dizziness, excitement and disorientation, and 15 g may be fatal through severe hepatotoxicity with centrilobular necrosis, possibly with acute renal tubular necrosis.",
+   "An overdose first shows nausea, vomiting, diarrhea and abdominal pain; right upper quadrant pain over the liver may take about 6 or 8 hours to appear."
+  ],
+  "cite": "slide 55; T@93648 11/24; T@94029 11/24",
+  "notes": "No reason given in the sources for the alcoholism contraindication. Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 56,
+  "kind": "content",
+  "title": "Phases of acetaminophen poisoning",
+  "lines": [
+   "Phase I (0.5-24 hr): anorexia, nausea, vomiting, malaise and sweating, possibly raised transaminases, but the patient may appear normal, so a blood level is needed to detect the overdose.",
+   "Phase II (24-72 hr): GI symptoms lessen while the liver damage progresses, with right upper quadrant pain, rising transaminases and bilirubin, prolonged prothrombin time, and declining renal function, because the failing liver releases cell contents and stops clearing the blood, which overloads the kidneys (hepatorenal syndrome).",
+   "Phase III (72-96 hr): hepatic necrosis with jaundice, coagulation defects, renal failure and encephalopathy; most patients die in this phase from multiorgan failure, and some are placed on a liver transplant list.",
+   "Phase IV (4-14 days): patients who survive have complete resolution of hepatic dysfunction, and the liver heals without fibrosis."
+  ],
+  "cite": "slide 56; T@94599 11/24; T@96476 11/24; T@96913 11/24",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "cs",
+  "page": 57,
+  "kind": "content",
+  "title": "Rumack-Matthew nomogram",
+  "lines": [
+   "The nomogram plots serum acetaminophen concentration against hours after a single acute ingestion; a concentration above the treatment line means N-acetylcysteine (NAC) is needed.",
+   "The original line ran from 200 mcg/mL at 4 hours to about 6 mcg/mL at 24 hours; it was later moved lower (the purple line) to be more conservative, and patients above that line receive NAC.",
+   "The line is valid only from 4 to 24 hours after ingestion: before 4 hours a level cannot be placed on it, so a patient with detectable acetaminophen in that window is usually given NAC.",
+   "Because the data came from acute overdoses, the nomogram cannot be applied to chronic ingestion; there, a blood level well above the therapeutic range may still lead to NAC, but the nomogram does not decide it."
+  ],
+  "said": "Dr. Smith's poll asked when the nomogram may be used: between 4 and 24 hours after a single acute ingestion (T@106373 11/24).",
+  "cite": "slide 57; T@100270 11/24; T@101235 11/24; T@106373 11/24; T@106986 11/24",
+  "notes": "Checked: chronic-ingestion sentence reworded to what she said (T@106986)"
+ },
+ {
+  "deck": "cs",
+  "page": 58,
+  "kind": "skip",
+  "title": "Closing page: Questions?",
+  "lines": [],
+  "cite": "slide 58",
+  "notes": "Closing page with no content. Checked: no change"
+ }
+]

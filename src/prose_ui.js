@@ -81,10 +81,12 @@
     const f = g.firstChild;
     if (!f || f.nodeType !== 3) return;
     const m = LEAD.exec(f.nodeValue); if (!m) return;
+    const open_ = (m[2].match(/[“"(\[]/g) || []).length, close_ = (m[2].match(/[”")\]]/g) || []).length;
+    if (open_ !== close_) return;   // a colon inside a quotation or a bracket is no label
     const b = document.createElement('b'); b.className = 'psl'; b.textContent = m[2] + ':';
     const rest = f.nodeValue.slice(m[0].length - m[3].length);
     g.insertBefore(document.createTextNode(m[1]), f); g.insertBefore(b, f); f.nodeValue = rest;
-    if (/exam cue|on the exam|know this|stressed|test/i.test(m[2])) g.classList.add('pcue');
+    if (/\b(?:exam cue|on the exam|know this|stressed|tested)\b/i.test(m[2]) && !/\b(?:not|un)\s?tested\b|\bnot on the exam\b/i.test(m[2])) g.classList.add('pcue');   // "Not tested" is no cue
   }
 
   function scan(root) {

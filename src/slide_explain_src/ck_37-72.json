@@ -1,0 +1,490 @@
+[
+ {
+  "deck": "ck",
+  "page": 37,
+  "kind": "content",
+  "title": "Three classes of anti-influenza drugs",
+  "lines": [
+   "Anti-influenza antivirals fall into three chemical classes: the adamantanes (amantadine, rimantadine), the sialic acid neuraminidase inhibitors (oseltamivir, zanamivir, peramivir) and the dibenzothiepine baloxavir marboxil (Xofluza).",
+   "Amantadine and rimantadine are the older agents, built on the cage-shaped adamantane group; resistance to them led to the newer neuraminidase inhibitors.",
+   "The neuraminidase inhibitors each carry a modified sialic acid ring; peramivir has the smallest ring, five-membered.",
+   "Xofluza sits alone in its own class; its dibenzothiepine unit, drawn in blue, is two benzene rings joined through a sulfur-containing seven-membered ring.",
+   "All of these drugs act by reducing influenza virus replication."
+  ],
+  "cite": "slide 37; T@11404, T@11856, T@12453, T@12946 12/01",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). The sentence on resistance paraphrases T@11856. Checked: described the blue unit as drawn (rings counted from the picture) instead of 'tricyclic'; added cites for the five-membered ring (T@12453) and the shared replication effect (T@12946)."
+ },
+ {
+  "deck": "ck",
+  "page": 38,
+  "kind": "content",
+  "title": "Adamantanes: lipophilic cage",
+  "lines": [
+   "Amantadine and rimantadine are the older anti-influenza agents, and both carry the adamantane cage.",
+   "The cage makes the molecules lipophilic, so they enter the brain; that is why they cause CNS side effects.",
+   "Rimantadine is amantadine with an added CH3, which raises lipophilicity (CLogP 4 against 2) and potency; its half-life is 20 - 35h against 15 - 20h for amantadine.",
+   "Neither drug is extensively metabolized, so both are mostly eliminated unchanged.",
+   "Because the two share one structure and one mechanism, resistance to one means resistance to the other (cross-resistance), so a patient not responding to amantadine is not switched to rimantadine."
+  ],
+  "said": "Dr. Sikazwe warned against switching a non-responder from amantadine to rimantadine because of cross-resistance (T@14533 12/01). He said rimantadine is a bit better tolerated by Foye and his reading, and that clinicians' word wins if they disagree (T@14963 12/01).",
+  "cite": "slide 38; T@13150, T@13633, T@13884, T@14533 12/01",
+  "notes": "Tolerability statement is his reading of Foye, hedged; the site does not key it. Checked: tolerability cite moved from T@15154 (neuraminidase passage) to T@14963."
+ },
+ {
+  "deck": "ck",
+  "page": 39,
+  "kind": "content",
+  "title": "Neuraminidase inhibitors mimic sialic acid",
+  "lines": [
+   "Oseltamivir, zanamivir and peramivir are the newer anti-influenza agents, grouped as sialic acid analogs.",
+   "Sialic acid is the substrate of the viral neuraminidase (NA) enzyme; each drug carries a modified sialic acid ring that mimics this substrate, and the drugs inhibit viral replication.",
+   "Zanamivir and peramivir carry an exposed carboxylic acid and are active as given.",
+   "Oseltamivir (Tamiflu) carries an ethyl ester in place of the acid, so it is a prodrug; it was the first oral NA inhibitor."
+  ],
+  "cite": "slide 39; T@15486 12/01",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 40,
+  "kind": "content",
+  "title": "Neuraminidase inhibitor metabolism",
+  "lines": [
+   "Oseltamivir is activated by hydrolysis of its ethyl ester, which exposes the carboxylic acid of the active metabolite.",
+   "Activity needs that free carboxylic acid, which is why the ester form is a prodrug.",
+   "Zanamivir and peramivir already carry the acid, so they act unchanged and are eliminated primarily unchanged."
+  ],
+  "cite": "slide 40; T@15507, T@16084 12/01",
+  "notes": "The transcript's name for the enzyme that hydrolyzes oseltamivir is garbled (\"rapidly by. She is\", T@16084); the existing site text also leaves it unkeyed. The fourth line is worded so as not to state CEs for oseltamivir as fact. Checked: removed the fourth line (it described where the enzyme question sits and cross-referenced slide 42 instead of explaining slide 40); cites trimmed to the oseltamivir passages."
+ },
+ {
+  "deck": "ck",
+  "page": 41,
+  "kind": "content",
+  "title": "Neuraminidase inhibitor SAR",
+  "lines": [
+   "Neuraminidase inhibitors are built on a central 5- to 6-membered heterocyclic ring that mimics sialic acid.",
+   "Position 1 carries the carboxylic acid (CO2H), which is needed for drug activity.",
+   "Position 4 carries X, which may be OH, NH2 or a guanidine; these groups increase binding to neuraminidase.",
+   "Oseltamivir has NH2 at position 4, while zanamivir and peramivir carry the guanidine (drawn on slides 37 and 39)."
+  ],
+  "cite": "slide 41; T@16732, T@17603 12/01",
+  "notes": "Slide 41 and his speech say 'heterocyclic'; oseltamivir and peramivir are drawn with carbocyclic rings (no ring heteroatom), zanamivir with a ring oxygen. Recorded in q62 header; not raised to students here. Checked: text unchanged; cite offsets set to the SAR phrases (T@16732, T@17603)."
+ },
+ {
+  "deck": "ck",
+  "page": 42,
+  "kind": "content",
+  "title": "Baloxavir marboxil (Xofluza)",
+  "lines": [
+   "Xofluza (baloxavir marboxil, BXM) is a carbonate prodrug, the only dibenzothiepine anti-influenza agent.",
+   "Intestinal arylacetamide deacetylase (AADAC) cleaves the carbonate group rapidly, and the remaining piece falls off chemically to give the active metabolite baloxavir acid (BXA), which carries a free OH.",
+   "Baloxavir is the only drug in this group bioactivated by that deacetylase, not by carboxylesterases.",
+   "BXA selectively inhibits the influenza cap-endonuclease, the enzyme that initiates viral mRNA synthesis.",
+   "BXA has a half-life of about 80 hours, so a dose taken late still keeps drug present, which Dr. Sikazwe gave as a compliance advantage."
+  ],
+  "said": "Dr. Sikazwe stressed that the activating enzyme is AADAC and that calling it a carboxylesterase is wrong (T@18188 12/01).",
+  "cite": "slide 42; T@18111, T@18188, T@18582, T@18991, T@19119 12/01",
+  "notes": "Checked: half-life line reworded closer to his words; added T@18582 (80 hours), T@18991 (piece falls off chemically), T@19119 (only drug activated by the deacetylase)."
+ },
+ {
+  "deck": "ck",
+  "page": 43,
+  "kind": "skip",
+  "title": "Cough, cold and flu study aid",
+  "lines": [],
+  "cite": "slide 43",
+  "notes": "Study-aid list of the section headings (antitussives, local anesthetics, decongestants, antivirals); no content of its own. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 44,
+  "kind": "skip",
+  "title": "Fever, pain, inflammation divider",
+  "lines": [],
+  "cite": "slide 44",
+  "notes": "Section title page (prostaglandins, APAP, NSAIDs) with a thermometer picture. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 45,
+  "kind": "content",
+  "title": "Prostaglandin terms and COX",
+  "lines": [
+   "Prostaglandins (PGs), prostacyclins, thromboxanes and leukotrienes are eicosanoids: metabolites of the 20-carbon arachidonic acid, and they mediate fever, pain and inflammation.",
+   "An antipyretic lowers the PGs that raise the hypothalamic set-point for temperature; an analgesic reduces pain, for example by decreasing PG.",
+   "Anti-inflammatory action comes from fewer vasodilator PGs (PGE2, PGI2), which indirectly means less edema, plus less adhesion molecule activity and less accumulation of inflammatory cells.",
+   "COX (cyclooxygenase) has three isoforms; COX-1 is constitutively expressed (always present), while COX-2 needs a trigger event.",
+   "LOX (lipoxygenase) turns arachidonic acid into leukotrienes, a pathway Dr. Sikazwe set aside for now as relevant later."
+  ],
+  "said": "Dr. Sikazwe asked students to know what NSAID stands for in full, not only the abbreviation (T@21557 12/01).",
+  "cite": "slide 45; T@20576, T@21557, T@22159, T@22509, T@23339 12/01",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Checked: LOX line: 'later courses' changed to 'for now ... later' (his words, T@23339); added cites T@22159, T@23339."
+ },
+ {
+  "deck": "ck",
+  "page": 46,
+  "kind": "content",
+  "title": "Arachidonic acid cascade and PG structure",
+  "lines": [
+   "Phospholipase A2 releases arachidonic acid (ARA) from cell membrane phospholipids; COX-1 and COX-2 convert ARA into prostaglandins, and LOX converts it into leukotrienes.",
+   "NSAIDs block ARA from binding to COX, the step on the prostaglandin branch of this cascade.",
+   "A prostaglandin has 20 carbons: a cyclopentane ring head (C8 to C12), an alpha chain ending in the C1 carboxylic acid, and a beta chain with no acid and an OH at C15.",
+   "The letter in a PG name gives the head ring type (A, B, C, D, E, F-alpha, G and H, I for prostacyclin, TXA), and the subscript number gives the double bonds carried from the parent ARA: PGA1 has 1, PGA2 has 2, PGA3 has 3."
+  ],
+  "said": "Dr. Sikazwe said the number of double bonds in the chains is the important part of the name (T@25160 12/01).",
+  "cite": "slide 46; T@22949, T@23339, T@25164 12/01",
+  "notes": "Leukotriene pathway: 'We are not interested in that for now' (12/01, near T@23339 per q62 header); kept as one clause. Checked: line 2 'which is why the cascade matters for fever, pain and inflammation' replaced with what the slide states; cites set."
+ },
+ {
+  "deck": "ck",
+  "page": 47,
+  "kind": "content",
+  "title": "Poll: reading a PG name",
+  "lines": [
+   "In a name such as \"PGY9\", Y is the head ring letter and 9 is the number of double bonds, so option A (the head ring is Y) is correct.",
+   "Option B is wrong because the number counts double bonds, not single bonds, and option C is wrong because double bonds mean the molecule is unsaturated.",
+   "Human arachidonic acid is mostly the type with two double bonds, so most human PGs carry a 2 (for example PGA2).",
+   "Dr. Sikazwe said the head ring and the double-bond number are the two facts to read from the name and that the other options are distractors."
+  ],
+  "cite": "slide 47; T@25803, T@25938, T@26275, T@26806 12/01",
+  "notes": "Slide prints no answer. Option D (originates from ARA2) was not settled explicitly; he began to discuss it (T@26095) and then called everything except A distractors (T@26806). The q72 header records D as not settled. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 48,
+  "kind": "content",
+  "title": "Which PGs do what",
+  "lines": [
+   "Different PGs mediate different effects: PGE1 and PGE2 fever; PGE2, PGF2-alpha, PGG2 and PGH2 pain; PGE2 and PGI2 (with leukotrienes LTC4 and D4) inflammation.",
+   "PGEs and PGI2 decrease stomach acid secretion, and PGE1 is cytoprotective by increasing alkaline intestinal mucus through HCO3- secretion.",
+   "NSAIDs that lower these protective PGs remove that protection, and because most NSAIDs are carboxylic acids they also add acid to the GI lining; the two together explain NSAID GI erosion.",
+   "Increased TXA2 with decreased PGE and PGI favors blood coagulation, and PGEs and PGF2-alpha cause uterine contraction, which is why some PGs are used to induce labor."
+  ],
+  "said": "Dr. Sikazwe called the list a sampling, not a complete list (T@27160 12/01).",
+  "cite": "slide 48; T@27160, T@27353, T@28052, T@28454 12/01",
+  "notes": "Checked: text unchanged; cite offsets corrected (T@27160 sampling, T@28454 labor)."
+ },
+ {
+  "deck": "ck",
+  "page": 49,
+  "kind": "content",
+  "title": "Poll: role of ARA",
+  "lines": [
+   "Arachidonic acid (ARA) is the precursor (progenitor) molecule of the prostaglandins.",
+   "Certain PGs mediate fever, pain and inflammation, so blocking their production from ARA treats those symptoms."
+  ],
+  "cite": "slide 49; T@28052, T@28877 12/01",
+  "notes": "Checked: removed the line pointing to slide 69 (a where-sentence); added T@28052 for blocking PGs."
+ },
+ {
+  "deck": "ck",
+  "page": 50,
+  "kind": "content",
+  "title": "Acetaminophen (APAP)",
+  "lines": [
+   "APAP (N-acetyl p-aminophenol) is a para-aminophenol with antipyretic and analgesic actions.",
+   "APAP has no carboxylic acid; Dr. Sikazwe gave that as the reason it lacks anti-inflammatory action and, for the same reason, causes no GI toxicity.",
+   "Its mechanism is less clear and, by his account, has nothing to do with prostaglandins; it enters the CNS and acts on the brain's thermostat, so its antipyretic effect requires crossing the BBB.",
+   "Because it is not a salicylate, APAP substitutes for the salicylates in patients (including children) sensitive to them, and for the acidic NSAIDs when only fever and pain need treatment."
+  ],
+  "said": "Dr. Sikazwe told students to be able to draw the structures of APAP and aspirin (T@31160 12/01).",
+  "cite": "slide 50; T@29510, T@29782, T@30287, T@30565, T@30891, T@31160 12/01",
+  "notes": "'Nothing to do with prostaglandins' is his statement; slide 50 only asks 'Why??'. Checked: text unchanged; cite offsets set to the quoted phrases."
+ },
+ {
+  "deck": "ck",
+  "page": 51,
+  "kind": "content",
+  "title": "APAP metabolism and toxicity",
+  "lines": [
+   "At normal doses APAP is mostly conjugated at its OH in phase 2, as O-glucuronides and O-sulfates (both marked major).",
+   "In overdose (and with alcohol) more APAP goes through phase 1 oxidation to NAPQI, an electrophile; glutathione (GSH) with glutathione S-transferase (GST) inactivates NAPQI to a GSH conjugate.",
+   "Excess NAPQI uses up the liver's GSH, and the remaining NAPQI then binds nucleophilic amino acids of hepatic proteins (adducts); NAPQI also generates reactive oxygen species that damage mitochondria, so overdose toxicity has these two sources.",
+   "N-acetylcysteine (NAC) is the antidote because it resembles glutathione and replaces it."
+  ],
+  "said": "Dr. Sikazwe stressed that NAC is the antidote for APAP toxicity and that glutathione's role here is deactivation (T@33602, T@34589 12/01).",
+  "cite": "slide 51; T@31841, T@32095, T@32420, T@32877, T@33636, T@34589, T@34748 12/01",
+  "notes": "Which CYP is induced by alcohol is garbled in the transcript ('20 C', T@32095); not stated. Checked: 'a CYP enzyme' removed (the enzyme is garbled in the transcript and the slide names none); now 'phase 1 oxidation' per the slide's 'phases 1 & 2' and site text 'oxidized to NAPQI'."
+ },
+ {
+  "deck": "ck",
+  "page": 52,
+  "kind": "content",
+  "title": "NSAID classes and shared properties",
+  "lines": [
+   "NSAIDs belong to two chemical groups: the salicylates and the larger arylalkanoic acids.",
+   "They are organic acids, so they can irritate the GI tract, and they also lower the protective PGs.",
+   "Reducing fever needs entry into the brain, so only NSAIDs lipophilic enough to enter the CNS are antipyretic.",
+   "Agents in these groups without a -COOH lack anti-inflammatory effects.",
+   "NSAIDs inhibit COX (most are non-selective, COX-1 and COX-2), which ultimately lowers PG levels and actions."
+  ],
+  "cite": "slide 52; T@35470, T@35778, T@36119 12/01",
+  "notes": "Checked: text unchanged; cite offsets set (T@35778 lipophilic)."
+ },
+ {
+  "deck": "ck",
+  "page": 53,
+  "kind": "content",
+  "title": "NSAID mechanism at COX",
+  "lines": [
+   "NSAIDs compete with arachidonic acid for the active site of COX-1 and COX-2 and keep ARA from binding.",
+   "With ARA kept out, COX makes fewer prostaglandins, and less PG biosynthesis is the end result.",
+   "The inhibition slows PG production without shutting it down completely.",
+   "The same competitive mechanism applies at COX-1 and at COX-2."
+  ],
+  "cite": "slide 53; T@36641, T@36784 12/01",
+  "notes": "Checked: no text change; cite T@36641."
+ },
+ {
+  "deck": "ck",
+  "page": 54,
+  "kind": "content",
+  "title": "Salicylates and their variants",
+  "lines": [
+   "All salicylates derive from salicylic acid; aspirin (acetylsalicylic acid) is the only one here that inhibits COX irreversibly, for about one week, while the others bind competitively and reversibly.",
+   "The many variants exist for three reasons Dr. Sikazwe gave: better potency, less GI irritation and longer duration of action.",
+   "Salts (sodium, magnesium, choline salicylate) turn the exposed acid into a neutral salt; salicylamide replaces the acid with an amide, so it still treats fever and pain but is not anti-inflammatory.",
+   "Diflunisal adds a difluorophenyl group that raises lipophilicity, and Dr. Sikazwe said it is 10 times more potent than aspirin."
+  ],
+  "cite": "slide 54; T@37443, T@37693, T@38200, T@38732 12/01",
+  "notes": "Salsalate is described in class only as a prodrug pointing to the next slide; he said 'this becomes a pro-drug' near T@38717 without naming it clearly. Checked: salt sentence reworded to his words (salt, neutral; still used for fever and pain); cite offsets set."
+ },
+ {
+  "deck": "ck",
+  "page": 55,
+  "kind": "content",
+  "title": "Azo prodrugs of mesalamine",
+  "lines": [
+   "Sulfasalazine and olsalazine are prodrugs joined through an azo bond (N=N).",
+   "Azo reductase enzymes reduce that bond and release mesalamine, the active salicylate metabolite, which carries fever-reducing, pain-reducing and anti-inflammatory properties.",
+   "Sulfasalazine releases one mesalamine; olsalazine is two salicylate units joined by the azo bond, so it releases two, which allows a smaller dose."
+  ],
+  "cite": "slide 55; T@39436, T@39555, T@39725, T@39926 12/01",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 56,
+  "kind": "content",
+  "title": "Salicylate metabolism",
+  "lines": [
+   "Aspirin is hydrolyzed at its ester (CEs) to salicylic acid.",
+   "Salicylic acid is then conjugated in phase 2: glucuronides (acyl and O-glucuronide, 15%) and, as the major pathway, amino acid conjugation with glycine to salicyluric acid (75%).",
+   "Salsalate and the salicylic acid salts also end as salicylic acid, so structurally similar salicylates share salicyluric acid as the major metabolite.",
+   "Salicylamide does not form salicylic acid; its OH is conjugated directly as a glucuronide or sulfate."
+  ],
+  "said": "Dr. Sikazwe told students to focus on aspirin's metabolism on slide 56, with amino acid conjugation as its major route (T@40487 12/01).",
+  "cite": "slide 56; T@40487, T@40868, T@41137, T@41951 12/01",
+  "notes": "The enzyme name for glycine conjugation is garbled ('a seal synth'); not stated. Checked: text unchanged; cite offsets corrected (T@40487, T@41137)."
+ },
+ {
+  "deck": "ck",
+  "page": 57,
+  "kind": "content",
+  "title": "Salicylate SAR",
+  "lines": [
+   "Salicylate NSAIDs need the salicylic acid core.",
+   "The -COOH is essential for activity and also accounts for both the anti-inflammatory effect and the GI side effects.",
+   "Amides, which lack the acid, lack anti-inflammatory effects (salicylamide).",
+   "The OH ortho to the acid (position 2) is required for activity."
+  ],
+  "cite": "slide 57; T@42202, T@42516 12/01",
+  "notes": "Checked: text unchanged; cite T@42516 for ortho-OH."
+ },
+ {
+  "deck": "ck",
+  "page": 58,
+  "kind": "content",
+  "title": "Arylalkanoic acids",
+  "lines": [
+   "The arylalkanoic acids are the largest chemical class of NSAIDs.",
+   "They are subclassed by the side chain that carries the acid: acetic acids (for example diclofenac, indomethacin, sulindac) and propionic acids (the -profens, naproxen, oxaprozin).",
+   "They act by inhibiting COX-1 and COX-2."
+  ],
+  "cite": "slide 58; T@42694 12/01",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 59,
+  "kind": "content",
+  "title": "Acetic vs propionic acids",
+  "lines": [
+   "To classify an arylalkanoic acid, find the carboxylic acid, cut off the aromatic part, and count the carbons in the side chain that holds the acid.",
+   "Two side-chain carbons make an acetic acid (indomethacin, diclofenac, etodolac, sulindac, drawn in blue).",
+   "Three side-chain carbons make a propionic acid (ibuprofen, fenoprofen, ketoprofen, naproxen, oxaprozin, drawn in red)."
+  ],
+  "said": "Dr. Sikazwe said this classification should be a 100% pass-rate exam question, yet people miss points on it (T@44612 12/01).",
+  "cite": "slide 59; T@42980, T@43157, T@44612 12/01",
+  "notes": "Checked: text unchanged; cite offsets corrected."
+ },
+ {
+  "deck": "ck",
+  "page": 60,
+  "kind": "content",
+  "title": "Ibuprofen",
+  "lines": [
+   "Ibuprofen is a propionic acid with a chiral carbon; it is given as R/S, and the S-isomer is more potent.",
+   "The slide gives its pKa as 4.4; in class Dr. Sikazwe said these NSAID acids have a pKa of 3 to 4.",
+   "Its half-life is about 2 h because it is metabolized rapidly into many metabolites, which is why it is dosed frequently.",
+   "Its metabolism includes isomerization (R to S), oxidation mainly by CYP2C9 (90%) to 2-OH ibuprofen and carboxyibuprofen, and glucuronidation by UGTs.",
+   "Because ibuprofen depends on CYP2C9, drugs that inhibit CYP2C9 are avoided with it."
+  ],
+  "cite": "slide 60; T@45816, T@46050, T@46561, T@47122 12/01",
+  "notes": "Conflict: slide pKa 4.4 vs spoken 'PKA 3 to 4' (T@45785); both given. Checked: text unchanged; cite offsets corrected (T@45816 pKa 3 to 4, T@46561 CYP step)."
+ },
+ {
+  "deck": "ck",
+  "page": 61,
+  "kind": "content",
+  "title": "Naproxen",
+  "lines": [
+   "Naproxen is a propionic acid sold as the sodium salt; the S-isomer is more potent, and naproxen is 10X more potent than aspirin.",
+   "Its half-life of about 12 - 17h comes from high protein binding, a distribution effect, so it is dosed less frequently.",
+   "Only 40% is metabolized and 60% is eliminated unchanged, because the drug is already a water-soluble carboxylic acid.",
+   "CYP2C9/1A2 slowly convert the methoxy group to a phenol OH, which UGTs then glucuronidate; in class Dr. Sikazwe described this first step as a hydroxylation."
+  ],
+  "said": "Dr. Sikazwe asked students to know why naproxen is dosed less often: high protein binding keeps it in the system longer (T@47599 12/01).",
+  "cite": "slide 61; T@47482, T@47599, T@47969, T@48210 12/01",
+  "notes": "Conflict recorded in q62 header: slide draws O-demethylation (OCH3 to OH), speech says 'hydroxylation'. The 'water-soluble acid' reason is his (T@48289 area). Checked: removed 'the slide lists/draws' subjects; cite offsets corrected."
+ },
+ {
+  "deck": "ck",
+  "page": 62,
+  "kind": "content",
+  "title": "Acetic and propionic acid SAR",
+  "lines": [
+   "Acetic and propionic acid NSAIDs require the -COOH on a carbon attached to an aryl or heteroaryl ring.",
+   "X on that carbon is H (acetic acids) or CH3 (propionic acids); CH3 raises potency, and larger X groups lower activity.",
+   "S-isomers are the more active form."
+  ],
+  "said": "Dr. Sikazwe said not to worry about this SAR (T@48792 12/01).",
+  "cite": "slide 62; T@48792 12/01",
+  "notes": "Not tested per his statement; outside the reading list (46-61). Site items on it are lowYield. Checked: no change (X = H for acetic, CH3 for propionic follows from the side-chain carbon count of slide 59)."
+ },
+ {
+  "deck": "ck",
+  "page": 63,
+  "kind": "skip",
+  "title": "Fever, pain, inflammation study aid",
+  "lines": [],
+  "cite": "slide 63",
+  "notes": "Study-aid list of headings (PG biosynthesis and structure, acetaminophen, salicylates, arylalkanoic acids); no content of its own. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 64,
+  "kind": "skip",
+  "title": "Self assessment",
+  "lines": [],
+  "cite": "slide 64",
+  "notes": "Section title page for the self-assessment questions. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 65,
+  "kind": "content",
+  "title": "Q1: antihistamines by chemical class",
+  "lines": [
+   "First-generation H1 antihistamines fall into five chemical classes: ethanolamines (ethanolamine ethers, such as diphenhydramine), ethylenediamines, piperazines, propylamines and tricyclics.",
+   "Ethanolamines are recognized by an oxygen joined through two carbons to the amine nitrogen.",
+   "Second-generation agents have varied classes, some similar to first-generation ones: fexofenadine is a piperidine, loratadine and desloratadine are tricyclics, cetirizine and levocetirizine are piperazines."
+  ],
+  "cite": "slides 7, 10, 17-19, 65; 2025 recording [P02 15:51]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Self-assessment question with no printed answer; answer assembled from slides 7, 10, 17-19 and the 2025 recording. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 66,
+  "kind": "content",
+  "title": "Q2: antihistamine biotransformations",
+  "lines": [
+   "Diphenhydramine first loses both methyl groups from its tertiary amine (N-dealkylation, N-demethylation).",
+   "The exposed primary amine is oxidized by monoamine oxidase (MAO) to an aldehyde, and aldehyde dehydrogenase (ALDH) converts the aldehyde to an inactive carboxylic acid, which can go on to phase 2 conjugation (glycine conjugates for pheniramine).",
+   "Some first-generation drugs give active second-generation metabolites: terfenadine gives fexofenadine, loratadine gives desloratadine (first pass, CYP3A4 and 2D6) and hydroxyzine gives cetirizine."
+  ],
+  "cite": "slides 10-13, 16, 66; 2025 recording [P02 16:21], [P02 17:14], [P02 19:20], [P03 13:04]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). No printed answer; answer from the class slides and the 2025 recording. CYP 3A4/2D6 heard as 'three and four and two D6' [P03 13:24]. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 67,
+  "kind": "content",
+  "title": "Q3: first-generation antihistamines",
+  "lines": [
+   "First-generation antihistamines are lipophilic, so they readily cross the BBB (B correct) and are more sedating (E correct), because in the brain they block the wakefulness effects of histamine.",
+   "They bind non-selectively, so they are anti-cholinergic (C is wrong) as well as anti-dopaminergic and anti-adrenergic.",
+   "They are not more hydrophilic (A is wrong), and they span five chemical classes, of which ethanolamines are only one (D is wrong)."
+  ],
+  "cite": "slides 7, 8, 67; 2025 recording [P02 11:29], [P02 16:10], [P03 04:47]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). No printed key; keyed B and E from slide 8 and the 2025 recording. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 68,
+  "kind": "content",
+  "title": "Q4: second-generation antihistamines",
+  "lines": [
+   "Second-generation antihistamines are less CNS acting and more peripherally active, so they are less CNS penetrant (B correct) and less anti-cholinergic (C correct); being less sedating, option A is wrong.",
+   "Some cross the BBB poorly because they are efflux transporter substrates and some because they ionize at physiological pH.",
+   "Only some are tricyclic (loratadine, desloratadine); others are piperidines or piperazines, so option D is wrong."
+  ],
+  "cite": "slides 15, 17-19, 68; 2025 recording [P03 05:32], [P03 07:06]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). No printed key; keyed B and C from slide 15. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 69,
+  "kind": "content",
+  "title": "Q5: role of arachidonic acid",
+  "lines": [
+   "Arachidonic acid is the precursor molecule of the prostaglandins (A correct): COX enzymes convert it to PGs that mediate inflammation.",
+   "ARA is the substrate that NSAIDs keep out of the COX active site; it is not a receptor for NSAIDs (B) and does not inhibit COX (D).",
+   "Option C is not a role of ARA: NSAIDs compete with ARA for the COX active site, and APAP acts by a mechanism Dr. Sikazwe said has nothing to do with prostaglandins."
+  ],
+  "cite": "slides 46, 53, 69; T@28877, T@36641, T@30287 12/01",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Option C reasoning is assembled from his statements; no printed key. Checked: option C line reworded to the statements the sources give; cite offsets set."
+ },
+ {
+  "deck": "ck",
+  "page": 70,
+  "kind": "content",
+  "title": "Q6: normal-dose APAP metabolites",
+  "lines": [
+   "At normal doses APAP is mostly conjugated in phase 2 to glucuronides and sulfates, so B and D are correct.",
+   "NAPQI (A) is the product of the overdose (OD) pathway, formed when excess APAP lingers.",
+   "GSH conjugates (C) are the inactivation product of NAPQI, so they also belong to the overdose pathway."
+  ],
+  "cite": "slides 51, 70; T@31841, T@32877 12/01",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). No printed key; keyed from slide 51 ('maj.' arrows on ND). Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 71,
+  "kind": "content",
+  "title": "Q7: name the class from the structure",
+  "lines": [
+   "The cage amine is amantadine: an adamantane, an anti-influenza antiviral.",
+   "The benzoic acid with an acetyl ester is aspirin: a salicylate NSAID.",
+   "The two linked chromones with sodium carboxylates is cromolyn: a bis-chromone mast cell degranulation inhibitor, poorly absorbed because it ionizes, so it acts locally.",
+   "The N-acetyl para-aminophenol is acetaminophen (APAP), an antipyretic analgesic; the diphenylmethyl ether with a dimethylaminoethyl chain is diphenhydramine, a first-generation ethanolamine H1 antihistamine."
+  ],
+  "cite": "slides 10, 22, 37, 50, 54, 71",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). No printed key; identities read from the drawn structures and matched to slides 10, 22, 37, 50, 54. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 72,
+  "kind": "content",
+  "title": "Q8: enzymes from ibuprofen to carboxyibuprofen",
+  "lines": [
+   "Carboxyibuprofen forms when a CYP enzyme first adds a hydroxy group to the branched alkyl chain of ibuprofen.",
+   "Two further enzymes then oxidize that hydroxy group to a carboxylic acid, so the path uses three enzymes by Dr. Sikazwe's description.",
+   "CYP2C9 carries about 90% of ibuprofen's oxidation, which is why CYP2C9 inhibitors are avoided with it."
+  ],
+  "said": "Dr. Sikazwe used this conversion in class as an exercise in counting enzymes (T@46505 12/01).",
+  "cite": "slides 60, 72; T@46505, T@46561, T@47122 12/01",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). The transcript's spoken count is garbled ('You said 23', T@46447); 'three' is CYP plus 'two other enzymes' (T@46518). The two other enzymes are not named in the 12/01 transcript. Checked: removed the clause saying where the carbon is drawn; cite offsets corrected (T@46505, T@46561)."
+ }
+]
