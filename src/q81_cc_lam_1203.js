@@ -76,7 +76,7 @@ mk('LCX-001','lc-decon','anti','tell',['reasoning','two-facts'],'gen1-cold-vs-ar
  'Balance of benefit and safety: short exposure in a cold, and sedation helps rest (which is why "PM" products hold a first-generation antihistamine); long daily use in allergic rhinitis favors second generation.', 'slides 37, 70; T@8178, T@9239 12/03'),
 
 mk('LCX-002','lc-cough-rx','anes','patho',['reasoning'],'methemo',
- 'A toddler swallows several benzocaine lozenges and turns bluish; the blood drawn is dark brown. What is happening?', [
+ 'A toddler swallows several benzocaine lozenges and turns bluish; a blood sample is dark brown. What is happening?', [
  ['Hemoglobin cannot carry oxygen to the tissues','T@14550: in methemoglobinemia oxygen is displaced from hemoglobin, so it is not carried to the body, and the blood looks chocolate-colored.'],
  ['Benzocaine numbs the airway and stops breathing','Benzocaine numbs the mouth and tongue (T@13513); the brown blood points to methemoglobinemia, a blood problem.'],
  ['The lozenges block the airway and cause choking','Choking is why lozenges are avoided under 5 years (slide 67), but it does not turn the blood brown.'],
