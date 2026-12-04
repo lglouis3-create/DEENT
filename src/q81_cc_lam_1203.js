@@ -275,9 +275,9 @@ mkm('LRX-004','la-ah-couns','inj','counsel',['case','two-facts'],'epipen-vaccine
 mk('LRX-005','la-ms-plan','scop','counsel',['case','reasoning'],'scop-too-late',
  'A 35-year-old on a boat trip has been nauseated for 20 minutes and asks a crewmate for a scopolamine patch from the first-aid kit. Why will it not help soon?', [
  ['It needs at least 4 hours to work','Slide 36: apply at least 4 hours before the activity; once sick, the patient would wait 4 hours for an effect (T@85042).'],
- ['The patch works only for car travel','Scopolamine is first line for motion sickness (slide 34), including on a boat; timing is the issue.'],
- ['The patch must first be warmed for an hour','There is no warming step; peel off the backing and press behind the ear for 30 seconds (slide 36).'],
- ['The patch cannot be used by adults','Scopolamine is avoided in the elderly and children (handout p. 9), not in a 35-year-old.']],
+ ['It needs 72 hours to work','72 hours is how often the patch is replaced, not how long it takes to act; it is applied at least 4 hours before travel (slide 35).'],
+ ['It needs an hour or more to work','An hour or more is the onset of meclizine (T@86021); the scopolamine patch needs at least 4 hours (slide 36).'],
+ ['It needs 30 to 60 minutes to work','30 to 60 minutes before travel is the timing for dimenhydrinate and diphenhydramine (slide 37; T@85923); the scopolamine patch needs at least 4 hours (slide 36).']],
  'Scopolamine patch: behind the ear at least 4 hours before travel, every 72 hours as needed; prevention, not rescue (slides 35-36; T@84816, T@85042).', 'slides 35-36; T@84816, T@85042 12/03'),
 
 mk('LRX-006','la-ms-plan','ah1','case',['case','two-facts'],'45-min-choice',
