@@ -1,0 +1,532 @@
+[
+ {
+  "deck": "pc",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture title, course, year and lecturer only. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 2,
+  "kind": "content",
+  "title": "Drug classes in this lecture",
+  "lines": [
+   "Dr. Smith's skin pharmacology lecture covers the drugs used for atopic dermatitis, psoriasis and acne, grouped by mechanism.",
+   "The classes are the nuclear receptor binders, calcineurin inhibitors, PDE-4 inhibitors, keratolytics, antibiotics and antimicrobials, cytotoxic agents, the dihydrofolate reductase inhibitor, the fusion proteins, monoclonal antibodies and small molecule inhibitors, and the psoralen chromophores.",
+   "Several classes treat more than one of the three diseases: topical corticosteroids and calcineurin inhibitors treat both psoriasis and atopic dermatitis, and retinoids treat acne and psoriasis."
+  ],
+  "cite": "slide 2; slides 11, 14, 24",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 3,
+  "kind": "content",
+  "title": "Learning objectives",
+  "lines": [
+   "The first objective asks which medications treat atopic dermatitis, psoriasis and acne.",
+   "The second asks for the general mechanism of each drug class and why that mechanism helps the disease; the third asks what separates drugs within one class, such as tretinoin, adapalene and tazarotene.",
+   "The fourth asks for the drug interactions discussed in class, for example CYP3A4 metabolism of oral cyclosporine, tacrolimus and apremilast, and adapalene being the retinoid that can be combined with benzoyl peroxide.",
+   "The fifth asks for the side effects and contraindications discussed in class."
+  ],
+  "cite": "slide 3; slides 18, 20, 22, 30, 34, 40",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 4,
+  "kind": "skip",
+  "title": "Section divider: nuclear receptor binders",
+  "lines": [],
+  "cite": "slide 4",
+  "notes": "Section title only. Its content is on slides 5-7. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 5,
+  "kind": "content",
+  "title": "How nuclear receptors act",
+  "lines": [
+   "Corticosteroids, retinoids and the vitamin D analog are nuclear receptor binders: each binds a receptor inside the cell and changes which genes are transcribed, raising or lowering the production of proteins.",
+   "In the direct action, two drug-receptor complexes pair on a response element in the DNA and inhibit or promote transcription there.",
+   "In the indirect action, a single drug-receptor complex binds a transcription factor, so that factor cannot bind DNA and its proteins are not transcribed.",
+   "The result for skin disease is more anti-inflammatory protein and less inflammatory protein."
+  ],
+  "said": "Dr. Smith described the effect as either enhancing the expression of anti-inflammatory proteins or decreasing the expression of inflammatory proteins (10/29 T 680-683).",
+  "cite": "slide 5; 10/29 T 639-649; 10/29 T 680-683",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 6,
+  "kind": "content",
+  "title": "Direct and indirect routes, drawn",
+  "lines": [
+   "On the right side of the figure, the drug crosses the membrane, binds its receptor, and two drug-receptor complexes bind a GRE, which turns on an anti-inflammatory protein and turns off an inflammatory protein.",
+   "On the left side, a cytokine activates the transcription factors NF-kB and AP-1, which would bind the TRE and drive inflammatory genes.",
+   "A single drug-receptor complex binds NF-kB or AP-1 before they reach the DNA, so the inflammatory genes they control are not transcribed.",
+   "The direct route needs two drug-receptor complexes and the indirect route needs only one."
+  ],
+  "said": "Dr. Smith said that learning the mechanism to this depth is enough (10/29 T 740-741).",
+  "cite": "slide 6; 10/29 T 723-746",
+  "notes": "Figure labels read from the picture: Indirect (left), Direct (right), TRE, GRE, NF-kB, AP-1. Checked: removed the clause that only said where the distinction is drawn (slide 5)."
+ },
+ {
+  "deck": "pc",
+  "page": 7,
+  "kind": "content",
+  "title": "Three receptors and their DNA sites",
+  "lines": [
+   "Three nuclear receptors matter for the DEENT skin drugs: the glucocorticoid receptor for corticosteroids, the retinoic acid receptors RAR and RXR for retinoids, and the vitamin D receptor for calcipotriene.",
+   "Each receptor complex binds its own response element in the DNA: the glucocorticoid receptor binds the GRE and the retinoid receptors bind the RARE.",
+   "NF-kB and AP-1 are the transcription factors that the indirect route works through; they act at the TRE, the transcription factor response element.",
+   "Because these drugs act through gene expression, their effects can go either way, promoting some proteins and suppressing others."
+  ],
+  "said": "Dr. Smith said she wants students to know that there are glucocorticoid receptors, retinoic acid receptors and vitamin D receptors (10/29 T 750-751).",
+  "cite": "slide 7; 10/29 T 748-767; 10/29 T 746",
+  "notes": "Conflict held in reviews/OPEN_QUESTIONS.md (Vitamin D receptor binding site): the slide lists only GRE, RARE and TRE as binding sites, while slide 21 says the VDR-RXR complex binds vitamin D response elements. Lines do not state where the VDR complex binds. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 8,
+  "kind": "content",
+  "title": "Corticosteroids: the body's own",
+  "lines": [
+   "The adrenal cortex makes two kinds of corticosteroid, glucocorticoids and mineralocorticoids.",
+   "Endogenous corticosteroids affect carbohydrate, lipid and protein metabolism, maintain fluid and electrolyte balance, and preserve normal function of the cardiovascular system, kidney, skeletal muscle, endocrine system, nervous system and immune system.",
+   "Corticosteroids are also administered as drugs for a variety of therapeutic purposes; skin disease uses glucocorticoids for their effect on inflammation."
+  ],
+  "cite": "slide 8; 10/29 T 768-783",
+  "notes": "Checked: organ list worded as the slide prints it (kidney, skeletal muscle)."
+ },
+ {
+  "deck": "pc",
+  "page": 9,
+  "kind": "content",
+  "title": "Corticosteroid therapeutic uses",
+  "lines": [
+   "Corticosteroids are given for autoimmune diseases and allergic reactions.",
+   "They are combined with other immunosuppressants to prevent and treat transplant rejection.",
+   "They are also used to block the first-dose cytokine storm."
+  ],
+  "cite": "slide 9; 10/29 T 768-783; 10/29 T 782",
+  "notes": "Dr. Smith said 'first dose cytokine syndrome' (10/29 T 782); the slide says 'first-dose cytokine storm'. The walkthrough places this use in cancer care. Which drugs cause the reaction: no source names them. Checked: removed a clause that pointed to slide 11."
+ },
+ {
+  "deck": "pc",
+  "page": 10,
+  "kind": "content",
+  "title": "Corticosteroid mechanism, step by step",
+  "lines": [
+   "In the blood, corticosteroid binding globulin (CBG) carries the steroid; the free steroid crosses into the cell.",
+   "Until a steroid binds, the glucocorticoid receptor is held by chaperone proteins, mainly Hsp90, which keep it from binding the wrong molecule and acting on genes by itself.",
+   "When the steroid binds, Hsp90 leaves, two steroid-receptor complexes form an activated dimer, and the dimer binds the GRE in the nucleus.",
+   "Transcription at the GRE gives pre-mRNA, then mRNA, then the protein that produces the response; this is the direct route of slide 5."
+  ],
+  "cite": "slide 10; 10/29 T 783-806; 10/29 T 800-804",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 11,
+  "kind": "content",
+  "title": "Topical corticosteroids: choosing a product",
+  "lines": [
+   "Topical corticosteroids treat psoriasis and atopic dermatitis because they are immunosuppressive in the skin.",
+   "Data on the best concentration, duration, frequency and amount are limited, so the product is matched to the severity and the site: low potency (hydrocortisone 1%) for the face and medium potency (betamethasone valerate 0.1%) for the body.",
+   "Low potency is used for long maintenance therapy, and mid-strength and high potency for short-term management of flares.",
+   "Hydration or occlusion of the skin, or a change of vehicle, alters absorption; the aim is a local effect, so the steroid does not go on occluded or broken skin, where too much would reach the circulation."
+  ],
+  "cite": "slide 11; 10/29 T 807-834; 10/29 T 873-879",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 12,
+  "kind": "content",
+  "title": "Topical corticosteroid adverse effects",
+  "lines": [
+   "Local adverse effects are striae, skin atrophy, perioral dermatitis, acne, rosacea, telangiectasias, purpura, focal hypertrichosis and allergic contact dermatitis, which is often caused by the vehicle.",
+   "Systemic effects come from absorbed drug, so they rise with potency, site of application, occlusion, the percentage of body surface covered and the duration of use.",
+   "Systemic effects include HPA axis suppression, infections because the drug suppresses immunity, hyperglycemia, cataracts, glaucoma, and growth retardation in children.",
+   "Low-potency products can also cause systemic effects, because they are used for long periods."
+  ],
+  "cite": "slide 12; 10/29 T 834-865",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 13,
+  "kind": "content",
+  "title": "Oral corticosteroid adverse effects",
+  "lines": [
+   "Oral corticosteroids may cause disabling and life-threatening adverse effects.",
+   "The listed effects are growth retardation in children, avascular bone necrosis, osteopenia, increased risk of infection, poor wound healing, cataracts, hyperglycemia, hypertension and masking of inflammation.",
+   "Infection, cataracts, hyperglycemia and growth retardation in children are also systemic effects of absorbed topical corticosteroids."
+  ],
+  "said": "Dr. Smith said she would not test the oral corticosteroid adverse effects on this slide (10/29 T 865-869).",
+  "cite": "slide 13; 10/29 T 865-869",
+  "notes": "No reason is given in the sources for the individual effects on this slide (bone necrosis, osteopenia, poor wound healing, hypertension, masking of inflammation). Exclusion recorded in q1_topics.js header. Checked: rewrote the overlap sentence without the slide pointer."
+ },
+ {
+  "deck": "pc",
+  "page": 14,
+  "kind": "content",
+  "title": "Retinoid mechanism: RAR and RXR",
+  "lines": [
+   "Retinoids have vitamin A-like activity and affect gene expression by binding two families of nuclear receptors, RARs and RXRs.",
+   "When a retinoid binds, RAR and RXR form a heterodimer (RAR-RXR) that moves into the nucleus and binds the retinoic acid response element (RARE) to change gene transcription.",
+   "Retinoids that act mainly on RARs change cellular differentiation and proliferation, so they treat acne, psoriasis and photoaging, which are disorders of differentiation and proliferation.",
+   "Retinoids that act mainly on RXRs induce apoptosis and are used in cancers such as Kaposi sarcoma; the retinoids for skin disease are therefore the RAR-acting ones."
+  ],
+  "cite": "slide 14; 10/29 T 880-904",
+  "notes": "Per walk_pc.js, Dr. Smith said 'RXR' at 10/29 T 902-903 where RAR is meant; resolved to the slide (RAR). Her RAR/RXR selectivity table is not tested (q1_topics.js header) and is not on this picture. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 15,
+  "kind": "content",
+  "title": "What retinoids do in each disease",
+  "lines": [
+   "In acne, retinoids decrease the cohesion between epidermal cells and increase epidermal cell turnover, so open comedones are expelled and closed comedones become open ones.",
+   "In psoriasis the precise mechanism is unknown, but it may relate to anti-inflammatory and antiproliferative actions, which address the two defects of that disease.",
+   "In aging skin, prolonged use promotes dermal collagen synthesis, new blood vessel formation and thickening of the epidermis."
+  ],
+  "cite": "slide 15; 10/29 T 911-928",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 16,
+  "kind": "content",
+  "title": "Using topical retinoids for acne",
+  "lines": [
+   "During the first 4-6 weeks more comedones may appear, because faster turnover brings up comedones that were below the surface; optimal improvement comes in 8-12 weeks.",
+   "Patients apply only enough to cause slight erythema with mild peeling, and more irritation calls for a lower concentration or less frequent application.",
+   "The drug goes on dry skin only, away from the corners of the nose, eyes and mouth and the mucous membranes.",
+   "Erythema and dryness in the first weeks resolve with continued use; blistering, peeling, crusting, burning and edema can also occur.",
+   "In animal studies these drugs raised the tumorigenic potential of ultraviolet radiation and they may cause photosensitivity, so patients avoid or minimize sun exposure and use a sunscreen; allergic contact dermatitis is rare."
+  ],
+  "cite": "slide 16; 10/30 T 17-55",
+  "notes": "Dry skin only: no reason given in the sources. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 17,
+  "kind": "content",
+  "title": "Tretinoin",
+  "lines": [
+   "Tretinoin is the acid form of vitamin A, also called all-trans retinoic acid (ATRA).",
+   "Less than 10% of applied tretinoin is absorbed into the circulation.",
+   "In acne, more comedones may appear during the first 4-6 weeks before improvement, with optimal improvement in 8-12 weeks.",
+   "Retin-A Micro holds the drug in microspheres as a timed-release formulation and may be less irritating, so it suits patients who find standard tretinoin irritating."
+  ],
+  "cite": "slide 17; 10/30 T 56-68",
+  "notes": "The bank holds out its item on tretinoin's chemical identity (L2-015, reviews/OPEN_QUESTIONS.md); the ATRA sentence restates the slide only. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 18,
+  "kind": "content",
+  "title": "Adapalene and tazarotene",
+  "lines": [
+   "Adapalene is a naphthoic acid derivative that resembles retinoic acid; it is photochemically stable, so sunlight does not change its structure on the skin.",
+   "Adapalene can be combined with benzoyl peroxide, which is too irritating with the other retinoids, and it is less irritating than tretinoin, for mild to moderate acne.",
+   "Tazarotene is an acetylenic retinoid that treats psoriasis as well as mild to moderately severe facial acne and wrinkles, and it causes photosensitivity.",
+   "Retinoids cause birth defects, so women of childbearing age use tazarotene only after contraceptive counseling, and pregnant women do not use it."
+  ],
+  "said": "Dr. Smith said adapalene does not cause photosensitivity, although sunburn risk still rises because peeling removes some outer skin; she said the other retinoids are too irritating to combine with benzoyl peroxide (10/30 T 68-81; 10/30 T 72-73).",
+  "cite": "slide 18; 10/30 T 68-81; 10/30 T 119-130; 10/30 T 72-73",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 19,
+  "kind": "content",
+  "title": "Isotretinoin",
+  "lines": [
+   "Isotretinoin is an oral retinoid reserved for severe cystic acne that has not responded to standard therapies; in cystic acne the comedones stay deep in the skin.",
+   "Its mechanism in cystic acne is not known, but it appears to inhibit sebaceous gland size and function, which lowers sebum.",
+   "Common adverse effects are dryness and itching of skin and mucous membranes and lipid abnormalities; less common ones, such as headache, corneal opacities, pseudotumor cerebri, inflammatory bowel disease and alopecia, reverse when the drug is stopped.",
+   "Skeletal hyperostosis is possible in children, and teratogenicity is a significant risk, so the iPLEDGE registration and follow-up system must be used."
+  ],
+  "said": "Dr. Smith said men enroll in iPLEDGE too, because sperm is affected (10/30 T 130-132), and called the less common effects quite significant at times, so patients probably need to stop the drug (10/30 T 93-96).",
+  "cite": "slide 19; 10/30 T 81-101; 10/30 T 130-132",
+  "notes": "Checked: cite for men enrolling in iPLEDGE corrected from 10/30 T 81-101 to 10/30 T 130-132 (q2_L02.js, walk_pc.js)."
+ },
+ {
+  "deck": "pc",
+  "page": 20,
+  "kind": "content",
+  "title": "Acitretin",
+  "lines": [
+   "Acitretin, an oral retinoid that is a metabolite of etretinate, treats psoriasis, especially its pustular forms.",
+   "Its adverse effects resemble those of isotretinoin, with hepatotoxicity added; fatal hepatitis has been reported.",
+   "Its half-life is very long, lasting months, which is why its limits extend well beyond treatment: no pregnancy during treatment or for at least 3 years after, and no blood donation during treatment or for 3 years after.",
+   "Ethanol must be strictly avoided during treatment and for 2 months after therapy stops; in the USA prescribers use the Do Your P.A.R.T. program."
+  ],
+  "cite": "slide 20; 10/30 T 101-116",
+  "notes": "Slide prints 3 years for pregnancy and blood donation; per walk_pc.js, Dr. Smith's spoken 'months' at 10/30 T 107-109 gives no figure. Lines follow the slide. Slide misspells 'long' as 'ling'. Reason for the ethanol rule: the walkthrough says only that acitretin interacts with ethanol; no mechanism given in the sources. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 21,
+  "kind": "content",
+  "title": "Calcipotriene mechanism",
+  "lines": [
+   "Calcipotriene is a topical vitamin D analog for psoriasis and the third kind of nuclear receptor binder, after the corticosteroids and the retinoids.",
+   "It binds the vitamin D receptor (VDR); the VDR-drug complex pairs with RXR-a and binds vitamin D response elements on DNA, increasing expression of genes that modulate epidermal differentiation and inflammation.",
+   "The result acts on both defects of psoriasis: keratinocyte proliferation falls and differentiation is promoted, and inflammatory cytokine release falls, so the plaques improve."
+  ],
+  "cite": "slide 21; 10/30 T 132-152; 10/30 T 196-200",
+  "notes": "Binding element conflict held (reviews/OPEN_QUESTIONS.md, Vitamin D receptor binding site): this slide says vitamin D response elements; slide 7 lists only GRE, RARE and TRE. No bank item keys on the binding site. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 22,
+  "kind": "content",
+  "title": "Calcipotriene side effects",
+  "lines": [
+   "Topical effects are burning, itching, erythema, dry skin, skin atrophy, hyperpigmentation, folliculitis and mild photosensitivity.",
+   "Applying a topical corticosteroid at the same time reduces the irritation.",
+   "Hypercalcemia and hypercalciuria may develop when the cumulative weekly dose exceeds the recommended 100 g/week limit, and they resolve within days of stopping calcipotriene."
+  ],
+  "said": "Dr. Smith reasoned that because calcipotriene acts like vitamin D at its receptor, it probably changes the genes for calcium uptake from the gut and reabsorption from the urine; she offered this as reasoning, not a proven mechanism (10/30 T 153-196).",
+  "cite": "slide 22; 10/30 T 153-196",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 23,
+  "kind": "skip",
+  "title": "Section divider: calcineurin inhibitors",
+  "lines": [],
+  "cite": "slide 23",
+  "notes": "Section title only. Its content is on slides 24-30. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 24,
+  "kind": "content",
+  "title": "Calcineurin inhibitors: what they do",
+  "lines": [
+   "Calcineurin is an enzyme that T cells need in order to activate.",
+   "Calcineurin inhibitors block the activation of T cells and mast cells, so fewer proinflammatory cytokines and mediators are made, which makes them immunosuppressants.",
+   "They treat atopic dermatitis and psoriasis by reducing the extent and severity of symptoms; they do not cure the disease."
+  ],
+  "cite": "slide 24; 10/30 T 210-216; 10/30 T 211-213",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 25,
+  "kind": "content",
+  "title": "Three signals that activate a T cell",
+  "lines": [
+   "Signal 1: the antigen-presenting cell holds out antigen on MHC class II, and the T-cell receptor binds it.",
+   "Signal 2: CD80/86 on the antigen-presenting cell binds CD28 on the T cell, which confirms that the T cell should activate against that antigen.",
+   "After signals 1 and 2, a signal cascade inside the T cell leads to IL-2 transcription.",
+   "Signal 3: IL-2 leaves the T cell and binds CD25 of the IL-2 receptor on the same or other T cells, which starts T-cell proliferation; calcineurin inhibitors act in the cascade before IL-2, so IL-2 falls."
+  ],
+  "cite": "slide 25; 10/30 T 216-269; 10/30 T 280-298",
+  "notes": "Checked: cite 10/30 T 220-257 is not in the site text; replaced with 10/30 T 216-269 (walk_pc.js)."
+ },
+ {
+  "deck": "pc",
+  "page": 26,
+  "kind": "content",
+  "title": "How cyclosporine and tacrolimus block calcineurin",
+  "lines": [
+   "Calcium and calmodulin activate calcineurin, a phosphatase that removes the phosphate from inactive NFAT; active NFAT enters the nucleus and drives IL-2 gene expression.",
+   "Cyclosporine binds cyclophilin, and tacrolimus (FK506) binds FKBP; each drug-partner complex binds calcineurin and inactivates it.",
+   "With calcineurin inactive, NFAT stays phosphorylated and inactive, so the IL-2 needed for T-cell proliferation is not made.",
+   "Both drugs reach the same target, so given together the immunosuppression would be too much."
+  ],
+  "cite": "slide 26; 10/30 T 280-357",
+  "notes": "Checked: cite 10/30 T 319-357 is not in the site text; replaced with 10/30 T 280-357 (walk_pc.js). Line 4 supported by q2_L02.js (T 355-357)."
+ },
+ {
+  "deck": "pc",
+  "page": 27,
+  "kind": "content",
+  "title": "Topical calcineurin inhibitors",
+  "lines": [
+   "Pimecrolimus and topical tacrolimus treat atopic dermatitis by inhibiting the activation of T cells and mast cells in the skin, which blocks proinflammatory cytokines and mediators.",
+   "Both significantly relieve pruritus after the first few days of treatment.",
+   "Pimecrolimus may distribute preferentially to the skin rather than the systemic circulation, which matters because the goal is immunosuppression in the skin, not in the whole body.",
+   "Both are approved for atopic dermatitis in adults and children older than 2 years; use in children younger than 2 is not FDA-approved, and use in psoriasis is printed as off label."
+  ],
+  "cite": "slide 27; 10/30 T 357-378",
+  "notes": "Psoriasis label status held (reviews/OPEN_QUESTIONS.md L2 2): slide says off label; Dr. Smith said it used to be off label and may now be on label (T 374-375). No item asks it. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 28,
+  "kind": "content",
+  "title": "Topical calcineurin inhibitor adverse effects",
+  "lines": [
+   "The most common adverse effect is transient burning at the application site.",
+   "Because these drugs suppress immune defense in the skin, they carry a potential for local skin carcinogenesis, so patients use sun protection.",
+   "If high blood levels are reached, systemic immunosuppression can increase susceptibility to infections."
+  ],
+  "cite": "slide 28; 10/30 T 378-384",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 29,
+  "kind": "content",
+  "title": "Oral cyclosporine formulations",
+  "lines": [
+   "Oral cyclosporine is used to treat psoriasis.",
+   "Its two formulations, Neoral (a microemulsion) and Sandimmune, are not bioequivalent: equal doses do not give equal blood levels, so they cannot be used interchangeably.",
+   "Neoral has increased bioavailability compared with Sandimmune, and Sandimmune's absorption during chronic use can be erratic, so blood levels and dose adjustments guide therapy to prevent toxicity and keep it effective."
+  ],
+  "said": "Dr. Smith left the formulation detail to be read and to Dr. Patel and the renal module (10/30 T 390-395).",
+  "cite": "slide 29; 10/30 T 385-396",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 30,
+  "kind": "content",
+  "title": "Oral calcineurin inhibitor adverse effects",
+  "lines": [
+   "Oral cyclosporine and tacrolimus carry a black box warning for lymphoma and other malignancies, especially of the skin, and for bacterial, viral, fungal and protozoal infections, including opportunistic ones.",
+   "The immune system normally destroys early cancer cells and invading organisms, and these drugs suppress it.",
+   "Both drugs cause nephrotoxicity, hypertension, upper respiratory tract infections, cough and headache; cyclosporine alone causes gingival hyperplasia and tacrolimus alone causes neuropathies.",
+   "Both are metabolized by CYP3A4, so they have multiple drug interactions."
+  ],
+  "cite": "slide 30; 10/30 T 396-421",
+  "notes": "Which single effect is most common is held (reviews/OPEN_QUESTIONS.md L2 5); lines do not name one. Checked: removed unsupported clause \"which many drugs share\"."
+ },
+ {
+  "deck": "pc",
+  "page": 31,
+  "kind": "skip",
+  "title": "Section divider: PDE-4 inhibitors",
+  "lines": [],
+  "cite": "slide 31",
+  "notes": "Section title only. Its content is on slides 32-34. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 32,
+  "kind": "content",
+  "title": "PDE-4 inhibitor mechanism",
+  "lines": [
+   "Adenylyl cyclase makes cAMP, and phosphodiesterase (PDE) breaks cAMP down to 5'-AMP; inhibiting PDE therefore raises cAMP inside the cell.",
+   "Higher cAMP relaxes smooth muscle and inhibits inflammatory cells, so less cytokine is produced and inflammation falls, which makes PDE-4 inhibitors nonsteroidal anti-inflammatory drugs.",
+   "Of the many PDE isoforms, PDE4 predominates in inflammatory cells, including mast cells, eosinophils, neutrophils, T lymphocytes and macrophages, so inhibiting it targets those cells."
+  ],
+  "cite": "slide 32; 10/30 T 430-448; 10/30 T 437-441; 10/30 T 444-448",
+  "notes": "Figure (Katzung cAMP pathway): receptor, Gs, adenylyl cyclase, PDE, protein kinase subunits; the lines cover the PDE step only, as the site text does. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 33,
+  "kind": "content",
+  "title": "Crisaborole",
+  "lines": [
+   "Crisaborole is a topical PDE-4 inhibitor, a 2% ointment approved for mild-to-moderate atopic dermatitis in patients 2 years of age and older.",
+   "Application site pain is seen in 4% of patients.",
+   "Hypersensitivity, in less than 1%, may appear as contact urticaria, severe pruritus, swelling or erythema at the application site or at a distant site, and the ointment is stopped immediately, because continued use can let enough drug into the circulation to cause a whole-body allergic reaction.",
+   "The safety of long-term use is printed as unknown."
+  ],
+  "cite": "slide 33; 10/30 T 448-461",
+  "notes": "Long-term safety held (reviews/OPEN_QUESTIONS.md L2 4): slide and Dr. Smith agree it is unknown, the assigned reading reports a favorable long-term profile; no item keys on it. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 34,
+  "kind": "content",
+  "title": "Apremilast",
+  "lines": [
+   "Apremilast has the same PDE-4 mechanism as crisaborole but is taken orally and treats psoriasis, while crisaborole is applied to the skin for atopic dermatitis.",
+   "Because apremilast is oral, its effects are systemic: diarrhea, nausea, headache and weight loss.",
+   "It can worsen depression, so it is used cautiously in depressed patients.",
+   "Apremilast is metabolized by CYP3A4, and strong CYP3A4 inducers lower its effect, so they are not used with it."
+  ],
+  "cite": "slide 34; 10/30 T 464-472; 10/30 T 470-472",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 35,
+  "kind": "skip",
+  "title": "Section divider: keratolytics",
+  "lines": [],
+  "cite": "slide 35",
+  "notes": "Section title only. The walkthrough (walk_pc.js pc-35) attaches a general keratolytic introduction to this page; the picture shows only the title. Content is on slides 36-40. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 36,
+  "kind": "content",
+  "title": "Benzoyl peroxide: mechanism",
+  "lines": [
+   "Benzoyl peroxide treats acne by two postulated actions: antimicrobial activity against P. acnes, and peeling and comedolytic effects.",
+   "It loosens keratinocytes and increases their turnover rate, which prevents closure of follicles and so prevents the closed forms of acne.",
+   "Applied to the skin, it penetrates the stratum corneum or the follicular openings and is metabolized to benzoic acid, which is probably the active form."
+  ],
+  "cite": "slide 36; 10/30 T 485-500",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 37,
+  "kind": "content",
+  "title": "Benzoyl peroxide: side effects and cautions",
+  "lines": [
+   "Benzoyl peroxide irritates the skin, causing drying, peeling, burning, blistering, scaling and edema.",
+   "It is a potent contact sensitizer, able to cause allergic skin reactions.",
+   "It is kept away from the eyes and mucous membranes, and because it is an oxidant it can bleach hair and colored fabrics."
+  ],
+  "cite": "slide 37; 10/30 T 500-515",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 38,
+  "kind": "content",
+  "title": "Sulfur",
+  "lines": [
+   "Sulfur treats acne as a mild keratolytic with bacteriostatic properties, meaning it stops bacteria from multiplying without killing them.",
+   "Inside keratinocytes sulfur is reduced to hydrogen sulfide, which causes inflammation that promotes peeling and unblocking of plugs.",
+   "Its side effects are redness, skin irritation and peeling, and it has a sulfur odor.",
+   "Sulfur is comedogenic: it brings up comedones that lie under the surface, which upsets patients early in treatment."
+  ],
+  "cite": "slide 38; 10/30 T 515-534",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 39,
+  "kind": "content",
+  "title": "Salicylic acid: mechanism",
+  "lines": [
+   "Salicylic acid treats acne because it may solubilize the cell surface proteins that keep the stratum corneum intact.",
+   "With those proteins dissolved, the stratum corneum sheds and keratotic debris is removed, so comedones open.",
+   "The wanted effect is mild peeling; desquamation, the shedding of deeper layers, is not wanted."
+  ],
+  "cite": "slide 39; 10/30 T 534-545",
+  "notes": "The slide's last line is cut off ('The effects range from peeling (desquamation)'); lines follow the walkthrough's reading. Checked: no change."
+ },
+ {
+  "deck": "pc",
+  "page": 40,
+  "kind": "content",
+  "title": "Salicylic acid: strengths and cautions",
+  "lines": [
+   "Concentrations of 3 to 6% treat skin conditions like dandruff, acne and psoriasis; 6% may cause skin damage; products up to 40% (Compound W, Duofilm, Freezone) remove warts and corns and go only on the wart or corn.",
+   "Side effects are irritation and inflammation of normal skin, ulceration at high concentrations, and urticaria, anaphylaxis and erythema during an allergic reaction.",
+   "Salicylism is a salicylate overdose, and other topical salicylates, such as a salicylate muscle rub, add to the amount absorbed.",
+   "Salicylic acid is used with care on the extremities of diabetics or patients with peripheral vascular disease, because their skin heals poorly and open sores would be dangerous."
+  ],
+  "cite": "slide 40; 10/30 T 545-568; 10/30 T 557-563",
+  "notes": "Slide prints both '3 to 6%' (treats) and '6%' (may cause skin damage); the walkthrough reads the second as above six percent. Lines keep the slide's numbers. Checked: no change."
+ }
+]

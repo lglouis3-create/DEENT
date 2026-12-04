@@ -28,12 +28,12 @@ const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '
     await p.click('#v-exam [data-exlay="all"]'); await p.waitForTimeout(500);
     const N = await p.evaluate(() => EX.qs.length);
     const dom = await p.evaluate(() => ({cards: document.querySelectorAll('#v-exam .exall .exqc').length, jumps: document.querySelectorAll('#v-exam .exalljump button').length,
-      opts: document.querySelectorAll('#v-exam .exall button.opt').length, want: EX.qs.reduce((a, q) => a + q.options.length, 0), prog: document.getElementById('exAllProg').textContent,
+      opts: document.querySelectorAll('#v-exam .exall button.opt').length, want: EX.qs.reduce((a, q) => a + ((q.options && !q.type) ? q.options.length : 0), 0), typedQ: EX.qs.filter(q => q.type === 'numeric' || q.type === 'blank' || q.type === 'match').length, typedUI: document.querySelectorAll('#v-exam .exall .extyped').length, prog: document.getElementById('exAllProg').textContent,
       marks: document.querySelectorAll('#v-exam .opt.ok, #v-exam .opt.bad, #v-exam .why, #v-exam .exp').length, pressed: document.querySelector('#v-exam [data-exlay="all"]').getAttribute('aria-pressed')}));
-    check(dom.cards === N && dom.jumps === N && dom.opts === dom.want && dom.pressed === 'true', `${tag}: all ${N} questions are on the page, each with all its options, and a jump button each`, JSON.stringify(dom));
+    check(dom.cards === N && dom.jumps === N && dom.opts === dom.want && dom.typedUI === dom.typedQ && dom.pressed === 'true', `${tag}: all ${N} questions are on the page, each with all its options or its typed answer box, and a jump button each`, JSON.stringify(dom));
     check(dom.marks === 0 && /0 of \d+ answered/.test(dom.prog), `${tag}: no right or wrong mark and no explanation is on the page; nothing answered yet`, JSON.stringify(dom));
     // a tap on a single-answer question
-    const si = await p.evaluate(() => EX.qs.findIndex(q => !isMulti(q)));
+    const si = await p.evaluate(() => EX.qs.findIndex(q => q.options && !q.type && !isMulti(q)));
     await p.evaluate(i => document.getElementById('exq' + i).scrollIntoView({block: 'start'}), si); await p.waitForTimeout(200);
     const y0 = await p.evaluate(() => Math.round(scrollY));
     await p.click(`#exq${si} button.opt >> nth=1`); await p.waitForTimeout(200);

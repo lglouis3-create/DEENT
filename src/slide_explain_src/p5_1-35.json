@@ -1,0 +1,449 @@
+[
+ {
+  "deck": "p5",
+  "page": 1,
+  "kind": "skip",
+  "title": "Welcome page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Welcome page: lecturer name, title and school. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 2,
+  "kind": "skip",
+  "title": "Poll Everywhere",
+  "lines": [],
+  "cite": "slide 2",
+  "notes": "Housekeeping: instructions to open the Poll Everywhere app; the join address is painted over. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 3,
+  "kind": "skip",
+  "title": "Expectations review",
+  "lines": [],
+  "cite": "slide 3",
+  "notes": "Housekeeping: class expectations (attendance, participation, mutual respect, communication, environment, professionalism). Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 4,
+  "kind": "skip",
+  "title": "Communication",
+  "lines": [],
+  "cite": "slide 4",
+  "notes": "Housekeeping: contact options and appointments by Outlook; contact lines painted over. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 6,
+  "kind": "skip",
+  "title": "Dermatitis title page",
+  "lines": [],
+  "cite": "slide 6",
+  "notes": "Title page: Dermatology/Dermatitis Therapeutics, Dr. Patel (printed Fall 2023). Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 7,
+  "kind": "content",
+  "title": "Objectives 1 to 5",
+  "lines": [
+   "Objective 1 asks the student to run a self-care interview with SCHOLAR-MAC/QuEST and the Pharmacist's Patient Care Process for a skin complaint.",
+   "Objectives 2 to 5 follow the order of that interview: name the condition from signs, symptoms and history, decide whether the patient is a self-care candidate, list the treatment goals, and recommend non-drug therapy.",
+   "Dr. Patel explained that the objectives follow the patient care process, so each one is a step in applying knowledge to a real patient safely."
+  ],
+  "said": "On 11/10 Dr. Patel said she writes her exam questions from the objectives she starts each lecture with (T@2768 11/10).",
+  "cite": "slide 7; T@2768 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 8,
+  "kind": "content",
+  "title": "Objectives 6 and 7",
+  "lines": [
+   "Objective 6 lists what a complete treatment recommendation contains: dosing frequency and maximum days of use, time of onset, length of treatment, the amount of product and tube size, adverse effects, and contraindications and interactions.",
+   "Dr. Patel tied these parts to what a pharmacist must state for a patient: the medication name, the dose, the education given and the length of therapy.",
+   "Because most of the products are topical creams and ointments, Dr. Patel said the amount to dispense has to be calculated; objective 6.4 asks for that amount and the tube size to dispense.",
+   "She stressed interactions for the case where a patient keeps current medications while a new one starts; objective 7 adds follow-up after the recommendation."
+  ],
+  "cite": "slide 8",
+  "notes": "Checked: removed the unsupported link 'which is why objective 6.4'."
+ },
+ {
+  "deck": "p5",
+  "page": 9,
+  "kind": "content",
+  "title": "Layers of the skin",
+  "lines": [
+   "The figure shows the three layers Dr. Patel named: the epidermis (4 layers) on top, the dermis in the middle and the subcutis at the bottom.",
+   "She uses these names later to place a disease process, for example that the barrier break in atopic dermatitis is in the epidermis while allergens and irritants then reach the deeper layers.",
+   "The hair shaft, a sebaceous gland, apocrine and eccrine sweat glands, a nerve, an arteriole and a venule are drawn in the dermis and subcutis."
+  ],
+  "said": "Dr. Patel said knowledge of the skin beyond these three layers is not needed.",
+  "cite": "slide 9",
+  "notes": "Checked: structure list matched to the figure's labels (no hair follicle label)."
+ },
+ {
+  "deck": "p5",
+  "page": 10,
+  "kind": "content",
+  "title": "Tube sizes and the fingertip unit",
+  "lines": [
+   "Topical medications are often most cost effective in the standard tube sizes 15, 30, 45, 60, 80 and 100 g.",
+   "A calculated amount that falls between sizes is rounded up to the next available tube, because the smaller tube would leave the patient short.",
+   "One fingertip unit (FTU) is the amount squeezed from the tip of the index finger to the first crease, and in an adult it equals 0.5 g.",
+   "Knowing the grams per FTU lets the pharmacist convert the body area to be treated into grams of product."
+  ],
+  "said": "Dr. Patel said the available tube sizes will always be given in the exam question (T@9827 11/06).",
+  "cite": "slide 10; T@9827 11/06",
+  "notes": "Checked: slide says 'often most cost effective'; dropped 'before the course ends' (not in sources)."
+ },
+ {
+  "deck": "p5",
+  "page": 11,
+  "kind": "content",
+  "title": "Adult fingertip units by area",
+  "lines": [
+   "The chart gives the adult FTU per application for each area: scalp 3, face and neck 2.5, one hand front and back 1, one arm with the hand 4, one leg with the foot 8, one foot 2, both soles 1.5, buttocks 4.",
+   "Each elbow and each knee is 1 FTU.",
+   "The trunk is 14 FTU in all, 7 for the front and 7 for the back, and buttocks 4 covers both buttocks.",
+   "In lecture the arm ran from shoulder to fingertips, the leg from hip to toes and the trunk from shoulder to hips; the chart is for adults only."
+  ],
+  "said": "Dr. Patel said the class will need to know this chart (T@7844 11/06) and repeated on 11/10, \"hint, please know this chart\" (T@76469 11/10).",
+  "cite": "slide 11; T@8538 11/06; T@7844 11/06; T@76469 11/10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 12,
+  "kind": "content",
+  "title": "Pediatric fingertip units",
+  "lines": [
+   "The pediatric table counts adult FTUs of 0.5 g, and its number for each body area is smaller than the adult chart's number for that area.",
+   "Dr. Patel said the child amounts are smaller because they are based on the surface area of the body.",
+   "The table rises with age, for example face and neck from 1 FTU at 3 to 6 months to 2 FTU at 6 to 10 years."
+  ],
+  "said": "Dr. Patel said she does not want the class to memorize the pediatric fingertip units; the adult chart is the one to know (T@9029 11/06).",
+  "cite": "slide 12; T@9029 11/06",
+  "notes": "The Objective 6 intro of guide.js cites the same point as T@8797 (FYI); the slide-by-slide page cites T@9029. Kept T@9029. Checked: first line restated as what the table shows."
+ },
+ {
+  "deck": "p5",
+  "page": 13,
+  "kind": "content",
+  "title": "Prescription amount: worked examples",
+  "lines": [
+   "Grams equal FTU times 0.5 g times applications per day times days.",
+   "Face and neck is 2.5 FTU, or 1.25 g per application; twice daily for 2 weeks gives 35 g, dispensed as a 45 g tube for an adult.",
+   "One side of the trunk is 7 FTU, or 3.5 g per application; twice daily for 2 weeks gives 98 g, dispensed as a 100 g tube.",
+   "The slide lists 30 g and 80 g for a younger child or infant and the adult sizes for an older child.",
+   "In the class poll an 18-year-old used hydrocortisone ointment on the face and neck 3 times a day for 14 days: 1.25 g times 3 times 14 is 52.5 g, so the 60 g tube."
+  ],
+  "said": "Dr. Patel said there will be a calculation on the exam (T@12047 11/06) and that the available sizes will be given in the question.",
+  "cite": "slide 13; T@12047 11/06; T@9827 11/06",
+  "notes": "The pediatric tube sizes on the slide come with no stated calculation; no reason given in the sources for the child amounts. guide.js Objective 6 cites the poll as T@11444-11799 and the exam statement as T@11799; the slide-by-slide page cites T@12047. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 14,
+  "kind": "skip",
+  "title": "Atopic dermatitis section title",
+  "lines": [],
+  "cite": "slide 14",
+  "notes": "Section divider: Atopic Dermatitis, Dr. Patel. Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 15,
+  "kind": "content",
+  "title": "Adult presentation",
+  "lines": [
+   "A 21-year-old male college student has persistent itching, dryness and irritation on the back of the knees and the inside of the elbows.",
+   "Dr. Patel said this flexural pattern is how eczema usually presents in an adult, and eczema is the other name for atopic dermatitis.",
+   "The same patient returns as the case on slide 26."
+  ],
+  "cite": "slide 15",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 16,
+  "kind": "content",
+  "title": "Child presentation",
+  "lines": [
+   "A six-month-old boy has dry, red, scaly skin on the face, head, chest, back and ankles.",
+   "Dr. Patel pointed out that the location and look differ from the adult example but the condition is the same; slide 17 describes atopic dermatitis as having age-specific patterns."
+  ],
+  "cite": "slide 16",
+  "notes": "Checked: removed the causal 'because' the sources do not state."
+ },
+ {
+  "deck": "p5",
+  "page": 17,
+  "kind": "content",
+  "title": "What atopic dermatitis is",
+  "lines": [
+   "Atopic dermatitis, also called eczema, is a very common chronic or relapsing inflammatory skin disorder that often starts in childhood.",
+   "Pruritus, which means itching, is the hallmark symptom.",
+   "There is no cure, so the disease can persist or come back in flares.",
+   "It is not contagious."
+  ],
+  "said": "Dr. Patel called the lack of a cure, and the chronic, relapsing course that follows, very important to understand (T@13074 11/06).",
+  "cite": "slide 17; T@13074 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 18,
+  "kind": "content",
+  "title": "Pathophysiology",
+  "lines": [
+   "Initiation has three steps: a disrupted barrier (from an FLG mutation or from dryness caused by cleansing or the environment), an influx of allergens and irritants, and inflammatory T-cell responses started by keratinocytes (for example TSLP) and dendritic cells.",
+   "The broken barrier lets allergens and irritants into the skin, and the immune response they trigger produces the redness, itching and plaques.",
+   "Prevention therefore targets the barrier: emollient therapy improves the skin barrier and blocks the inflammatory cascade.",
+   "Dr. Patel named Aquaphor as an example emollient."
+  ],
+  "cite": "slide 18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 19,
+  "kind": "content",
+  "title": "Risk factors, triad and march",
+  "lines": [
+   "Risk factors are a personal or family history of atopic disorders, a loss-of-function FLG mutation, urban living, smaller family size and higher parental education.",
+   "The atopic triad is allergic rhinitis (hay fever), asthma and atopic dermatitis in one patient.",
+   "The atopic march is the usual order in which allergic diseases appear: dry skin at birth, eczema in the first weeks or months, then food allergies, then rhinitis, and asthma last.",
+   "For smaller family size and higher parental education the data show an association only."
+  ],
+  "cite": "slide 19",
+  "notes": "Smaller family size and higher parental education: no reason given in the sources (Dr. Patel said none was provided). Checked: removed 'main risk factor' (slide does not rank)."
+ },
+ {
+  "deck": "p5",
+  "page": 20,
+  "kind": "content",
+  "title": "Triggers",
+  "lines": [
+   "Triggers fall into four groups: irritants (tobacco smoke, air pollution, cosmetics, fragrances, astringents, irritating soaps, scrubs and detergents, dyes, preservatives), allergens (foods, wool and polyester clothing, dust mites, pollen, pet dander, molds), environment (extreme temperatures, low humidity) and personal factors (stress, excessive washing and sanitizing).",
+   "Because the barrier is weak and the inflammation continues, anything that irritates or dries the skin can start a flare.",
+   "Low humidity and over-washing both dry the barrier.",
+   "Dr. Patel gave dyed or scented laundry detergent, colored or scented lotion or body wash, and extreme cold or heat as examples, and said food triggers differ from patient to patient."
+  ],
+  "cite": "slide 20",
+  "notes": "Checked: irritant list matched to the slide wording."
+ },
+ {
+  "deck": "p5",
+  "page": 21,
+  "kind": "content",
+  "title": "Presentation by age",
+  "lines": [
+   "In infancy (0 to 2 years) the rash is erythematous and papular and tends to ooze, on the face, scalp, trunk, arms and legs; onset is most common at 3 to 6 months and most patients have it by age one.",
+   "In childhood (2 years to puberty) the skin is dry, flaky, rough and cracked with crusting and lichenification, on the face and in the creases of the neck, elbows, wrists, knees and ankles; up to 90% have onset by age 5.",
+   "In adults it is more diffuse, with underlying erythema, dry scaly skin and lichenification on the hands, neck, inner elbows, back of the knees and ankles, less often on the face; 70-90% may have resolution by adulthood.",
+   "Lichenification is the feature that marks chronic lesions (slide 24)."
+  ],
+  "said": "Dr. Patel said she will give these descriptive terms in exam cases so the student can tell whether lichenification is present (T@18774 11/06); she called lichenification the silvery, scaly plaque (T@18613 11/06).",
+  "cite": "slide 21; T@18613 11/06; T@18774 11/06; T@19746 11/06",
+  "notes": "Checked: childhood region: slide also lists the face; adult quality: added 'underlying erythema' as printed."
+ },
+ {
+  "deck": "p5",
+  "page": 22,
+  "kind": "content",
+  "title": "Age of onset and persistence",
+  "lines": [
+   "The graph shows that the earlier atopic dermatitis starts, the more likely it is to persist.",
+   "Onset in infancy carries the highest chance of disease persisting into adulthood, onset at about 5 years a slightly lower chance, and onset at about 10 years a lower chance still."
+  ],
+  "cite": "slide 22; T@20296 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 23,
+  "kind": "content",
+  "title": "Severity and SCORAD",
+  "lines": [
+   "SCORAD (SCORing Atopic Dermatitis) grades the extent and severity of the disease: mild under 25, moderate 25 to 50, severe over 50.",
+   "Mild is dry skin with infrequent itching and little effect on activities and sleep; moderate adds frequent itching and a moderate effect on activities and sleep.",
+   "Severe is widespread dry skin with incessant itching, redness, thickening, bleeding and oozing, severe limitation of activities and nightly loss of sleep.",
+   "The physician calculates the score; the pharmacist does not calculate it but must recognize the level from these features and know what to do for each."
+  ],
+  "said": "Dr. Patel called nightly loss of sleep the biggest key for severe disease (T@21892 11/06) and said the underlined characteristics are the ones she wants understood (T@21942 11/06).",
+  "cite": "slide 23; T@21892 11/06; T@21942 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 24,
+  "kind": "content",
+  "title": "Lesion status",
+  "lines": [
+   "Status is a separate question from severity: it describes what the lesions look like now.",
+   "Acute lesions are acutely inflamed papules, vesicles, exudate and crusts, with inflammation and redness but no dryness.",
+   "Subacute lesions add dryness to continuing inflammation: dry, inflamed papules, patches or plaques.",
+   "Chronic lesions are lichenified papules or plaques with fine scale and changes in pigment."
+  ],
+  "said": "Dr. Patel said she wants both the severity and the status defined for a patient (T@22962 11/06).",
+  "cite": "slide 24; T@22962 11/06",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 25,
+  "kind": "content",
+  "title": "Complications",
+  "lines": [
+   "The complications are sleep disturbance, depression, reduced quality of life for the patient and the family, and skin infections.",
+   "Itching leads to scratching, scratching opens the skin so it bleeds and oozes, and open skin is at risk of infection with S. aureus, with a tendency toward herpes simplex virus infection.",
+   "When the patient is a young child the family's quality of life is affected through the care the child needs, and the effect on mental health can be severe."
+  ],
+  "cite": "slide 25",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 26,
+  "kind": "content",
+  "title": "Case: adult severity and status",
+  "lines": [
+   "A 21-year-old man has had worsening itching of the knees and elbows for 2-3 months, atopic dermatitis since age 10, takes loratadine 10 mg daily and uses Jergens lotion.",
+   "Severity comes from the score: a SCORAD of 40 falls in the moderate range of 25 to 50.",
+   "Status comes from the exam findings: dry and inflamed skin without lichenified plaques is subacute, while lichenification would make it chronic.",
+   "The answer is moderate, subacute; moderate acute was the most common wrong choice in class."
+  ],
+  "said": "Before the poll Dr. Patel told the class to remember the terms and the key points that separate the levels (T@25317 11/06).",
+  "cite": "slide 26; T@25317 11/06; T@25991–26757",
+  "notes": "The T@25991-26757 cite is copied from guide.js Objective 2, which gives no date; the poll was on 11/06. Checked: cite T@25991-26757 written with the en dash as in guide.js and q7_L05.js (T@25991–26757)."
+ },
+ {
+  "deck": "p5",
+  "page": 27,
+  "kind": "content",
+  "title": "Treatment goals",
+  "lines": [
+   "The goals are to eliminate triggers, reduce symptoms (pruritus and dermatitis), prevent future flares, prevent secondary infections, minimize adverse drug reactions and reduce trans-epidermal water loss (TEWL).",
+   "Reducing water loss means strengthening the barrier so allergens and irritants cannot pass into the deeper layers, which emollients and moisturizing do.",
+   "Oral antibiotics and topical antibiotics over large areas of skin are not used; Dr. Patel placed this under minimizing adverse drug reactions."
+  ],
+  "cite": "slide 27",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 28,
+  "kind": "content",
+  "title": "Patient care process",
+  "lines": [
+   "The Pharmacist's Patient Care Process has five steps around patient-centered care: collect, assess, plan, implement, and follow-up (monitor and evaluate).",
+   "Communication, collaboration and documentation run through every step.",
+   "Dr. Patel said this process applies to every treatment decision in these lectures."
+  ],
+  "cite": "slide 28; T@27992",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 29,
+  "kind": "content",
+  "title": "Fix the skin barrier",
+  "lines": [
+   "The first aim is not to strip off the weakened epidermis, so cleansers are gentle with limited dyes and fragrances, and bathing time is limited.",
+   "The second aim is to help re-establish the epidermis with thick emollients and maintained hydration.",
+   "The third aim is to reduce inflammation with topical medications, which also decreases scratching.",
+   "Abrasion on plaques is avoided, and Dr. Patel does not recommend a sugar-type scrub because the epidermis is already broken."
+  ],
+  "cite": "slide 29",
+  "notes": "Checked: site text says limited dyes and fragrances, not free of them."
+ },
+ {
+  "deck": "p5",
+  "page": 30,
+  "kind": "content",
+  "title": "Non-drug treatments",
+  "lines": [
+   "Non-drug care covers bathing practices, gentle cleansers, a wet wrap, soft cotton clothing, avoiding known triggers and decreasing stress.",
+   "Soft cotton clothing is on this list, and slide 20 lists wool and polyester clothing as triggers.",
+   "A wet wrap is short-term only and is not used together with topical calcineurin inhibitors (TCIs)."
+  ],
+  "cite": "slide 30",
+  "notes": "No reason given in the sources for not combining wet wraps with TCIs. Checked: removed the causal 'because' linking cotton to slide 20 (only juxtaposed in the site text)."
+ },
+ {
+  "deck": "p5",
+  "page": 31,
+  "kind": "content",
+  "title": "Bathing practices",
+  "lines": [
+   "Dr. Patel explained the 10-minute bath as lukewarm water, neither hot nor cold, with a gentle, dye-free and fragrance-free cleanser, and the skin is patted dry rather than scrubbed because the epidermis is already broken.",
+   "An occlusive moisturizer applied immediately after the bath decreases moisture release from the skin, trapping the water and strengthening the barrier.",
+   "Bleach, 0.005% sodium hypochlorite (1/2 cup in a full tub), twice a week, prevents recurrent bacterial skin infections in moderate to severe disease; Dr. Patel called it last line because it can irritate the skin.",
+   "The slide says oatmeal or baking soda may be added daily; in class Dr. Patel said this is very limited in how often it is done (T@31306)."
+  ],
+  "cite": "slide 31; T@31306; T@32279",
+  "notes": "Conflict: slide 'daily' vs lecture 'very limited in terms of how often' (T@31306); no number given. Recorded in guide.js; both readings stated. Checked: bath sentence rewritten to the site text's reason (patting, not scrubbing, because the epidermis is broken)."
+ },
+ {
+  "deck": "p5",
+  "page": 32,
+  "kind": "content",
+  "title": "OTC moisturizers",
+  "lines": [
+   "Petroleum-containing products (Aquaphor, petrolatum; Eucerin, petrolatum and mineral oil; Lubriderm) are occlusive and the most effective because they are the thickest and last longest, but they can be greasy and uncomfortable.",
+   "Ceramide-containing creams (CeraVe, Aveeno eczema therapy) provide a barrier by supplying ceramides that the skin barrier already contains.",
+   "Urea-containing products (Carmol 10%, 20%; Lac-Hydrin 5%) are humectants that moisturize less and can burn, sting and irritate broken skin.",
+   "The emollients row lists lotions (Cetaphil lotion, Keri Original, Neutrogena lotion); lotions contain more water and absorb quickly, so they are less effective and are applied 3 times a day or more, after bathing or washing."
+  ],
+  "cite": "slide 32; T@34639",
+  "notes": "Checked: row label 'Emollients' as printed."
+ },
+ {
+  "deck": "p5",
+  "page": 33,
+  "kind": "content",
+  "title": "OTC self-care follow-up",
+  "lines": [
+   "If atopic dermatitis does not improve or worsens after 2-3 days of self-treatment, the patient is referred to a physician.",
+   "If skin atrophy or infection occurs while using a topical steroid, the steroid is stopped and the patient is referred.",
+   "Dr. Patel described signs of infection as oozing and bleeding."
+  ],
+  "cite": "slide 33",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p5",
+  "page": 34,
+  "kind": "content",
+  "title": "Drug classes for atopic dermatitis",
+  "lines": [
+   "Five drug groups treat atopic dermatitis: topical corticosteroids, a topical calcineurin inhibitor, a topical phosphodiesterase-4 inhibitor, a monoclonal antibody (IL-4) antagonist injection and systemic immunosuppressants.",
+   "Among the topical choices a corticosteroid is first line, a TCI second and crisaborole (the PDE-4 inhibitor) third (T@57389); for severe disease slide 48 refers the patient to an AD specialist for phototherapy, dupilumab or systemic immunosuppressants.",
+   "Dr. Patel told the class to apply what they learned in the medicinal chemistry and pharmacology lectures to these classes."
+  ],
+  "said": "Dr. Patel said topical corticosteroids will keep appearing throughout the therapeutics series (T@35752 11/06).",
+  "cite": "slide 34; T@35752 11/06; T@57389",
+  "notes": "The topical order is from slide 48 and T@57389 (q7_L05.js; no date given there). Checked: line order corrected: only the topical order has a source (T@57389); the injectable/systemic placement now follows slide 48 instead of the unsupported 'not controlled with topical therapy' and 'systemic agents for severe disease'; mechanism sentence reworded to what the site text says she said; notes."
+ },
+ {
+  "deck": "p5",
+  "page": 35,
+  "kind": "content",
+  "title": "Topical corticosteroids",
+  "lines": [
+   "Topical corticosteroids treat corticosteroid-responsive dermatoses, anal genital pruritus, hemorrhoids and ulcerative colitis; the mechanism is in the medicinal chemistry and pharmacology slides.",
+   "Adverse effects include burning, tingling, cracking, pruritus, acne, alopecia, headache, skin atrophy and delayed wound healing; Dr. Patel said they are acceptable because the drug is used for a very short time for its anti-inflammatory action.",
+   "Absorption varies with age, skin integrity, skin thickness and anatomic site, and Dr. Patel said not to wrap the treated area because wrapping increases absorption.",
+   "Counseling: apply a thin layer to a clean, dry area and rub in until it vanishes, store cool and dry (not in the bathroom or kitchen), let it air dry 3 to 5 minutes before clothing covers it, and do not apply for longer than 2 weeks.",
+   "Contraindications include hypersensitivity to steroids, systemic fungal infections and treatment of diaper dermatitis."
+  ],
+  "said": "Dr. Patel said not to wrap the medication because wrapping increases absorption (T@40702 11/06), and that for atopic dermatitis only single-agent products are recommended (T@41802 11/06).",
+  "cite": "slide 35; T@40702 11/06; T@41009; T@41802 11/06",
+  "notes": "Air-dry cite: slide-by-slide page T@41009, Objective 6 table T@40748; storage cite T@37049 there. Kept T@41009. Checked: removed the inferred 'so' linking the absorption factors to the no-wrap rule."
+ }
+]

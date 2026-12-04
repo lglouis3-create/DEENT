@@ -1,0 +1,521 @@
+[
+ {
+  "deck": "ck",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page (Allergy/Cough/Cold & Flu/Fever/Pain/Inflammation, DEENT Med. Chem., Dr. Sikazwe). Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 2,
+  "kind": "skip",
+  "title": "Readings",
+  "lines": [],
+  "cite": "slide 2",
+  "notes": "Reading list (lecture slides; Foye 9th ed. chapters 17, 29, 30); no content of its own. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives: assess and plan",
+  "lines": [
+   "Under the Pharmacist Patient Care Process, the Assess objective asks the student to name the therapeutic targets for drug action and to classify each allergy, cough, cold and flu, fever, pain and inflammation drug both pharmacologically and chemically.",
+   "The Plan objective asks the student to describe the chemical and pharmacological basis of drug action (CBDA), the indications and contraindications that guide drug choice, and the ADMET properties of each class and how patient factors change them.",
+   "A further Plan objective is to read a structure for its physicochemical properties and functional groups, to explain the structure-activity relationships (SARs) of each chemical class, and to explain drug interactions that affect the plan.",
+   "Dr. Sikazwe framed the lecture as histamine, some prostaglandin biosynthesis, chemical classification of the agents, their SAR requirements and their ADMET."
+  ],
+  "said": "Dr. Sikazwe said the lecture would classify the treatment agents chemically and explore their SAR requirements, with ADMET included (2025 recording [P01 18:11], [P01 18:24]). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 3; 2025 recording [P01 17:53]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 4,
+  "kind": "content",
+  "title": "Type 1 allergy and histamine",
+  "lines": [
+   "Type 1 allergy is IgE mediated: the body reacts to a foreign agent such as pollen or a cat or dog in the house, and histamine is the main mediator, though not the only one.",
+   "Histamine is a signaling molecule with roles in allergy and hypersensitivity, the cardiovascular system, inflammation, gastric secretion, CNS nerve function and wakefulness.",
+   "Because histamine promotes wakefulness, an antihistamine that reaches the brain blocks that effect and so causes sedation.",
+   "At physiological pH histamine exists as the mono-cation (96% on the slide) and the di-cation (3%), and it activates the H1 through H4 receptors; the drugs in this lecture target H1."
+  ],
+  "said": "Dr. Sikazwe said that taking an antihistamine blocks wakefulness and therefore promotes sedation (2025 recording [P01 20:09]). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 4; 2025 recording [P01 19:42]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list. The caption says 'essentially 90%' is the monocation; the slide prints 96% and 3%, which the lines use. Checked: 'animal dander' (not said; he named a cat, a dog and pollen) -> cat or dog; 'mostly the mono-cation' reworded to the slide's two species."
+ },
+ {
+  "deck": "ck",
+  "page": 5,
+  "kind": "content",
+  "title": "Histamine synthesis, storage, release",
+  "lines": [
+   "Histamine is made in one step: L-histidine decarboxylase (HDC) removes CO2 from the dietary amino acid L-histidine.",
+   "Histamine is stored in mast cells, basophils and neurons, with the highest concentration in mast cells, and waits for a signal to be released.",
+   "On first exposure an allergen leads B cells to make IgE, which binds the receptor sites on mast cells (sensitization); on a later exposure the allergen cross-links the bound IgE.",
+   "Cross-linking opens the mast cell by degranulation (exocytosis), which releases histamine together with lipid mediators, chemokines and cytokines.",
+   "Because those other mediators also drive the allergic picture, some treatments target leukotrienes rather than histamine."
+  ],
+  "said": "Dr. Sikazwe described the release as two allergen attacks: sensitization that binds IgE to mast cells, then cross-linking that causes degranulation (2025 recording [P02 03:58], [P02 05:02]). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 5; 2025 recording [P02 01:43], [P02 02:18]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 6,
+  "kind": "content",
+  "title": "Three ways to treat allergy",
+  "lines": [
+   "Antihistamines prevent histamine from acting at its receptor; their mechanism is now described as H1 inverse agonism.",
+   "Mast cell degranulation inhibitors stabilize mast cells so histamine is not released, which makes them a prophylactic approach.",
+   "Once histamine has already been released, a mast cell stabilizer alone helps the patient little.",
+   "Dual acting agents combine both actions in one molecule: they reduce histamine release and block the effects of histamine already released."
+  ],
+  "said": "Dr. Sikazwe said mast cell stabilizers are prophylactic and are not as helpful once histamine is already released, which is the reason dual acting agents were made (2025 recording [P02 08:03], [P02 08:14]). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 6; 2025 recording [P02 07:15]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list. Checked: dropped 'not simple antagonism' (no source contrasts the two)."
+ },
+ {
+  "deck": "ck",
+  "page": 7,
+  "kind": "content",
+  "title": "Two generations of H1 drugs",
+  "lines": [
+   "H1 inverse agonists fall into first generation (classical) and second generation (non-sedating) agents.",
+   "The first generation agents belong to five chemical classes: ethanolamines (ethanolamine ethers), ethylenediamines, piperazines, propylamines and tricyclics.",
+   "The second generation classes are diverse; some second generation drugs are active metabolites of first generation drugs and keep the parent's chemical class.",
+   "The main difference between the generations is side effects: the newer agents carry fewer of the side effects of the first generation."
+  ],
+  "said": "Dr. Sikazwe called recognizing these chemical classes the biggest assignment of this part of the lecture (2025 recording [P02 09:23]). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 7; 2025 recording [P02 09:40], [P02 10:28]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 8,
+  "kind": "content",
+  "title": "First generation: CNS and off-target",
+  "lines": [
+   "First generation antihistamines act both in the CNS and peripherally, although the itching being treated is peripheral.",
+   "They enter the brain and block the wakefulness effect of histamine, so they are sedating.",
+   "Their binding is non-selective, so they act on receptors other than H1.",
+   "Anticholinergic action gives drying effects such as thirst; because their core structure resembles dopamine they also have anti-dopaminergic actions, and they have anti-adrenergic actions.",
+   "These off-target effects give the patient more to contend with than the allergy that brought them in."
+  ],
+  "said": "Dr. Sikazwe said the literature calls these non-selective agents promiscuous or 'dirty' molecules, meaning their binding is not selective (2025 recording [P02 11:55], [P02 12:19]). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 8; 2025 recording [P02 11:29], [P02 13:54], [P02 14:13]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list. Checked: 'dry mouth' (not in the sources) removed; last line kept to the recording's wording."
+ },
+ {
+  "deck": "ck",
+  "page": 9,
+  "kind": "content",
+  "title": "First generation agents list",
+  "lines": [
+   "The first generation H1 inverse agonists are sold in many brand products, and each belongs to one of five chemical classes: ethanolamines, ethylenediamines, piperazines, propylamines and tricyclics.",
+   "Diphenhydramine (Benadryl) and doxylamine (Unisom Sleep Tabs) are ethanolamines, chlorpheniramine (Chlor-Trimeton) is a propylamine, meclizine (Antivert) is a piperazine and promethazine (Phenergan) is a tricyclic.",
+   "All of them share the first generation profile of CNS entry, sedation and non-selective binding.",
+   "Olopatadine (Patanol) is listed as a first generation tricyclic and is also drawn among the dual acting eye-drop agents."
+  ],
+  "cite": "slide 9",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). The 2025 recording moved from slide 8 straight to the ethanolamine slide, so this list is not discussed. Olopatadine's double listing is also noted in q59 header (3). Said row omitted because no transcript covers this page; outside-list note kept in notes only. Checked: three sentences that only said which slide holds a fact rewritten as facts (class of each example from slides 10-14)."
+ },
+ {
+  "deck": "ck",
+  "page": 10,
+  "kind": "content",
+  "title": "Ethanolamines: diphenhydramine",
+  "lines": [
+   "Ethanolamines (ethanolamine ethers) carry an oxygen and an amine nitrogen separated by two carbons, the O-C-C-N unit drawn in red on diphenhydramine.",
+   "Diphenhydramine (ClogP 3.3) is lipophilic, so it enters the brain readily and acts at the off-target receptors there.",
+   "It is deactivated first by losing its two N-methyl groups (N-dealkylation, N-demethylation), which leaves a primary amine.",
+   "Monoamine oxidase (MAO) then turns that amine into an aldehyde, and aldehyde dehydrogenase (ALDH) oxidizes the aldehyde to an inactive carboxylic acid, which can go on to phase 2 conjugates."
+  ],
+  "said": "Dr. Sikazwe said the O-C-C-N piece is what he expects students to recognize in these structures (2025 recording [P02 15:40]).",
+  "cite": "slide 10; 2025 recording [P02 16:10], [P02 16:37], [P02 17:26], [P02 17:45]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 11,
+  "kind": "content",
+  "title": "Ethylenediamines: tripelennamine",
+  "lines": [
+   "Ethylenediamines carry two amine nitrogens joined by an ethylene bridge of two carbons.",
+   "Tripelennamine (ClogP 2.8), the first US ethylenediamine, and antazoline (ClogP 3.6) are lipophilic and can enter the CNS.",
+   "Ethylenediamines are marked less potent, with fewer side effects (SEs); no reason is given.",
+   "Its metabolism follows the diphenhydramine pattern: N-demethylation, then MAO with ALDH to a carboxylic acid, then conjugates."
+  ],
+  "said": "Dr. Sikazwe said these ethylenediamines are highly lipophilic and enter the CNS, and that metabolism matches diphenhydramine (2025 recording [P02 18:26], [P02 18:49]).",
+  "cite": "slide 11; 2025 recording [P02 18:41], [P02 19:20]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. The slide's 'less potent, fewer SEs' has no reason given in the sources. Checked: 'than the other first generation classes' removed (the slide makes no comparison)."
+ },
+ {
+  "deck": "ck",
+  "page": 12,
+  "kind": "content",
+  "title": "Piperazines: cyclizine",
+  "lines": [
+   "Piperazines carry a six-membered ring with two nitrogens opposite one another; a piperidine ring has only one nitrogen.",
+   "The slide gives this class a slow onset and a long duration of action (DoA).",
+   "Cyclizine (ClogP 2.5) is N-demethylated at the methylated ring nitrogen by CYPs, giving an inactive N-H product.",
+   "Flavin monooxygenase (FMO), with CYPs contributing, can instead oxidize that ring nitrogen to an N-oxide."
+  ],
+  "said": "Dr. Sikazwe named flavin monooxygenase (FMO), with CYPs contributing, for the N-oxide product of these piperazines (2025 recording [P03 00:38]).",
+  "cite": "slide 12; 2025 recording [P02 19:53], [P03 00:12]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. The slide's slow onset and long DoA have no reason given in the sources. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 13,
+  "kind": "content",
+  "title": "Propylamines: pheniramine",
+  "lines": [
+   "Propylamines carry three carbons before the amine nitrogen, the chain drawn in red on pheniramine.",
+   "Pheniramine (ClogP 2.2) is still lipophilic enough to enter the brain.",
+   "Its metabolism is similar to the other classes: N-demethylation, then oxidation to a carboxylic acid, which can form glycine conjugates in phase 2.",
+   "Dr. Sikazwe gave the reason for learning these routes: patients take other drugs, and enzyme inhibition or induction can complicate therapy."
+  ],
+  "said": "Dr. Sikazwe said to know the metabolism of each class because a patient on other drugs can have inhibition or induction that complicates treatment (2025 recording [P03 02:35], [P03 02:58]).",
+  "cite": "slide 13; 2025 recording [P03 01:47], [P03 02:10]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. The caption names the conjugating enzyme a synthetase but the exact name is garbled, so the lines say glycine conjugates without naming it. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 14,
+  "kind": "content",
+  "title": "Tricyclics: azatadine, promethazine",
+  "lines": [
+   "Tricyclics carry three fused rings, shown on the template with a nitrogen on the side chain.",
+   "Azatadine (ClogP 2.7) and promethazine (ClogP 4.9) are lipophilic, so they enter the brain quickly and are sedating.",
+   "Their predicted metabolism is N-demethylation (N-dealkylation) and perhaps an oxidation.",
+   "Olopatadine is listed in this class and is also drawn among the dual acting eye-drop agents."
+  ],
+  "said": "Dr. Sikazwe said a tricyclic is three fused rings and a tetracyclic is four, and predicted N-demethylation and oxidation for these agents (2025 recording [P03 03:14], [P03 04:02]).",
+  "cite": "slide 14; 2025 recording [P03 03:44]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: where-written clause about slide 23 removed."
+ },
+ {
+  "deck": "ck",
+  "page": 15,
+  "kind": "content",
+  "title": "Second generation: peripheral action",
+  "lines": [
+   "Second generation agents act less in the CNS and more peripherally, so they are less sedating and less anticholinergic; they were made so patients stay functional.",
+   "Some second generation agents are active metabolites of first generation drugs.",
+   "Some are efflux transporter substrates, so at the blood-brain barrier they are pushed back out of the brain.",
+   "Some ionize at physiological pH, and charged molecules do not cross the blood-brain barrier well."
+  ],
+  "said": "Dr. Sikazwe gave two reasons the second generation acts less in the CNS, stressing 'some, not all': efflux transporter substrates at the blood-brain barrier, and ionization at physiological pH (2025 recording [P03 06:10], [P03 06:51], [P03 07:19]).",
+  "cite": "slide 15; 2025 recording [P03 05:26], [P03 05:51], [P03 07:29]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 16,
+  "kind": "content",
+  "title": "Second generation agents",
+  "lines": [
+   "Fexofenadine (Allegra) is the active metabolite of terfenadine, desloratadine (Clarinex) of loratadine (Claritin), and cetirizine (Zyrtec) of hydroxyzine.",
+   "Levocetirizine (Xyzal) is the single, more active isomer of cetirizine; the prefix 'levo' is underlined for it and for levocabastine (Livostin).",
+   "Acrivastine (Semprex), levocabastine and emedastine are grouped as multicyclics.",
+   "The chemical classes of these drugs are diverse, ranging from active metabolites of older antihistamines to multicyclic agents."
+  ],
+  "said": "Dr. Sikazwe said the second generation classes are rather random, ranging from active metabolites of a prior antihistamine to multicyclic agents (2025 recording [P03 08:33], [P03 08:41]).",
+  "cite": "slide 16; 2025 recording [P03 08:33]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Slide 16 spells 'Emedastine', slide 20 'Emadastine'. Checked: 'levo marks a single isomer' generalised beyond the sources -> stated for levocetirizine only; filler 'round out the list' replaced."
+ },
+ {
+  "deck": "ck",
+  "page": 17,
+  "kind": "content",
+  "title": "Piperidines: terfenadine to fexofenadine",
+  "lines": [
+   "Fexofenadine belongs to the piperidines, whose ring carries one nitrogen.",
+   "Terfenadine (Seldane) reached the market as the first non-sedating antihistamine, but it caused cardiac arrhythmias and QT prolongation and was withdrawn.",
+   "Its metabolism oxidizes a methyl group at the tert-butyl end fully to a carboxylic acid, giving fexofenadine (ClogP 3.7), an active metabolite with the antihistamine activity and no apparent cardiac toxicity.",
+   "CYP3A4 is the enzyme labelled for this oxidation, and Dr. Sikazwe called the full oxidation of a methyl group to a carboxylic acid an unusual reaction for these enzymes."
+  ],
+  "said": "Dr. Sikazwe said terfenadine was withdrawn for cardiotoxicity and that its carboxylic-acid active metabolite, fexofenadine, keeps the antihistamine activity without the cardiac effect (2025 recording [P03 10:10], [P03 10:51]).",
+  "cite": "slide 17; 2025 recording [P03 09:45], [P03 10:44], [P03 11:34]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. The caption garbles the oxidizing enzymes ('3F12D6'); the slide prints '3A4/........', so only 3A4 is stated. The 1985 date from the caption is left out. Checked: line 4 had 'the slide' as subject and a filler clause; replaced with the recording's point (P03 11:14-11:37)."
+ },
+ {
+  "deck": "ck",
+  "page": 18,
+  "kind": "content",
+  "title": "Loratadine and desloratadine",
+  "lines": [
+   "Loratadine (ClogP 3.9) is highly lipophilic, yet it enters the brain little because first-pass metabolism turns it almost completely into desloratadine.",
+   "That conversion is a decarboethoxylation by CYP3A4 and 2D6: the whole carboethoxy group on the ring nitrogen is lost, leaving an N-H.",
+   "Desloratadine is an active metabolite with a longer duration of action than loratadine, so most of the benefit of a loratadine dose comes from desloratadine, which is also sold as a drug itself.",
+   "With repeated dosing the patient lands on the long-lived desloratadine, so its side effects become more pronounced.",
+   "Desloratadine is then hydroxylated (the slide labels 3-OH-desloratadine an active metabolite) and glucuronidated, with the O-glucuronide the major metabolite."
+  ],
+  "said": "Dr. Sikazwe asked where the patient's benefit comes from after a loratadine dose and answered that it is the active metabolite, and he warned to be careful how loratadine is dosed because repeated dosing lands on the long-lived desloratadine (2025 recording [P03 15:09], [P03 16:08], [P03 16:29]).",
+  "cite": "slide 18; 2025 recording [P03 13:04], [P03 14:05], [P03 14:37], [P03 17:19]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. In speech he called the further hydroxylated metabolites active but not clinically relevant ([P03 16:45]); the lines follow the slide label '3-OH-desloratadine, active metabolite'. 'Repeated dosing' follows the q84 SKR-005 reading of P03 16:01-16:29. Checked: 'ethyl carbamate' and 'builds up' (not in the sources) reworded to the recording."
+ },
+ {
+  "deck": "ck",
+  "page": 19,
+  "kind": "content",
+  "title": "Hydroxyzine to cetirizine, levocetirizine",
+  "lines": [
+   "Hydroxyzine, an older antihistamine and anxiolytic, carries a terminal alcohol that alcohol dehydrogenase (ADH) and then ALDH oxidize to a carboxylic acid, giving cetirizine.",
+   "Cetirizine (Zyrtec) is the less sedating active metabolite; it is a racemic mixture, and its more active enantiomer is sold alone as levocetirizine (Xyzal).",
+   "Both carry an amine and a carboxylic acid, so at physiological pH they are zwitterionic (amphoteric) and do not cross into the brain.",
+   "Levocetirizine dissociates slowly from H1 receptors, so it is longer acting; it costs more because isolating one isomer takes extra work."
+  ],
+  "said": "Dr. Sikazwe said levocetirizine is the more active (L) isomer, is longer acting because it is slow to dissociate from H1 receptors, and is more expensive than the racemic cetirizine because separating one isomer adds labor (2025 recording [P03 18:47], [P04 00:17], [P04 00:48]).",
+  "cite": "slide 19; 2025 recording [P03 17:45], [P03 18:01], [P04 00:06]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 20,
+  "kind": "content",
+  "title": "Multicyclics: acrivastine",
+  "lines": [
+   "Multicyclics are grouped by having several cyclic structures, because there is no single simple way to classify them.",
+   "Acrivastine (Semprex), levocabastine (Livostin) and emedastine are straight antihistamines that have trouble entering the CNS.",
+   "They are less CNS active because their amine functional groups ionize at physiological pH (7.4), and the charged form does not cross into the brain.",
+   "They also dissociate slowly from H1 receptors, so they are longer acting."
+  ],
+  "said": "Dr. Sikazwe said these are called multicyclics for want of a better classification, are less CNS active because they ionize at physiological pH, and are longer acting because they dissociate slowly from H1 receptors (2025 recording [P04 02:27], [P04 03:01]).",
+  "cite": "slide 20; 2025 recording [P04 01:47], [P04 02:12], [P04 02:54]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Slide 20 spells 'Emadastine', slide 16 'Emedastine'. Checked: 'about 7.4' -> 7.4 as said."
+ },
+ {
+  "deck": "ck",
+  "page": 21,
+  "kind": "content",
+  "title": "Antihistamine SAR",
+  "lines": [
+   "The SAR shared by first and second generation H1 agents is at least two aromatic groups connected to a terminal amine through a short carbon linker.",
+   "The terminal amine is tertiary (3 degree N).",
+   "The two aromatic (Ar) groups can be free (separate) or fused together.",
+   "The linker between the central carbon and the nitrogen can be an alkyl or alkene chain, branched or cyclic, and the groups on the nitrogen range from small (a methyl) to bulky."
+  ],
+  "said": "Dr. Sikazwe summarized the SAR as two aromatic groups connected in the middle by carbon with an amine at the tail, and said a molecule with that pattern will have antihistamine and anticholinergic properties (2025 recording [P04 03:49], [P04 04:16]).",
+  "cite": "slide 21; 2025 recording [P04 04:24], [P04 04:40], [P04 05:17]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 22,
+  "kind": "content",
+  "title": "Mast cell stabilizers: chromones",
+  "lines": [
+   "Mast cell degranulation inhibitors in the chromone class are cromolyn and nedocromil.",
+   "Cromolyn sodium is a bis-chromone (two chromone rings); nedocromil sodium is a fused chromone.",
+   "Both carry very negative ClogP values (cromolyn -7, nedocromil -6) and ionize, so they are poorly absorbed and act locally.",
+   "Because they are ionized and highly hydrophilic they act at the surface where they are deposited and do not reach the systemic circulation well."
+  ],
+  "said": "Dr. Sikazwe said these stabilizers are surface-acting and locally acting because they are ionized and have negative log P values, so they do not cross biological membranes well (2025 recording [P04 06:02], [P04 06:26], [P04 06:50]).",
+  "cite": "slide 22; 2025 recording [P04 06:08]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Checked: 'about -7/-6' -> -7 and -6 as printed."
+ },
+ {
+  "deck": "ck",
+  "page": 23,
+  "kind": "content",
+  "title": "Dual acting agents",
+  "lines": [
+   "Dual acting agents have both antihistamine and mast cell stabilizing properties in one molecule and are used in eye-drop formulations.",
+   "Examples drawn here are azelastine (Astelin), ketotifen (Zaditor), epinastine (Elestat), olopatadine (Patanol), bepotastine (Bepreve) and alcaftadine (Lastacaft).",
+   "Their SAR is multicyclic structures with several aromatic groups and ionizable carboxylic acid and amine groups.",
+   "Because those functional groups ionize, the agents are locally acting."
+  ],
+  "said": "Dr. Sikazwe said these dual agents are multicyclic with several aromatic groups and ionizable carboxylic acid and amine groups, which makes them locally acting (2025 recording [P04 08:16], [P04 08:44], [P04 08:56]).",
+  "cite": "slide 23; 2025 recording [P04 07:56]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). The slide references Goodman & Gilman chapters 32 and 69. Checked: 'at the eye surface' (not said for these agents) removed."
+ },
+ {
+  "deck": "ck",
+  "page": 24,
+  "kind": "skip",
+  "title": "Allergy study aid",
+  "lines": [],
+  "cite": "slide 24",
+  "notes": "Summary slide listing the allergy topics (histamine biosynthesis, antihistamines, mast cell stabilizers, dual acting agents) with a 'Future' line on selective H1 agents and H3/H4 roles; no content of its own. Outside the Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 25,
+  "kind": "content",
+  "title": "Cough and sore throat classes",
+  "lines": [
+   "Antitussives are cough suppressants; mucolytics depolymerize thick mucus and expectorants thin mucus so it can be coughed up.",
+   "Demulcents coat the throat to relieve irritation, and local anesthetics numb the sore throat.",
+   "Dr. Sikazwe said he focuses on antitussives and local anesthetics; several of the other agents are historical and of debated effectiveness.",
+   "Cold and flu pharmacotherapy adds decongestants and antiviral (anti-influenza) agents."
+  ],
+  "said": "Dr. Sikazwe said to focus on antitussives and local anesthetics, calling several of the other cough agents historical artifacts of debated effectiveness (2025 recording [P04 09:58], [P04 11:20]). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 25; 2025 recording [P04 10:19], [P04 10:48], [P04 10:58]",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 26,
+  "kind": "content",
+  "title": "Opioid antitussives",
+  "lines": [
+   "The opioid antitussives are codeine (e.g. in Mytussin AC), hydrocodone (e.g. in Tussionex) and dextromethorphan (e.g. in Robitussin DM).",
+   "They are structurally related to morphine, shown as the parent on the slide.",
+   "As opioids they carry an addiction concern, which is why these products are kept under restricted access."
+  ],
+  "said": "Dr. Sikazwe said these antitussives are related to morphine and are opioids, so they carry the addiction worry that leads to restricted access (2025 recording [P04 13:08], [P04 13:18]).",
+  "cite": "slide 26; 2025 recording [P04 12:32], [P04 13:08]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: restriction was said of all three, not only codeine and hydrocodone; filler line 4 removed."
+ },
+ {
+  "deck": "ck",
+  "page": 27,
+  "kind": "content",
+  "title": "Opioid disposition: codeine",
+  "lines": [
+   "Codeine is well distributed (ClogP 1.4), including into breast milk, so a nursing infant can be exposed.",
+   "Its phase 1 metabolism includes O-demethylation by CYP2D6 and N-demethylation; its phase 2 includes O-glucuronidation and O-sulfation.",
+   "O-demethylation by CYP2D6 produces morphine, and CYP2D6 is polymorphic, so a rapid metabolizer forms more morphine.",
+   "Phase 2 conjugation of the hydroxy group inactivates codeine, while the 2D6 route gives morphine, which has its own clinical profile; opioid overdose causes respiratory depression."
+  ],
+  "said": "Dr. Sikazwe used codeine as an example of polymorphism: a CYP2D6 rapid metabolizer forms more morphine, which matters for a nursing infant exposed through milk (2025 recording [P04 14:25], [P04 15:29], [P04 15:54]).",
+  "cite": "slide 27; 2025 recording [P04 13:54], [P04 15:05], [P04 15:19]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. The slide lists the metabolism routes; the morphine-forming step and CYP2D6 polymorphism come from the recording. Checked: line 4 split to keep respiratory depression attributed to opioid overdose as said."
+ },
+ {
+  "deck": "ck",
+  "page": 28,
+  "kind": "content",
+  "title": "Non-opioid antitussive: benzonatate",
+  "lines": [
+   "Benzonatate (Tessalon Perles) is a non-opioid antitussive and a para-aminobenzoic acid (PABA) derivative.",
+   "It is a very lipophilic ester, with an ester group and a long lipophilic tail; Dr. Sikazwe gave its log P as about 2 but called it extremely lipophilic.",
+   "It acts peripherally, numbing the stretch receptors involved in cough, with a 15 to 20 minute onset and a half-life of 3 hours.",
+   "Its short duration comes partly from ester hydrolysis.",
+   "Because it is so lipophilic, an overdose can reach the brain and cause neurotoxic and rapid cardiotoxic effects, and the candy-like capsules must be kept away from children."
+  ],
+  "said": "Dr. Sikazwe stressed keeping benzonatate away from children because the capsules look like candy and an overdose can cause neurotoxicity and rapid cardiotoxicity, owing to how lipophilic the molecule is (2025 recording [P04 16:46], [P04 16:54], [P04 17:16]).",
+  "cite": "slide 28; 2025 recording [P04 17:34], [P04 18:05], [P04 18:26], [P04 18:33]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: log P is from the recording, not the slide (attributed); 'about 3 hours' -> 3 hours as printed."
+ },
+ {
+  "deck": "ck",
+  "page": 29,
+  "kind": "content",
+  "title": "Non-opioid antitussive: chlophedianol",
+  "lines": [
+   "Chlophedianol (Carbaphen and others) has about one third of codeine's antitussive activity.",
+   "Chlophedianol has weak antihistamine and local anesthetic properties, and its structure resembles a first generation propylamine antihistamine: two aromatic groups with a three-carbon chain to the amine.",
+   "Because it resembles the old antihistamines, it would be expected to have anticholinergic and some sedating effects.",
+   "It has a slow onset and a prolonged antitussive activity, which Dr. Sikazwe said is not well explained."
+  ],
+  "said": "Dr. Sikazwe said chlophedianol resembles the old propylamine antihistamines, so one would expect anticholinergic and some sedating effects, and that its prolonged antitussive activity is not well explained (2025 recording [P04 19:00], [P04 19:21], [P04 19:39]).",
+  "cite": "slide 29; 2025 recording [P04 18:53], [P04 19:09]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: 'so' linking structure to local anesthetic action removed (no source); 'not well explained' is the recording, not the slide."
+ },
+ {
+  "deck": "ck",
+  "page": 30,
+  "kind": "content",
+  "title": "Local anesthetics: structures",
+  "lines": [
+   "Topical throat local anesthetics act where they are sprayed, so absorption and distribution are not an issue.",
+   "The examples are benzocaine (ClogP 1.9), lidocaine (ClogP 2.0), dyclonine (ClogP 4.8) and phenol (ClogP 1.4).",
+   "Their SAR is a basic amine as the hydrophilic group (present in most, though phenol lacks it), an ester, amide or phenol group, and an aromatic functional group as the hydrophobic group.",
+   "The aromatic group supplies the lipophilic (hydrophobic) character, and with their log P values these agents stay in the lipophilic tissue where they are sprayed."
+  ],
+  "said": "Dr. Sikazwe said these numbing agents stay in the lipophilic tissue where they are sprayed and that most, not all, carry a basic amine (2025 recording [P05 01:03], [P05 01:54]).",
+  "cite": "slide 30; 2025 recording [P05 00:11], [P05 02:06], [P05 02:34], [P05 02:41]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: benzocaine wrongly named as lacking the basic amine (only phenol was named) -> phenol only; causal link reworded to the recording."
+ },
+ {
+  "deck": "ck",
+  "page": 31,
+  "kind": "content",
+  "title": "Local anesthetic metabolism, toxicity",
+  "lines": [
+   "Local anesthetics are metabolized by ester and amide hydrolysis, N-dealkylation and N-hydroxylation (N-OH).",
+   "The slide draws the benzocaine and lidocaine schemes; both routes can reach a hydroxylamine functional group.",
+   "That hydroxylamine metabolite of benzocaine is implicated in methemoglobinemia, which lowers the blood's oxygen-carrying capacity and can cause cyanosis, especially in overdose or chronic use.",
+   "Amide anesthetics in overdose can also cause cardiovascular effects."
+  ],
+  "said": "Dr. Sikazwe pointed to the shared hydroxylamine metabolite and linked it to methemoglobinemia, which drops the oxygen-carrying capacity and causes cyanosis, noting it is rare but worth watching with chronic use (2025 recording [P05 03:48], [P05 04:17], [P05 04:31]).",
+  "cite": "slide 31; 2025 recording [P05 02:54], [P05 03:53]",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 32,
+  "kind": "skip",
+  "title": "Transition slide",
+  "lines": [],
+  "cite": "slide 32",
+  "notes": "'Stay tuned, coming soon' transition graphic between the cough/sore throat and cold/flu sections; no content. Outside the Exam 4 reading list. Checked: no change."
+ },
+ {
+  "deck": "ck",
+  "page": 33,
+  "kind": "content",
+  "title": "Cold and flu overview",
+  "lines": [
+   "Cold and flu pharmacotherapy covers decongestants and antiviral (anti-influenza) agents.",
+   "Antiviral vaccines are listed but marked NOT covered in this lecture.",
+   "Dr. Sikazwe took up the decongestants first and then the anti-influenza agents, without going deep into the antivirals."
+  ],
+  "said": "Dr. Sikazwe said vaccines are covered at a later stage and are not part of this lecture (12/01 lecture T@1412). This page is outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61).",
+  "cite": "slide 33; T@1225, T@1412 12/01",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list. Checked: 2025 recording [P04 11:48] cited for vaccines does not mention them (removed); 'This slide is an overview' line removed."
+ },
+ {
+  "deck": "ck",
+  "page": 34,
+  "kind": "content",
+  "title": "Decongestants: agents",
+  "lines": [
+   "Decongestants are given intranasally or orally (systemic), and most are alpha agonists, vessel constrictors that squeeze the swollen, weeping nasal vessels so they dry.",
+   "The agents shown are levmetamfetamine (Vicks), propylhexedrine (Benzedrex), phenylephrine HCl (in Sudafed) and pseudoephedrine HCl (in Sudafed).",
+   "Propylhexedrine has a non-aromatic ring, so it mimics a phenethylamine without being a true one.",
+   "Phenylephrine and pseudoephedrine each carry a benzylic hydroxyl that introduces a chiral center.",
+   "The slide colours phenylephrine and pseudoephedrine as oral; in class Dr. Sikazwe said pseudoephedrine is the one agent now used both orally and intranasally (T@8237 12/01)."
+  ],
+  "said": "Dr. Sikazwe said congestion is swollen, weeping vessels and the decongestants are mostly alpha agonists (vessel constrictors) that squeeze them back (12/01 lecture T@1728, T@1926).",
+  "cite": "slide 34; T@1728, T@1926, T@7391, T@8237 12/01",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. Content held to receptor action, formulation route and functional-group structure; the transcript's remarks on regulation and misuse are not used, per the brief. Checked: ERROR: levmetamfetamine was said to have a non-aromatic ring (it has a benzene ring; only propylhexedrine is non-aromatic, T@7391) -> fixed; 'Sudafed PE' -> 'Sudafed' as printed; slide-vs-speech oral route conflict added (same as q59 header)."
+ },
+ {
+  "deck": "ck",
+  "page": 35,
+  "kind": "content",
+  "title": "Decongestants: ADMET",
+  "lines": [
+   "The decongestants are kept to low topical doses because the lipophilic agents (log P about 2 to 3) could reach the systemic circulation and activate alpha receptors throughout the body.",
+   "The two hydrophilic agents (log P below 1, about 0.2 to 0.3) are less likely to reach the systemic circulation.",
+   "An alpha-methyl group on the side chain gives steric hindrance that keeps the molecule out of the active site of monoamine oxidase (MAO), so those agents resist MAO metabolism.",
+   "Phenylephrine has no alpha-methyl group, so it is open to MAO, and its hydroxy group also prepares it for phase 2 conjugation; once it enters the systemic circulation it is rapidly metabolized.",
+   "Pseudoephedrine resists MAO metabolism and so has good oral bioavailability and a half-life of about 6 hours, which is why it can be given orally."
+  ],
+  "said": "Dr. Sikazwe said pseudoephedrine can be used orally because its alpha-methyl group resists MAO metabolism, giving good oral bioavailability and a half-life of about 6 hours (12/01 lecture T@6580, T@9048).",
+  "cite": "slide 35; T@4926, T@5675, T@6212, T@8917, T@9048, T@9450, T@9766 12/01",
+  "notes": "On Dr. Sikazwe's Exam 4 reading list. The transcript's stereoisomer-of-ephedrine and regulation/misuse remarks are not used, per the brief. Checked: 'a benzylic hydroxyl instead prepares a molecule for phase 2' misattributed the point; stated for phenylephrine as in the recording and q59/q72 (T@9450, T@9766, T@9960)."
+ },
+ {
+  "deck": "ck",
+  "page": 36,
+  "kind": "content",
+  "title": "Decongestant SAR",
+  "lines": [
+   "The decongestant SAR is a phenethylamine core, which gives alpha-receptor activity.",
+   "A hydroxyl (OH) on the side chain increases activity and makes that carbon chiral; the R-isomers are more potent than the S.",
+   "A methyl (CH3) on the side chain increases duration of action by raising resistance to MAO metabolism.",
+   "A two-carbon spacer between the aromatic ring and the amine is optimal; a longer spacer loses activity."
+  ],
+  "said": "Dr. Sikazwe said the optimal spacer between the aromatic group and the amine is two carbons, and that going beyond that loses activity (12/01 lecture T@11231, T@11308).",
+  "cite": "slide 36; T@10669, T@10799, T@10914, T@11043, T@11231 12/01",
+  "notes": "Outside Dr. Sikazwe's Exam 4 reading list (slides 11-19, 26-30, 34, 35, 38-42, 46-61). Content held to SAR (receptor activity, functional groups, metabolism, stereochemistry), per the brief. Checked: added the chiral carbon (T@10669); cite offset 10795 -> 10799."
+ }
+]

@@ -452,14 +452,14 @@ const COURSE = {
           // Drug List feature): its data, then the tab itself (Louis, 2026-11-08)
           // (chart_boxes.js: the rows of the original chart pages in chart/, from render_chart.py;
           // drugfacts.js: bank questions mapped to Drug list facts, read-only, Phase 1 of the plan)
-          'chart_boxes.js', 'chart_boxes_eye.js', 'chart_boxes_fcca.js', 'druglist_data.js', 'druglist_eye.js', 'druglist_fcca.js', 'druglist_dose.js', 'drugfacts.js', 'druglist_ui.js', 'druglist_cards_css.js',
+          'chart_boxes.js', 'chart_boxes_eye.js', 'chart_boxes_fcca.js', 'druglist_data.js', 'druglist_eye.js', 'druglist_fcca.js', 'druglist_dose.js', 'drugfacts.js', 'drugfacts_alt.js', 'druglist_ui.js', 'druglist_cards_css.js',
           // the Diseases tab (Louis, 2026-11-13): cards per condition, drug panels, tell-apart sets (dz_build.py, dz_check.js)
           'dz_data.js', 'dz_ui.js',
           // the FTU tab (Louis, 2026-11-14): typed fingertip-unit practice with a body diagram and a record (ftu_test.js)
           'ftu_ui.js',
           // Slide links (Louis, 2026-11-13): a slide citation opens that slide from the clean decks in deck/
           // (slide_data.js: the page map and tables, written by slide_map.py; slide_check.js, slide_test.js)
-          'slide_data.js', 'slide_alias.js', 'slide_ui.js',
+          'slide_data.js', 'slide_alias.js', 'slide_ui.js', 'slide_explain.js', 'slide_guide_idx.js', 'slide_explain_ui.js',
           // "Likely on the exam" stars (course-level, Louis 2026-11-08): data, then presentation
           'likely_data.js', 'likely_ui.js',
           // Narration player (course-level, Louis 2026-11-08, path B of reviews/NARRATION_PLAN.md
@@ -504,7 +504,7 @@ const COURSE = {
           // Intro to Pharmacology drill's layout toggle; temporary until the kit has it)
           'topic_list_ui.js', 'topicbar_ui.js',
           // Topic hub (course-level, 2026-11-25): one page to study one topic (Learn, Check yourself, Challenge); data first, then the page; after topicbar_ui.js
-          'hub_data.js', 'handout_map.js', 'hub_data_ex4.js', 'video_data.js', 'video_ui.js', 'hub_ui.js',
+          'hub_data.js', 'handout_map.js', 'hub_data_ex4.js', 'read_ex4.js', 'coretext_ui.js', 'video_data.js', 'video_ui.js', 'hub_ui.js',
           'gloss_ui.js',   // glossary.js entries marked cs:true (RARE) are glossed in their own case only (wraps the core's glossify)
           // "See it on the structure": annotated structure figures in the explanations of
           // Dr. Sikazwe's structure/SAR questions, shown after an answer (course-level, Louis

@@ -1,0 +1,396 @@
+[
+ {
+  "deck": "p8w",
+  "page": 1,
+  "kind": "skip",
+  "title": "Wound care title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Patel, school. Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives: identify, assess, refer",
+  "lines": [
+   "The first objective asks the student to identify the wound type (abrasion, puncture, laceration, burn) and its severity, by wound stage or by burn category.",
+   "The second asks the student to assess the wound and recommend treatment: cleansing, dressings, and antiseptics, antibiotics and anesthetics when indicated.",
+   "The third asks when a wound or burn is referred and what follow-up is given, using the self-treatment exclusions and the 7-day limits."
+  ],
+  "said": "Dr. Patel restated the three objectives in the same order (T@77978 11/12), and said the key terms and key points she mentioned are what she wants known (T@87898 11/12).",
+  "cite": "slide 2; T@77978 11/12; T@87898 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 3,
+  "kind": "content",
+  "title": "Wound treatment goals",
+  "lines": [
+   "Wound care relies on proper dressing technique and appropriate use of antiseptics and antibiotics.",
+   "Those steps serve three goals: to facilitate healing, to reduce scarring and to prevent a secondary bacterial skin infection.",
+   "The fourth goal is to refer for further evaluation when necessary, which the exclusion lists on slides 7 and 17 decide."
+  ],
+  "cite": "slide 3; slides 7, 17",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 4,
+  "kind": "content",
+  "title": "Types of acute wounds and burns",
+  "lines": [
+   "Acute wounds are abrasions, punctures, lacerations and burns.",
+   "Punctures come from bites or sharp objects, and a wound from an animal or human bite is excluded from self-treatment (slide 7).",
+   "Burns are thermal, electrical, chemical or from UV radiation; electrical burns are referred, and chemical burns get first aid and then referral (slide 17)."
+  ],
+  "cite": "slide 4; slides 7, 17; T@79796 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 5,
+  "kind": "content",
+  "title": "Wound stages by depth",
+  "lines": [
+   "Wounds are staged by depth: stage 1 is reddened, non-blanching, unbroken skin with no loss of skin layers.",
+   "Stage 2 is a blister or partial-thickness loss through all the epidermis and part of the dermis.",
+   "Stage 3 is full-thickness loss of the epidermis, dermis and dermal appendages and may reach the subcutaneous tissue; stage 4 further involves the subcutaneous tissue, underlying muscle, tendon and bone.",
+   "Dr. Patel said the higher the stage, the longer the healing (T@79102 11/12), and she applied the stage to dressing choice: a stage 1 wound might be managed with an adhesive bandage, a stage 4 wound is not."
+  ],
+  "said": "Dr. Patel said staging is based on the depth of the wound, called stage 4 the worst stage, and said there are 4 stages to know (T@78420 11/12; T@78745 11/12; T@87265 11/12).",
+  "cite": "slide 5; T@78420 11/12; T@78745 11/12; T@79102 11/12; T@87265 11/12",
+  "notes": "guide.js says the slide heading reads 'based on depth of the wound'; the clean picture's heading reads only 'Wound Classification', so the depth wording is cited to the transcript (T@78420, as in q17). The adhesive-bandage-by-stage point comes from guide.js with no T@ cite. Checked: line 4: 'the deeper the stage, the longer the healing' was cited to slide 6, which does not state it; now attributed to her lecture (T@79102 11/12)."
+ },
+ {
+  "deck": "p8w",
+  "page": 6,
+  "kind": "content",
+  "title": "Wound healing timeline",
+  "lines": [
+   "Healing runs in three overlapping phases on a scale from minutes to months: inflammation, then proliferation, then remodeling.",
+   "In inflammation, platelets form the fibrin clot (hemostasis) and release mediators and growth factors, and neutrophils, monocytes and macrophages carry out killing and phagocytosis and debride the wound.",
+   "In proliferation, keratinocytes re-epithelialize the skin surface while endothelial cells (angiogenesis) and fibroblasts (fibroplasia) restore the dermis; in remodeling, myofibroblasts contract the wound and the scar matures.",
+   "A higher-stage, deeper wound takes longer to pass through these phases; a stage 1 wound often takes weeks."
+  ],
+  "said": "Dr. Patel said the higher the stage, the longer the healing, because the stage reflects the depth, and told the class to understand the three healing phases (T@79102 11/12; T@87332 11/12).",
+  "cite": "slide 6; slide 27; T@78858 11/12; T@79102 11/12; T@87332 11/12",
+  "notes": "The slide labels 'Master cells'; read as mast cells, but the line is not used. 'Stage 1 often takes weeks' is spoken only (T@78858 11/12) and the site does not key it. Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 7,
+  "kind": "content",
+  "title": "Wounds excluded from self-treatment",
+  "lines": [
+   "A wound is not self-treated when it is on the face, hands, feet, major joints, genitals or perineum, or when it is larger than 3 inches in diameter.",
+   "The cause also excludes it: chemical, electrical or inhalation burns, circumferential burns, an animal or human bite, or a suspected non-accidental injury.",
+   "So do the wound's state and the patient: deep partial-thickness, full-thickness or subdermal injury, signs of infection, foreign matter left after irrigation, a chronic wound, or a disorder such as diabetes that could complicate management, prolong recovery or affect mortality.",
+   "A wound that worsens or has not healed in 24-48 hours and/or 7 days is referred."
+  ],
+  "said": "Dr. Patel said she needs the class to know this list, applied the 7-day policy to the timing item, and defined a chronic wound as one that is not healing (T@79663 11/12; T@79459 11/12; T@80007 11/12).",
+  "cite": "slide 7; T@79663 11/12; T@79459 11/12; T@80007 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 8,
+  "kind": "content",
+  "title": "Gauze, nonadherent and adhesive dressings",
+  "lines": [
+   "Gauze (nonocclusive, loose open weave) is available in many sizes, cost effective, highly absorbent for wounds with exudate and conformable, but it gives no moist healing environment unless used with another product such as a skin protectant.",
+   "Gauze also debrides nonselectively, may cause bleeding or pain on removal, needs a secondary dressing such as tape to stay on, and needs frequent changes.",
+   "Nonadherent dressings (Adaptic, Curad and Nexcare Non-stick Pads, Vaseline Gauze) and adhesive bandages with a nonadherent pad (Band-Aid Flexible Fabric, Curad Flex-Fabric) are less adherent than plain gauze, but many still give no moist healing environment and may need frequent changes.",
+   "Each of these three types lists a disadvantage about moist healing, and slide 27 states that wound treatment includes a moist healing environment."
+  ],
+  "said": "Dr. Patel said to know the advantages and disadvantages of each dressing (T@80276 11/12).",
+  "cite": "slide 8; slide 27; T@80276 11/12",
+  "notes": "Checked: line 4: removed the unsourced judgment 'the main limit of these three types'."
+ },
+ {
+  "deck": "p8w",
+  "page": 9,
+  "kind": "content",
+  "title": "Hydrocolloids and transparent films",
+  "lines": [
+   "Hydrocolloids are wafers of hydrophilic particles in an adhesive under a water-resistant film or foam; they give a moist healing environment, manage exudate by particle swelling, and are occlusive, impermeable to fluids and bacteria, long-wearing and pain-reducing.",
+   "Transparent adhesive films are thin semi-occlusive polyurethane or co-polyester films; they give a moist environment, are gas-permeable, and let the wound be inspected through the dressing.",
+   "Both are for uninfected wounds only, both may cause periwound trauma on removal, and both are less cost effective.",
+   "The films are not absorptive, so maceration may occur under them with large amounts of exudate; hydrocolloids make assessment of the wound difficult and are impermeable to gases."
+  ],
+  "said": "Dr. Patel gave everyday examples: a waterproof adhesive bandage is a hydrocolloid, and the film over an IV site is a transparent adhesive film (T@80742 11/12).",
+  "cite": "slide 9; T@80742 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 10,
+  "kind": "content",
+  "title": "Minimizing scarring",
+  "lines": [
+   "Scarring is minimized by keeping UV radiation off the wound, by silicone sheets or gels, by laser therapy, and by appropriate and consistent wound care.",
+   "Consistent wound care is what lets the wound heal, and reducing scarring is one of the treatment goals on slide 3."
+  ],
+  "said": "Dr. Patel said that when these steps are not applied, scarring can occur (T@81314 11/12).",
+  "cite": "slide 10; slide 3; T@81314 11/12",
+  "notes": "No reason given in the sources for why UV exposure or silicone affects scarring. Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 11,
+  "kind": "content",
+  "title": "First-aid antibiotics",
+  "lines": [
+   "The OTC first-aid antibiotics are bacitracin, neomycin and polymyxin B sulfate.",
+   "Their use is preventive, with limited evidence of efficacy.",
+   "They are applied after the wound is cleansed and before it is bandaged.",
+   "Toxicity risk rises with the area of application, which matches Dr. Patel's advice to use them for a short time on a small wound area (T@82489 11/12)."
+  ],
+  "said": "Dr. Patel stressed the order twice: after cleansing and before the bandage (T@81569 11/12).",
+  "cite": "slide 11; T@81569 11/12; T@81702 11/12; T@82489 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 12,
+  "kind": "content",
+  "title": "Topical antimicrobials: pros and cons",
+  "lines": [
+   "A topical antimicrobial delivers a concentrated agent to the site with less potential for systemic side effects, and its use ensures the wound is inspected regularly.",
+   "Against it: limited evidence of clinical efficacy, local allergic reactions, disruption of the surrounding skin microbiota, minimal penetration depth and unquantified effects on healing.",
+   "Unnecessary use causes bacterial resistance, the product can become contaminated, antimicrobials are often added to topical steroids without a proper indication, and the perception that their use is benign is inaccurate.",
+   "These risks are the reason the conclusions limit antibiotics to use only when indicated (slide 27)."
+  ],
+  "said": "Dr. Patel tied the risk to how the product is used: for a short period and on a small wound area (T@82489 11/12).",
+  "cite": "slide 12; slide 27; T@82489 11/12",
+  "notes": "Checked: 'breeds' (figurative) replaced by 'causes'; wording of the last con matched to the slide."
+ },
+ {
+  "deck": "p8w",
+  "page": 13,
+  "kind": "content",
+  "title": "Antibiotic ointment versus Aquaphor",
+  "lines": [
+   "In a clean surgical wound model in human subjects, antibiotic-containing ointments reduced healing, and Aquaphor ointment was superior in that trial.",
+   "Antibiotic ointment is used for infection prophylaxis in acute, minor, uncomplicated soft tissue wounds, and TAO can cause sensitivity reactions.",
+   "Aquaphor is classed as a skin protectant on slide 19, not as an antibiotic."
+  ],
+  "cite": "slide 13; slide 19; T@82655 11/12",
+  "notes": "Slide and lecture differ: in class Dr. Patel grouped Aquaphor among the antibiotic-containing ointments (T@82655 11/12); the slide has it as the comparison ointment that beat them, and slide 19 lists it as a skin protectant. The site keys the slides. Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 14,
+  "kind": "content",
+  "title": "Topical anesthetics",
+  "lines": [
+   "OTC topical anesthetics (benzocaine, lidocaine, pramoxine) give temporary relief of pain, with limited evidence of efficacy or safety.",
+   "Benzocaine absorbed systemically can cause methemoglobinemia, with risk of cyanosis, dyspnea, syncope, seizures and coma.",
+   "On an open wound the product may sting at first, and the pain relief follows as the skin is numbed."
+  ],
+  "said": "Dr. Patel said the product can sting on an open wound and that the relief comes from numbing the skin (T@83052 11/12; T@83243 11/12).",
+  "cite": "slide 14; T@83052 11/12; T@83243 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 15,
+  "kind": "content",
+  "title": "First-aid antiseptics",
+  "lines": [
+   "The OTC antiseptics are chlorhexidine, hydrogen peroxide and povidone-iodine.",
+   "They may be cytotoxic to the wound tissue and so reduce healing.",
+   "For that reason they are used only on intact skin at the wound edges, not inside the wound (slide 19)."
+  ],
+  "said": "Dr. Patel said hydrogen peroxide could cause cytotoxicity to the wound itself (T@83362 11/12).",
+  "cite": "slide 15; slide 19; T@83362 11/12",
+  "notes": "Slide and lecture differ: at this slide she called antiseptics the first step, cleaning the skin (T@83282 11/12); slide 27 and her conclusion give cleansing with clean water or saline as the first step (T@87422 11/12). The site keys water or saline. Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 16,
+  "kind": "content",
+  "title": "Burn severity",
+  "lines": [
+   "Burn severity is set by the percentage of body surface area (BSA), the depth and the site.",
+   "A minor burn, which may be self-treated, is under 15% BSA superficial in an adult, under 10% in a child, or under 2% BSA deep partial or full thickness not involving the eyes, ears, face or genitalia.",
+   "A moderate burn needs referral: 15%-25% BSA superficial partial thickness in an adult, 10-20% in a child, or 2%-10% BSA deep partial or full thickness not involving those sites.",
+   "A major burn needs referral: over 25% in an adult or over 20 in a child, deep partial or full thickness over 10% BSA, any burn of the eyes, ears, face or genitalia, inhalation or electrical burns, burns with fractures or major trauma, and all poor-risk patients (diabetes, cancer, psychiatric disability, neurologic injury, other chronic illness)."
+  ],
+  "said": "Dr. Patel said she wants the class to know these categories, reading aloud that a minor burn is under 15% BSA in an adult and under 10% in a child (T@83577 11/12).",
+  "cite": "slide 16; T@83577 11/12",
+  "notes": "Slide prints '>20 BSA' without % for the child major line; kept as printed. Conflict: slide 16 calls a deep partial- or full-thickness burn under 2% BSA minor (self-care), while slide 7 excludes deep partial-thickness and full-thickness injuries from self-treatment; the site keys slide 16 for a question giving burn size and depth. Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 17,
+  "kind": "content",
+  "title": "Burns excluded from self-treatment",
+  "lines": [
+   "A burn is not self-treated when it is a moderate to severe burn of 2% BSA or more, or when it involves the eyes, ears, face, hands, feet or perineum.",
+   "Chemical burns receive first aid and are then referred; electrical and inhalation burns are referred.",
+   "The patient can also exclude the burn: advanced age, diabetes or multiple medical disorders, and immunocompromise.",
+   "The drawing shows depth: a 1st-degree burn damages the epidermis, a 2nd-degree burn the epidermis and dermis, and a 3rd-degree burn destroys the epidermis and dermis and damages subcutaneous tissue."
+  ],
+  "said": "Dr. Patel said immunocompromised patients are excluded because of the risk of infection (T@84416 11/12).",
+  "cite": "slide 17; T@84416 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 18,
+  "kind": "content",
+  "title": "Non-drug care for minor burns",
+  "lines": [
+   "Cool water on a minor burn reduces the burning sensation and decreases morbidity.",
+   "Honey has positive evidence for accelerated healing of superficial and partial-thickness burns.",
+   "Aloe vera is listed as a traditional remedy."
+  ],
+  "said": "Dr. Patel said to put cool water straight on the burn (T@84538 11/12).",
+  "cite": "slide 18; T@84538 11/12",
+  "notes": "No mechanism given in the sources for honey or aloe vera. Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 19,
+  "kind": "content",
+  "title": "OTC products for minor burns",
+  "lines": [
+   "A minor burn may be treated with an OTC systemic analgesic (acetaminophen or an NSAID) and a skin protectant (allantoin, cocoa butter, petrolatum, Aquaphor).",
+   "Topical antiseptics (alcohols, hydrogen peroxide, iodine) are used only on intact skin after debris is removed and are applied to the edges of the wound.",
+   "Used within the wound, antiseptics reduce healing, the cytotoxicity named on slide 15.",
+   "These OTC options apply only to minor burns; moderate and major burns are referred (slide 16)."
+  ],
+  "said": "Dr. Patel said anything besides a minor burn goes straight to referral (T@84849 11/12).",
+  "cite": "slide 19; slides 15-16; T@84849 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 20,
+  "kind": "content",
+  "title": "Topical antibiotics and anesthetics for burns",
+  "lines": [
+   "Topical antibiotics (polymyxin B, neomycin, bacitracin) may reduce infection and promote healing when used 1 to 3 times a day; if there is no improvement within 7 days, the patient sees a primary care provider.",
+   "Neomycin can cause systemic toxicity, and polymyxin B can cause hypersensitivity reactions.",
+   "Topical anesthetics are applied at most 4 times daily, in small quantities and low concentrations on broken skin to prevent systemic absorption; lidocaine can cause systemic toxicity, and benzocaine and lidocaine can cause hypersensitivity reactions.",
+   "Each application relieves pain for only 15 to 45 minutes, so continuous pain control cannot be achieved."
+  ],
+  "said": "Dr. Patel said to understand the systemic toxicity that comes from overuse of the anesthetic (T@85399 11/12).",
+  "cite": "slide 20; T@85399 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 21,
+  "kind": "content",
+  "title": "Local factors that impair healing",
+  "lines": [
+   "The local factors that impair wound healing are tissue perfusion, bacterial contamination, foreign bodies, necrotic tissue and eschar.",
+   "Two of these appear in the care steps: a wound containing foreign matter after irrigation is excluded from self-treatment (slide 7), and debridement removes devitalized tissue from chronic wounds (slide 26)."
+  ],
+  "cite": "slide 21; slides 7, 26",
+  "notes": "No reason given in the sources for how each local factor slows healing. Checked: line 1 now lists 'tissue perfusion' as the slide prints it (the slide does not say 'poor')."
+ },
+ {
+  "deck": "p8w",
+  "page": 22,
+  "kind": "content",
+  "title": "Systemic factors that impair healing",
+  "lines": [
+   "Healing is slowed throughout the body by poor vascularization, bacterial infection, inadequate nutrition, coexisting medical conditions and medications.",
+   "Poor vascularization means reduced blood flow to the wound, the same effect smoking produces (slide 25)."
+  ],
+  "said": "Dr. Patel defined poor vascularization as blood flow to the wound (T@85809 11/12).",
+  "cite": "slide 22; slides 23-25; T@85809 11/12",
+  "notes": "Checked: deleted the sentence that only said where facts are written (slides 23 and 24)."
+ },
+ {
+  "deck": "p8w",
+  "page": 23,
+  "kind": "content",
+  "title": "Rx drugs that impede healing",
+  "lines": [
+   "Chemotherapeutic agents delay the proliferation response, the phase of healing in which the skin is resurfaced and the dermis restored (slide 6).",
+   "Corticosteroids impair the inflammatory response, interfere with fibrogenesis, angiogenesis and wound contraction, and interfere with macrophage migration."
+  ],
+  "cite": "slide 23; slide 6",
+  "notes": "No reason given in the sources for how either drug class impedes healing. Checked: deleted the writer's inference matching each corticosteroid effect to a slide 6 phase (no source states it)."
+ },
+ {
+  "deck": "p8w",
+  "page": 24,
+  "kind": "content",
+  "title": "Comorbidities that impair healing",
+  "lines": [
+   "Obesity, diabetes, severe anemia, peripheral vascular disease and congestive heart failure impair wound healing.",
+   "Diabetes also excludes a wound or a burn from self-treatment (slides 7, 17), and slide 16 classes a burn in any poor-risk patient, including one with diabetes, as major."
+  ],
+  "cite": "slide 24; slides 7, 16-17; T@86087 11/12",
+  "notes": "No reason given in the sources for how each comorbidity impairs healing. Checked: line 2 reworded to what slide 16 prints ('all poor risk patients' under major burns)."
+ },
+ {
+  "deck": "p8w",
+  "page": 25,
+  "kind": "content",
+  "title": "Smoking and wound healing",
+  "lines": [
+   "Smoking 1 pack per day gives 3 times the frequency of flap necrosis, and 2 packs per day 6 times.",
+   "Nicotine acts through the sympathetic system to cause vasoconstriction that limits distal perfusion, and one cigarette causes vasoconstriction for more than 90 minutes; it also decreases proliferation of erythrocytes, macrophages and fibroblasts.",
+   "Smoke contains high levels of carbon monoxide, which shifts the oxygen-hemoglobin curve to the left and decreases tissue oxygen delivery.",
+   "Less blood supply and less oxygen at the wound are why necrosis occurs more often in smokers."
+  ],
+  "said": "Dr. Patel pointed to the pack-per-day figures and said two packs doubles the frequency (T@86371 11/12; T@86431 11/12).",
+  "cite": "slide 25; T@86371 11/12; T@86431 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 26,
+  "kind": "content",
+  "title": "Chronic wounds",
+  "lines": [
+   "A chronic wound starts with the same conservative care as an acute wound, cleaning and dressings, then pressure relief or a compression dressing chosen after vascular integrity and the type of wound are determined.",
+   "Nutrition status is assessed and infection is controlled.",
+   "Debridement removes devitalized tissue: sharp (scalpel or devices), mechanical or enzymatic (abrasion, whirlpool, wet-to-dry dressing, maggot therapy, with or without enzymatic, chemical or collagenase ointments), or surgical, which includes deep tissue or bone biopsy to guide antibiotics for non-healing wounds and ulcers, and reconstruction.",
+   "A chronic wound is itself an exclusion from self-treatment (slide 7)."
+  ],
+  "said": "Dr. Patel called infection control very important (T@87019 11/12).",
+  "cite": "slide 26; slide 7; T@87019 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 27,
+  "kind": "content",
+  "title": "Conclusions",
+  "lines": [
+   "Wounds are classified in 4 stages by depth, and healing has three phases: inflammatory, proliferative and remodeling.",
+   "The first step is cleansing the wound with clean water or saline; antiseptics go only on intact skin at the wound edges, since inside the wound they reduce healing (slides 15, 19).",
+   "Treatment includes a moist healing environment, with a dressing appropriate to the wound.",
+   "Topical antiseptics, antibiotics and anesthetics are used only when indicated, each of them carrying the risks listed on slides 12, 14 and 20."
+  ],
+  "said": "Dr. Patel said the first step is cleansing with water or saline and that prevention of infection is the most important point (T@87473 11/12; T@87615 11/12).",
+  "cite": "slide 27; slides 12, 14-15, 19-20; T@87473 11/12; T@87615 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 28,
+  "kind": "skip",
+  "title": "References",
+  "lines": [],
+  "cite": "slide 28",
+  "notes": "Reference list (Handbook of Nonprescription Drugs chapters 43 and 41). Checked: no change."
+ },
+ {
+  "deck": "p8w",
+  "page": 29,
+  "kind": "skip",
+  "title": "Questions slide",
+  "lines": [],
+  "cite": "slide 29",
+  "notes": "Closing 'Questions?' page with Dr. Patel's name and school. Checked: no change."
+ }
+]

@@ -465,7 +465,7 @@ mk('SH-032','sa-mc','cs','adverse',['hard','list'],'sh-cs-systemic-ae',
  ['Skin atrophy with striae','Striae and skin atrophy head the local list of that slide; the systemic list starts with hypothalamic-pituitary-adrenal axis suppression (Skin-PCol-Students-2026.pdf slide 12).'],
  ['Telangiectasias','Telangiectasias are a local effect on that slide, where the steroid is applied; the systemic effects include hyperglycemia and HPA axis suppression (Skin-PCol-Students-2026.pdf slide 12).']],
  'Slide 25 of the 11/24 deck: "Refer to slides on corticosteroids in our previous lectures." That earlier slide splits the adverse effects into local (striae and atrophy, perioral dermatitis, acne, rosacea, telangiectasias, purpura, focal hypertrichosis, allergic contact dermatitis) and systemic (HPA axis suppression, infections, hyperglycemia, cataracts, glaucoma, growth retardation in children). On 11/24 she kept oral steroids for severe responses "considering the side effect" profile (T@44723 11/24).',
- 'slide 25; T@44723 11/24; Skin-PCol-Students-2026.pdf slide 12'),
+ 'slide 25; T@44723 11/24; Skin Pharmacology slide 12'),
 
 mk('SH-033','sa-mc','cs','adverse',['hard'],'sh-cs-eye-ae',
  'Which two eye conditions are systemic adverse effects of corticosteroids?', 2, [
@@ -474,7 +474,7 @@ mk('SH-033','sa-mc','cs','adverse',['hard'],'sh-cs-eye-ae',
  ['Cataracts and dry eye','Cataracts are on the systemic list, but dry eye is not; the second eye condition listed is glaucoma (Skin-PCol-Students-2026.pdf slide 12).'],
  ['Glaucoma and conjunctivitis','Glaucoma is on the systemic list, but conjunctivitis is not; the second eye condition listed is cataracts (Skin-PCol-Students-2026.pdf slide 12).']],
  'Systemic adverse effects of corticosteroids on her earlier slide: HPA axis suppression, infections, hyperglycemia, cataracts, glaucoma and growth retardation in children; slide 25 of the 11/24 deck refers back to it.',
- 'slide 25; Skin-PCol-Students-2026.pdf slide 12'),
+ 'slide 25; Skin Pharmacology slide 12'),
 
 mk('SH-034','sa-mc','cs','adverse',['hard'],'sh-cs-child-ae',
  'Which systemic adverse effect of corticosteroids is specific to children?', 0, [
@@ -483,7 +483,7 @@ mk('SH-034','sa-mc','cs','adverse',['hard'],'sh-cs-child-ae',
  ['Infections','Infections are a systemic adverse effect on that slide for any patient; the one marked for children is growth retardation (Skin-PCol-Students-2026.pdf slide 12).'],
  ['Cataracts','Cataracts are a systemic adverse effect on that slide for any patient; the one marked for children is growth retardation (Skin-PCol-Students-2026.pdf slide 12).']],
  'Her earlier corticosteroid slide (slide 25 of the 11/24 deck refers back to it) lists growth retardation in children with HPA axis suppression, infections, hyperglycemia, cataracts and glaucoma; the risk relates to potency, site, occlusion, body surface area and duration.',
- 'slide 25; Skin-PCol-Students-2026.pdf slide 12')
+ 'slide 25; Skin Pharmacology slide 12')
 
 );
 })();

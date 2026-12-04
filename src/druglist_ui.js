@@ -404,12 +404,16 @@ const DRUGLIST_UI = (() => {
   }
   const activeFilters = () => Object.keys(NOFILTER).filter(k => k === 'q' ? st.q.trim() : st[k]).length;
 
+  /* a chart class as students read it: a doubled "+" made single and an unclosed bracket closed (the chart's own
+     wording stays in the card's note; student audit 2026-12-04, DEENT-09) */
+  const tidyCls = t => { let s = String(t || '').replace(/\+\s*\+/g, '+');
+    const open = (s.match(/\(/g) || []).length - (s.match(/\)/g) || []).length; return open > 0 ? s + ')'.repeat(open) : s; };
   /* the sourced lines of one field of a card */
   function lines(d){
     const rows = [d.tgt, d.tgt2].filter(Boolean).map(id => targets()[id] || {parts: []});
     const all = [].concat(...rows.map(r => r.parts));
     const cls = [];
-    if (d.chartClass) cls.push({t: d.chartClass, by: 'chart', cite: 'Chart p. ' + d.page});
+    if (d.chartClass) cls.push({t: tidyCls(d.chartClass), by: 'chart', cite: 'Chart p. ' + d.page});
     if (!d.chartClass && d.cls === 'tnf') cls.push({t: 'TNF-α inhibitor', by: 'smith', cite: 'PCol 70–74'});
     const use = [];
     if (d.chartUse) use.push({t: d.chartUse, by: 'chart', cite: 'Chart p. ' + (d.pages ? d.pages.join(', ') : d.page)});
@@ -494,7 +498,7 @@ const DRUGLIST_UI = (() => {
     {id: 'acne', t: 'Acne', pages: [3]}, {id: 'pso', t: 'Psoriasis', pages: [4, 5]}, {id: 'ster', t: 'Topical steroids', pages: [6]}];
   if (!CATS) CATS = CATS_DERM;
   const catOf = d => (CATS.find(c => c.dz ? [].concat(d.dz)[0] === c.dz : c.pages.includes(d.page)) || CATS[CATS.length - 1]).id;
-  const classText = d => d.chartClass || DL.CLASSES[d.cls] || '';
+  const classText = d => tidyCls(d.chartClass) || DL.CLASSES[d.cls] || '';
   /* the chemical class as the chart has it where it is aligned, the slide's word where the chart's cell is off */
   function chemText(d){
     const c = DL.CHEM[d.id]; if (!c) return '';
@@ -552,7 +556,7 @@ const DRUGLIST_UI = (() => {
     calc: 'Calcineurin inhibitor', lube: 'Ocular lubricant', steroid: 'Steroid', lfa: 'LFA-1 antagonist', nach: 'Nicotinic ACh receptor agonist'};
   const SHORT_ID = {'ey-timolol-dorz': 'CAI / beta-blocker', 'ey-timolol-brim': 'Alpha-2 agonist / beta-blocker', 'ey-brinz-brim': 'CAI / alpha-2 agonist', 'ey-lat-netars': 'ROCK inhibitor + prostaglandin analog'};
   const SUBS_EYE = {comb: 'Combination eye prescriptions'};
-  const defaultExam = () => { try { return COURSE.activeExam === 'exam3' ? '3' : COURSE.activeExam === 'exam4' ? 'all' : '12'; } catch (e) { return '3'; } };   // Exam 4 is cumulative: every drug
+  const defaultExam = () => { try { return COURSE.activeExam === 'exam3' ? '3' : COURSE.activeExam === 'exam4' ? (FCCA ? '4' : 'all') : '12'; } catch (e) { return '3'; } };   // Exam 4: its own chart first (the new half); All is one tap away (Louis, 2026-12-04)
   const dermArea = d => (CATS_DERM.find(c => c.pages.includes(d.page)) || CATS_DERM[CATS_DERM.length - 1]).id;
   const oneLine = t => String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
   let ITEMS = null;
@@ -568,7 +572,7 @@ const DRUGLIST_UI = (() => {
       });
       return withList(L, () => {
         const T = targets(), ov = (DOSE && src === 'eye' && DOSE.OVERLAY[d.id]) || null;
-        const cls = src === 'eye' ? (SHORT_ID[d.id] || SHORT_EYE[d.cls] || classText(d)) : (d.chartClass || DL.CLASSES[d.cls] || '');
+        const cls = src === 'eye' ? (SHORT_ID[d.id] || SHORT_EYE[d.cls] || classText(d)) : (tidyCls(d.chartClass) || DL.CLASSES[d.cls] || '');
         const row = (d.tgt && T[d.tgt] && T[d.tgt].parts.find(p => p.kind === 'tg'));
         const tg = DL.hasTarget(d) && row ? row.t : '';
         const use = src === 'eye' ? (d.chartUse && d.chartUse.length < 70 ? d.chartUse : (DL.DISEASES[d.dz] || '')) : useText(d);
@@ -598,7 +602,7 @@ const DRUGLIST_UI = (() => {
     const sv = {LIST, DL, CB, CATS, DF, TGT, QCACHE, FCACHE, CPAGES, COV};
     LCACHE[LIST.key] = {TGT, QCACHE, FCACHE, COV};
     const c = LCACHE[L.key] || {};
-    LIST = L; DL = L.DL; CB = L.CB; CATS = catsOf(); DF = isAlt() ? null : DF0; TGT = c.TGT || null; QCACHE = c.QCACHE || null; FCACHE = c.FCACHE || {}; COV = c.COV || null;
+    LIST = L; DL = L.DL; CB = L.CB; CATS = catsOf(); DF = dfOf(LIST); TGT = c.TGT || null; QCACHE = c.QCACHE || null; FCACHE = c.FCACHE || {}; COV = c.COV || null;
     try { CPAGES = cpagesOf(); } catch (e) { /* chart pages are not needed here */ }
     try { return fn(); }
     finally {
@@ -1141,8 +1145,15 @@ const DRUGLIST_UI = (() => {
   }
 
   /* ---------- Your bank answers: read-only status per drug and field (drugfacts.js) ---------- */
+  /* one map per list: drugfacts.js (skin), drugfacts_alt.js (eye, Exam 4); a list with no map shows no per-fact block */
   const DF0 = typeof DRUGFACTS !== 'undefined' ? DRUGFACTS : null;
-  let DF = isAlt() ? null : DF0;
+  const DFALT = {eye: typeof DRUGFACTS_EYE !== 'undefined' ? DRUGFACTS_EYE : null, fcca: typeof DRUGFACTS_FCCA !== 'undefined' ? DRUGFACTS_FCCA : null};
+  function dfOf(L){ return L && L.key === 'eye' ? DFALT.eye : L && L.key === 'fcca' ? DFALT.fcca : DF0; }
+  let DF = dfOf(LIST);
+  // "Exam 1", "Exam 3", "Exam 4": the exam named by the list's scope labels
+  const examName = () => (((DL.SCOPES || {}).taught || '').split(' · ')[0]) || 'exam';
+  const scopeLine = d => { try { const k = DL.scopeOf ? DL.scopeOf(d) : ''; return (DL.SCOPES || {})[k] || ''; } catch (e) { return ''; } };
+  const inExamOf = d => { try { return DL.inExam ? !!DL.inExam(d) : true; } catch (e) { return true; } };
   let QBYID = null;
   const qById = id => { if (!QBYID) { QBYID = {}; for (const q of QUESTIONS) QBYID[q.id] = q; } return QBYID[id]; };
   // the profile on screen: the core's in-memory progress (read, never written)
@@ -1173,7 +1184,9 @@ const DRUGLIST_UI = (() => {
   function progBlock(d){
     const F = factsOf(d), v = visitOf(d), vis = Object.entries(v);
     const visit = vis.length ? `<p class="dlvisit"><b>This visit (not saved):</b> ${vis.map(([f, e]) => `${esc(SFIELD[f] || f)}: ${RATE_NAME[e.rating]} (${e.form === 'mc' ? 'multiple choice' : 'recall'})`).join(' · ')}</p>` : '';
-    if (!F.length) return `<div class="dlprog"><p class="dlprogh">Your answers: no practice question covers this drug's facts yet.</p>${visit}</div>`;
+    // the eye and Exam 4 lists have no fact-to-question map (drugfacts.js covers the skin chart): say that, not that
+    // no question exists, since the card still offers its related questions below (student audit 2026-12-04, DEENT-02)
+    if (!F.length) return `<div class="dlprog"><p class="dlprogh">${!DF ? 'Your answers: progress per fact is not mapped for this list yet. The related practice questions are below.' : 'Your answers: no practice question covers this drug\'s facts yet.'}</p>${visit}</div>`;
     const pr = F.filter(x => x.s.n).length, wk = F.filter(x => x.weak);
     const chips = F.map(x => `<li class="s-${SCLS[x.s.label]}${x.due ? ' s-due' : ''}"><b>${esc(x.label)}</b>: ${esc(x.s.label)}${x.due ? ' · Due for review' : ''}${x.s.n ? ` (${x.s.right}/${x.s.n})` : ''}</li>`).join('');
     const rows = F.map(x => `<tr><th scope="row">${esc(x.label)}</th><td>${esc(x.s.label)}${x.due ? '; due for review' : ''}<br>${x.s.n ? `${x.s.n} answer${x.s.n === 1 ? '' : 's'}, ${x.s.right} right · recognition (multiple choice) · last ${when(x.s.last)}` : 'no answer yet'}</td>
@@ -1181,7 +1194,7 @@ const DRUGLIST_UI = (() => {
     const cw = classWeak(d.cls);
     return `<div class="dlprog"><p class="dlprogh">Your answers (${esc(profileName() || 'no profile')}, saved, read-only): ${pr} of ${F.length} facts practiced${wk.length ? ` · ${wk.length} to review` : ''}</p>
       <ul class="dlpchips">${chips}</ul>
-      <details><summary>Details and practice</summary><p class="dlnotgt">Scope: ${esc(DL.SCOPES[DL.scopeOf(d)])}. Each count is your saved answers to the questions on that fact.</p>
+      <details><summary>Details and practice</summary><p class="dlnotgt">${scopeLine(d) ? `Scope: ${esc(scopeLine(d))}. ` : ''}Each count is your saved answers to the questions on that fact.</p>
         <table class="dlptab"><tbody>${rows}</tbody></table>
         <div class="dlchips">${wk.length ? `<button type="button" class="btn sm ghost" data-dl="pweak" data-id="${esc(d.id)}">Practice this drug's weak facts (${uniq(wk.flatMap(x => x.qids)).length})</button>` : ''}
         ${cw.length ? `<button type="button" class="btn sm ghost" data-dl="pclass" data-cls="${esc(d.cls)}">Weak facts in this class (${cw.length} questions)</button>` : ''}</div></details>${visit}</div>`;
@@ -1190,7 +1203,7 @@ const DRUGLIST_UI = (() => {
   const classWeak = cls => uniq(DL.D.filter(x => x.cls === cls).flatMap(x => factsOf(x).filter(f => f.weak).flatMap(f => f.qids)));
   function chartFacts(){
     const out = [];
-    for (const d of DL.D) for (const x of factsOf(d)) out.push(Object.assign({d, exam: DL.inExam(d)}, x));
+    for (const d of DL.D) for (const x of factsOf(d)) out.push(Object.assign({d, exam: inExamOf(d)}, x));
     return out;
   }
   function chartSummary(){
@@ -1198,8 +1211,8 @@ const DRUGLIST_UI = (() => {
     const all = chartFacts(), ex = all.filter(x => x.exam), pr = ex.filter(x => x.s.n), wk = ex.filter(x => x.weak);
     const opt = all.length - ex.length, drugs = uniq(ex.map(x => x.d.id)).length;
     const byF = {}; for (const x of wk) (byF[x.f] = byF[x.f] || []).push(...x.qids);
-    return `<section class="dlsum" aria-labelledby="dlsumh"><p id="dlsumh"><b>Your answers (${esc(profileName() || 'no profile')}):</b> ${pr.length} of ${ex.length} Exam 1 facts practiced (on ${drugs} drugs) · ${wk.length} need review (forgot, unsure or due)` +
-      `${opt ? ` · ${opt} optional fact${opt === 1 ? '' : 's'} not counted` : ''} · chart p. 7 excluded (not on Exam 1).</p>
+    return `<section class="dlsum" aria-labelledby="dlsumh"><p id="dlsumh"><b>Your answers (${esc(profileName() || 'no profile')}):</b> ${pr.length} of ${ex.length} ${esc(examName())} facts practiced (on ${drugs} drugs) · ${wk.length} need review (forgot, unsure or due)` +
+      `${opt ? ` · ${opt} optional fact${opt === 1 ? '' : 's'} not counted` : ''}${isAlt() ? '' : ' · chart p. 7 excluded (not on Exam 1)'}.</p>
       <p class="dlnotgt">A fact is one field of one drug that has practice questions; counted from your saved answers. Not practiced is never counted as weak.</p>
       ${wk.length ? `<div class="dlchips"><button type="button" class="btn sm" data-dl="pall">Practice my weak facts (${uniq(wk.flatMap(x => x.qids)).length} questions)</button>
         ${Object.entries(byF).map(([f, q]) => `<button type="button" class="btn sm ghost" data-dl="pfield" data-f="${esc(f)}">${esc(DF.FIELDS[f])} (${uniq(q).length})</button>`).join('')}</div>` : ''}</section>`;
@@ -1320,7 +1333,7 @@ const DRUGLIST_UI = (() => {
     const o = {quiz, events: events.slice(), rated: Object.assign({}, rated), checked: [...checked], typed: Object.assign({}, typed)};
     STKEYS.forEach(k => { o[k] = st[k]; });
     stash[LIST.key] = o;
-    LIST = nl; DL = nl.DL; CB = nl.CB; CATS = catsOf(); CPAGES = cpagesOf(); DF = isAlt() ? null : DF0;
+    LIST = nl; DL = nl.DL; CB = nl.CB; CATS = catsOf(); CPAGES = cpagesOf(); DF = dfOf(LIST);
     TGT = null; QCACHE = null; COV = null; FCACHE = {};
     events.length = 0; checked.clear(); Object.keys(rated).forEach(k => delete rated[k]); Object.keys(typed).forEach(k => delete typed[k]);
     const s = stash[nl.key];

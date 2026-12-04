@@ -518,7 +518,7 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
       await page.evaluate(() => show('ref')); await settle(1000);
       const heads = await page.evaluate(() => [...document.querySelectorAll('#v-ref h3, #v-tell h3, #v-guide h3, #v-guide h5')].filter(h => h.querySelector('.slk')).length);
       const h3 = page.locator('#v-ref h3:has(.slk):visible').first();          // a heading of the open exam folder
-      const snap = await h3.ariaSnapshot(), h3text = (await h3.textContent()).replace(/\s+/g, ' ').trim();
+      const snap = await h3.ariaSnapshot(), h3text = (await h3.evaluate(h => { const c = h.cloneNode(true); c.querySelectorAll('button:not(.slk)').forEach(b => b.remove()); return c.textContent; })).replace(/\s+/g, ' ').trim();   // a star button before the title has its own name
       check(heads > 20 && snap.indexOf(h3text) >= 0 && !/open dr\./i.test(snap) && /- button "(?:[Ss]lides? )?\d+(?:[–-]\d+)?"/.test(snap), `a heading that holds slide links is named by its own text (${heads} such headings in the reading tabs); each link in it is a button named by its text`, snap.slice(0, 400));
 
       /* ---- the practice-exam clock starts no pass ---- */

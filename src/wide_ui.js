@@ -60,9 +60,12 @@ body.xnavhid .atbar{top:0}
   /* Topics: the exam card beside Start here (only when topics_ui.js drew the card) */
   #v-topics.xtwo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:16px;align-content:start}
   #v-topics.xtwo>*{grid-column:1/-1;min-width:0}
-  #v-topics.xtwo>#examFacts{grid-column:1;grid-row:2;align-self:start}
-  #v-topics.xtwo>details.xmore{grid-column:1;grid-row:3}
-  #v-topics.xtwo>#startHere{grid-column:2;grid-row:2/4;align-self:start;margin-top:6px}
+  /* "Where to start" (start_ui.js) comes right under the heading; it has no row of its own otherwise and falls
+     below a tall exam card (Exam 4's facts are about 760 px tall at 1280 px) */
+  #v-topics.xtwo>#startflow{grid-column:1/-1;grid-row:2}
+  #v-topics.xtwo>#examFacts{grid-column:1;grid-row:3;align-self:start}
+  #v-topics.xtwo>details.xmore{grid-column:1;grid-row:4}
+  #v-topics.xtwo>#startHere{grid-column:2;grid-row:3/5;align-self:start;margin-top:6px}
   #v-topics.xtwo>#startHere .startgrid{grid-template-columns:1fr 1fr}
   /* an open deck folder: topic cards two to a row; an opened card takes the row */
   #v-topics .deckbody{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:10px;align-items:start}

@@ -1,0 +1,501 @@
+[
+ {
+  "deck": "pp",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: deck title and lecturer only. Checked: no change (slide picture is a title/divider)."
+ },
+ {
+  "deck": "pp",
+  "page": 2,
+  "kind": "content",
+  "title": "Three inflammatory skin diseases",
+  "lines": [
+   "The lecture covers skin structure first, then the causes and disease processes of atopic dermatitis, psoriasis and acne.",
+   "Atopic dermatitis, psoriasis and acne all have a strong inflammatory component, which is why many of the same drugs treat more than one of them.",
+   "Each disease releases particular cytokines, the signaling proteins of the immune system, and several drugs block one cytokine or its receptor."
+  ],
+  "cite": "slide 2; T 11-25 10/29",
+  "notes": "Outline slide treated as content because the site text (walk_pp.js) explains it with T 11-25. Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 3,
+  "kind": "content",
+  "title": "Learning objectives",
+  "lines": [
+   "The first objective asks for the layers of the skin and what each layer and the sebaceous gland do.",
+   "For atopic dermatitis, psoriasis and acne, the objectives ask how the three differ in who gets them and how often.",
+   "They ask for the cause and the disease process of each condition.",
+   "They ask for the drug classes used for each condition and the general mechanism by which each class acts."
+  ],
+  "cite": "slide 3",
+  "notes": "Checked: removed the unsupported clause that the disease process sets each drug's target."
+ },
+ {
+  "deck": "pp",
+  "page": 4,
+  "kind": "skip",
+  "title": "Section divider",
+  "lines": [],
+  "cite": "slide 4",
+  "notes": "Section divider: skin structure. Checked: no change (slide picture is a title/divider)."
+ },
+ {
+  "deck": "pp",
+  "page": 5,
+  "kind": "content",
+  "title": "Skin layers and keratinocytes",
+  "lines": [
+   "The skin has three layers: the epidermis outside, the dermis with blood vessels and nerve endings in the middle, and the hypodermis, which also holds fat tissue, inside.",
+   "Keratinocytes start as cube-shaped cells in the stratum basale and, as they move upward, flatten, fill with keratin and lose their nucleus to become corneocytes.",
+   "Corneocytes overlap in many layers to form the stratum corneum, which keeps bacteria out and water in.",
+   "In atopic dermatitis and psoriasis the cells of this layer do not lie flat in an orderly way, so the barrier is weakened."
+  ],
+  "cite": "slide 5; T 31-59 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 6,
+  "kind": "content",
+  "title": "Sebaceous gland and sebum",
+  "lines": [
+   "The same keratinocytes line the hair follicle and the sebaceous gland, an oil gland that opens into the follicle, and they move up and out as they mature.",
+   "Sebum is a mixture of glycerides, wax esters and cholesterol that flows up the hair shaft onto the skin, where it slows water loss.",
+   "Sebum is most plentiful on the face, scalp, back and neck, and its output rises through puberty with the hormonal changes of adolescence; increased sebum production due to hormonal influences is one of the factors of acne."
+  ],
+  "cite": "slide 6; T 60-81 10/29",
+  "notes": "Checked: replaced the bare 'links it to acne' with the slide 32 acne factor it rests on."
+ },
+ {
+  "deck": "pp",
+  "page": 7,
+  "kind": "skip",
+  "title": "Section divider",
+  "lines": [],
+  "cite": "slide 7",
+  "notes": "Section divider: atopic dermatitis. Checked: no change (slide picture is a title/divider)."
+ },
+ {
+  "deck": "pp",
+  "page": 8,
+  "kind": "content",
+  "title": "Atopic dermatitis defined",
+  "lines": [
+   "Dermatitis means skin inflammation, and atopic dermatitis is its most common kind: chronic, itchy and inflammatory.",
+   "Itch, called pruritus, is the primary symptom.",
+   "Eczema is a general word for several kinds of skin inflammation, and Dr. Smith uses eczema to mean atopic dermatitis."
+  ],
+  "cite": "slide 8; T 82-89 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 9,
+  "kind": "content",
+  "title": "Types of dermatitis",
+  "lines": [
+   "Dermatitis types are told apart by cause, appearance and body site.",
+   "Allergic contact dermatitis follows contact with a substance the immune system recognizes as foreign, such as poison ivy, while contact dermatitis can follow an allergen or an irritant such as an acid or cleaning agent.",
+   "Atopic dermatitis is the chronic itchy, inflamed form that the rest of the lecture covers.",
+   "Other types are named by site or shape, such as dyshidrotic eczema on the palms and soles, nummular eczema in coin-shaped patches and stasis dermatitis on the lower legs with circulatory problems."
+  ],
+  "said": "Dr. Smith said she would not be testing the types of dermatitis on this slide (T 98-99 10/29).",
+  "cite": "slide 9; T 98-99 10/29",
+  "notes": "No transcript explanation in the site text (walk_pp.js excludes PP 9); lines restate the printed table; no reason given in the sources for the differences between types. Checked: dropped the clause naming the source table (where-written); said now carries the site's cite T 98-99 (STYLE.md stated exclusions)."
+ },
+ {
+  "deck": "pp",
+  "page": 10,
+  "kind": "content",
+  "title": "Atopic dermatitis: who gets it",
+  "lines": [
+   "In developed countries 15-30% of children and 2-10% of adults have atopic dermatitis, and its prevalence has risen in developed and developing countries.",
+   "Males and females are affected alike, and it is less common in rural areas than in cities.",
+   "The hygiene hypothesis explains the rural difference: children with little early exposure to infectious agents are more likely to develop allergic diseases.",
+   "Atopic means prone to allergic conditions, so the disease often comes with asthma and rhinitis, and a child's risk is 2-3 fold higher with one atopic parent and 3-5 fold higher with two."
+  ],
+  "cite": "slide 10; T 101-130 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 11,
+  "kind": "content",
+  "title": "Atopic dermatitis: how it looks",
+  "lines": [
+   "The skin shows red to brownish-gray patches that look chapped, and the itch is often worst at night.",
+   "Vesicles, small raised blisters, leak fluid and crust over when scratched, and the skin becomes thickened, cracked or scaly.",
+   "In adults the patches are most often on the hands and feet, and in children on the face and scalp.",
+   "Scratching breaks the skin, and broken skin lets bacteria in, so a secondary bacterial infection is common."
+  ],
+  "cite": "slide 11; T 131-148 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 12,
+  "kind": "content",
+  "title": "What makes atopic dermatitis worse",
+  "lines": [
+   "Dry skin makes atopic dermatitis worse, and so do long hot baths or showers, low humidity and rapid temperature change.",
+   "Sweating, soaps, detergents, solvents, fragrances, and wool or man-made fabrics also worsen it.",
+   "Stress and allergens, including foods, are further triggers."
+  ],
+  "cite": "slide 12; T 149-162 10/29",
+  "notes": "The site text lists the triggers without a reason for each; no reason given in the sources. Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 13,
+  "kind": "content",
+  "title": "Atopic dermatitis: how inflammation starts",
+  "lines": [
+   "What first sets off the inflammation is unknown; neuropeptides, irritation or scratching may make keratinocytes release proinflammatory cytokines.",
+   "Because the surface cells neither lie flat nor overlap tightly, the barrier has gaps, and allergens become embedded in the skin and activate T cells.",
+   "The first reaction is T cell mediated and IgE independent; the response then shifts toward TH2 cells, which raise IgE, so later reactions become IgE mediated.",
+   "Harmful organisms colonizing the skin complicate the disease."
+  ],
+  "cite": "slide 13; T 163-192 10/29",
+  "notes": "Slip resolved to the slide: at T 179 Dr. Smith said 'it's not T cell, it's not IgE mediated'; the slide and her surrounding explanation say T cell mediated, IgE independent (OPEN_QUESTIONS, slips list). Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 14,
+  "kind": "content",
+  "title": "Atopic dermatitis genetics",
+  "lines": [
+   "Atopic dermatitis has a genetic component.",
+   "Two major groups of genes are involved: genes for epidermal or other epithelial structural proteins, and genes for the major elements of the immune system.",
+   "The structural genes act on the skin barrier, and the best known of them is the filaggrin gene, FLG; the immune genes are not yet identified."
+  ],
+  "cite": "slide 14; T 195-247 10/29",
+  "notes": "Checked: removed 'on the next slide' (where-written)."
+ },
+ {
+  "deck": "pp",
+  "page": 15,
+  "kind": "content",
+  "title": "Filaggrin and the barrier",
+  "lines": [
+   "The filaggrin gene, FLG, codes for profilaggrin, which is cut into filaggrins that help keratinocytes mature, flatten and form the barrier; their breakdown products act as natural moisturizers.",
+   "Variants of the gene give little or no working profilaggrin, so allergens get through the barrier.",
+   "Patients with these variants have more persistent disease and a greater risk of multiple allergies.",
+   "About 40% of people lacking working filaggrin never develop atopic dermatitis, so the gene has low penetrance and other variants or proteins may contribute."
+  ],
+  "cite": "slide 15; T 195-247 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 16,
+  "kind": "content",
+  "title": "TH1 and TH2 imbalance",
+  "lines": [
+   "TH1 cells make interferon gamma and IL-12, which suppress IgE production, while TH2 cells make IL-5 and IL-13, which increase it.",
+   "People with atopic dermatitis have more TH2 than TH1 cells, and this imbalance appears as the disease progresses, not at its start.",
+   "Greater TH2 activity releases IL-3, 4, 5, 10 and 13, which raise eosinophil counts and total IgE and increase mast cell growth.",
+   "Some therapies antagonize these cytokines; the IL-4 receptor alpha/IL-13 receptor antagonists listed for atopic dermatitis are one such class."
+  ],
+  "cite": "slide 16; T 248-275 10/29",
+  "notes": "Checked: softened 'is the basis of' to what slides 16-17 state."
+ },
+ {
+  "deck": "pp",
+  "page": 17,
+  "kind": "content",
+  "title": "Drug classes for atopic dermatitis",
+  "lines": [
+   "Five drug classes suppress the overactive immune response in atopic dermatitis.",
+   "They are corticosteroids, calcineurin inhibitors, which block a T cell enzyme, a PDE-4 inhibitor, which blocks an enzyme in inflammatory cells, IL-4 receptor alpha/IL-13 receptor antagonists, and a JAK inhibitor, which blocks cytokine signals."
+  ],
+  "cite": "slide 17; T 275-281 10/29",
+  "notes": "Checked: deleted the third sentence (it only pointed to the preceding slides)."
+ },
+ {
+  "deck": "pp",
+  "page": 18,
+  "kind": "skip",
+  "title": "Section divider",
+  "lines": [],
+  "cite": "slide 18",
+  "notes": "Section divider: psoriasis. Checked: no change (slide picture is a title/divider)."
+ },
+ {
+  "deck": "pp",
+  "page": 19,
+  "kind": "content",
+  "title": "Psoriasis: the core defect",
+  "lines": [
+   "Psoriasis is a chronic disease of thickened, red, scaly plaques with periods of worsening and improvement.",
+   "Its core defect is in the keratinocytes, which hyperproliferate and differentiate incompletely, so too many immature cells pile up and scales flake off the thick plaques.",
+   "A T cell mediated inflammation is also present and becomes systemic.",
+   "Atopic dermatitis differs: its defect is a barrier failure from too little filaggrin."
+  ],
+  "cite": "slide 19; T 283-300 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 20,
+  "kind": "content",
+  "title": "Psoriasis epidemiology",
+  "lines": [
+   "Psoriasis has a genetic basis that probably needs an environmental trigger, and it is the most common immune-mediated inflammatory disease worldwide.",
+   "It affects about 3% of the US population, and prevalence elsewhere varies, probably with climate, sun exposure and ethnicity.",
+   "Males and females are affected equally, and about 30% of patients have a first-degree relative with psoriasis, although the genes responsible have not been found.",
+   "The slide says psoriasis can present at any age but most patients have onset before 40; in class Dr. Smith said about age 40 (T 308-309 10/29)."
+  ],
+  "cite": "slide 20; T 300-312 10/29; T 308-309 10/29",
+  "notes": "Conflict (OPEN_QUESTIONS 2): slide 'onset before 40' vs speech 'about age 40' (T 308-309); no item asks the onset age. Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 21,
+  "kind": "content",
+  "title": "Psoriasis: the immune cascade",
+  "lines": [
+   "The disease probably starts with trauma to the skin, such as a bug bite or a skin infection, which sets off an abnormal immune response.",
+   "Antigen-presenting cells activate T cells in the skin, and T cells, antigen-presenting cells and keratinocytes then release TNF-alpha, interferon gamma, IL-23 and IL-17.",
+   "This amplified response drives keratinocyte hyperproliferation and inflammation throughout the body, which explains comorbidities such as heart disease and rheumatoid arthritis.",
+   "TNF-alpha, IL-17 and IL-23 are drug targets, through the TNF-alpha, IL-17 and IL-23 inhibitors."
+  ],
+  "cite": "slide 21; T 312-336 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 22,
+  "kind": "content",
+  "title": "From skin to lymph and back",
+  "lines": [
+   "Antigen-presenting cells in the skin carry an antigen that has not yet been identified and travel through the lymphatic system.",
+   "There they find T cells and activate certain populations of them, which multiply and migrate back up to the skin.",
+   "In the skin these T cells activate the antigen-presenting cells again and draw the keratinocytes into the response.",
+   "The cytokines released make the keratinocytes divide abnormally."
+  ],
+  "cite": "slide 22; T 336-347 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 23,
+  "kind": "content",
+  "title": "Keratinocyte turnover in psoriasis",
+  "lines": [
+   "Normal keratinocytes take about 13 days to divide and 26 days to mature, migrate to the stratum corneum and shed.",
+   "Psoriatic keratinocytes take 1.5 days to divide and 4 days to mature and shed, about seven times faster.",
+   "T cells drive this faster proliferation, and the maturation of the whole epidermis is altered.",
+   "Cells that reach the surface in 4 days have not had time to flatten and mature, which gives the scaly plaques."
+  ],
+  "cite": "slide 23; T 347-361 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 24,
+  "kind": "content",
+  "title": "Psoriasis triggers",
+  "lines": [
+   "Climate, stress, infection and trauma contribute to psoriasis in a person with the genetic predisposition.",
+   "The Koebner response is the appearance of new lesions at previously clear skin after an injury there, such as friction from clothing, a blood draw, an insect bite, surgery or sustained pressure.",
+   "Medications can also worsen psoriasis, and the most common are lithium and beta blockers."
+  ],
+  "cite": "slide 24; T 361-370 10/29",
+  "notes": "No reason given in the sources for why lithium and beta blockers worsen psoriasis. Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 25,
+  "kind": "content",
+  "title": "Types of psoriasis",
+  "lines": [
+   "Psoriasis types are told apart by lesion description, body distribution and characteristics.",
+   "Psoriasis vulgaris (plaque) is the most common form, 80%, with sharply demarcated erythematous papules under thick silvery scales, most often on elbows, knees, sacrum, limbs, hands and scalp.",
+   "Guttate psoriasis is a sudden eruption of 0.5-1.5 cm lesions on the trunk and limbs, frequently in young adults and frequently preceded by a strep infection.",
+   "Erythrodermic psoriasis is the most severe form, covering 75% of body surface area, and may lead to death; pustular psoriasis may progress to it."
+  ],
+  "said": "Dr. Smith said she would not test the types of psoriasis on this slide (T 371-376 10/29).",
+  "cite": "slide 25; T 371-376 10/29",
+  "notes": "Excluded from walk_pp.js; no site text beyond the slide, so lines restate the printed table; no reason given in the sources for the features of each type. Checked: said now carries the site's cite T 371-376 (STYLE.md stated exclusions); first sentence reworded so it does not describe the table."
+ },
+ {
+  "deck": "pp",
+  "page": 26,
+  "kind": "content",
+  "title": "Nail psoriasis and psoriatic arthritis",
+  "lines": [
+   "Nail psoriasis shows pitting, ridging, discoloration and onycholysis, the separation of the nail from its bed.",
+   "Psoriatic arthritis is asymmetric, affecting joints on one side, whereas rheumatoid arthritis usually affects both sides.",
+   "Skin lesions usually come before the arthritis, and rheumatoid factor is not raised, which separates it from rheumatoid arthritis."
+  ],
+  "cite": "slide 26; T 376-385 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 27,
+  "kind": "content",
+  "title": "Psoriasis treatment rationale",
+  "lines": [
+   "Treatment is based on managing the two defects of the disease.",
+   "Drugs that modulate the abnormal immune response include topical corticosteroids and biologic response modifiers.",
+   "Drugs that affect cell turnover, such as the retinoids, slow the keratinocytes.",
+   "Comorbidities are treated too, treatment is patient specific, and quality of life, including depression, is part of care."
+  ],
+  "cite": "slide 27; T 385-401 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 28,
+  "kind": "content",
+  "title": "Drug classes for psoriasis",
+  "lines": [
+   "Thirteen drug classes are listed for psoriasis: corticosteroids, DNA synthesis inhibitors, a dihydrofolate reductase inhibitor/T-cell and cytokine suppressor, T-cell inhibitors, TNF-alpha inhibitors and JAK inhibitors.",
+   "The list continues with IL-12 & IL-13 inhibitors (as printed), an IL-23 inhibitor, an IL-17A inhibitor, nuclear receptor binders, psoralens, calcineurin inhibitors and cytotoxic agents.",
+   "Together these classes serve the two aims of psoriasis treatment: modulating the abnormal immune response and slowing keratinocyte turnover.",
+   "The printed 'IL-12 & IL-13 inhibitors' differs from the cytokines named on slide 21, which include IL-23, and the drug chart lists ustekinumab as an IL-12 and IL-23 inhibitor."
+  ],
+  "cite": "slide 28; T 385-401 10/29",
+  "notes": "Conflict (OPEN_QUESTIONS 3): printed 'IL-12 & IL-13' vs IL-23 (slide 21) and ustekinumab IL-12 & IL-23 on the chart; no item keys on it. Checked: deleted the writer's sorting of each class into an immune group and a cell-growth group (no source groups the classes: guide.js and reference.js list them as printed; walk_pp.js folds slide 28 into slide 27's two aims without assigning classes); lines now give the printed list and the two aims only; cite changed to T 385-401 (walk_pp.js 'PP 27, 28')."
+ },
+ {
+  "deck": "pp",
+  "page": 29,
+  "kind": "skip",
+  "title": "Section divider",
+  "lines": [],
+  "cite": "slide 29",
+  "notes": "Section divider: acne. Checked: no change (slide picture is a title/divider)."
+ },
+ {
+  "deck": "pp",
+  "page": 30,
+  "kind": "content",
+  "title": "Acne vulgaris defined",
+  "lines": [
+   "Acne vulgaris is a common disease of the pilosebaceous unit, the hair follicle together with its sebaceous gland.",
+   "It appears on the face, the upper back and the chest.",
+   "It is self-limiting, tending to resolve on its own, although most patients have symptoms for years."
+  ],
+  "cite": "slide 30; T 407-411 10/29",
+  "notes": "Checked: removed 'where sebum is most plentiful' (slide 6 lists face, scalp, back and neck, not chest; inference)."
+ },
+ {
+  "deck": "pp",
+  "page": 31,
+  "kind": "content",
+  "title": "Acne epidemiology",
+  "lines": [
+   "Acne is chronic and the most common disease dermatologists treat, with a lifetime prevalence approaching 90%.",
+   "It is triggered in children when androgen production starts, its incidence is highest in adolescents, and most patients have symptoms into their mid-twenties.",
+   "Between ages 25 and 58, about 12% of women and 3% of men have acne, and in women it can flare before each menstrual period until menopause.",
+   "During puberty acne is often more severe in boys, while in adulthood women more often have the severe forms."
+  ],
+  "cite": "slide 31; T 411-422 10/29",
+  "notes": "Checked: removed the causal 'so' linking androgen onset to adolescent incidence (slide lists them separately)."
+ },
+ {
+  "deck": "pp",
+  "page": 32,
+  "kind": "content",
+  "title": "Four factors of acne",
+  "lines": [
+   "Increased androgen production sets off four factors, the first being increased sebum production.",
+   "The second is altered keratinization: keratinocytes lining the follicle duct stick together and fail to move up and shed.",
+   "The third is colonization of the duct by Propionibacterium acnes, and the fourth is inflammation, because both the bacteria and the extra sebum irritate the skin.",
+   "The slide also lists hyperproliferation of ductal epidermis; in class Dr. Smith said keratinocyte hyperproliferation is not a component of acne but a feature of psoriasis (T 573-577 10/29)."
+  ],
+  "said": "In the class poll Dr. Smith marked keratinocyte hyperproliferation false for acne: \"This is a feature of psoriasis\" (T 573-577 10/29).",
+  "cite": "slide 32; T 422-436 10/29; T 573-577 10/29",
+  "notes": "Conflict (OPEN_QUESTIONS 1): slide 32 lists hyperproliferation of ductal epidermis as an acne factor; Dr. Smith said it is not (T 573-577). No item asks it. Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 33,
+  "kind": "content",
+  "title": "How the follicle gets blocked",
+  "lines": [
+   "Skin cells in the follicle stick together and are not shed, and with sebum they plug the channel; androgens make the sebum stickier, so it cannot flow out.",
+   "P. acnes in the plugged follicle produces lipase, which breaks the glycerides of sebum into free fatty acids.",
+   "Free fatty acids irritate the follicle wall and act as antigens, so the immune system responds and inflammation begins."
+  ],
+  "cite": "slide 33; T 436-452 10/29",
+  "notes": "Slip resolved to the slide: 'glycerin' at T 448 read as glyceride (OPEN_QUESTIONS, slips list). Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 34,
+  "kind": "content",
+  "title": "Cascade of acne lesions",
+  "lines": [
+   "Abnormal keratinization turns a normal follicle into a microcomedone, the first and smallest plugged follicle, and increased sebum turns it into a closed comedone whose opening is shut.",
+   "If pressure from inside opens a closed comedone, it becomes an open comedone, seen as a dilated pore.",
+   "A closed comedone that does not open becomes a papule; white blood cells and pus turn it into a pustule, which can open and leave a dilated pore.",
+   "If the papule keeps growing, a foreign body response makes it a nodule or cyst, which does not open or drain and is the deep lesion of cystic acne."
+  ],
+  "cite": "slide 34; T 452-463 10/29; T 463-471 10/29",
+  "notes": "Checked: cite split into the two ranges the site text uses (walk_pp.js)."
+ },
+ {
+  "deck": "pp",
+  "page": 35,
+  "kind": "content",
+  "title": "What makes acne worse",
+  "lines": [
+   "Acne worsens with humidity and sweating, with anything that covers or rubs the skin, with occupational oils and chemicals, and with pore-clogging cosmetics.",
+   "Stress, hormones and some drugs also worsen it.",
+   "If both parents had acne, their child has an 81% likelihood of acne; a high glycemic index diet and dairy may be a factor, but any link to diet is unclear."
+  ],
+  "cite": "slide 35; T 474-496 10/29",
+  "notes": "Checked: diet sentence now also states the slide's wording."
+ },
+ {
+  "deck": "pp",
+  "page": 36,
+  "kind": "content",
+  "title": "Acne factors and drug targets",
+  "lines": [
+   "The figure pairs each acne factor with the drugs that act on it.",
+   "Against P. acnes act benzoyl peroxide, topical or oral antibiotics and isotretinoin; against abnormal keratinization act salicylic acid, benzoyl peroxide, topical retinoids and isotretinoin, helping stuck cells slough off so comedones open.",
+   "Against inflammation act corticosteroids and antibiotics, and against abnormal sebum act antiandrogens and isotretinoin.",
+   "Benzoyl peroxide therefore acts on two factors and isotretinoin on three; estrogens also appear under abnormal sebum."
+  ],
+  "said": "Dr. Smith called this a good slide to orient students on the pathological components of acne and the class of medication used against each (T 509-510 10/29). She said she is not covering estrogen as one of the medications (T 535-536 10/29).",
+  "cite": "slide 36; T 496-512 10/29",
+  "notes": "Estrogen excluded from teaching (walk_pp.js header; T 535-536). The printed abnormal-sebum box also lists topical/oral antibiotics and corticosteroids; the walkthrough names only antiandrogens and isotretinoin there. Checked: said corrected: she said she is 'not covering' estrogen (STYLE.md, reference.js), not that she would not test it."
+ },
+ {
+  "deck": "pp",
+  "page": 37,
+  "kind": "content",
+  "title": "Drug classes for acne",
+  "lines": [
+   "Four drug classes treat acne: keratolytics, antibiotics, nuclear receptor binders and antiandrogens.",
+   "Keratolytics such as salicylic acid and benzoyl peroxide loosen the outer layer of skin, and nuclear receptor binders such as the topical retinoids and isotretinoin change gene activity.",
+   "Antibiotics act on P. acnes and inflammation, and antiandrogens oppose androgen action and lower sebum."
+  ],
+  "cite": "slide 37; T 496-512 10/29",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "pp",
+  "page": 38,
+  "kind": "content",
+  "title": "Sentinel pathology of each disease",
+  "lines": [
+   "Each of the three diseases has one sentinel pathology, the major change that defines it.",
+   "In atopic dermatitis it is skin barrier dysfunction: the outer cells fail to lie flat, leaving gaps for allergens.",
+   "In psoriasis it is keratinocyte hyperproliferation, giving thick plaques with flaking scales.",
+   "In acne it is excess sebum production, driven by androgens, which with the stuck follicle cells forms the comedone."
+  ],
+  "said": "Dr. Smith asked three class polls while this slide was up; for acne she marked keratinocyte hyperproliferation false: \"This is a feature of psoriasis\" (T 573-577 10/29).",
+  "cite": "slide 38; T 513-579 10/29",
+  "notes": "The slide prints only 'Questions?' and that the next lecture covers the pharmacology; the content is from the polls asked while it was up (slide_tables.json note), not printed on the slide. Checked: no change."
+ }
+]
