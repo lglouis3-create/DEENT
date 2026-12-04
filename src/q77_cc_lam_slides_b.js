@@ -18,7 +18,9 @@
    Settled by the 12/02 lecture: rhinitis medicamentosa limit. In her allergic rhinitis part she said "3 days. In literature, you may see 3 to 5 days, but typically
    on the labeling, you'll see 3 days" (T@3357), and in the cold part accepted "3 to 5 days" (T@50203); both numbers are hers: label 3 days, literature 3-5 days.
    LCT-012 (q80) keys the 3-day label limit with 3-5 days named as the literature range. Still open (the transcript stops before them): adult acetaminophen
-   325-650 vs 325-1000 mg; benzonatate in pregnancy; oxymetazoline doses; mg not mL; ibuprofen at 6 months. */
+   325-650 vs 325-1000 mg; benzonatate in pregnancy; oxymetazoline doses; mg not mL; ibuprofen at 6 months.
+   12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: the durations of acute, subacute and chronic cough (T@37466) and the risk factors for a recurrent febrile seizure (T@66521); lowYield: LCS-004, LCS-020 (set at the end of this file).
+   */
 (() => {
 const D = 'Lectures 17–18 (Cough_Cold_Fever.pdf; slides in Lam_CoughColdFever_slides.pdf)';
 const POS = [2, 0, 3, 1, 1, 3, 0, 2, 0, 1, 3, 2, 1, 0, 2, 3];
@@ -206,4 +208,6 @@ mk('LCS-020','lc-fever','goals','epi',['case','exam-style'],'recur-before1',
  ['Her weight of 26.3 pounds at this visit','Weight is used for the dose (slide 101), not as a risk factor (slide 86).']],
  'Recurrence risk: multiple febrile seizures, first febrile seizure under 1 year, family history of epilepsy (slide 86).', 'slides 86, 95, 99')
 );
+// lowYield (12/03): Dr. Lam said these points will not be tested (header).
+for (const q of QUESTIONS) if (['LCS-004', 'LCS-020'].includes(q.id)) q.lowYield = true;
 })();

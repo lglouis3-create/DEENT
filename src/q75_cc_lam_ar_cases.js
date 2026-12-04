@@ -6,7 +6,9 @@
    Left out on purpose: the hypersensitivity delay times on page 2 (type 2 "5-6 days", type 3 "> 1 week", type 4 "within 48 hours to weeks"; not used as a key or a distractor), the famotidine child dose
    (printed "12.5 mg-50 mg or 1 mg/kg"), the dose for a child under 15 kg (not on page 3), and page 10 question 2 (scopolamine counseling: no option matches page 9 exactly; "most common" is not printed).
    2026-12-02: her full slide deck (Lam_AllergicReaction_MotionSickness_slides.pdf slide 41) words that option "Dry mouth and vision changes are the most common side effects";
-   a rebuilt item on it is LAS-007 in q76_cc_lam_slides_a.js, with the EpiPen picture steps (slide 19) and Neffy (slides 18, 21). */
+   a rebuilt item on it is LAS-007 in q76_cc_lam_slides_a.js, with the EpiPen picture steps (slide 19) and Neffy (slides 18, 21).
+   - 12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: anaphylaxis doses other than epinephrine (T@77217); epinephrine products (T@79110); lowYield: LAC-008, LAC-014, LAC-016, LAC-024.
+   */
 
 QUESTIONS.push(
 {id:"LAC-001", skill:"case", prof:'Lam', tier:'new', topic:"la-ah-present", sub:"types", concept:"lac-001-peanut-type1",
@@ -93,7 +95,7 @@ QUESTIONS.push(
  teach:"Every device on slides 4 to 5 goes into the outer (anterolateral) thigh.",
  cite:"Lecture 18 (Lam_AllergicReactions_MotionSickness.pdf) slides 4–6"},
 
-{id:"LAC-008", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"lac-008-auviq-hold",
+{id:"LAC-008", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-couns", sub:"inj", concept:"lac-008-auviq-hold",
  tags:["hard", "case", "counseling", "numbers"], source:'slide',
  stem:"The same patient presses the black end of his Auvi-Q firmly against his outer thigh. How long does he hold it there?",
  options:[
@@ -165,7 +167,7 @@ QUESTIONS.push(
  teach:"In-hospital children: 0.01 mg/kg, maximum 0.3 mg.",
  cite:"Lecture 18 (Lam_AllergicReactions_MotionSickness.pdf) slide 3"},
 
-{id:"LAC-014", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"anti", concept:"lac-014-adult-h1h2-doses",
+{id:"LAC-014", skill:"dose", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-treat", sub:"anti", concept:"lac-014-adult-h1h2-doses",
  tags:["hard", "case", "numbers", "two-facts"], source:'slide',
  stem:"After IM epinephrine, an adult's breathing is normal but widespread hives remain. Which antihistamine regimen is appropriate?",
  options:[
@@ -189,7 +191,7 @@ QUESTIONS.push(
  teach:"The other situation: after IM epinephrine, to reduce the risk of a biphasic reaction.",
  cite:"Lecture 18 (Lam_AllergicReactions_MotionSickness.pdf) slides 3–4"},
 
-{id:"LAC-016", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"steroid", concept:"lac-016-prednisone-mild",
+{id:"LAC-016", skill:"dose", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-treat", sub:"steroid", concept:"lac-016-prednisone-mild",
  tags:["hard", "numbers"], source:'slide',
  stem:"Which corticosteroid dose is used for a mild case of anaphylaxis?",
  options:[
@@ -285,7 +287,7 @@ QUESTIONS.push(
  teach:"Protracted anaphylaxis can persist for days.",
  cite:"Lecture 18 (Lam_AllergicReactions_MotionSickness.pdf) slide 1"},
 
-{id:"LAC-024", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"lac-024-symjepi-guard",
+{id:"LAC-024", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-couns", sub:"inj", concept:"lac-024-symjepi-guard",
  tags:["hard", "case", "counseling"], source:'slide',
  stem:"A patient has injected Symjepi into the outer thigh, held it 2 seconds and massaged the area. What is the last step?",
  options:[

@@ -8,6 +8,13 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-04 (Dr. Lam's 12/03 lecture)
+
+- Dr. Lam's 12/03 lecture: fever, cough medicines, anaphylaxis and motion sickness, with the reasons given in class.
+- Type-in practice for children's acetaminophen and ibuprofen doses in mg and mL, from the child's weight.
+- Points Dr. Lam said will not be tested are marked lower priority.
+- Exam 4 practice papers can now include the typed dose calculations.
+
 ## 2026-12-02 (Dr. Lam's 12/02 lecture and slide decks)
 
 - Dr. Lam's 12/02 lecture: updated allergy algorithm, follow-up, cold and cough.
