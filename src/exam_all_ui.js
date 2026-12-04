@@ -10,7 +10,9 @@
    core's saveExam after every tap, so the clock, the saved paper, a reload, "Submit what I have answered" and the grading are
    the core's. Nothing is graded or explained before the paper is submitted; the page shows no answer. A tap redraws
    only its own question, so the page does not jump. EX.i follows the question last touched, so switching back to
-   one at a time opens there. This file stores the layout choice only; it does not touch progress or history. */
+   one at a time opens there. Calculation, fill-in-the-blank and matching items get their typed controls here too
+   (student audit of 2026-12-04, DEENT-01: on one page they showed the stem only). This file stores the layout
+   choice only; it does not touch progress or history. */
 (function () {
   'use strict';
   const KEY = () => { let ns; try { ns = NS; } catch (e) { ns = (typeof COURSE !== 'undefined' && COURSE.ns) || 'drill'; } return ns + ':examLayout'; };
@@ -52,6 +54,25 @@
       <span class="k">${multi ? (sel ? '☑' : '☐') : LETTERS[n]}</span><span>${esc(q.options[oi].t)}</span></button>`;
     }).join('');
   };
+  /* calculation, fill-in-the-blank and matching items (exam_typed.js draws them one at a time, with ids made for
+     one question on screen): the same controls here, one set per question, no ids. The answer is EX.picks[i] in
+     the same form as exam_typed.js keeps it, so switching layouts, a reload and the grading read the same draft. */
+  const TYPED = q => !!q && (q.type === 'numeric' || q.type === 'blank' || q.type === 'match');
+  const ROWS = new WeakMap();
+  const rowsOf = q => ROWS.get(q) || (ROWS.set(q, shuffle(q.pairs.map((p, k) => k))), ROWS.get(q));
+  const typedHtml = (q, i) => {
+    const p = EX.picks[i];
+    if (q.type === 'numeric')
+      return `<div class="numin"><input type="text" inputmode="decimal" data-exin="1" value="${p === null || p === undefined ? '' : esc(p)}" placeholder="your answer" aria-label="Question ${i + 1}: your answer">${q.units ? `<span class="units">${esc(q.units)}</span>` : ''}</div>
+        <p class="sub">Type the number; the unit may follow it.</p>`;
+    if (q.type === 'blank')
+      return `<div class="numin blankin"><input type="text" data-exin="1" value="${p === null || p === undefined ? '' : esc(blankClip(q, p))}" maxlength="${blankCap(q)}" placeholder="your answer" aria-label="Question ${i + 1}: your answer" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></div>
+        <p class="sub">Type the missing word or words.</p>`;
+    const picks = Array.isArray(p) ? p : q.pairs.map(() => null);
+    return `<table class="reftab matchtab"><thead><tr><th>${esc(q.left || '')}</th><th>${esc(q.right || '')}</th></tr></thead><tbody>${
+      q.pairs.map((pr, r) => `<tr><td>${esc(pr.l)}</td><td><select data-exrow="${r}" aria-label="Question ${i + 1}: match for ${esc(pr.l)}"><option value="">—</option>${
+        rowsOf(q).map(ri => `<option value="${ri}"${picks[r] === ri ? ' selected' : ''}>${esc(q.pairs[ri].r)}</option>`).join('')}</select></td></tr>`).join('')}</tbody></table>`;
+  };
   const cardHtml = (q, i) => {
     const multi = isMulti(q);
     let h = `<section class="exqc" id="exq${i}" data-i="${i}" aria-label="Question ${i + 1} of ${EX.qs.length}">
@@ -60,7 +81,9 @@
       <div class="qbody"><p class="stem">${esc(q.stem)}</p>`;
     if (q.img && IMAGES[q.img]) h += `<img class="qimg" src="${IMAGES[q.img]}" alt="Reaction scheme">`;
     if (q.fg) h += fgShow(q.fg);
-    h += `<div class="exopts">${optHtml(q, i)}</div></div></div></section>`;
+    const typedQ = TYPED(q);
+    h += `<div class="exopts">${typedQ ? '' : optHtml(q, i)}</div>${typedQ ? `<div class="extyped">${typedHtml(q, i)}</div>` : ''}</div></div></section>`;
+    if (typedQ) h = h.replace('<div class="qhead">', `<div class="qhead"><span class="tag">${q.type === 'numeric' ? 'calculation' : q.type === 'blank' ? 'fill in the blank' : 'match each row'}</span>`);
     return h;
   };
   const progText = () => `All questions · ${examAnsweredN()} of ${EX.qs.length} answered`;
@@ -91,6 +114,18 @@
         const d = card.querySelector('.exdone'); if (d) d.hidden = !isDone(i);
         refreshTop();
       });
+    });
+    // typed answers: the same rules as one at a time (exam_typed.js renderExamQ), per question
+    el.querySelectorAll('.exall .exqc .extyped').forEach(box => {
+      const card = box.closest('.exqc'), i = +card.dataset.i, q = EX.qs[i];
+      const after = () => { EX.i = i; saveExam(); const d = card.querySelector('.exdone'); if (d) d.hidden = !isDone(i); refreshTop(); };
+      const inp = box.querySelector('input[data-exin]');
+      if (inp) inp.oninput = () => { if (!EX || !EX.running || !examOwned()) return;
+        EX.picks[i] = inp.value.trim() ? (q.type === 'blank' ? blankClip(q, inp.value) : inp.value) : null; after(); };
+      box.querySelectorAll('select[data-exrow]').forEach(s => s.onchange = () => { if (!EX || !EX.running || !examOwned()) return;
+        const p = Array.isArray(EX.picks[i]) ? EX.picks[i].slice() : q.pairs.map(() => null);
+        p[+s.dataset.exrow] = s.value === '' ? null : +s.value;
+        EX.picks[i] = p.some(x => x !== null) ? p : null; after(); });
     });
     el.querySelectorAll('.exalljump button').forEach(b => b.onclick = () => {
       const c = document.getElementById('exq' + b.dataset.j); if (!c) return;

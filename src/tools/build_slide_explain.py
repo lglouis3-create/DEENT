@@ -11,8 +11,10 @@ SRC = os.path.dirname(HERE)
 ROOT = os.path.dirname(SRC)
 TR = {'11/24': 'DEENT_Lecture_11.24_transcript.txt', '12/01': 'DEENT_Lecture_12.01_transcript.txt',
       '12/02': 'DEENT_Lecture_12.02_transcript.txt', '12/03': 'DEENT_Lecture_12.03_transcript.txt'}
-BAD = [r'\bthis slide\b', r'\bthe slide (?:lists|shows|says)\b', r'\bslide \d+ (?:lists|shows|says)\b',
-       r'\bremember\b', r'\bmake sure\b', r'\bkey takeaway\b', r'!']
+# a sentence that only says where a fact is written ("This slide lists...", "Slide 4 shows...") teaches nothing;
+# "the slide says X; in class she said Y" is allowed, since it records a conflict
+BAD = [r'(?:^|[.;]\s+)(?:this|the) slide (?:lists|shows|says|is)\b',
+       r'(?:^|[.;]\s+)slide \d+ (?:lists|shows|says)\b', r'\bremember\b', r'\bmake sure\b', r'\bkey takeaway\b', r'!']
 
 def main(dirs):
     files = sorted(f for d in dirs for f in glob.glob(os.path.join(d, '*.json')))
@@ -34,7 +36,8 @@ def main(dirs):
             cite = e.get('cite', '')
             if not re.search(r'\bslides?\s+\d', cite): errs.append(f'{where}: cite names no slide: {cite!r}')
             text = ' '.join(lines + [e.get('said', '') or '', e.get('title', '') or ''])
-            for b in BAD:
+            compare = re.search(r'\b(?:said|in class)\b', text, re.I)      # a slide set against the lecture
+            for b in BAD[1:] if compare else BAD:
                 if re.search(b, text, re.I): errs.append(f'{where}: matches {b!r}')
             for off, date in re.findall(r'T@\s?(\d+)(?:\s*[–-]\s*@?\d+)?\s+(\d{1,2}/\d{1,2})', cite + ' ' + (e.get('said') or '')):
                 if date in tlen and tlen[date] is not None and int(off) >= tlen[date]:

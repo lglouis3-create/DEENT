@@ -404,12 +404,16 @@ const DRUGLIST_UI = (() => {
   }
   const activeFilters = () => Object.keys(NOFILTER).filter(k => k === 'q' ? st.q.trim() : st[k]).length;
 
+  /* a chart class as students read it: a doubled "+" made single and an unclosed bracket closed (the chart's own
+     wording stays in the card's note; student audit 2026-12-04, DEENT-09) */
+  const tidyCls = t => { let s = String(t || '').replace(/\+\s*\+/g, '+');
+    const open = (s.match(/\(/g) || []).length - (s.match(/\)/g) || []).length; return open > 0 ? s + ')'.repeat(open) : s; };
   /* the sourced lines of one field of a card */
   function lines(d){
     const rows = [d.tgt, d.tgt2].filter(Boolean).map(id => targets()[id] || {parts: []});
     const all = [].concat(...rows.map(r => r.parts));
     const cls = [];
-    if (d.chartClass) cls.push({t: d.chartClass, by: 'chart', cite: 'Chart p. ' + d.page});
+    if (d.chartClass) cls.push({t: tidyCls(d.chartClass), by: 'chart', cite: 'Chart p. ' + d.page});
     if (!d.chartClass && d.cls === 'tnf') cls.push({t: 'TNF-α inhibitor', by: 'smith', cite: 'PCol 70–74'});
     const use = [];
     if (d.chartUse) use.push({t: d.chartUse, by: 'chart', cite: 'Chart p. ' + (d.pages ? d.pages.join(', ') : d.page)});
@@ -494,7 +498,7 @@ const DRUGLIST_UI = (() => {
     {id: 'acne', t: 'Acne', pages: [3]}, {id: 'pso', t: 'Psoriasis', pages: [4, 5]}, {id: 'ster', t: 'Topical steroids', pages: [6]}];
   if (!CATS) CATS = CATS_DERM;
   const catOf = d => (CATS.find(c => c.dz ? [].concat(d.dz)[0] === c.dz : c.pages.includes(d.page)) || CATS[CATS.length - 1]).id;
-  const classText = d => d.chartClass || DL.CLASSES[d.cls] || '';
+  const classText = d => tidyCls(d.chartClass) || DL.CLASSES[d.cls] || '';
   /* the chemical class as the chart has it where it is aligned, the slide's word where the chart's cell is off */
   function chemText(d){
     const c = DL.CHEM[d.id]; if (!c) return '';
@@ -568,7 +572,7 @@ const DRUGLIST_UI = (() => {
       });
       return withList(L, () => {
         const T = targets(), ov = (DOSE && src === 'eye' && DOSE.OVERLAY[d.id]) || null;
-        const cls = src === 'eye' ? (SHORT_ID[d.id] || SHORT_EYE[d.cls] || classText(d)) : (d.chartClass || DL.CLASSES[d.cls] || '');
+        const cls = src === 'eye' ? (SHORT_ID[d.id] || SHORT_EYE[d.cls] || classText(d)) : (tidyCls(d.chartClass) || DL.CLASSES[d.cls] || '');
         const row = (d.tgt && T[d.tgt] && T[d.tgt].parts.find(p => p.kind === 'tg'));
         const tg = DL.hasTarget(d) && row ? row.t : '';
         const use = src === 'eye' ? (d.chartUse && d.chartUse.length < 70 ? d.chartUse : (DL.DISEASES[d.dz] || '')) : useText(d);
@@ -1173,7 +1177,9 @@ const DRUGLIST_UI = (() => {
   function progBlock(d){
     const F = factsOf(d), v = visitOf(d), vis = Object.entries(v);
     const visit = vis.length ? `<p class="dlvisit"><b>This visit (not saved):</b> ${vis.map(([f, e]) => `${esc(SFIELD[f] || f)}: ${RATE_NAME[e.rating]} (${e.form === 'mc' ? 'multiple choice' : 'recall'})`).join(' · ')}</p>` : '';
-    if (!F.length) return `<div class="dlprog"><p class="dlprogh">Your answers: no practice question covers this drug's facts yet.</p>${visit}</div>`;
+    // the eye and Exam 4 lists have no fact-to-question map (drugfacts.js covers the skin chart): say that, not that
+    // no question exists, since the card still offers its related questions below (student audit 2026-12-04, DEENT-02)
+    if (!F.length) return `<div class="dlprog"><p class="dlprogh">${!DF ? 'Your answers: progress per fact is not mapped for this list yet. The related practice questions are below.' : 'Your answers: no practice question covers this drug\'s facts yet.'}</p>${visit}</div>`;
     const pr = F.filter(x => x.s.n).length, wk = F.filter(x => x.weak);
     const chips = F.map(x => `<li class="s-${SCLS[x.s.label]}${x.due ? ' s-due' : ''}"><b>${esc(x.label)}</b>: ${esc(x.s.label)}${x.due ? ' · Due for review' : ''}${x.s.n ? ` (${x.s.right}/${x.s.n})` : ''}</li>`).join('');
     const rows = F.map(x => `<tr><th scope="row">${esc(x.label)}</th><td>${esc(x.s.label)}${x.due ? '; due for review' : ''}<br>${x.s.n ? `${x.s.n} answer${x.s.n === 1 ? '' : 's'}, ${x.s.right} right · recognition (multiple choice) · last ${when(x.s.last)}` : 'no answer yet'}</td>

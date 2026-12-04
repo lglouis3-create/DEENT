@@ -8,6 +8,18 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-04 (night: slide explanations, exam fixes)
+
+- The slide viewer now explains each slide under its picture: what it teaches, why, and what the professor said in class.
+- Exam 4 decks of Dr. Smith, Dr. Lam and Dr. Sikazwe (pages 37-72) have an explanation for every teaching slide.
+- Under any slide, buttons open the Guides sections that explain it.
+- Exam sim, all on one page: fill-in-the-blank, calculation and matching questions can now be answered.
+- A missed Exam 4 question now links to its topic's page in the Guides.
+- Exam 4 drug cards say per-fact progress is not mapped yet, instead of saying no question covers the drug.
+- The Atlas note on hidden hydrogens now gives the four-bond rule, which also covers double bonds and rings.
+- The professor filter reads "All professors" instead of "Both".
+- A drug list class with a doubled "+" and an unclosed bracket now reads correctly in the quiz.
+
 ## 2026-12-04 (night: topic page buttons)
 
 - The "On this page" buttons inside a topic page's reading now jump to their part of the page.

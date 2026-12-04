@@ -1,0 +1,662 @@
+[
+ {
+  "deck": "lcf",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Lam, course number."
+ },
+ {
+  "deck": "lcf",
+  "page": 2,
+  "kind": "content",
+  "title": "Collect objectives",
+  "lines": [
+   "The first objective asks for the pathophysiology of the common cold, cough and fever: how the virus enters the nose and why the body's response produces the symptoms.",
+   "The second asks the student to pick out, from a patient case, the risk factors for a cold and the possible causes of a fever.",
+   "The third asks the student to describe the signs and symptoms a patient with each condition presents with."
+  ],
+  "cite": "slide 2; handout p. 1; T@23602 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 3,
+  "kind": "content",
+  "title": "Assess objectives",
+  "lines": [
+   "The first objective asks the student to use the patient's symptoms and their timing to tell a common cold apart from allergic rhinitis, influenza and COVID.",
+   "The second asks whether the patient can be treated with self-care or must be referred, using the exclusion criteria.",
+   "The others ask for the treatment goals of a cold and a check of each medication for appropriateness, effectiveness, safety and adherence, including contraindications, allergies, adverse reactions and interactions."
+  ],
+  "cite": "slide 3; handout p. 1; T@23602 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 4,
+  "kind": "content",
+  "title": "Plan objectives",
+  "lines": [
+   "The plan objectives ask for nondrug measures for cold, cough and fever, matched to the symptom that bothers the patient most.",
+   "They also ask for an initial drug regimen with brand and generic names, drug class, route, frequency, duration and adverse reactions.",
+   "The last objective asks for a plan that solves a medication-related problem, such as a drug the patient's other conditions rule out."
+  ],
+  "cite": "slide 4; handout p. 1"
+ },
+ {
+  "deck": "lcf",
+  "page": 5,
+  "kind": "content",
+  "title": "Implement and follow-up objectives",
+  "lines": [
+   "The implement objective asks for counseling points: what the drug is for, how to take it, and what to watch for efficacy and safety.",
+   "The follow-up objective asks for a monitoring plan that states how often and by when the patient should be checked again."
+  ],
+  "cite": "slide 5; handout p. 1; T@23602 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 6,
+  "kind": "skip",
+  "title": "Collect section divider",
+  "lines": [],
+  "cite": "slide 6",
+  "notes": "Section divider: pharmacist patient care process pie chart with the Collect topics (pathophysiology, risk factors, clinical presentation)."
+ },
+ {
+  "deck": "lcf",
+  "page": 7,
+  "kind": "content",
+  "title": "Common cold: cause and spread",
+  "lines": [
+   "More than 200 viruses can cause a cold; the handout names rhinovirus, adenovirus, parainfluenza and coronaviruses.",
+   "The virus spreads through airborne droplets or by self-inoculation, when a person touches a contaminated surface and then the nasal mucosa or conjunctiva.",
+   "The infection stays in the upper respiratory tract: the nose, pharynx, nasopharynx and sinuses, not the trachea and lungs shown below the larynx.",
+   "Because so many viruses cause a cold, the specific virus is not identified, and an antibiotic does nothing against it."
+  ],
+  "said": "Dr. Lam asked why antibiotics are not given for a cold and answered that a virus causes it, so the virus has to clear on its own while the symptoms are treated (T@24164 12/02).",
+  "cite": "slide 7; handout p. 2; T@24164, T@41973 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 8,
+  "kind": "content",
+  "title": "Pathophysiology of a cold",
+  "lines": [
+   "The virus attaches to the nasal epithelium, replicates inside the cells and damages them, and the infection spreads to neighboring cells.",
+   "Damaged cells release distress signals that activate inflammatory mediators (histamine, bradykinin, interleukins, prostaglandins), which dilate blood vessels, make them leak and increase mucus secretion.",
+   "That leakage and mucus are the runny nose and congestion: the symptoms are the body's response to the virus, not damage caused directly by the drug-treatable virus.",
+   "IgA and IgG antibodies and interferon then neutralize the virus and the epithelium regenerates; the figure shows the fluid becoming purulent from bacterial commensals as the infection ends."
+  ],
+  "said": "Dr. Lam said the main point is that the virus attaches in the nasal passage and the body releases inflammatory mediators to remove it, so the symptoms are the body fighting the virus (T@24988 12/02).",
+  "cite": "slide 8; handout p. 2; T@24988 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 9,
+  "kind": "content",
+  "title": "Risk factors for a cold",
+  "lines": [
+   "Crowded environments with high population density raise exposure, which is why schools and classrooms carry risk.",
+   "Allergic disorders of the nose or pharynx, such as allergic rhinitis, affect the same tissues the cold virus infects.",
+   "A limited social network raises risk because it restricts exposure to different pathogens, so the immune system has met fewer of them.",
+   "A weakened immune system raises risk: smoking, a sedentary lifestyle, chronic psychological stress (>1 month) and sleep deprivation (poor quality sleep, <7 hours per night)."
+  ],
+  "said": "Dr. Lam gave stress, too little sleep and sitting for long periods while studying as the lifestyle reasons students get sick (T@26313 12/02).",
+  "cite": "slide 9; handout p. 3; T@25285, T@25617, T@26313 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 10,
+  "kind": "content",
+  "title": "Common cold timeline",
+  "lines": [
+   "Day 1 is inoculation and the incubation stage has no symptoms, yet the person is contagious from within 24 hours of infection until symptoms resolve.",
+   "At days 2-3 viral concentrations peak and symptoms begin with a sore throat, then nasal symptoms (sneezing, rhinorrhea).",
+   "From days 3-4 immune cells release inflammatory mediators; symptoms peak and decline, a cough may begin to clear damaged epithelial cells, and nasal secretions may turn yellow/green and then clear.",
+   "From days 7-10 antibodies neutralize the virus and symptoms resolve, but cough lasts longest: a post-infectious cough can continue up to 8 weeks while the airway epithelium heals."
+  ],
+  "said": "Dr. Lam said a cold is hard to stop because people spread it in the first two days, before they have symptoms (T@27206 12/02).",
+  "cite": "slide 10; handout p. 3; T@27017, T@27206, T@28745, T@28924 12/02",
+  "notes": "Dr. Lam said 1 to 2 days without symptoms and resolution around 10 to 14 days (T@27017 12/02); the slide shows Day 1 incubation and Day 10+ recovery. She also said 4 to 7 days for decline, while the slide puts Stage 3 at days 3-4 to 7-10."
+ },
+ {
+  "deck": "lcf",
+  "page": 11,
+  "kind": "content",
+  "title": "Classification of cough",
+  "lines": [
+   "Cough is classified by duration: acute (<3 weeks), subacute (3-8 weeks) and chronic (>8 weeks), and the most likely cause changes with each.",
+   "An acute cough is most often a viral upper respiratory tract infection.",
+   "A subacute cough is often post-infectious (11-25% of patients) from inflammation and impaired mucus clearance, and it needs no antibiotic unless bacterial sinusitis (symptoms >10 days, worsening after improvement, fever >101F) or whooping cough is suspected.",
+   "A chronic cough is most often from smoking, post-nasal drip, asthma or GERD; ACE inhibitors (lisinopril, ramipril, benazepril) can cause it, and weight loss with hemoptysis, chronic mucus in a smoker, or dyspnea with edema point to serious disease."
+  ],
+  "said": "Dr. Lam said a post-infectious cough usually needs no antibiotic or treatment, only time for the body to recover (T@29457 12/02).",
+  "cite": "slide 11; handout p. 4; T@29457, T@29799 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 12,
+  "kind": "skip",
+  "title": "Assess section divider",
+  "lines": [],
+  "cite": "slide 12",
+  "notes": "Section divider: pie chart listing differential diagnosis, exclusions for self-care, treatment goals, medication-related problems."
+ },
+ {
+  "deck": "lcf",
+  "page": 13,
+  "kind": "content",
+  "title": "Cold vs allergy vs flu vs COVID",
+  "lines": [
+   "Onset separates the conditions first: a cold and COVID-19 begin gradually, while allergic rhinitis and influenza begin abruptly.",
+   "A cold usually starts with a sore throat, then rhinorrhea and sneezing; sneezing is ++ in a cold and allergic rhinitis but absent in influenza and COVID-19.",
+   "Muscle aches and tiredness are ++ in influenza and COVID-19 but only +/- in a cold, and fever in a cold is at most low grade (handout: oral temp <100.4 F, mainly children, usually resolves in 2-3 days).",
+   "Itchy eyes are ++ only in allergic rhinitis, and its cough comes from post-nasal drip.",
+   "COVID-19 cough is usually dry, and shortness of breath is ++ in influenza and COVID-19 but absent in a cold."
+  ],
+  "said": "Dr. Lam stressed that the key features of a cold are its gradual course and a sore throat as the first symptom (T@30121, T@30382 12/02). She said COVID symptoms have changed as the virus mutated, and loss of taste or smell may occur (T@30854, T@31440 12/02).",
+  "cite": "slide 13; handout p. 4-5; T@30121, T@30382, T@30854, T@31440 12/02",
+  "notes": "The COVID-19 cells for fever and for new loss of taste or smell are blank on the slide and the handout; Dr. Lam said COVID may cause loss of taste or smell (T@31440 12/02). In speech she called allergic rhinitis 'allergic conjunctivitis' when contrasting abrupt onset (T@30121 12/02)."
+ },
+ {
+  "deck": "lcf",
+  "page": 14,
+  "kind": "content",
+  "title": "Practice question 1",
+  "lines": [
+   "The patient's symptoms began with a sore throat and then progressed to rhinorrhea, sneezing, a productive cough and nasal congestion.",
+   "A sore throat as the first symptom and a gradual progression fit a common cold.",
+   "Allergic rhinitis and influenza begin abruptly, and sneezing is not a feature of influenza or COVID-19, so the gradual course with sneezing points to the cold."
+  ],
+  "said": "When Dr. Lam asked the class, the answer given was a common cold because the course was gradual and started with the sore throat (T@32451 12/02).",
+  "cite": "slide 14; handout p. 5; T@32451 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 15,
+  "kind": "content",
+  "title": "Poll: practice question 1",
+  "lines": [
+   "The keyed answer is the common cold: a gradual course that starts with a sore throat and adds sneezing, rhinorrhea and cough.",
+   "Influenza and allergic rhinitis are abrupt in onset, and COVID-19 and influenza do not cause sneezing."
+  ],
+  "cite": "slide 15; T@32451 12/02",
+  "notes": "The poll image shows COVID-19 at 100% with the caption 'Start the presentation to see live content'; it is a placeholder display, not the class result. Dr. Lam keyed common cold (T@32451 12/02)."
+ },
+ {
+  "deck": "lcf",
+  "page": 16,
+  "kind": "content",
+  "title": "Cold: exclusions for self-care",
+  "lines": [
+   "Difficulty breathing, shortness of breath or chest pain can come from the lungs, the heart or the esophagus, which a pharmacist cannot manage in a community setting, so the patient is referred.",
+   "Chronic cardiopulmonary disease (asthma, COPD, HF) is excluded because the condition can change both the symptoms and which treatments the patient can use.",
+   "The age extremes (infants under 3 months, frail or elderly patients) and HIV or chronic immunosuppressant therapy such as oral steroids are referred; in immunosuppression the patient may not mount an immune response.",
+   "A temperature >100.4F (oral), worsening or new symptoms during self-treatment, and hypersensitivity to the recommended OTC drugs also exclude self-care."
+  ],
+  "said": "Dr. Lam said there are two sets of exclusion criteria to memorize, one for the cold and one for cough (T@32686 12/02).",
+  "cite": "slide 16; handout p. 5; T@32868, T@33298, T@33757, T@33898, T@34168 12/02",
+  "notes": "The slide prints 'Infants < 3 months old' with an underline that reads as ≤; the handout prints '< 3 months'. The fever bullet ends '>100' with no duration; the cough slide and Dr. Lam give >100F for >3 days (T@34168 12/02)."
+ },
+ {
+  "deck": "lcf",
+  "page": 17,
+  "kind": "content",
+  "title": "Cough: exclusions for self-care",
+  "lines": [
+   "Signs that the lungs or oxygenation are involved exclude self-care: difficulty breathing, dyspnea, cyanosis or hemoptysis.",
+   "A cough that worsens after 3-5 days or does not subside after 2-3 weeks no longer fits a self-limited cold.",
+   "A temperature >100.4F (oral) is a risk factor for community-acquired pneumonia, and >100F for >3 days is referred because fever with a viral upper respiratory infection usually resolves in 2-3 days (handout).",
+   "Specific cough patterns point to other diseases: a barking cough with inspiratory stridor (croup), coughing spells ending in a 'whooping' sound, possible tuberculosis, and a sudden cough without fever or upper respiratory symptoms (aspiration pneumonia, handout).",
+   "Children < 4 years old are excluded because OTC cough medications are not indicated for them, and chronic illness, HIV, risk factors for HIV or immunosuppressant therapy also require a provider."
+  ],
+  "said": "Dr. Lam said these are conditions a pharmacist cannot treat, or patients too sick for community care, and that coughing so severe that the patient cannot get enough oxygen needs a medical provider (T@34561 12/02).",
+  "cite": "slide 17; handout p. 6; T@34561 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 18,
+  "kind": "content",
+  "title": "Treatment goals",
+  "lines": [
+   "The drugs do not eliminate the virus; their goal is to reduce bothersome symptoms and the number and severity of coughing episodes.",
+   "The second goal is prevention: preventing transmission and preventing complications (sinusitis, middle ear infections, bronchitis, pneumonia, asthma or COPD exacerbation).",
+   "Every treatment choice therefore follows the symptom the patient finds most problematic."
+  ],
+  "cite": "slide 18; handout p. 6; T@35273 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 19,
+  "kind": "skip",
+  "title": "Plan section divider",
+  "lines": [],
+  "cite": "slide 19",
+  "notes": "Section divider: pie chart listing nondrug therapy, drug therapy (names, class, dosing, ADRs), initial regimen and medication-related problems."
+ },
+ {
+  "deck": "lcf",
+  "page": 20,
+  "kind": "content",
+  "title": "Nondrug care: congestion and rhinorrhea",
+  "lines": [
+   "Rest and hydration are the nondrug measures for every cold symptom.",
+   "Saline-lubricant nasal sprays add moisture that breaks up the mucus in the nose.",
+   "An upright position, or sleeping propped on pillows, lets the nose drain, which helps patients who cannot breathe when lying down at night.",
+   "A nasal aspirator removes mucus when it interferes with sleeping or eating, mainly in children who cannot blow their nose."
+  ],
+  "cite": "slide 20; handout p. 6-7; T@35986, T@36249, T@36722, T@36906 12/02",
+  "notes": "'Upright position for nasal drainage' appears twice on the slide; the handout's rhinorrhea list adds non-medicated hard candy/lozenges."
+ },
+ {
+  "deck": "lcf",
+  "page": 21,
+  "kind": "content",
+  "title": "Nondrug care: nasal congestion only",
+  "lines": [
+   "Steamy showers add moisture to the nose, which loosens mucus and promotes sinus drainage; they help congestion but not a runny nose.",
+   "Nasal strips lift the nares and open the nasal passages.",
+   "Aromatic oils (camphor, menthol, eucalyptus), as in Vicks products, relieve congestion but are used only in children 2 years and older because too much menthol and camphor is a risk in young children."
+  ],
+  "said": "Dr. Lam said aromatherapy is for children 2 and up, recalling Dr. Smith's warning about blood dyscrasia from too much menthol and camphor in children (T@38491 12/02).",
+  "cite": "slide 21; handout p. 6-7; T@38016, T@38135, T@38491, T@38548 12/02",
+  "notes": "Handout says aromatic oils for 'Children > 2 years'; Dr. Lam said '2 and up' (T@38491 12/02)."
+ },
+ {
+  "deck": "lcf",
+  "page": 22,
+  "kind": "content",
+  "title": "Nondrug care: cough and pharyngitis",
+  "lines": [
+   "Humidifiers and vaporizers increase the moisture in inspired air and soothe irritated airways; cool mist is preferred because fewer bacteria grow at cooler temperatures, and the device has to be cleaned.",
+   "Non-medicated hard candy or lozenges (without menthol or eucalyptus) stimulate saliva, which decreases throat irritation.",
+   "Honey suppresses cough and is just as effective as dextromethorphan in children (handout), but it is avoided under 1 year because of infant botulism: honey carries botulism spores that infants cannot yet clear."
+  ],
+  "said": "Dr. Lam said honey has been superior to some OTC medications for children's cough and laryngitis (T@40263 12/02).",
+  "cite": "slide 22; handout p. 7; T@39300, T@39355, T@39606, T@39837, T@40263 12/02",
+  "notes": "Slide prints 'Non-mediated'; it means non-medicated. Handout says honey is 'just as effective as dextromethorphan'; Dr. Lam said honey was superior (T@40263 12/02; also T@20199 12/03)."
+ },
+ {
+  "deck": "lcf",
+  "page": 23,
+  "kind": "content",
+  "title": "Nondrug care: sore throat",
+  "lines": [
+   "A sore throat is soothed by adding moisture and coating the throat: non-medicated hard candy or lozenges, tea with lemon, chicken soup and broth, and honey.",
+   "A salt gargle uses 1/2-1 teaspoon of salt per 8 oz of water.",
+   "Honey is still avoided in children under 1 year because of infant botulism."
+  ],
+  "cite": "slide 23; handout p. 7; T@40663 12/02",
+  "notes": "Dr. Lam said '12 to 12 to 1 teaspoon' in the transcript (T@40663 12/02), a transcription of the handout's 1/2-1 teaspoon."
+ },
+ {
+  "deck": "lcf",
+  "page": 24,
+  "kind": "content",
+  "title": "Nondrug care: myalgia",
+  "lines": [
+   "Myalgia is most associated with influenza and sometimes COVID, not the common cold.",
+   "Rest, hydration and a hot shower or bath are the nondrug measures for muscle pain."
+  ],
+  "cite": "slide 24; handout p. 7; T@41114 12/02",
+  "notes": "No reason given in the sources for why a hot shower or bath relieves myalgia."
+ },
+ {
+  "deck": "lcf",
+  "page": 25,
+  "kind": "content",
+  "title": "Treating upper respiratory symptoms",
+  "lines": [
+   "There is no cure for the common cold, and antibiotics are ineffective because a virus causes it; unnecessary antibiotics also add to resistance.",
+   "OTC medications are adjunctive: they treat symptoms and do not shorten the infection.",
+   "The drug is chosen for the symptom the patient reports as most problematic.",
+   "Combination products are avoided because symptoms appear, peak and resolve at different times, so a product that treats all of them exposes the patient to drugs for symptoms already gone."
+  ],
+  "said": "Dr. Lam said one goal of a pharmacist is to reduce exposure to medication that is not necessary, which is why combination products are avoided (T@42257 12/02).",
+  "cite": "slide 25; handout p. 8; T@41551, T@42257, T@42901 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 26,
+  "kind": "content",
+  "title": "OTC choice: congestion or rhinorrhea",
+  "lines": [
+   "For nasal congestion or rhinorrhea the options are a decongestant, oral or intranasal, or a topical antitussive (vapor rubs).",
+   "If the patient cannot sleep, an intranasal decongestant or a nighttime antihistamine or alcohol-containing product is chosen.",
+   "First-generation antihistamines and PM products help sleep because they sedate, and alcohol is a common ingredient in PM products."
+  ],
+  "said": "Dr. Lam said the guideline gives no first, second or third choice; the pharmacist picks the safest option for the patient (T@43164 12/02). She stated she was not advising patients to drink alcohol to sleep (T@44867 12/02).",
+  "cite": "slide 26; handout p. 8; T@43164, T@43705, T@44867 12/02",
+  "notes": "Slide prints 'Compliant of sleeplessness'; it means complaint."
+ },
+ {
+  "deck": "lcf",
+  "page": 27,
+  "kind": "content",
+  "title": "OTC choice: sore throat",
+  "lines": [
+   "For a sore throat or pharyngitis the options are local anesthetic sprays or medicated lozenges, such as cough drops with menthol or eucalyptus.",
+   "If the sore throat keeps the patient awake, an intranasal decongestant or a nighttime antihistamine or alcohol-containing product is added."
+  ],
+  "cite": "slide 27; handout p. 8; T@44335 12/02",
+  "notes": "No reason given in the sources for why an intranasal decongestant helps sleep in a patient whose main symptom is sore throat."
+ },
+ {
+  "deck": "lcf",
+  "page": 28,
+  "kind": "content",
+  "title": "OTC choice: cough and myalgia",
+  "lines": [
+   "For cough the options are an oral decongestant with a first-generation antihistamine, or a topical antitussive.",
+   "The decongestant and antihistamine treat cough because the cough comes from post-nasal drip, as in allergic rhinitis.",
+   "For myalgia the option is a systemic analgesic: acetaminophen (Tylenol) or an NSAID."
+  ],
+  "cite": "slide 28; handout p. 8; T@45416, T@45733 12/02",
+  "notes": "The slide says 'combination' for decongestant plus first-generation antihistamine, while slide 25 says to avoid combination products; the sources do not reconcile the two."
+ },
+ {
+  "deck": "lcf",
+  "page": 29,
+  "kind": "content",
+  "title": "OTC labeling for pediatrics",
+  "lines": [
+   "Manufacturers voluntarily changed cough and cold labels to 'do not use' in children younger than 4 years, and the FDA does not recommend these products under 4.",
+   "The reasons in the handout are minimal benefit in this age group, a lack of supporting data, and a higher risk of overdose because the dose depends on weight.",
+   "A pharmacist can still look up a dose and explain how to give it, for example when the pediatrician approves, which requires an accurate weight and counseling against using several products at once."
+  ],
+  "cite": "slide 29; handout p. 8-9; T@46631, T@46918 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 30,
+  "kind": "content",
+  "title": "Pseudoephedrine (oral decongestant)",
+  "lines": [
+   "Pseudoephedrine (Sudafed) is an adrenergic (A1) agonist used for nasal and sinus congestion and for cough from post-nasal drip; the handout dose is 60 mg PO every 4-6 hours.",
+   "It is kept behind the counter because it can be used to produce methamphetamine, so purchases are limited to 3.6 grams daily and 9 grams per month.",
+   "Use is short term (max 5 days) to prevent rhinitis medicamentosa (rebound congestion).",
+   "Vasoconstriction causes its cardiovascular stimulation (increased BP and HR, palpitations), and CNS stimulation causes restlessness, insomnia, anxiety and tremors, so it is taken in the morning."
+  ],
+  "said": "Dr. Lam said pseudoephedrine works quickly, with benefit in 1 or 2 hours, and that the 3.6 g daily and 9 g monthly limits are needed for the law exam (T@80958 12/01).",
+  "cite": "slide 30; handout p. 9; T@47657, T@47841, T@47969, T@48083 12/02; T@80958 12/01",
+  "notes": "Slide says max 5 days; handout says short-term use 3-5 days and counsel to limit to 3-5 days for RM."
+ },
+ {
+  "deck": "lcf",
+  "page": 31,
+  "kind": "content",
+  "title": "Pseudoephedrine: drug interactions",
+  "lines": [
+   "Ergot derivatives combined with pseudoephedrine raise the risk of hypertension and vasoconstriction, because both constrict blood vessels.",
+   "MAOIs combined with pseudoephedrine raise the risk of hypertension.",
+   "Both combinations are avoided, and an MAOI is discontinued 2 weeks before pseudoephedrine is used."
+  ],
+  "said": "Dr. Lam said MAOIs are an old class of antidepressants that few patients take today (T@48324 12/02).",
+  "cite": "slide 31; handout p. 9; T@48324 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 32,
+  "kind": "content",
+  "title": "Pseudoephedrine: disease interactions",
+  "lines": [
+   "Oral decongestants cause vasoconstriction, so they worsen uncontrolled hypertension (>140/90).",
+   "In coronary or ischemic heart disease the vessels are already narrow, and further narrowing can cut off blood to the heart.",
+   "Diabetes mellitus: pseudoephedrine raises blood pressure and blood sugar; hyperthyroidism: it raises an already high blood pressure; glaucoma: it raises intraocular pressure.",
+   "In BPH it constricts the urethra further and decreases urine outflow.",
+   "In all of these it is used with caution, and an intranasal decongestant, with minimal systemic absorption, is the alternative."
+  ],
+  "said": "Dr. Lam quizzed the class on the reason for each condition and said a student who can explain the rationale knows the material (T@48581 12/02).",
+  "cite": "slide 32; handout p. 9; T@83284, T@83711, T@83870, T@84041, T@84219, T@84341, T@84514 12/01; T@48581, T@49074 12/02"
+ },
+ {
+  "deck": "lcf",
+  "page": 33,
+  "kind": "content",
+  "title": "Pseudoephedrine: special populations",
+  "lines": [
+   "Children and elderly patients are more prone to its side effects, so it is used with caution.",
+   "It must be avoided in the 1st trimester of pregnancy because vasoconstriction cuts blood flow to the growing fetus.",
+   "In breastfeeding it decreases milk supply, which increased hydration may offset; it passes into breast milk in small amounts, and the infant may show agitation or irritability."
+  ],
+  "cite": "slide 33; handout p. 9; T@49452, T@49643, T@49782, T@49934 12/02; T@85065 12/01",
+  "notes": "No reason given in the sources for why children and the elderly are more prone to side effects."
+ },
+ {
+  "deck": "lcf",
+  "page": 34,
+  "kind": "content",
+  "title": "Intranasal decongestants",
+  "lines": [
+   "Oxymetazoline (Afrin) and phenylephrine are applied in the nose for nasal and sinus congestion; the handout dose of oxymetazoline 0.05% is 2-3 drops in each nostril, max 2 doses/24 hours.",
+   "Onset is 5-10 minutes, faster than oral pseudoephedrine, and the effect lasts 6-12 hours.",
+   "Treatment is short because longer use causes rhinitis medicamentosa (rebound congestion).",
+   "Local effects are stinging, burning and dryness, partly from trauma by the tip of the device, so the spray is aimed away from the septum and not pushed far into the nose."
+  ],
+  "cite": "slide 34; handout p. 10; T@81953, T@82164, T@82697 12/01; T@50175 12/02",
+  "notes": "Duration of treatment: slide 35 says limit to 3 days; handout says 3-5 days; Dr. Lam said labeling gives 3 to 5 days but most literature says 3 days max (T@82164 12/01), and on 12/02 accepted '3 to 5 days' (T@50175 12/02)."
+ },
+ {
+  "deck": "lcf",
+  "page": 35,
+  "kind": "content",
+  "title": "Rhinitis medicamentosa",
+  "lines": [
+   "Rhinitis medicamentosa is rebound congestion from a decongestant; its mechanism is unknown, but it is related to the duration of use.",
+   "Use is therefore limited to 3 days.",
+   "A patient who develops it is managed by slowly withdrawing the decongestant and switching to nasal saline."
+  ],
+  "said": "Dr. Lam said labeling allows 3 to 5 days but most literature gives a 3-day maximum (T@82164 12/01).",
+  "cite": "slide 35; handout p. 9-10; T@82164 12/01",
+  "notes": "Slide says limit to 3 days; handout says counsel to limit to 3-5 days. No reason given in the sources for why slow withdrawal and saline resolve it."
+ },
+ {
+  "deck": "lcf",
+  "page": 36,
+  "kind": "content",
+  "title": "Intranasal decongestants: special populations",
+  "lines": [
+   "Intranasal decongestants have minimal systemic absorption, so they are generally safe in the elderly, in pregnancy and in breastfeeding.",
+   "In pregnancy oxymetazoline is the preferred agent, used within normal doses.",
+   "They are used in children 6 years and older."
+  ],
+  "said": "Dr. Lam stressed that oxymetazoline is the preferred agent for pregnant women (T@50606 12/02).",
+  "cite": "slide 36; handout p. 10; T@85205 12/01; T@50606 12/02",
+  "notes": "Slide prints '≥ 6 years'; handout prints 'Children > 6 years'. No reason given in the sources for the age cutoff."
+ },
+ {
+  "deck": "lcf",
+  "page": 37,
+  "kind": "content",
+  "title": "First-generation antihistamines",
+  "lines": [
+   "First-generation antihistamines (diphenhydramine, brompheniramine, chlorpheniramine, clemastine) treat an acute cough that comes from rhinorrhea and post-nasal drip; the handout gives diphenhydramine 25-50 mg every 4-6 hours (max 300 mg/day).",
+   "Anticholinergic effects are common: dry mouth, dry eyes, dizziness and urinary retention.",
+   "CNS depression (sedation) is common and raises the risk of falls in older adults; cardiovascular effects are not frequent.",
+   "A first-generation agent is acceptable for a cold, unlike long-term allergic rhinitis, because a cold lasts about 2 weeks, so exposure to the side effects is short, and the sedation helps the patient rest."
+  ],
+  "said": "Dr. Lam said the choice between generations is a balance of benefit and safety: short exposure in a cold, and sedation that supports rest, which is why OTC PM products contain a first-generation antihistamine (T@9147, T@9367 12/03).",
+  "cite": "slide 37; handout p. 10; T@51045, T@51197, T@51595, T@51853 12/02; T@8008, T@8649, T@9147 12/03",
+  "notes": "Slide says brompheniramine is in combination products only; handout says brompheniramine and clemastine are usually in combination products."
+ },
+ {
+  "deck": "lcf",
+  "page": 38,
+  "kind": "content",
+  "title": "First-generation antihistamines: interactions",
+  "lines": [
+   "Other anticholinergics add to the anticholinergic effects, and CNS depressants (alcohol, opiates, sedatives) add to the sedation, so both combinations are avoided.",
+   "Chlorpheniramine decreases phenytoin elimination, so the combination is monitored or avoided.",
+   "Narrow-angle glaucoma (raised intraocular pressure) and symptomatic BPH (worse urinary symptoms, from urinary retention) are contraindications."
+  ],
+  "cite": "slide 38; handout p. 10-11; T@51595 12/02",
+  "notes": "No reason given in the sources for how antihistamines raise intraocular pressure or how chlorpheniramine reduces phenytoin elimination. The 12/02 transcript ends as Dr. Lam begins this slide."
+ },
+ {
+  "deck": "lcf",
+  "page": 39,
+  "kind": "content",
+  "title": "First-generation antihistamines: special populations",
+  "lines": [
+   "Children ≥6 years use a weight-based dose; from 2 to <6 years they are used with caution because they can cause paradoxical excitation instead of sedation; under 2 years they are avoided because of serious and life-threatening adverse events.",
+   "Elderly patients avoid them because the anticholinergic effects increase confusion and the risk of falls.",
+   "In pregnancy they are not recommended, although chlorpheniramine, diphenhydramine and clemastine are listed as safe.",
+   "In breastfeeding they are technically contraindicated because they pass into breast milk; chlorpheniramine, which is short acting, is acceptable if needed, ideally at bedtime after the last feeding."
+  ],
+  "said": "Dr. Smith described paradoxical excitation: a dose given to make a young child sleep can instead make the child excited (T@33680 11/24).",
+  "cite": "slide 39; handout p. 11; T@33680 11/24",
+  "notes": "Slide says the three agents 'are safe in pregnant women'; handout says they 'may be safe'."
+ },
+ {
+  "deck": "lcf",
+  "page": 40,
+  "kind": "content",
+  "title": "Case: elderly man with a cold",
+  "lines": [
+   "The patient's most problematic symptoms are nasal congestion and rhinorrhea, so the options are a decongestant (oral or intranasal) or a topical antitussive.",
+   "Uncontrolled hypertension (153/98) and uncontrolled BPH rule out oral pseudoephedrine, because its vasoconstriction raises blood pressure and constricts the urethra.",
+   "Diphenhydramine and chlorpheniramine are poor choices because first-generation antihistamines are avoided in elderly patients and worsen BPH.",
+   "Intranasal oxymetazoline acts locally with minimal systemic absorption, so it treats the congestion without those risks."
+  ],
+  "cite": "slide 40; handout p. 11; T@11111, T@11192 12/03; T@84514 12/01",
+  "notes": "Handout lists the history as 'BPH'; the slide says 'uncontrolled BPH'."
+ },
+ {
+  "deck": "lcf",
+  "page": 41,
+  "kind": "content",
+  "title": "Poll: case answer",
+  "lines": [
+   "The keyed answer is intranasal oxymetazoline.",
+   "Pseudoephedrine is ruled out by the uncontrolled hypertension and BPH, and diphenhydramine and chlorpheniramine by the patient's age and BPH."
+  ],
+  "cite": "slide 41; T@11449 12/03",
+  "notes": "Poll image shows 0% for every option (placeholder display). Dr. Lam keyed option one, intranasal oxymetazoline (T@11449 12/03)."
+ },
+ {
+  "deck": "lcf",
+  "page": 42,
+  "kind": "content",
+  "title": "Topical analgesics for sore throat",
+  "lines": [
+   "Benzocaine (Cepacol) and phenol (Chloraseptic) are local anesthetics that give temporary relief of a sore throat as lozenges, sprays or mouthwash.",
+   "Benzocaine is avoided in patients with hypersensitivity to other anesthetics such as lidocaine.",
+   "Because they numb the mouth and tongue, the patient does not eat or drink until the numbness goes away.",
+   "Children under 2 years avoid them because of methemoglobinemia, in which the blood cannot carry oxygen and turns chocolate colored (left tube in the photo); lozenges wait until age 5 because of choking risk.",
+   "They are safe in elderly and breastfeeding patients, but phenol is avoided in pregnancy because of fetotoxic effects seen in animal studies."
+  ],
+  "cite": "slide 42; handout p. 11-12; T@12444, T@12900, T@13864, T@14531, T@15060, T@15225 12/03"
+ },
+ {
+  "deck": "lcf",
+  "page": 43,
+  "kind": "content",
+  "title": "Topical antitussives",
+  "lines": [
+   "Menthol (Vicks cough drops) and camphor (Vicks VapoRub) are used for nasal congestion and to soothe a sore throat; the question marks on cough show that the evidence for cough is weak.",
+   "Any effect on cough seems to come from the smell of the product.",
+   "Children under 2 years avoid them because of CNS toxicity; they are safe in elderly, pregnant and breastfeeding patients."
+  ],
+  "cite": "slide 43; handout p. 12; T@15471, T@15596, T@15664, T@15960 12/03"
+ },
+ {
+  "deck": "lcf",
+  "page": 44,
+  "kind": "content",
+  "title": "Oral antitussives",
+  "lines": [
+   "Guidelines do not recommend oral antitussives for an acute cough from the common cold.",
+   "Cough removes the virus and damaged epithelial cells; suppressing it keeps those secretions in the lungs, which could impair ventilation and the lungs' ability to resist infection.",
+   "Benzonatate, dextromethorphan and codeine are still often prescribed, and their indication is suppression of a nonproductive cough."
+  ],
+  "said": "Dr. Lam said the drugs are covered because pharmacists dispense and counsel on them even though guidelines do not recommend them (T@16664 12/03).",
+  "cite": "slide 44; handout p. 12; T@16189, T@16554, T@16664 12/03",
+  "notes": "Slide prints 'NOT recommended for acute cold due to common cold'; the handout reads 'acute cough'."
+ },
+ {
+  "deck": "lcf",
+  "page": 45,
+  "kind": "content",
+  "title": "Benzonatate (Tessalon Perles)",
+  "lines": [
+   "Benzonatate is a prescription oral antitussive supplied as 100 mg and 200 mg capsules.",
+   "The listed side effects are sedation, nasal congestion, chills and numbness, although in Dr. Lam's experience patients tolerate it well.",
+   "It is safe in elderly patients and in children ≥10 years, while data on pregnancy and breastfeeding are limited, so its use there depends on the prescriber."
+  ],
+  "cite": "slide 45; handout p. 12; T@17580, T@17875, T@18071 12/03",
+  "notes": "Dr. Lam listed sedation, nausea and numbness (T@17580 12/03); the handout lists sedation, nasal congestion, chills, numbness. The handout's special-population table places 'Limited data on safety' beside the elderly row, while the slide and Dr. Lam say safe in elderly."
+ },
+ {
+  "deck": "lcf",
+  "page": 46,
+  "kind": "content",
+  "title": "Dextromethorphan (Delsym)",
+  "lines": [
+   "Dextromethorphan is an OTC antitussive; usual doses can cause nausea, drowsiness, dizziness and constipation.",
+   "An overdose causes hallucinations, confusion, excitation, irritability and CNS depression, with additive effects when taken with alcohol.",
+   "Its hallucinatory and euphoric effects lead to abuse and misuse, so in Texas a buyer must be 18 years of age.",
+   "It is safe in elderly patients, children ≥2 years, pregnancy and breastfeeding."
+  ],
+  "said": "Dr. Lam said she prefers honey to dextromethorphan for cough because studies found honey superior (T@20199 12/03).",
+  "cite": "slide 46; handout p. 13; T@18562, T@18688, T@19944, T@20033, T@20363 12/03",
+  "notes": "Handout says honey is 'just as effective as dextromethorphan'; Dr. Lam said honey was superior (T@20199 12/03). Handout adds '(if instructed by physician)' to ≥2 years."
+ },
+ {
+  "deck": "lcf",
+  "page": 47,
+  "kind": "content",
+  "title": "Dextromethorphan: interactions",
+  "lines": [
+   "Dextromethorphan increases serotonin, so with an MAOI it raises serotonergic adverse effects and can cause serotonin syndrome; it is not taken within 14 days after stopping an MAOI.",
+   "Serotonin reuptake inhibitors raise the risk of its serotonergic (psychoactive) effects, and the combination is avoided if possible.",
+   "Strong 2D6 inhibitors decrease dextromethorphan metabolism, which increases its psychoactive effect.",
+   "Its sedation also adds to that of other sedating drugs."
+  ],
+  "said": "Dr. Lam said dextromethorphan is not benign despite being OTC, because it interacts with many drugs, and that serotonin syndrome carries a high risk of death (T@21226 12/03).",
+  "cite": "slide 47; handout p. 13; T@20640, T@20934, T@21226 12/03"
+ },
+ {
+  "deck": "lcf",
+  "page": 48,
+  "kind": "content",
+  "title": "Codeine",
+  "lines": [
+   "Codeine is not OTC in Texas; it is a Schedule V controlled product.",
+   "Its antitussive effect comes from its metabolite: about 10% is demethylated by CYP enzymes in the liver to morphine.",
+   "CYP2D6 polymorphisms make the response unpredictable, with a lack of efficacy in poor metabolizers and toxicity in extensive metabolizers (handout).",
+   "Its adverse reactions are nausea, sedation and dizziness, and its boxed warning covers addiction, abuse, and respiratory and CNS depression."
+  ],
+  "said": "Dr. Lam said the main point is that codeine causes respiratory depression (T@23201 12/03).",
+  "cite": "slide 48; handout p. 13-14; T@22509, T@22703, T@23614 12/03"
+ },
+ {
+  "deck": "lcf",
+  "page": 49,
+  "kind": "content",
+  "title": "Codeine: interactions",
+  "lines": [
+   "CNS depressants (alcohol, opiates, sedatives) add to codeine's CNS and respiratory depression, so the combination is avoided if possible.",
+   "Strong 2D6 inhibitors (bupropion, fluoxetine, paroxetine) decrease codeine's efficacy, because codeine works through the morphine formed by CYP metabolism.",
+   "Mixed agonist/antagonist opioids (buprenorphine, butorphanol) and naltrexone also decrease its efficacy.",
+   "In asthma or COPD codeine can worsen respiratory depression, and in substance use disorder the patient may abuse it, so both are cautions."
+  ],
+  "cite": "slide 49; handout p. 14; T@23201, T@23261 12/03",
+  "notes": "No reason given in the sources for why mixed agonist/antagonist opioids and naltrexone reduce codeine's efficacy. The 2D6 line combines the slide's '↓ efficacy' with the handout's statement that the antitussive effect comes from the CYP-formed metabolite."
+ },
+ {
+  "deck": "lcf",
+  "page": 50,
+  "kind": "content",
+  "title": "Codeine: special populations",
+  "lines": [
+   "Codeine cannot be used in children <18 years because of an increased risk of CNS and respiratory depression in children.",
+   "Elderly patients use it with caution because of increased CNS depression.",
+   "It is avoided in pregnancy and breastfeeding."
+  ],
+  "said": "Dr. Lam said a prescription for a patient under 18 requires a call to the prescriber (T@23854 12/03).",
+  "cite": "slide 50; handout p. 14; T@23854, T@24080 12/03",
+  "notes": "No reason given in the sources for avoiding codeine in pregnancy and breastfeeding."
+ }
+]

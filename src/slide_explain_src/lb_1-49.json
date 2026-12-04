@@ -6,7 +6,7 @@
   "title": "Allergic hypersensitivity title",
   "lines": [],
   "cite": "slide 1",
-  "notes": "Title page: lecture name, Dr. Lam, course number."
+  "notes": "Title page: lecture name, Dr. Lam, course number. Checked: no change"
  },
  {
   "deck": "lb",
@@ -18,7 +18,8 @@
    "The first Assess objective asks for the three treatment goals: relieve symptoms, prevent or treat a severe reaction, and prevent later reactions.",
    "The second Assess objective asks the student to tell the four immunologic reaction types apart by their mediator and timing, and to separate them from non-allergic reactions."
   ],
-  "cite": "slide 2; handout p. 1"
+  "cite": "slide 2; handout p. 1",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -27,11 +28,12 @@
   "title": "Objectives: plan and implement",
   "lines": [
    "The Plan objectives ask for the initial anaphylaxis regimen (epinephrine, an H1 plus an H2 antihistamine, a corticosteroid) and for each drug's brand and generic name, class, route, frequency, duration and adverse effects.",
-   "The Implement objective asks for counseling points, which in this lecture center on how and where a patient self-injects epinephrine.",
+   "The Implement objective asks for counseling points; in this lecture they cover referral to an allergist or immunologist, allergen avoidance, pre-treatment, and how and where a patient self-injects epinephrine.",
    "Dr. Lam limited the doses to know: the three-drug regimen and the epinephrine doses, not the other doses."
   ],
   "said": "Dr. Lam said she was not asking students to memorize the doses, only to recognize the three-drug regimen and the epinephrine dosing (T@77217 12/03).",
-  "cite": "slide 3; T@77217 12/03"
+  "cite": "slide 3; T@77217 12/03",
+  "notes": "Checked: Implement line widened to the handout's counseling points (referral, avoidance, pre-treatment, self-injection)."
  },
  {
   "deck": "lb",
@@ -40,7 +42,7 @@
   "title": "PPCP: Collect",
   "lines": [],
   "cite": "slide 4",
-  "notes": "Section divider (PPCP wheel, Collect: clinical presentation)."
+  "notes": "Section divider (PPCP wheel, Collect: clinical presentation). Checked: no change"
  },
  {
   "deck": "lb",
@@ -49,12 +51,13 @@
   "title": "Anaphylaxis clinical presentation",
   "lines": [
    "Anaphylaxis is a systemic event: in most cases two or more body systems are involved at once.",
-   "Respiratory signs (shortness of breath, hoarseness, wheezing), hypotension and skin signs (urticaria, vesicles, purpura, petechiae) are the ones underlined, and the figure adds stridor, fast heart rate, abdominal pain, itching and swelling.",
+   "In class Dr. Lam named the respiratory signs (shortness of breath, hoarseness, wheezing), hypotension and urticaria; the figure adds stridor, fast heart rate and low blood pressure, abdominal pain, itching and swelling, and headaches and anxiety.",
    "Anaphylaxis is not only a breathing problem; a drop in blood pressure or hives throughout the body belong to the same reaction.",
-   "Hematologic, renal, hepatic and musculoskeletal findings (cytopenias, abnormal kidney function, elevated liver enzymes, arthralgias) can also occur."
+   "Musculoskeletal (arthralgias), hematologic (hemolytic anemia, leukopenia, thrombocytopenia), renal (abnormal kidney function) and hepatic (elevated liver enzymes) findings can also occur."
   ],
   "said": "Dr. Lam said anaphylaxis involves two or more systems and is not just respiratory: hypotension and urticaria also occur (T@71305, T@71709 12/03).",
-  "cite": "slide 5; handout p. 1; T@71305 12/03, T@71709 12/03"
+  "cite": "slide 5; handout p. 1; T@71305 12/03, T@71709 12/03",
+  "notes": "Checked: removed 'are the ones underlined' (where-written); 'cytopenias' replaced by the three listed findings; figure items completed."
  },
  {
   "deck": "lb",
@@ -62,13 +65,14 @@
   "kind": "content",
   "title": "Biphasic reaction",
   "lines": [
-   "After antigen exposure, initial symptoms rise quickly; the handout gives peak severity within 3-30 minutes.",
+   "After antigen exposure, initial symptoms develop rapidly and reach peak severity within 3-30 minutes.",
    "Treatment such as an epinephrine injection relieves the first phase, but the allergen is still in the body until the body clears it.",
    "A second phase of symptoms can follow after a quiet period of 1-8 hours, by which time the patient may already be at home.",
    "This second phase is the reason the regimen pairs fast-acting epinephrine with longer-acting drugs (antihistamines, corticosteroids); protracted anaphylaxis can also last for days."
   ],
   "said": "Dr. Lam tied the 1 to 8 hour second phase to the use of a three-drug regimen rather than epinephrine alone (T@72697 12/03).",
-  "cite": "slide 6; handout p. 1; T@71968 12/03, T@72697 12/03"
+  "cite": "slide 6; handout p. 1; T@71968 12/03, T@72697 12/03",
+  "notes": "Checked: dropped 'the handout gives' wording."
  },
  {
   "deck": "lb",
@@ -77,7 +81,7 @@
   "title": "PPCP: Assess",
   "lines": [],
   "cite": "slide 7",
-  "notes": "Section divider (PPCP wheel, Assess: immunologic responses, treatment goals)."
+  "notes": "Section divider (PPCP wheel, Assess: immunologic responses, treatment goals). Checked: no change"
  },
  {
   "deck": "lb",
@@ -92,7 +96,7 @@
   ],
   "said": "Dr. Lam said the reaction treated in this lecture is the type 1, IgE-mediated one and that Dr. Smith had covered the mechanism in detail (T@73294 12/03).",
   "cite": "slide 8; handout p. 2; T@73294 12/03; T@12449 11/24",
-  "notes": "Handout prints 'Steven-Johnson syndrome'; written here as Stevens-Johnson. Mechanism sentence from Dr. Smith 11/24."
+  "notes": "Handout prints 'Steven-Johnson syndrome'; written here as Stevens-Johnson. Mechanism sentence from Dr. Smith 11/24. Checked: no change"
  },
  {
   "deck": "lb",
@@ -101,11 +105,12 @@
   "title": "Allergic vs non-allergic anaphylaxis",
   "lines": [
    "Non-immune (non-allergic) anaphylaxis is not immunologically mediated, yet it looks clinically identical to the allergic form.",
-   "Opioids are the example: they release histamine from skin mast cells without IgE and without prior sensitization, which produces itching and hives.",
-   "Because the reaction and its danger are the same, diagnosis and management are identical for allergic and non-allergic anaphylaxis."
+   "Opioids are the example: they cause a non-IgE-mediated release of histamine from mast cells in the skin, which produces itching and hives; Dr. Lam called it a side effect of the drug itself, and Dr. Smith said such histamine release needs no prior sensitization.",
+   "Clinical diagnosis and management are identical for allergic and non-allergic anaphylaxis."
   ],
   "said": "Dr. Lam pointed out that allergic and non-allergic anaphylaxis are treated the same way (T@73771 12/03).",
-  "cite": "slide 9; handout p. 2; T@73557 12/03, T@73771 12/03; T@13012 11/24"
+  "cite": "slide 9; handout p. 2; T@73557 12/03, T@73771 12/03; T@13012 11/24",
+  "notes": "Checked: removed unsupported reason 'because the reaction and its danger are the same'; opioid sentence tied to the handout wording, the 12/03 'side effect of the drug' remark and Dr. Smith's 11/24 point."
  },
  {
   "deck": "lb",
@@ -115,9 +120,10 @@
   "lines": [
    "The first goal is to relieve the patient's symptoms.",
    "The second is to prevent a severe reaction or to treat one already under way, since the aim is to keep the patient from dying.",
-   "The third is to prevent later reactions, which covers both the second phase of a biphasic reaction and future exposures to the allergen."
+   "The third is to prevent subsequent reactions; Dr. Lam gave preventing a later reaction as the purpose of adding the H1 and H2 antihistamines (T@76389 12/03)."
   ],
-  "cite": "slide 10; handout p. 2; T@73878 12/03"
+  "cite": "slide 10; handout p. 2; T@73878 12/03, T@76389 12/03",
+  "notes": "Checked: third goal: removed the unsupported claim that it covers future exposures (the handout files allergen avoidance under goal 2); replaced with her stated link to the antihistamines."
  },
  {
   "deck": "lb",
@@ -126,7 +132,7 @@
   "title": "PPCP: Plan",
   "lines": [],
   "cite": "slide 11",
-  "notes": "Section divider (PPCP wheel, Plan: regimen and medication details)."
+  "notes": "Section divider (PPCP wheel, Plan: regimen and medication details). Checked: no change"
  },
  {
   "deck": "lb",
@@ -135,11 +141,12 @@
   "title": "Initial regimen: A, B, C",
   "lines": [
    "The initial anaphylaxis regimen is three drugs: A = Adrenalin (epinephrine), B = Benadryl (diphenhydramine) plus famotidine, C = a corticosteroid.",
-   "Epinephrine treats the first phase quickly, while the antihistamines and the corticosteroid act more slowly and cover the skin symptoms and the second phase.",
+   "Epinephrine treats the first phase quickly; the antihistamines act more slowly but last longer and help with skin symptoms, and the corticosteroid helps with the second phase.",
    "Together the three serve the goals of relieving symptoms and preventing subsequent reactions."
   ],
   "said": "Dr. Lam asked students to recognize the three-drug regimen (T@77217 12/03).",
-  "cite": "slide 12; handout p. 2; T@74118 12/03, T@72697 12/03"
+  "cite": "slide 12; handout p. 2; T@74118 12/03, T@72697 12/03, T@75834 12/03, T@76982 12/03",
+  "notes": "Checked: corticosteroid no longer said to cover skin symptoms (no source)."
  },
  {
   "deck": "lb",
@@ -155,7 +162,7 @@
   ],
   "said": "Dr. Lam said the common cause of death, even when epinephrine is given, is the wrong dose, and that the adult standard is 0.3 mg IM, repeatable in 5 to 15 minutes, with the junior dose half of that, 0.15 mg (T@74873, T@75118 12/03).",
   "cite": "slide 13; handout p. 3; T@74459 12/03, T@74873 12/03, T@75118 12/03",
-  "notes": "Cause of death worded three ways: slide 'inappropriate dose'; handout 'not giving epinephrine at the right time at the correct dose'; speech 'not the right dose is given'. All given together in lines."
+  "notes": "Cause of death worded three ways: slide 'inappropriate dose'; handout 'not giving epinephrine at the right time at the correct dose'; speech 'not the right dose is given'. All given together in lines. Checked: no change"
  },
  {
   "deck": "lb",
@@ -169,7 +176,8 @@
    "Doses printed: diphenhydramine adults 25-50 mg, children 1 mg/kg up to 50 mg; famotidine adults 20 mg, children 12.5 mg-50 mg or 1 mg/kg."
   ],
   "said": "Dr. Lam contrasted epinephrine's onset of under a minute with the slower onset of diphenhydramine and famotidine, and said these doses are not to be memorized (T@75834, T@77217 12/03).",
-  "cite": "slide 14; handout p. 3; T@75517 12/03, T@75834 12/03, T@76389 12/03"
+  "cite": "slide 14; handout p. 3; T@75517 12/03, T@75834 12/03, T@76389 12/03",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -177,13 +185,14 @@
   "kind": "content",
   "title": "Corticosteroids (C)",
   "lines": [
-   "Hydrocortisone, methylprednisolone or prednisone give no benefit in acute anaphylaxis, because they do not act on the initial phase.",
+   "Hydrocortisone, methylprednisolone or prednisone give no benefit in acute anaphylaxis; Dr. Lam said they do not help the initial phase but help with the second phase.",
    "They are given after appropriate doses of IM epinephrine to reduce the risk of the late-phase (biphasic) reaction.",
    "They are also used when anaphylaxis occurs in a patient with poorly controlled asthma, where they reduce inflammation in the lungs.",
    "Doses printed: methylprednisolone 1-2 mg/kg/dose (up to 125 mg) or an equivalent steroid; prednisone 20 mg for mild cases."
   ],
   "said": "Dr. Lam said corticosteroids help with the second phase, not the initial anaphylaxis (T@76982 12/03).",
-  "cite": "slide 15; handout p. 3; T@76764 12/03, T@76982 12/03, T@77089 12/03"
+  "cite": "slide 15; handout p. 3; T@76764 12/03, T@76982 12/03, T@77089 12/03",
+  "notes": "Checked: removed circular 'because' clause; stated as she said it."
  },
  {
   "deck": "lb",
@@ -192,7 +201,7 @@
   "title": "PPCP: Implement",
   "lines": [],
   "cite": "slide 16",
-  "notes": "Section divider (PPCP wheel, Implement: counseling points)."
+  "notes": "Section divider (PPCP wheel, Implement: counseling points). Checked: no change"
  },
  {
   "deck": "lb",
@@ -204,7 +213,8 @@
    "Knowing the cause allows allergen avoidance, which prevents the reaction from happening again.",
    "When an agent known to cause anaphylaxis is medically necessary, pre-treatment with glucocorticoids and antihistamines is recommended to prevent the reaction or reduce its severity."
   ],
-  "cite": "slide 17; handout p. 4; T@77587 12/03"
+  "cite": "slide 17; handout p. 4; T@77587 12/03",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -217,7 +227,8 @@
    "Dr. Lam said she would not test the individual products, only that different formulations exist."
   ],
   "said": "Dr. Lam: 'I'm not gonna test you on that, just recognize there are different formulations of it' (T@79110 12/03).",
-  "cite": "slide 18; T@77899 12/03, T@79110 12/03, T@79197 12/03"
+  "cite": "slide 18; T@77899 12/03, T@79110 12/03, T@79197 12/03",
+  "notes": "Slide prints the brand as \"Sympjepi\"; Dr. Lam said \"QV\" for Auvi-Q. Checked: no change"
  },
  {
   "deck": "lb",
@@ -231,7 +242,8 @@
    "Auvi-Q: pull the cartridge from the case, pull off the red safety guard, place the black end against the outer thigh and press firmly, holding for 5 seconds."
   ],
   "said": "Dr. Lam said the exam may ask where an EpiPen is given: the outer mid-thigh, through clothing (T@78160 12/03).",
-  "cite": "slide 19; handout p. 4; T@78160 12/03, T@78529 12/03, T@78917 12/03"
+  "cite": "slide 19; handout p. 4; T@78160 12/03, T@78529 12/03, T@78917 12/03",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -246,7 +258,7 @@
   ],
   "said": "Dr. Lam said the individual epinephrine formulations are not tested (T@79110 12/03).",
   "cite": "slide 20; T@79110 12/03",
-  "notes": "Not discussed in class beyond the formulations remark."
+  "notes": "Not discussed in class beyond the formulations remark. Slide prints \"Sympjepi\". Checked: no change"
  },
  {
   "deck": "lb",
@@ -261,7 +273,7 @@
   ],
   "said": "Dr. Lam mentioned the nasal spray version only as one of the formulations, which she said are not tested (T@79110 12/03).",
   "cite": "slide 21; T@79197 12/03",
-  "notes": "No reason given in the sources for using the same nostril for the second dose."
+  "notes": "No reason given in the sources for using the same nostril for the second dose. Checked: no change"
  },
  {
   "deck": "lb",
@@ -271,10 +283,11 @@
   "lines": [
    "The correct answer is the anterolateral thigh, the outer part of the thigh.",
    "The EpiPen technique places the orange end against the outer mid-thigh, and it can be given through clothing.",
-   "The abdomen, back of the upper arm and buttock are not the sites taught; Dr. Lam noted that injection in other places, such as the chest, is more painful."
+   "The abdomen, back of the upper arm and buttock are not the sites taught; Dr. Lam said she has seen it given in the chest, which is more painful."
   ],
   "said": "Dr. Lam gave the answer in class as the anterolateral thigh, the outer part of the thigh (T@79272 12/03).",
-  "cite": "slide 22; handout p. 4; T@79272 12/03, T@78160 12/03"
+  "cite": "slide 22; handout p. 4; T@79272 12/03, T@78160 12/03",
+  "notes": "Checked: 'injection in other places, such as the chest' narrowed to what she said (the chest)."
  },
  {
   "deck": "lb",
@@ -283,7 +296,7 @@
   "title": "Motion sickness title",
   "lines": [],
   "cite": "slide 23",
-  "notes": "Section title page for motion sickness."
+  "notes": "Section title page for motion sickness. Checked: no change"
  },
  {
   "deck": "lb",
@@ -295,7 +308,8 @@
    "The Assess objective asks for the treatment goals: prevent or stop the motion, and identify and minimize the situations that cause it."
   ],
   "said": "Dr. Lam said motion sickness will probably be 1 question on the exam (T@79550 12/03).",
-  "cite": "slide 24; handout p. 5"
+  "cite": "slide 24; handout p. 5",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -307,7 +321,8 @@
    "The Implement objective asks for counseling points, such as where and when to apply a scopolamine patch.",
    "The Follow-up objective asks for a monitoring plan for efficacy and safety, such as stopping scopolamine for confusion or hallucinations."
   ],
-  "cite": "slide 25; handout p. 5, 9"
+  "cite": "slide 25; handout p. 5, 9",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -316,7 +331,7 @@
   "title": "PPCP: Collect",
   "lines": [],
   "cite": "slide 26",
-  "notes": "Section divider (PPCP wheel, Collect: pathophysiology, risk factors, clinical presentation)."
+  "notes": "Section divider (PPCP wheel, Collect: pathophysiology, risk factors, clinical presentation). Checked: no change"
  },
  {
   "deck": "lb",
@@ -326,9 +341,10 @@
   "lines": [
    "Motion sickness is a common syndrome that occurs on exposure to certain types of motion.",
    "Its pathogenesis is poorly understood; it is thought to come from a conflict between the vestibular, visual and other proprioceptive systems, that is, between what the eyes see and what the brain perceives.",
-   "The ear diagram shows the inner ear with the semicircular canals and the vestibular nerve, the vestibular apparatus whose overstimulation during movement produces the symptoms."
+   "The inner ear holds the semicircular canals and the vestibular nerve; overstimulation of this vestibular apparatus during movement produces the symptoms."
   ],
-  "cite": "slide 27; handout p. 5, 6; T@79941 12/03"
+  "cite": "slide 27; handout p. 5, 6; T@79941 12/03",
+  "notes": "Checked: figure sentence reworded so its subject is the inner ear, not the diagram."
  },
  {
   "deck": "lb",
@@ -340,7 +356,8 @@
    "Virtual or visual perception of motion, such as watching a movie or playing a video game, can cause it without the body moving, because the visual signal conflicts with the other senses.",
    "A head injury or an infection of the inner ear on one side can also produce vertigo, spinning or nausea."
   ],
-  "cite": "slide 28; handout p. 5; T@80282 12/03"
+  "cite": "slide 28; handout p. 5; T@80282 12/03",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -349,11 +366,11 @@
   "title": "Risk factors",
   "lines": [
    "Risk factors are female sex, childhood, previous episodes of motion sickness, pregnancy or hormonal contraceptive use, inflammation of the inner ear, migraine headaches, and emotional stress or anxiety.",
-   "A woman with anxiety and earlier episodes of motion sickness, as in the later patient case, carries three of these risk factors.",
-   "Inner ear inflammation fits the mechanism, since the vestibular apparatus is in the inner ear."
+   "A woman with anxiety and earlier episodes of motion sickness, as in the later patient case, carries three of these risk factors."
   ],
   "cite": "slide 29; handout p. 6; T@80419 12/03",
-  "notes": "No reason given in the sources for why female sex, pregnancy, hormonal contraceptives, migraine or anxiety raise the risk; Dr. Lam said women are at risk 'just because of our gender' (T@80473 12/03)."
+  "notes": "No reason given in the sources for why female sex, pregnancy, hormonal contraceptives, migraine or anxiety raise the risk; Dr. Lam said women are at risk 'just because of our gender' (T@80473 12/03). Checked: deleted inference that inner ear inflammation 'fits the mechanism'; added her remark on female sex as said.",
+  "said": "Dr. Lam said women are at higher risk because of gender alone (T@80473 12/03)."
  },
  {
   "deck": "lb",
@@ -365,7 +382,8 @@
    "Other signs are vomiting, irritability, fatigue and drowsiness, yawning and belching, pallor, sudden unwarranted sweating, and increased salivation.",
    "These symptoms come from overstimulation of the vestibular apparatus in the inner ear during movement."
   ],
-  "cite": "slide 30; handout p. 6; T@80787 12/03"
+  "cite": "slide 30; handout p. 6; T@80787 12/03",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -374,7 +392,7 @@
   "title": "PPCP: Assess",
   "lines": [],
   "cite": "slide 31",
-  "notes": "Section divider (PPCP wheel, Assess: prevent or stop the motion, minimize situations)."
+  "notes": "Section divider (PPCP wheel, Assess: prevent or stop the motion, minimize situations). Checked: no change"
  },
  {
   "deck": "lb",
@@ -383,7 +401,7 @@
   "title": "PPCP: Plan and Implement",
   "lines": [],
   "cite": "slide 32",
-  "notes": "Section divider (PPCP wheel, Plan and Implement: non-drug measures, regimen, drug details, counseling)."
+  "notes": "Section divider (PPCP wheel, Plan and Implement: non-drug measures, regimen, drug details, counseling). Checked: no change"
  },
  {
   "deck": "lb",
@@ -397,7 +415,7 @@
    "Synchronizing the body with the motion (steering the vehicle, tilting the head into turns) and sitting in the most stable part of the vehicle (front seat facing forward, over the wing of a plane, facing the waves and near the water surface on a boat) are also advised."
   ],
   "cite": "slide 33; handout p. 7; T@81175 12/03, T@81365 12/03, T@81607 12/03, T@81758 12/03, T@81915 12/03",
-  "notes": "Slide prints 'Over the wing of the plan'; Dr. Lam said it should read plane (T@81915 12/03). No reason given in the sources for why synchronizing the body or sitting in the most stable part helps."
+  "notes": "Slide prints 'Over the wing of the plan'; Dr. Lam said it should read plane (T@81915 12/03). No reason given in the sources for why synchronizing the body or sitting in the most stable part helps. Checked: no change"
  },
  {
   "deck": "lb",
@@ -409,7 +427,8 @@
    "First-generation antihistamines are second line; they are effective but sedating.",
    "Antihistamines are the option when a patient cannot use scopolamine, for example a child."
   ],
-  "cite": "slide 34; handout p. 7; T@82217 12/03, T@85504 12/03"
+  "cite": "slide 34; handout p. 7; T@82217 12/03, T@85504 12/03",
+  "notes": "Checked: no change"
  },
  {
   "deck": "lb",
@@ -425,7 +444,7 @@
   ],
   "said": "Dr. Lam asked which patients cannot take an anticholinergic and answered the elderly and children (T@83056 12/03).",
   "cite": "slide 35; handout p. 8; T@82518 12/03, T@83056 12/03, T@83423 12/03, T@83763 12/03, T@84218 12/03",
-  "notes": "Handout labels the 3-days-or-more symptoms 'withdrawal symptoms'; in class Dr. Lam described them as coming from increased exposure to the anticholinergic with prolonged use (T@84218 12/03). Lines keep the handout label. No reason given in the sources for the anticholinergic mechanism against motion sickness."
+  "notes": "Handout labels the 3-days-or-more symptoms 'withdrawal symptoms'; in class Dr. Lam described them as coming from increased exposure to the anticholinergic with prolonged use (T@84218 12/03). Lines keep the handout label. No reason given in the sources for the anticholinergic mechanism against motion sickness. Checked: no change"
  },
  {
   "deck": "lb",
@@ -438,7 +457,7 @@
    "The patch is removed before an MRI because it contains metal."
   ],
   "cite": "slide 36; handout p. 8; T@84573 12/03, T@84799 12/03, T@85027 12/03, T@85249 12/03",
-  "notes": "Slide says 'clear backing'; Dr. Lam said 'peel off the white part' (T@84653 12/03). Lines say 'backing' without color."
+  "notes": "Slide says 'clear backing'; Dr. Lam said 'peel off the white part' (T@84653 12/03). Lines say 'backing' without color. Checked: no change"
  },
  {
   "deck": "lb",
@@ -448,12 +467,12 @@
   "lines": [
    "Four first-generation antihistamines are used: promethazine (Phenergan, Rx) and three OTC drugs, dimenhydrinate (Dramamine), diphenhydramine (Benadryl) and meclizine (Dramamine Less Drowsy).",
    "Promethazine 25 mg, dimenhydrinate 50-100 mg and diphenhydramine 25-50 mg are taken 30-60 minutes before travel; meclizine 25-50 mg is taken 1 hour before, because it takes an hour or more to act.",
-   "Meclizine is dosed daily because it is the longest-acting, and it is the least sedating; promethazine repeats every 12 hours prn and dimenhydrinate and diphenhydramine every 4-6 hours.",
+   "Meclizine is dosed daily, is the longest-acting and is the least sedating; promethazine repeats every 12 hours prn and dimenhydrinate and diphenhydramine every 4-6 hours prn.",
    "Age limits: promethazine children ≥ 2 years, dimenhydrinate and diphenhydramine ≥ 6 years (ages 2-6 risk paradoxical excitation), meclizine ≥ 12 years."
   ],
   "said": "Dr. Lam stressed that meclizine takes an hour or more, is dosed daily, is the longest acting and the least sedating (T@85949, T@86106 12/03).",
   "cite": "slide 37; handout p. 9; T@85825 12/03, T@85949 12/03, T@86106 12/03, T@86405 12/03",
-  "notes": "No reason given in the sources for the promethazine age of 2 years or the meclizine age of 12 years."
+  "notes": "No reason given in the sources for the promethazine age of 2 years or the meclizine age of 12 years. In class she said meclizine is longest acting \"because it's dosed daily\" (T@86106), causality reversed; lines state the facts without a because. Checked: removed 'dosed daily because it is the longest-acting' causal claim; added prn to the q4-6h drugs."
  },
  {
   "deck": "lb",
@@ -466,7 +485,7 @@
    "Her only medication is citalopram 10 mg PO daily."
   ],
   "cite": "slide 38; handout p. 10",
-  "notes": "The sources do not discuss an interaction between citalopram and the motion sickness drugs; no reason given."
+  "notes": "The sources do not discuss an interaction between citalopram and the motion sickness drugs; no reason given. Checked: no change"
  },
  {
   "deck": "lb",
@@ -476,10 +495,11 @@
   "lines": [
    "Question 1 asks for the most appropriate non-drug measure for the car trip and cruise.",
    "Question 2 asks for the correct counseling point on the scopolamine patch she brings in for the cruise.",
-   "Both answers come from the non-drug strategies and the scopolamine counseling points."
+   "For the car trip the non-drug measures include driving or sitting in the front facing forward and eating a light meal before travel; the patch goes behind the ear at least 4 hours before travel."
   ],
   "said": "Dr. Lam left these practice questions for students to work through on their own (T@86571 12/03).",
-  "cite": "slide 39; T@86571 12/03"
+  "cite": "slide 39; handout p. 7, 8; T@86571 12/03",
+  "notes": "Checked: replaced the where-written sentence ('Both answers come from...') with the supported answers."
  },
  {
   "deck": "lb",
@@ -493,7 +513,7 @@
    "Bright and sunny days are not among the difficult conditions to avoid, which are stormy weather and bumpy terrain."
   ],
   "cite": "slide 40; handout p. 7, 10; T@81607 12/03, T@81915 12/03",
-  "notes": "Answer not announced in class (questions left for self-study, T@86571 12/03); keyed from slide 33 and the handout."
+  "notes": "Answer not announced in class (questions left for self-study, T@86571 12/03); keyed from slide 33 and the handout. Checked: no change"
  },
  {
   "deck": "lb",
@@ -507,7 +527,7 @@
    "Bright and sunny days are not among the difficult conditions to avoid, which are stormy weather and bumpy terrain."
   ],
   "cite": "slide 41; handout p. 7, 10; T@81607 12/03, T@81915 12/03",
-  "notes": "Answer not announced in class (questions left for self-study, T@86571 12/03); keyed from slide 33 and the handout."
+  "notes": "Answer not announced in class (questions left for self-study, T@86571 12/03); keyed from slide 33 and the handout. Checked: no change"
  },
  {
   "deck": "lb",
@@ -521,7 +541,7 @@
    "Bright and sunny days are not among the difficult conditions to avoid, which are stormy weather and bumpy terrain."
   ],
   "cite": "slide 42; handout p. 7, 10; T@81607 12/03, T@81915 12/03",
-  "notes": "Answer not announced in class (questions left for self-study, T@86571 12/03); keyed from slide 33 and the handout."
+  "notes": "Answer not announced in class (questions left for self-study, T@86571 12/03); keyed from slide 33 and the handout. Checked: no change"
  },
  {
   "deck": "lb",
@@ -534,7 +554,7 @@
    "It is applied behind the ear, not at the base of the neck, and it is changed every 72 hours as needed, not every 48 hours."
   ],
   "cite": "slide 43; handout p. 8, 10; T@83423 12/03, T@84799 12/03",
-  "notes": "Answer not announced in class; keyed from slides 35-36. The handout's version of option A reads 'Dry mouth is the most common side effect'; the poll says 'Dry mouth and vision changes'. Both are consistent with slide 35."
+  "notes": "Answer not announced in class; keyed from slides 35-36. The handout's version of option A reads 'Dry mouth is the most common side effect'; the poll says 'Dry mouth and vision changes'. Both are consistent with slide 35. Checked: no change"
  },
  {
   "deck": "lb",
@@ -547,7 +567,7 @@
    "It is applied behind the ear, not at the base of the neck, and it is changed every 72 hours as needed, not every 48 hours."
   ],
   "cite": "slide 44; handout p. 8, 10; T@83423 12/03, T@84799 12/03",
-  "notes": "Answer not announced in class; keyed from slides 35-36. The handout's version of option A reads 'Dry mouth is the most common side effect'; the poll says 'Dry mouth and vision changes'. Both are consistent with slide 35."
+  "notes": "Answer not announced in class; keyed from slides 35-36. The handout's version of option A reads 'Dry mouth is the most common side effect'; the poll says 'Dry mouth and vision changes'. Both are consistent with slide 35. Checked: no change"
  },
  {
   "deck": "lb",
@@ -560,7 +580,7 @@
    "It is applied behind the ear, not at the base of the neck, and it is changed every 72 hours as needed, not every 48 hours."
   ],
   "cite": "slide 45; handout p. 8, 10; T@83423 12/03, T@84799 12/03",
-  "notes": "Answer not announced in class; keyed from slides 35-36. The handout's version of option A reads 'Dry mouth is the most common side effect'; the poll says 'Dry mouth and vision changes'. Both are consistent with slide 35."
+  "notes": "Answer not announced in class; keyed from slides 35-36. The handout's version of option A reads 'Dry mouth is the most common side effect'; the poll says 'Dry mouth and vision changes'. Both are consistent with slide 35. Checked: no change"
  },
  {
   "deck": "lb",
@@ -569,10 +589,11 @@
   "title": "Patient case part 2: 5-year-old",
   "lines": [
    "A 5-year-old granddaughter with no medical history sometimes gets motion sickness on car rides and will join the cruise.",
-   "Her age decides the drug, because each motion sickness drug carries an age limit.",
-   "Scopolamine is avoided in children, so a first-generation antihistamine approved at age 5 is needed."
+   "Her age decides the drug: scopolamine is avoided in children, and each first-generation antihistamine has a minimum age.",
+   "Promethazine is indicated from age 2, while dimenhydrinate and diphenhydramine start at 6 years and meclizine at 12 years."
   ],
-  "cite": "slide 46; handout p. 10; T@83056 12/03"
+  "cite": "slide 46; handout p. 9, 10; T@83056 12/03, T@86405 12/03",
+  "notes": "Checked: 'each drug carries an age limit' corrected (scopolamine is 'avoid in children', not an age limit); third line states the printed ages instead of 'approved at age 5'."
  },
  {
   "deck": "lb",
@@ -585,7 +606,7 @@
    "Meclizine starts at 12 years, and scopolamine is avoided in children."
   ],
   "cite": "slide 47; handout p. 9, 10; T@86405 12/03, T@83056 12/03",
-  "notes": "Answer not announced in class; keyed from slide 37 and the handout age limits. The case asks for Rx or OTC, so the Rx status of promethazine does not exclude it."
+  "notes": "Answer not announced in class; keyed from slide 37 and the handout age limits. The case asks for Rx or OTC, so the Rx status of promethazine does not exclude it. Checked: no change"
  },
  {
   "deck": "lb",
@@ -598,7 +619,7 @@
    "Meclizine starts at 12 years, and scopolamine is avoided in children."
   ],
   "cite": "slide 48; handout p. 9, 10; T@86405 12/03, T@83056 12/03",
-  "notes": "Answer not announced in class; keyed from slide 37 and the handout age limits. The case asks for Rx or OTC, so the Rx status of promethazine does not exclude it."
+  "notes": "Answer not announced in class; keyed from slide 37 and the handout age limits. The case asks for Rx or OTC, so the Rx status of promethazine does not exclude it. Checked: no change"
  },
  {
   "deck": "lb",
@@ -611,6 +632,6 @@
    "Meclizine starts at 12 years, and scopolamine is avoided in children."
   ],
   "cite": "slide 49; handout p. 9, 10; T@86405 12/03, T@83056 12/03",
-  "notes": "Answer not announced in class; keyed from slide 37 and the handout age limits. The case asks for Rx or OTC, so the Rx status of promethazine does not exclude it."
+  "notes": "Answer not announced in class; keyed from slide 37 and the handout age limits. The case asks for Rx or OTC, so the Rx status of promethazine does not exclude it. Checked: no change"
  }
 ]

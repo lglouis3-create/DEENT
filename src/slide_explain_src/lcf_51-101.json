@@ -1,0 +1,688 @@
+[
+ {
+  "deck": "lcf",
+  "page": 51,
+  "kind": "content",
+  "title": "Guaifenesin, a protussive",
+  "lines": [
+   "Guaifenesin (Mucinex) is a protussive, or expectorant: it is meant to break down mucus so that the patient can cough it up.",
+   "Evidence supporting guaifenesin for acute cough from the common cold is lacking; patients who take it are counseled to take it with a full glass of water, because water itself thins mucus and is an excellent expectorant.",
+   "Its adverse effects are nausea (dose-related), vomiting, dizziness and headache.",
+   "Combination products with dextromethorphan are avoided because the two drugs have opposing mechanisms: guaifenesin promotes coughing up mucus while dextromethorphan suppresses the cough, so each counteracts any benefit of the other.",
+   "Guaifenesin is not used in children under 2 years of age and is safe in elderly, pregnant and breastfeeding patients."
+  ],
+  "said": "Dr. Lam said she will not ask an exam question on avoiding guaifenesin with dextromethorphan (T@26325 12/03); after the break she reported that the CHEST 2017 guideline makes no recommendation for the combination because the studies are poor (T@27638 12/03).",
+  "cite": "slide 51; handout p. 14; T@24373 12/03; T@24560 12/03; T@25219 12/03",
+  "notes": "Slide prints 'Avoid combination products with dextromethorphan'; Dr. Lam said it will not be asked (T@26325). In the same passage she named 'guaifenesin D, Mucinex D' as the combinations that do not work (T@25768), although Mucinex-D is guaifenesin + pseudoephedrine (slide 55); probably a slip for the DM products, not used. Checked: removed the causal link between lack of evidence and the water counseling (the handout lists them separately); 'Mucinex D' note offset set to T@25768."
+ },
+ {
+  "deck": "lcf",
+  "page": 52,
+  "kind": "content",
+  "title": "Systemic analgesics in a cold",
+  "lines": [
+   "Systemic analgesics treat the aches and the fever that come with a cold.",
+   "They are not a treatment for nasal congestion; Dr. Lam named fever and muscle pain as the symptoms they are used for, and the drugs she discusses for fever are ibuprofen and acetaminophen (T@29578, T@53446 12/03)."
+  ],
+  "said": "Dr. Lam asked which symptoms systemic analgesics are for and answered fever or muscle pain, then deferred the drugs to the fever portion (T@29578 12/03).",
+  "cite": "slide 52; handout p. 15; T@29578 12/03; T@53446 12/03",
+  "notes": "Checked: replaced the sentence that only pointed to the fever slides with what Dr. Lam said the drugs are for."
+ },
+ {
+  "deck": "lcf",
+  "page": 53,
+  "kind": "content",
+  "title": "Complementary therapies",
+  "lines": [
+   "Trials of complementary products for colds are generally not well designed and are underpowered, so their efficacy is hard to determine.",
+   "These products are sold as food rather than drugs, so their makers do not have to provide safety studies (Dr. Lam, T@30804 12/03).",
+   "Before recommending one, the pharmacist looks up drug-drug and drug-disease interactions for that patient.",
+   "If the product is safe for the patient it may be recommended, with a warning that its efficacy is questionable."
+  ],
+  "said": "Dr. Lam said the complementary therapy slides are not tested (T@29841 12/03); the point she wanted kept was to tell the patient that benefit is unknown and to run an interaction check (T@31909 12/03).",
+  "cite": "slide 53; handout p. 15; T@30804 12/03; T@31909 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 54,
+  "kind": "content",
+  "title": "Zinc, vitamin C, echinacea (FYI)",
+  "lines": [
+   "Zinc sulfate is taken orally starting within 24 hours of symptom onset, every 2-4 hours; the theory is that it inhibits viral replication, and in vitro studies show a modest antiviral effect.",
+   "Zinc causes GI effects (nausea, upset, bitter taste), and the zinc nasal spray was removed from the market because it caused anosmia.",
+   "Vitamin C at 2 grams or more daily may shorten colds with routine use and has some effect in preventing colds in people under physical stress, but it does not reduce severity or duration once a cold has started; its risks are kidney stones, and above 4 grams/day diarrhea and GI upset.",
+   "Echinacea has some data for preventing and treating colds and flu and for reducing symptom severity and duration; it is avoided in patients with a history of asthma and commonly causes mild GI discomfort."
+  ],
+  "said": "The slide is marked FYI, and Dr. Lam said the complementary therapy slides are not tested (T@29841 12/03).",
+  "cite": "slide 54; handout p. 15; T@29841 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 55,
+  "kind": "content",
+  "title": "Combination product names",
+  "lines": [
+   "Letters after a brand name tell which added active ingredient a combination product contains: D for a decongestant, PE for phenylephrine, DM for dextromethorphan and AC for codeine.",
+   "Mucinex-D is guaifenesin plus pseudoephedrine, Robafen DM is guaifenesin plus dextromethorphan, and Guaifenesin AC is guaifenesin plus codeine.",
+   "Dr. Lam called reading these letters the easiest way to know the active ingredients of a product taken from the shelf (T@31909 12/03).",
+   "In class Dr. Lam said the PE row can be ignored because Sudafed PE has been pulled off the market (T@32437 12/03)."
+  ],
+  "cite": "slide 55; handout p. 16; T@31909 12/03; T@32328 12/03; T@32437 12/03; T@32820 12/03",
+  "notes": "Dr. Lam first said 'AC means it's guaifenesin' (T@32648) and corrected it in the next sentence to codeine (T@32820), as the slide prints. The slide still lists PE = phenylephrine (Sudafed PE); she said to ignore it (T@32437). Checked: 'quickest' changed to her word 'easiest' and cited."
+ },
+ {
+  "deck": "lcf",
+  "page": 56,
+  "kind": "content",
+  "title": "Squeeze-bottle nasal spray",
+  "lines": [
+   "A nasal spray without a pump is propelled only by the patient's squeeze, so the patient inserts the tip into one nostril, keeps the head upright and sniffs deeply while squeezing the bottle.",
+   "The tip goes only a short way into the nostril, because pushing it farther can cause trauma to the nose (T@33418 12/03).",
+   "Trauma from the device tip is one cause of the local burning, stinging and dryness listed for intranasal decongestants."
+  ],
+  "cite": "slide 56; handout p. 16; T@33418 12/03; T@33624 12/03",
+  "notes": "Spoken depth '25 to 1 inch' (T@33321) is unclear and differs from the 1/4 inch of 12/02; not used. Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 57,
+  "kind": "content",
+  "title": "Pump nasal spray",
+  "lines": [
+   "A pump nasal spray is primed, held with the bottle between the first two fingers, the head tilted forward, and the nozzle placed in one nostril while the patient sniffs deeply and presses the pump once.",
+   "The pump spray is the device used most often for allergic rhinitis, and it is the one in which the head is tilted down or forward rather than kept upright (T@34017 12/03).",
+   "The two devices most often counseled on are this pump spray and the squeeze bottle without a pump (T@34954 12/03)."
+  ],
+  "cite": "slide 57; handout p. 16; T@34017 12/03; T@34954 12/03",
+  "notes": "No reason is given in the sources for priming or for tilting the head forward. Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 58,
+  "kind": "content",
+  "title": "Nasal inhaler",
+  "lines": [
+   "A nasal inhaler is warmed in the hand, its tip is inserted into the nostril, and the patient sniffs deeply while inhaling, then wipes the inhaler after each use.",
+   "Dr. Lam did not dwell on inhaler technique because few nasal inhalers are sold over the counter today; the main counseling point she named is wiping the tip after use (T@34252 12/03)."
+  ],
+  "cite": "slide 58; handout p. 16; T@34252 12/03; T@34418 12/03",
+  "notes": "No reason given in the sources for warming the inhaler or for wiping it. Checked: reworded so the low OTC availability explains why she spent little time, not why wiping is the main point."
+ },
+ {
+  "deck": "lcf",
+  "page": 59,
+  "kind": "content",
+  "title": "Nasal drops",
+  "lines": [
+   "Nasal drops are given lying down with the head tilted back over the side of the bed; the drops are squeezed in, the head is tilted gently side to side, and the patient lies on the bed for 1-2 minutes.",
+   "Drops drip into the throat more than any other nasal product, so patients taste the medication, which is why drops are seldom used now (T@34671 12/03)."
+  ],
+  "cite": "slide 59; handout p. 16; T@34671 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 60,
+  "kind": "content",
+  "title": "Pediatric dosing instructions",
+  "lines": [
+   "Doses for children are given in milligrams, not only in milliliters, because a volume alone causes confusion; Dr. Lam advised writing the dose in mg with the volume in parentheses (T@35248, T@35442 12/03).",
+   "The measuring device should be the one that comes with the product, because each device is made for the density of its own product, so a cup from one product can measure another product wrongly (T@35799 12/03).",
+   "A device specific to the product also makes the dose easy to measure and read."
+  ],
+  "said": "Dr. Lam said to give the mg dose with the mL in parentheses, a point not written on the slide (T@35442 12/03).",
+  "cite": "slide 60; handout p. 17; T@35248 12/03; T@35442 12/03; T@35799 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 61,
+  "kind": "content",
+  "title": "Follow up for a cold",
+  "lines": [
+   "Most cold symptoms except cough are self-limiting and should improve in 7-14 days.",
+   "Cough may last up to 8 weeks as a post-infectious cough, because the body is still clearing epithelial cells damaged by the virus and rebuilding new ones (T@36275 12/03).",
+   "A cough not resolved by 3 weeks is referred to a provider, because it has become subacute and another cause has to be ruled out (T@37953 12/03).",
+   "Worsening symptoms or progression to complications such as sinusitis, ear infection, bronchitis or pneumonia also call for referral to a medical provider."
+  ],
+  "cite": "slide 61; handout p. 17; T@36275 12/03; T@36456 12/03; T@37953 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 62,
+  "kind": "content",
+  "title": "Cough case: the patient",
+  "lines": [
+   "A 52-year-old woman has a productive cough with yellow/green mucus that has worsened over 2 weeks despite guaifenesin (Diabetic Tussin), and shortness of breath on exertion.",
+   "Her sore throat, runny nose and mild fever of a week ago have resolved.",
+   "She has type 2 diabetes and COPD, smokes 1 pack per day for 30 years, and uses Trelegy Ellipta, Ventolin, metformin and glipizide.",
+   "She is still taking guaifenesin every 6 hours (Diabetic Tussin q6h) for the cough."
+  ],
+  "cite": "slide 62; handout p. 17; T@37403 12/03",
+  "notes": "Checked: replaced a sentence about what the next slides test with the case's medication fact from the slide."
+ },
+ {
+  "deck": "lcf",
+  "page": 63,
+  "kind": "content",
+  "title": "Cough case: questions 1-2",
+  "lines": [
+   "Question 1 classifies her cough: colored mucus makes it productive, and less than 3 weeks since onset makes it acute.",
+   "Question 2 looks for current symptoms that point beyond a cold: her cough and, above all, her shortness of breath, which the common cold does not cause."
+  ],
+  "cite": "slide 63; slide 64; T@37403 12/03; T@39117 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 64,
+  "kind": "content",
+  "title": "Cough case: answers 1-2",
+  "lines": [
+   "Her cough is productive because she produces colored mucus, and acute because it began less than 3 weeks ago.",
+   "Cough is more typical of influenza and COVID-19, but up to 30% of patients with a common cold also cough, so cough alone does not separate them.",
+   "Shortness of breath is never seen with the common cold, so it raises concern for another illness; Dr. Lam said her symptoms point maybe a little toward COVID-19 rather than influenza (T@38939 12/03)."
+  ],
+  "said": "Dr. Lam said she will not test the durations that define acute, subacute and chronic cough (T@37460 12/03).",
+  "cite": "slide 64; T@37403 12/03; T@38939 12/03; T@39117 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 65,
+  "kind": "content",
+  "title": "Cough case: questions 3-5",
+  "lines": [
+   "Question 3 asks whether guaifenesin, a drug with little evidence for cold cough, is doing anything for her.",
+   "Questions 4 and 5 ask whether her chronic COPD and diabetes, her shortness of breath and her worsening course exclude her from self-care, and what to do if they do."
+  ],
+  "cite": "slide 65; slide 66; T@40007 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 66,
+  "kind": "content",
+  "title": "Cough case: answers 3-5",
+  "lines": [
+   "Guaifenesin lacks evidence for acute cough from the common cold, so it is likely not helping much, but it is safe for her (few side effects, no drug interactions).",
+   "She meets exclusions for self-care: shortness of breath, symptoms that worsened after 7-10 days, possible influenza or COVID-19, and chronic illness (diabetes, COPD).",
+   "In a patient with a cardiopulmonary condition such as COPD, a cough may indicate that the COPD is not controlled (T@40007 12/03).",
+   "The plan is referral to her provider, because she meets exclusion criteria for self-care."
+  ],
+  "cite": "slide 66; T@40007 12/03; T@40590 12/03",
+  "notes": "Checked: cough-as-sign sentence limited to what Dr. Lam said (COPD not controlled), heart failure removed as the subject."
+ },
+ {
+  "deck": "lcf",
+  "page": 67,
+  "kind": "content",
+  "title": "Cough and cold products in children",
+  "lines": [
+   "The FDA and OTC labels recommend against cough and cold products in children under 4 years, because benefit is minimal, data are lacking and weight-based dosing raises the risk of overdose.",
+   "A pharmacist can still recommend certain products for children 2-4 years old, with an accurate weight and counseling on the dose and on not using several products at once.",
+   "First-generation antihistamines are used with caution at ages 2 to under 6 because of paradoxical excitation, and intranasal decongestants are avoided under 6 years because of CNS depression.",
+   "Lozenges are avoided under 5 years because children may swallow them and choke (T@15060 12/03), and codeine is avoided under 18 years because of CNS and respiratory depression.",
+   "Benzonatate is avoided in children under 10 years."
+  ],
+  "cite": "slide 67; handout p. 8, 10, 12, 14; T@46726 12/02; T@47034 12/02; T@15060 12/03; T@24183 12/03",
+  "notes": "No reason given in the sources for the benzonatate age limit. Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 68,
+  "kind": "content",
+  "title": "Pregnancy and breastfeeding",
+  "lines": [
+   "Non-drug measures come first in pregnant and breastfeeding patients, and some OTC products contain alcohol.",
+   "In pregnancy, oral phenylephrine and pseudoephedrine must be avoided in the 1st trimester because they cut off blood flow to the fetus (T@49452 12/02), phenol is avoided because of fetotoxic effects in animal studies, and codeine and benzonatate are avoided.",
+   "Chlorpheniramine, diphenhydramine, clemastine, intranasal decongestants, menthol, camphor, benzocaine, dextromethorphan and guaifenesin are listed as safe in pregnancy.",
+   "In breastfeeding, phenylephrine and pseudoephedrine can be used but decrease milk supply, which increased hydration may offset (T@49643 12/02).",
+   "Benzonatate, codeine and first-generation antihistamines (which pass into breast milk; used only on rare occasions) are avoided in breastfeeding."
+  ],
+  "said": "Dr. Lam said a common licensing-exam question is which drugs are not safe in pregnancy, and suggested listing the drugs to avoid in pregnancy and breastfeeding and the symptoms each safe drug treats (T@41280 12/03).",
+  "cite": "slide 68; handout p. 9, 11, 12, 14; T@49452 12/02; T@49643 12/02; T@15225 12/03; T@41280 12/03",
+  "notes": "Benzonatate: slide 68 says avoid in pregnancy and breastfeeding; slide 45 says limited data, and Dr. Lam said there are few studies and it depends on the obstetrician (T@18071 12/03). Handout p. 11 adds that chlorpheniramine is acceptable in breastfeeding if needed, at bedtime after the last feeding. Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 69,
+  "kind": "content",
+  "title": "Summary: congestion or rhinorrhea",
+  "lines": [
+   "Therapy is chosen by the symptom the patient finds most problematic, because cold symptoms appear, peak and resolve at different times.",
+   "For nasal congestion or rhinorrhea the non-drug options are rest, hydration, saline spray, an upright position and a nasal aspirator; the drug options are an oral or intranasal decongestant and topical antitussives.",
+   "A patient whose symptoms keep them from sleeping is given an intranasal decongestant with a nighttime antihistamine or alcohol-containing product.",
+   "Oral pseudoephedrine causes CNS stimulation with insomnia and is taken in the morning, while first-generation antihistamines cause sedation."
+  ],
+  "said": "Dr. Lam said to approach a case by naming the most prominent symptom, listing the options for it, and then crossing out what the patient's profile rules out (T@42202 12/03).",
+  "cite": "slide 69; handout p. 7-10; T@41786 12/03; T@42202 12/03",
+  "notes": "The sources do not state the reason for the sleeplessness choice; the two drug effects are listed separately in the handout (pseudoephedrine and first-generation antihistamine sections). Checked: removed the 'since' that made the drug effects the stated reason for the sleeplessness option; effects kept as a separate fact."
+ },
+ {
+  "deck": "lcf",
+  "page": 70,
+  "kind": "content",
+  "title": "Summary: cough and sore throat",
+  "lines": [
+   "Non-drug care for cough and sore throat is rest, hydration, humidifiers or vaporizers, non-medicated hard candy or lozenges and honey, plus salt gargles, tea with lemon, chicken soup and broth for sore throat.",
+   "Humidifiers moisten inspired air and soothe irritated airways, lozenges stimulate saliva that decreases throat irritation, and honey is avoided in children under 1 year because of infant botulism.",
+   "For sore throat or pharyngitis the drugs are local anesthetic sprays or medicated lozenges, with an intranasal decongestant and a nighttime antihistamine for sleeplessness.",
+   "For cough the drugs are an oral decongestant, a first-generation antihistamine and local antitussives; the decongestant and the antihistamine act on the postnasal drip behind a cold cough."
+  ],
+  "cite": "slide 70; handout p. 7-10; T@41786 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 71,
+  "kind": "content",
+  "title": "Summary: myalgia",
+  "lines": [
+   "Muscle aches in a cold are treated without drugs by rest and a hot shower or bath.",
+   "The drug option is a systemic analgesic, ibuprofen or acetaminophen, covered in the fever section."
+  ],
+  "cite": "slide 71; handout p. 7-8; T@29578 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 72,
+  "kind": "skip",
+  "title": "Fever",
+  "lines": [],
+  "cite": "slide 72",
+  "notes": "Section divider for fever. Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 73,
+  "kind": "content",
+  "title": "Collect: fever",
+  "lines": [
+   "The Collect step for fever covers how a fever arises, the possible causes to look for in a patient case, and the signs and symptoms a feverish patient presents with.",
+   "Dr. Lam said the pharmacist's role is to help work out what could be causing the fever and what it looks like objectively and subjectively (T@44291 12/03)."
+  ],
+  "cite": "slide 73; handout p. 1, 18-19; T@44291 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 74,
+  "kind": "content",
+  "title": "How a fever develops",
+  "lines": [
+   "Core body temperature is held at a set point of 97.5-98.9 F by the thermoregulatory center in the hypothalamus; skin temperature varies with the environment, but core temperature is tightly regulated.",
+   "Pyrogens lead to release of PGE2 or fever-producing cytokines from inflammatory cells, and PGE2 raises the hypothalamic set point.",
+   "The body then raises its temperature by vasoconstriction, shivering, piloerection and increased metabolism until the core reaches the new set point, which is the fever.",
+   "When the set point falls again, temperature-reducing responses follow: vasodilation, sweating and increased ventilation.",
+   "Dr. Lam explained fever as the body raising its temperature to kill a pathogen, with a limit because overheating damages organs (T@44793, T@45046 12/03)."
+  ],
+  "cite": "slide 74; handout p. 18; T@44580 12/03; T@44793 12/03; T@45046 12/03",
+  "notes": "Spoken set point '0.97 to 98.9' (T@44671) is a slip for the handout's 97.5-98.9 F; the handout figure is used. Handout writes 'Vasoconstriction which causes shivering, piloerection, and increase metabolism'; the slide figure lists them side by side. Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 75,
+  "kind": "content",
+  "title": "Causes of fever",
+  "lines": [
+   "The cause of a fever is difficult to determine from the symptoms; fever is a symptom of an underlying process and may also be idiopathic.",
+   "Causes include infection, malignancy and tissue damage (MI, surgery), vigorous activity, dehydration, heat stroke, drug fever and hyperthyroidism.",
+   "In malignancy or tissue damage the body is responding to something damaged or foreign, as it does to a pathogen (T@45595 12/03).",
+   "Drug fever means that some medications themselves cause fever (T@45297 12/03)."
+  ],
+  "cite": "slide 75; handout p. 19; T@45297 12/03; T@45595 12/03",
+  "notes": "Dr. Lam said 'hypothyroidism' aloud (T@45579); the slide and handout print hyperthyroidism, which is used. Checked: removed the 'because' (an inference linking the two handout bullets); added idiopathic from the slide."
+ },
+ {
+  "deck": "lcf",
+  "page": 76,
+  "kind": "content",
+  "title": "Signs and symptoms of fever",
+  "lines": [
+   "Fever comes with headache, generalized malaise, tachycardia, irritability, diaphoresis, chills, myalgia and anorexia or loss of appetite.",
+   "Very high temperatures can delay intellectual functioning and cause disorientation and delirium.",
+   "Patients with dementia, cerebral arteriosclerosis or alcoholism are at higher risk of these mental changes, so in such patients a new change in behavior prompts a search for infection first (T@46337, T@46927 12/03)."
+  ],
+  "cite": "slide 76; handout p. 19; T@46163 12/03; T@46337 12/03; T@46927 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 77,
+  "kind": "content",
+  "title": "Assess: fever",
+  "lines": [
+   "The Assess step for fever covers measuring the temperature correctly, deciding whether the patient is excluded from self-care, and setting treatment goals.",
+   "It applies the patient's data to decide whether the patient has a fever and whether self-treatment or referral is appropriate."
+  ],
+  "cite": "slide 77; handout p. 1, 19-20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 78,
+  "kind": "content",
+  "title": "Measuring temperature",
+  "lines": [
+   "A warm forehead felt by hand is a subjective finding, so a fever is confirmed by an objective measurement (T@47142 12/03).",
+   "The same thermometer at the same site is used throughout the illness, because readings from different thermometers and sites vary.",
+   "Using one method keeps readings accurate and shows whether the temperature is trending up or down."
+  ],
+  "cite": "slide 78; handout p. 19; T@47142 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 79,
+  "kind": "content",
+  "title": "Fever thresholds by site",
+  "lines": [
+   "Each measurement site has its own normal range and fever threshold: rectal above 100.4 F, oral above 99.5 F, axillary above 99 F, tympanic above 100.4 F.",
+   "Rectal temperature is the standard of care because it is the most accurate, but it is used mainly in infants (T@47511 12/03); a temperature of 104 F in the exclusion criteria refers to a rectal reading (T@47848 12/03).",
+   "An oral temperature is taken 20-30 minutes after eating or drinking, because food and drink change the reading (T@48410 12/03).",
+   "Temporal thresholds depend on age (0-2 months above 100.7 F, 3-47 months above 100.3 F, over 4 years above 100.1 F), which is why temporal thermometers ask for the patient's age (T@48616 12/03)."
+  ],
+  "said": "Dr. Lam said to know which temperature counts as febrile for the device used, the figures in red (T@47766 12/03).",
+  "cite": "slide 79; handout p. 19; T@47259 12/03; T@47766 12/03; T@47511 12/03; T@47848 12/03; T@48410 12/03; T@48616 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 80,
+  "kind": "content",
+  "title": "Temporal thermometer question",
+  "lines": [
+   "A 22-year-old measured with a temporal artery thermometer falls in the over-4-years row, where fever is a reading above 100.1 F.",
+   "Among the options (99, 99.5, 99.9 and 100.3 F), only 100.3 F is above 100.1 F."
+  ],
+  "said": "Dr. Lam asked for the threshold before showing the options and gave it as greater than 100.1 F, so 100.3 F (T@49663 12/03).",
+  "cite": "slide 80; slide 79; handout p. 19; T@49663 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 81,
+  "kind": "content",
+  "title": "Poll: temporal fever reading",
+  "lines": [
+   "The keyed answer is 100.3 F, because a temporal reading in a patient over 4 years is a fever only above 100.1 F.",
+   "99 F and 99.5 F are the axillary and oral fever cutoffs, and 99.9 F lies inside the temporal normal range of 97.9-100.1 F."
+  ],
+  "cite": "slide 81; slide 79; T@49663 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 82,
+  "kind": "content",
+  "title": "Poll results screen",
+  "lines": [
+   "The poll screen shows the same temporal thermometer question with no responses recorded.",
+   "The answer is 100.3 F, the only option above the 100.1 F temporal cutoff for patients over 4 years."
+  ],
+  "cite": "slide 82; slide 79; T@49663 12/03",
+  "notes": "Results screen with 0% for every option (live content not captured). Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 83,
+  "kind": "content",
+  "title": "Poll results screen",
+  "lines": [
+   "The poll screen repeats the temporal thermometer question with no responses recorded.",
+   "The answer is 100.3 F, because 99, 99.5 and 99.9 F are within the normal temporal range of 97.9-100.1 F."
+  ],
+  "cite": "slide 83; slide 79; T@49663 12/03",
+  "notes": "Duplicate of slide 82 (0% for every option). Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 84,
+  "kind": "content",
+  "title": "Fever: exclusions for self-care",
+  "lines": [
+   "A patient older than 3 months with a rectal temperature of 104 F or more (or equivalent), or younger than 3 months with a rectal temperature of 100.4 F or more, is referred.",
+   "Severe symptoms of infection, comorbidities that impair oxygen use (severe COPD, respiratory distress, heart failure), impaired immune function (cancer, HIV) and CNS damage (head trauma, stroke) also exclude self-care.",
+   "Children are referred if they have a history of febrile seizures or seizure disorders, develop spots or a rash, refuse to drink, are lethargic or irritable, vomit and cannot keep fluids down, or have a stiff neck.",
+   "A child who is not eating or drinking is at risk of dehydration, and a stiff neck raises concern for meningitis (T@50412 12/03)."
+  ],
+  "said": "Dr. Lam named exclusion criteria as one of the key things she tests and stressed the children's list (T@49973, T@50096 12/03).",
+  "cite": "slide 84; handout p. 20; T@50096 12/03; T@50412 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 85,
+  "kind": "content",
+  "title": "Fever treatment goals",
+  "lines": [
+   "The goals are to relieve discomfort, to identify and treat the underlying cause, and to prevent complications.",
+   "Complications are rare but potentially serious: seizures, dehydration and changes in mental status.",
+   "Antipyretics are given for the patient's discomfort rather than to lower the number, so a patient with a fever who feels fine does not necessarily need medication (T@50582, T@51078 12/03)."
+  ],
+  "cite": "slide 85; handout p. 21; T@50582 12/03; T@51078 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 86,
+  "kind": "content",
+  "title": "Febrile seizures",
+  "lines": [
+   "A febrile seizure is a seizure accompanied by fever in an infant or child who does not have an intracranial infection; it does not seem to correlate with a very high fever (T@51591 12/03).",
+   "Risk factors for a first febrile seizure are a family history of febrile seizure, daycare attendance, developmental delay, a neonatal hospital stay over 30 days, the severity of the fever and the rate of temperature increase.",
+   "Recurrence is more likely after multiple febrile seizures, a first febrile seizure before 1 year of age, or a family history of epilepsy.",
+   "Antipyretics relieve discomfort but do not lower the risk of recurrence, so the AAP does not recommend prophylaxis with antipyretics or antiepileptic agents.",
+   "A history of febrile seizure excludes the child from self-care, so the child is referred (T@52237 12/03)."
+  ],
+  "said": "Dr. Lam said she will not ask the risk factors for a recurrent febrile seizure on the exam (T@66436 12/03).",
+  "cite": "slide 86; handout p. 21; T@51591 12/03; T@51879 12/03; T@52237 12/03",
+  "notes": "The not-tested statement was made about risk factors for recurrence (case question 3); whether it also covers first-occurrence risk factors is not stated. Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 87,
+  "kind": "content",
+  "title": "Plan and implement: fever",
+  "lines": [
+   "The Plan and Implement steps for fever cover non-drug measures, the initial drug choice, and each drug's brand and generic names, class, dosing regimen, adverse effects and counseling points.",
+   "Dr. Lam said the two drugs used most for fever are ibuprofen and acetaminophen, and that the OTC and prescription dosing must be known; aspirin is not preferred (T@53446 12/03)."
+  ],
+  "cite": "slide 87; handout p. 1, 21-22; T@53446 12/03",
+  "notes": "Checked: T@53738 (ibuprofen dosing passage) replaced by T@53446, where she names the two drugs."
+ },
+ {
+  "deck": "lcf",
+  "page": 88,
+  "kind": "content",
+  "title": "Non-drug care of fever",
+  "lines": [
+   "Non-drug measures are always used first: adequate fluids, lightweight clothing, removing blankets and a room temperature of 68 F.",
+   "Fluids matter because fever raises the risk of dehydration, and balanced electrolyte drinks such as Pedialyte are preferred over sugary fruit juices, sports drinks and soda (T@52588, T@52957 12/03).",
+   "Sponging or baths when body temperature is below 104 F, ice baths and sponging with hydroalcoholic solution are not recommended, because they induce shivering, which raises body temperature and discomfort (T@53208 12/03).",
+   "Hydroalcoholic sponging also carries a risk of absorption through the skin."
+  ],
+  "cite": "slide 88; handout p. 21; T@52588 12/03; T@52957 12/03; T@53208 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 89,
+  "kind": "content",
+  "title": "Ibuprofen for fever",
+  "lines": [
+   "Adults take ibuprofen 200-400 mg every 6-8 hours; the OTC label maximum is 1.2 g/day, and the Rx maximum of 3.2 g/day needs a provider's supervision because side effects, including kidney toxicity, become a risk at that dose (T@53738, T@53979 12/03).",
+   "Children take 5-10 mg/kg every 6-8 hours (max 40 mg/kg/day), so the weight is converted from pounds to kilograms first; ibuprofen is approved for fever only in patients over 6 months of age.",
+   "The maximum effect comes at 2 hours, so the temperature is checked 2 hours after a dose and should be coming down by then (T@54666, T@55856 12/03).",
+   "Ibuprofen irritates the GI tract, causing nausea and abdominal pain, so it is taken with food; rare serious effects are GI ulcer and renal impairment.",
+   "The children's concentration is 100 mg/5 mL and the infants' is 50 mg/1.25 mL, a stronger liquid so a small volume suffices; mix-ups between them have caused overdoses (T@57104, T@57517 12/03)."
+  ],
+  "said": "Dr. Lam said Exam 4 has fever dose calculations (bring a calculator), to memorize 5-10 mg/kg every 6-8 hours with a max of 40, and that she will give the ibuprofen concentrations (T@42687, T@57906 12/03).",
+  "cite": "slide 89; handout p. 22; T@53738 12/03; T@54666 12/03; T@55856 12/03; T@56036 12/03; T@56692 12/03; T@57104 12/03; T@57517 12/03",
+  "notes": "Checked: recheck-at-2-hours statement now cites T@55856, where she says it."
+ },
+ {
+  "deck": "lcf",
+  "page": 90,
+  "kind": "content",
+  "title": "Acetaminophen and aspirin",
+  "lines": [
+   "The slide gives adults acetaminophen 325-650 mg every 4-6 hours (max 4 g/day), and Dr. Lam read the same range (T@58075 12/03); the handout prints 325-1000 mg.",
+   "Patients with liver disease or heavy alcohol use are limited to 2 g/day, because acetaminophen is mainly metabolized by the liver, which is already damaged (T@58649 12/03).",
+   "Children take 10-15 mg/kg every 4-6 hours (max 75 mg/kg/day); the maximum effect comes at 2 hours, side effects are nausea, vomiting and constipation, and the rare serious effect is hepatotoxicity in overdose, so severe hepatic impairment is a contraindication.",
+   "Pediatric acetaminophen liquid comes in one concentration, 160 mg/5 mL, after wrong-concentration errors led to overdoses (T@57731 12/03).",
+   "Aspirin is not preferred for fever and is not used in children under 16 years, because in viral illness it raises the risk of Reye syndrome, a neurological complication that can damage the brain (T@60306 12/03)."
+  ],
+  "said": "Dr. Lam said 160 mg/5 mL must be memorized because it is the one set concentration (T@59777 12/03).",
+  "cite": "slide 90; handout p. 22; T@58075 12/03; T@58649 12/03; T@58824 12/03; T@57731 12/03; T@59777 12/03; T@60306 12/03",
+  "notes": "Conflict: adult acetaminophen dose is 325-650 mg on slide 90 and as read aloud (T@58075), 325-1000 mg in the handout (p. 22). Dr. Lam also said aloud a max of 3 g for elderly patients (T@58200), not on the slide or handout; not used. Checked: no change to lines; note offset corrected to T@58200."
+ },
+ {
+  "deck": "lcf",
+  "page": 91,
+  "kind": "content",
+  "title": "Alternating antipyretics",
+  "lines": [
+   "The AAP does not endorse alternating ibuprofen and acetaminophen, because the practice risks unintentional overdose, medication errors and more adverse effects.",
+   "When a provider does instruct a caregiver to alternate, the caregiver writes down the generic name, dose and time of each dose, so that no drug is given twice and overdosed (T@61386 12/03)."
+  ],
+  "cite": "slide 91; handout p. 22; T@61065 12/03; T@61386 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 92,
+  "kind": "content",
+  "title": "Antipyretics in special populations",
+  "lines": [
+   "Acetaminophen is safe in children, elderly, pregnant and breastfeeding patients.",
+   "Ibuprofen is used in children from 6 months and with caution in elderly patients, who face a higher risk of serious side effects: it irritates the stomach and interacts with drugs such as blood thinners (T@62063 12/03).",
+   "Ibuprofen is avoided from 20 weeks of gestation, because NSAIDs can damage the developing heart of the fetus from that point (T@62374 12/03).",
+   "Acetaminophen use in pregnancy has not been associated with autism spectrum disorder or ADHD symptoms in children (ACOG 2021), so it can treat fever in pregnant patients, in whom ibuprofen is avoided from 20 weeks; both drugs are safe in breastfeeding."
+  ],
+  "cite": "slide 92; handout p. 22-23; T@61884 12/03; T@62063 12/03; T@62374 12/03; T@62736 12/03; T@63196 12/03",
+  "notes": "Slide 92 prints ibuprofen pediatrics '>=6 months'; slide 89 and Dr. Lam say 'greater than 6 months' (T@56692). Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 93,
+  "kind": "content",
+  "title": "Follow up: fever",
+  "lines": [
+   "The Follow up step sets what to monitor and when, for both efficacy and safety.",
+   "Efficacy is the temperature and the patient's discomfort; safety is the drug's side effects, such as nausea, vomiting and constipation with acetaminophen and nausea and upset stomach with ibuprofen (T@63847, T@64434 12/03)."
+  ],
+  "cite": "slide 93; handout p. 23; T@63847 12/03; T@64434 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 94,
+  "kind": "content",
+  "title": "When to seek care for fever",
+  "lines": [
+   "A fever that does not resolve in 3 days in an adult, or within 24 hours in a child under 2 years, needs medical care.",
+   "Signs of severe infection, a rash, spots or a stiff neck, and refusal of fluids or vomiting that prevents adequate hydration also need medical care.",
+   "These match the self-care exclusions: dehydration and possible meningitis are the concerns in a child who will not drink or has a stiff neck (T@50412 12/03)."
+  ],
+  "cite": "slide 94; handout p. 23; T@63330 12/03; T@50412 12/03",
+  "notes": "Dr. Lam said 'within 3 days for children' (T@63363); the slide and handout say 3 days for adults and 24 hours for children under 2, which is used. Checked: no change to lines; note offset corrected to T@63363."
+ },
+ {
+  "deck": "lcf",
+  "page": 95,
+  "kind": "content",
+  "title": "Fever case: the patient",
+  "lines": [
+   "A 20-month-old girl has been irritable with decreased appetite since last night; her mother says her forehead feels warm but has no thermometer.",
+   "She weighs 26.3 lbs and had one febrile seizure at 10 months of age.",
+   "A warm forehead is subjective, so the first step is to measure the temperature; for a child this age rectal is preferred if she can be held still, otherwise forehead or ear (T@65473, T@65492 12/03)."
+  ],
+  "cite": "slide 95; handout p. 23; T@65108 12/03; T@65473 12/03; T@65492 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 96,
+  "kind": "content",
+  "title": "Fever case: questions 1-2",
+  "lines": [
+   "Question 1 gives an oral temperature of 101.2 F and asks what to check before trusting it, because eating or drinking in the previous 20-30 minutes can make an oral reading falsely high (T@65740 12/03).",
+   "Question 2 asks whether her history of a febrile seizure excludes her from self-care."
+  ],
+  "cite": "slide 96; slide 97; T@65740 12/03; T@65925 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 97,
+  "kind": "content",
+  "title": "Fever case: answers 1-2",
+  "lines": [
+   "Before reading the 101.2 F oral temperature, the pharmacist asks when the child last ate or drank, because food or drink in the previous 20-30 minutes alters an oral reading.",
+   "An oral temperature above 99.5 F is febrile, so 101.2 F is a fever.",
+   "She is excluded from self-care because she had a febrile seizure at 10 months of age."
+  ],
+  "cite": "slide 97; slide 79; handout p. 19-20; T@65925 12/03; T@65108 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 98,
+  "kind": "content",
+  "title": "Fever case: questions 3-5",
+  "lines": [
+   "Question 3 asks which of her features raises the risk of another febrile seizure, question 4 what to do given the exclusion, and question 5 how the plan changes without a seizure history.",
+   "Without the seizure history she would be a self-care candidate, and the next question is the acetaminophen dose for her weight (T@66763 12/03)."
+  ],
+  "said": "Dr. Lam said she will not ask risk factors for a recurrent febrile seizure on the exam (T@66436 12/03).",
+  "cite": "slide 98; slide 99; T@66763 12/03",
+  "notes": "Checked: removed the slide-number pointer."
+ },
+ {
+  "deck": "lcf",
+  "page": 99,
+  "kind": "content",
+  "title": "Fever case: answers 3-5",
+  "lines": [
+   "Her risk factor for recurrence is a first febrile seizure before the age of 1.",
+   "She is referred to her provider, because a history of febrile seizure meets the exclusion criteria for self-care.",
+   "Without that history, non-drug measures come first (lightweight clothing, removing blankets, a room temperature of 68 F, adequate fluids), and acetaminophen or ibuprofen can be added if she is still uncomfortable."
+  ],
+  "said": "Dr. Lam said she will not ask the risk factors for a recurrent febrile seizure on the exam (T@66436 12/03).",
+  "cite": "slide 99; T@66436 12/03; T@66650 12/03; T@66763 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 100,
+  "kind": "content",
+  "title": "Fever case: questions 6-7",
+  "lines": [
+   "Question 6 asks for an acetaminophen dose from her weight: convert pounds to kilograms, multiply by 10-15 mg/kg, then convert mg to mL with the 160 mg/5 mL liquid.",
+   "Question 7 asks when the parent should seek care, which for a child under 2 includes a fever lasting beyond 24 hours."
+  ],
+  "cite": "slide 100; slide 101; handout p. 22-23; T@68162 12/03",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lcf",
+  "page": 101,
+  "kind": "content",
+  "title": "Acetaminophen dose calculation",
+  "lines": [
+   "A weight of 26.4 lbs converts to 12 kg, and 10-15 mg/kg of 12 kg gives 120-180 mg per dose.",
+   "With 160 mg/5 mL, 120 mg is 3.8 mL and 180 mg is 5.6 mL, rounded to the nearest tenth.",
+   "The recommended dose is 4 or 5 mL by mouth every 4-6 hours, because it lies within the range and is easy to measure.",
+   "The parent seeks care if the fever does not resolve within 24 hours (she is under 2), if signs of severe infection, a rash, spots or a stiff neck develop, or if she refuses fluids or vomits so that she cannot stay hydrated."
+  ],
+  "said": "Dr. Lam said her exam keys a dose range and gives credit for any answer inside it, usually asks for a whole number of mL, and wants the same calculation practiced for ibuprofen (T@67546, T@68543, T@69171 12/03).",
+  "cite": "slide 101; T@67546 12/03; T@68162 12/03; T@68543 12/03; T@69505 12/03",
+  "notes": "The case (slide 95) gives 26.3 lbs; slide 101 calculates with 26.4 lbs; Dr. Lam said '26.4 pounds or 26.3 pounds, I think I put in here' (T@68162). This slide rounds to the nearest tenth; on the exam she usually asks for whole numbers (T@68543). Checked: no change"
+ }
+]
