@@ -6,7 +6,7 @@
   "title": "Allergic rhinitis title page",
   "lines": [],
   "cite": "slide 1",
-  "notes": "Title page: lecture name, Dr. Lam, course."
+  "notes": "Title page: lecture name, Dr. Lam, course. Checked: no change"
  },
  {
   "deck": "la",
@@ -16,10 +16,11 @@
   "lines": [
    "The first Collect objective asks for the four phases of allergic rhinitis: sensitization, the early phase, cellular recruitment and the late phase.",
    "The second asks the student to recognize what a patient with allergic rhinitis looks like (allergic salute, nasal crease, allergic shiners) and which symptoms point to allergy rather than a cold, influenza or COVID-19.",
-   "Dr. Lam's drugs act on the histamine release and IgE steps of this process, so the phases explain why the drug classes later in the deck relieve the symptoms."
+   "Dr. Lam said many of the drugs in this deck act on the histamine release and IgE steps of this process."
   ],
   "said": "Dr. Lam said she will not test the pathophysiology, only that the drugs target histamine release and IgE (T@52310 12/01); her exam questions are written from the learning objectives (T@78292 12/01).",
-  "cite": "slide 2; T@52310 12/01; T@78292 12/01"
+  "cite": "slide 2; T@52310 12/01; T@78292 12/01",
+  "notes": "Checked: third sentence's inference ('so the phases explain why the drug classes...') cut to what Dr. Lam said."
  },
  {
   "deck": "la",
@@ -27,12 +28,13 @@
   "kind": "content",
   "title": "Objectives: Assess",
   "lines": [
-   "These objectives ask the student to tell allergic rhinitis apart from a cold, influenza and COVID-19, and to decide from the exclusion list whether the patient can self-treat or needs referral.",
+   "These objectives ask the student to tell allergic rhinitis apart from a cold, influenza and COVID-19, to decide from the exclusion list whether the patient can self-treat or needs referral, and to list the treatment goals.",
    "The patient's allergic rhinitis is then classified twice: seasonal or perennial by its trigger, and intermittent, persistent or episodic, mild or moderate-severe, by its pattern and its effect on sleep and daily activities.",
-   "The severity class decides the initial drug regimen, which is why it sits in Assess before any drug is chosen.",
+   "The severity class decides the initial drug regimen.",
    "The last two objectives ask for a check of each drug and of the whole medication profile for contraindications, precautions, ADRs and interactions, such as an oral decongestant in a patient with uncontrolled hypertension."
   ],
-  "cite": "slide 3; T@57912 12/01; T@83284 12/01"
+  "cite": "slide 3; T@57912 12/01; T@83284 12/01",
+  "notes": "Checked: added the treatment-goals objective; removed unsupported reason 'which is why it sits in Assess'."
  },
  {
   "deck": "la",
@@ -41,10 +43,11 @@
   "title": "Objectives: Plan",
   "lines": [
    "Plan objectives ask for non-drug measures (allergen avoidance, nasal irrigation) and for each drug's brand and generic name, class, route, frequency, duration and ADRs.",
-   "The student then designs the initial regimen from the severity class and designs a fix for a medication-related problem, such as decongestant overuse or a steroid judged too early to be ineffective."
+   "The student then designs the initial regimen from the severity class and designs a fix for a medication-related problem, such as decongestant overuse or an intranasal steroid judged ineffective after only 5 days."
   ],
   "said": "Dr. Lam said she tests brand and generic names, class, route, frequency, duration of use and adverse effects because each is a counseling point (T@78292 12/01).",
-  "cite": "slide 4; T@78292 12/01; T@14532 12/02"
+  "cite": "slide 4; T@78292 12/01; T@14532 12/02",
+  "notes": "Checked: reworded the steroid example to the case (ineffective after only 5 days)."
  },
  {
   "deck": "la",
@@ -54,9 +57,10 @@
   "lines": [
    "The Implement objective asks for counseling points on purpose, administration (for example nasal spray technique) and efficacy and safety monitoring.",
    "The Follow up objective asks when the patient should expect relief and when to return: most symptoms improve within 2 weeks, and no improvement after 1 to 2 weeks of nonprescription treatment means referral.",
-   "Onset and duration of use matter here because a patient who expects relief too early may stop or misuse a drug that has not yet had time to work."
+   "Dr. Lam stressed onset and duration of relief because patients want to know when they will feel better and, if there is no relief, when to see their primary care provider."
   ],
-  "cite": "slide 5; T@18279 12/02; T@17543 12/02"
+  "cite": "slide 5; handout p. 15; T@17900 12/02; T@18279 12/02",
+  "notes": "Checked: replaced the inferred 'may stop or misuse' reason with Dr. Lam's stated reason; cite T@17900 for her emphasis."
  },
  {
   "deck": "la",
@@ -72,7 +76,7 @@
   ],
   "said": "Not tested: Dr. Lam said she will not test the pathophysiology (T@52310 12/01).",
   "cite": "slide 6; handout p. 1-2; T@51810 12/01; T@52310 12/01",
-  "notes": "Slide labels phase 4 'Symptoms begin'; the handout puts the early phase within minutes and the late phase at 2-4 hours. Lines follow the handout's timing."
+  "notes": "Slide labels phase 4 'Symptoms begin'; the handout puts the early phase within minutes and the late phase at 2-4 hours. Lines follow the handout's timing. Checked: no change"
  },
  {
   "deck": "la",
@@ -81,7 +85,7 @@
   "title": "Collect section divider",
   "lines": [],
   "cite": "slide 7",
-  "notes": "Section divider (PPCP wheel, 'Collect: Clinical Presentation')."
+  "notes": "Section divider (PPCP wheel, 'Collect: Clinical Presentation'). Checked: no change"
  },
  {
   "deck": "la",
@@ -90,12 +94,12 @@
   "title": "Allergic salute, crease, shiners",
   "lines": [
    "The allergic salute is an upward rubbing of the nose with the palm, seen often in children pushing up a runny nose.",
-   "The nasal crease is a horizontal line on the lower third of the nose that forms from repeated upward salutes; in class Dr. Lam also linked it to frequent nose blowing (T@52601 12/01).",
-   "Allergic shiners are dark circles beneath the lower eyelids, caused by venous congestion (periorbital darkening, handout).",
+   "The nasal crease is a horizontal line on the lower third of the nose that forms from repeated upward salutes; in class Dr. Lam also linked it to frequent nose blowing (T@52872 12/01).",
+   "Allergic shiners are dark circles beneath the lower eyelids, a periorbital darkening caused by venous congestion.",
    "These three findings are visible signs that support allergic rhinitis when a patient describes nasal symptoms."
   ],
-  "cite": "slide 8; handout p. 2; T@52601 12/01",
-  "notes": "Cause of the crease: slide and handout say chronic upward salute; Dr. Lam said the amount of nose blowing. Both given."
+  "cite": "slide 8; handout p. 2; T@52872 12/01",
+  "notes": "Cause of the crease: slide and handout say chronic upward salute; Dr. Lam said the amount of nose blowing. Both given. Checked: T@52601 -> T@52872 (nose-blowing phrase); removed the '(handout)' source note from the shiners sentence."
  },
  {
   "deck": "la",
@@ -104,7 +108,7 @@
   "title": "Assess section divider",
   "lines": [],
   "cite": "slide 9",
-  "notes": "Section divider (PPCP wheel listing the Assess subtopics: differentiate URI from AR, classify symptoms, exclusions)."
+  "notes": "Section divider (PPCP wheel listing the Assess subtopics: differentiate URI from AR, classify symptoms, exclusions). Checked: no change"
  },
  {
   "deck": "la",
@@ -114,11 +118,12 @@
   "lines": [
    "Allergic rhinitis starts abruptly because a sudden load of allergen enters the respiratory tract, whereas a common cold starts gradually, often with a sore throat as the first symptom.",
    "Sneezing is strong (++) in allergic rhinitis because the body is mechanically removing the allergen, and rhinorrhea or a stuffy nose follows from histamine release.",
-   "Cough in allergic rhinitis is only from post-nasal drip, and muscle aches, tiredness, fever and sore throat are absent, unlike influenza and COVID-19.",
+   "Cough in allergic rhinitis is +/- and comes from post-nasal drip, and muscle aches, tiredness and sore throat are absent (--), whereas influenza and COVID-19 mark all three ++; fever is also absent in allergic rhinitis.",
    "Itchy eyes (++) appear only in the allergic rhinitis column, so a patient with itchy eyes plus nasal symptoms most likely has allergy."
   ],
   "said": "Dr. Lam named itchy eyes as the main feature that separates allergic rhinitis from the other three (T@54354 12/01).",
-  "cite": "slide 10; T@53265 12/01; T@53716 12/01; T@54354 12/01"
+  "cite": "slide 10; T@53265 12/01; T@53716 12/01; T@54354 12/01",
+  "notes": "Checked: fever is blank in the COVID-19 column, so 'fever absent unlike influenza and COVID-19' corrected; cough marked +/-."
  },
  {
   "deck": "la",
@@ -132,7 +137,8 @@
    "A patient who has already had severe or unacceptable side effects from the treatments leaves few nonprescription options, so referral is the next step."
   ],
   "said": "Dr. Lam headed these exclusions 'Must Know' and pointed to the exclusion question in her practice questions for the exam (T@54766 12/01).",
-  "cite": "slide 11; T@54766 12/01; T@55232 12/01; T@55403 12/01; T@56371 12/01"
+  "cite": "slide 11; T@54766 12/01; T@55232 12/01; T@55403 12/01; T@56371 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -145,7 +151,8 @@
    "Perennial allergic rhinitis follows year-round allergens such as dust mites, mold and pet dander; it can be episodic (a visit to a house with pets or mold) or constant if the patient lives with the allergen.",
    "The class points to the trigger and to whether a drug will be needed chronically or for a shorter time."
   ],
-  "cite": "slide 12; T@56901 12/01; T@57669 12/01"
+  "cite": "slide 12; T@56901 12/01; T@57669 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -159,7 +166,8 @@
    "The severity class is the input to the treatment algorithm, so it decides the first drug chosen."
   ],
   "said": "Dr. Lam said exam cases will state the duration (T@60581 12/01), and she will test mild versus moderate-severe for intermittent and persistent, not for episodic (T@61141 12/01).",
-  "cite": "slide 13; T@58100 12/01; T@58382 12/01; T@58725 12/01; T@59353 12/01"
+  "cite": "slide 13; T@58100 12/01; T@58382 12/01; T@58725 12/01; T@59353 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -171,7 +179,8 @@
    "Daily symptoms throughout the season meet both persistent criteria (more than 4 days a week and, as Dr. Lam told the class to assume, more than 4 weeks).",
    "Loss of sleep and of the ability to walk the dog are impairments of sleep and daily activities, which makes the severity moderate-severe."
   ],
-  "cite": "slide 14; T@60314 12/01; T@60581 12/01"
+  "cite": "slide 14; T@60314 12/01; T@60581 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -183,7 +192,8 @@
    "Perennial is wrong because the symptoms are tied to one season rather than present year-round.",
    "Intermittent is wrong because daily symptoms over the season exceed 4 days a week and 4 weeks."
   ],
-  "cite": "slide 15; T@60314 12/01; T@60785 12/01"
+  "cite": "slide 15; T@60314 12/01; T@60785 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -195,7 +205,8 @@
    "Cat dander is a year-round allergen, so the type is perennial (the classification table lists pet visits as episodic perennial allergic rhinitis).",
    "Symptoms that are bothersome but do not affect sleep or daily activities are mild."
   ],
-  "cite": "slide 16; slide 12; T@60933 12/01"
+  "cite": "slide 16; slide 12; T@60933 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -208,7 +219,8 @@
    "Intermittent is wrong because the symptoms are bound to the visits to the cat rather than to a count of days or weeks."
   ],
   "said": "Dr. Lam said mild versus moderate-severe within episodic is hard to call and she will not test that part (T@61141 12/01).",
-  "cite": "slide 17; slide 12; T@60933 12/01"
+  "cite": "slide 17; slide 12; T@60933 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -217,7 +229,7 @@
   "title": "Case 2 poll results",
   "lines": [],
   "cite": "slide 18",
-  "notes": "Poll results screen for the same question as page 17 (0% shown); no new content."
+  "notes": "Poll results screen for the same question as page 17 (0% shown); no new content. Checked: no change"
  },
  {
   "deck": "la",
@@ -226,7 +238,7 @@
   "title": "Case 2 poll results",
   "lines": [],
   "cite": "slide 19",
-  "notes": "Repeat of the poll results screen on page 18; no new content."
+  "notes": "Repeat of the poll results screen on page 18; no new content. Checked: no change"
  },
  {
   "deck": "la",
@@ -235,7 +247,7 @@
   "title": "Plan and Implement divider",
   "lines": [],
   "cite": "slide 20",
-  "notes": "Section divider (PPCP wheel listing the Plan and Implement subtopics)."
+  "notes": "Section divider (PPCP wheel listing the Plan and Implement subtopics). Checked: no change"
  },
  {
   "deck": "la",
@@ -246,7 +258,8 @@
    "Treatment aims to minimize or prevent symptoms and to let the patient carry out daily activities without limitation.",
    "The third goal, minimizing adverse drug reactions, is why each drug's duration of use matters: a limited duration reduces exposure and the risk of adverse effects."
   ],
-  "cite": "slide 21; T@61696 12/01; T@62012 12/01"
+  "cite": "slide 21; T@61696 12/01; T@62012 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -258,7 +271,8 @@
    "For pollen, windows stay closed in pollen season, the patient checks pollen counts and stays inside when they are high, and showers, washes hair and changes clothes after being outdoors because pollen is carried home on hair and clothing.",
    "For pets, keep them out of the bedroom, bathe them once a week to reduce dander, and wipe dogs down after outdoor play because dogs bring pollen in."
   ],
-  "cite": "slide 22; handout p. 5; T@62724 12/01; T@63181 12/01; T@64572 12/01"
+  "cite": "slide 22; handout p. 5; T@62724 12/01; T@63181 12/01; T@64572 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -271,7 +285,8 @@
    "The water must be distilled, sterile, or tap water boiled and then cooled, because tap water still carries microbes that the nasal passage cannot kill and the warm nasal cavity lets them grow (risk of serious infection).",
    "These measures are safe in children and pregnant women, so they are an option when other drugs cannot be used."
   ],
-  "cite": "slide 23; handout p. 5; T@64887 12/01; T@65887 12/01; T@66315 12/01; T@66644 12/01"
+  "cite": "slide 23; handout p. 5; T@64887 12/01; T@65887 12/01; T@66315 12/01; T@66644 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -281,11 +296,11 @@
   "lines": [
    "Intranasal steroids are the most effective drugs for the nasal symptoms (itching, rhinorrhea, sneezing and congestion) because they inhibit multiple cell types and mediators.",
    "Their onset is 1 to 2 weeks, so patients with predictable seasonal symptoms start 1 to 2 weeks before the season, and others need a faster drug to bridge that time.",
-   "Local effects are dryness, stinging, headache and epistaxis; at high doses the steroid thins the mucosal lining, which raises the risk of a blood vessel bursting.",
+   "Local effects are dryness, stinging, headache and epistaxis; at high doses nosebleeds occur because the steroid thins the mucosal lining, which raises the risk of a blood vessel bursting.",
    "Systemic effects are minimal because absorption is minimal; doses above the recommended amount cause headache, dizziness, nausea and vomiting, and long-term use carries vision effects (glaucoma, cataracts), infection and growth inhibition in children."
   ],
   "cite": "slide 24; handout p. 5-6; T@66850 12/01; T@67361 12/01; T@68015 12/01; T@68627 12/01",
-  "notes": "Dr. Lam said the eye risk is lower than with ophthalmic steroids because of minimal systemic absorption (T@68627 12/01)."
+  "notes": "Dr. Lam said the eye risk is lower than with ophthalmic steroids because of minimal systemic absorption (T@68627 12/01). Checked: epistaxis-at-high-doses wording aligned with the transcript."
  },
  {
   "deck": "la",
@@ -298,8 +313,9 @@
    "Budesonide, fluticasone furoate and fluticasone propionate raise serum concentrations with protease inhibitors, so the combination is avoided.",
    "Products differ in Rx or OTC status and in the youngest approved age, so the label is checked for a child a pediatrician has cleared."
   ],
-  "said": "Dr. Lam said she will not test the age cutoffs (T@69406 12/01) or the protease inhibitor interaction on this exam (T@70325 12/01); she wants budesonide recognized as preferred in pregnancy (T@70002 12/01).",
-  "cite": "slide 25; T@69069 12/01; T@69406 12/01; T@70002 12/01; T@70325 12/01"
+  "said": "Dr. Lam said she will not test the age cutoffs (T@69406 12/01) or the protease inhibitor interaction on this exam (T@70567 12/01); she wants budesonide recognized as preferred in pregnancy (T@69965 12/01).",
+  "cite": "slide 25; T@69069 12/01; T@69406 12/01; T@69965 12/01; T@70567 12/01",
+  "notes": "Checked: said offsets corrected (T@70002 -> T@69965 budesonide in pregnancy; T@70325 -> T@70567 not tested on this exam)."
  },
  {
   "deck": "la",
@@ -313,7 +329,7 @@
    "Breastfeeding is generally safe because systemic absorption is low."
   ],
   "cite": "slide 26; handout p. 6-7; T@70673 12/01",
-  "notes": "Age cutoffs: Dr. Lam said not tested (T@69406 12/01)."
+  "notes": "Age cutoffs: Dr. Lam said not tested (T@69406 12/01). Checked: no change"
  },
  {
   "deck": "la",
@@ -329,7 +345,7 @@
   ],
   "said": "Dr. Lam said the itching after stopping cetirizine is not tested (T@72936 12/01); she stressed which drugs sedate, the pregnancy choices and the amiodarone interaction (T@73783 12/01).",
   "cite": "slide 27; handout p. 7; T@71659 12/01; T@72048 12/01; T@73783 12/01; T@74247 12/01; T@79899 12/01",
-  "notes": "Fruit juice interaction of fexofenadine: no reason given in the sources."
+  "notes": "Fruit juice interaction of fexofenadine: no reason given in the sources. Checked: no change"
  },
  {
   "deck": "la",
@@ -342,7 +358,8 @@
    "In pregnancy they are safe, with loratadine and cetirizine preferred.",
    "In breastfeeding they are generally safe, but some drug reaches the milk, so the infant may show drowsiness or irritability."
   ],
-  "cite": "slide 28; handout p. 7; T@75084 12/01; T@75244 12/01; T@75673 12/01"
+  "cite": "slide 28; handout p. 7; T@75084 12/01; T@75244 12/01; T@75673 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -355,7 +372,8 @@
    "Azelastine leaves a bitter taste because drug drips from the nose into the throat and can cause anosmia; olopatadine nasal spray is less bitter but has a metallic taste.",
    "Antihistamine eye drops (alcaftadine and olopatadine once daily, ketotifen every 12 hours) are used only when allergic conjunctivitis symptoms dominate."
   ],
-  "cite": "slide 29; handout p. 8; T@76541 12/01; T@76881 12/01; T@76904 12/01; T@77226 12/01"
+  "cite": "slide 29; handout p. 8; T@76541 12/01; T@76881 12/01; T@76904 12/01; T@77226 12/01",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -370,7 +388,7 @@
   ],
   "said": "Dr. Lam said the intranasal limit is 3 days: the label says 3 to 5 days but most literature says 3 days at most (T@82164 12/01); for oral pseudoephedrine she said about 3 to 5 days (T@81799 12/01).",
   "cite": "slide 30; handout p. 8-9; T@80475 12/01; T@80716 12/01; T@81230 12/01; T@81921 12/01; T@82164 12/01",
-  "notes": "Duration: handout gives oral 5 days and intranasal 3-5 days; Dr. Lam said intranasal 3 days max and oral 3-5 days (12/01), and on 12/02 intranasal 3 days (T@3414 12/02)."
+  "notes": "Duration: handout gives oral 5 days and intranasal 3-5 days; Dr. Lam said intranasal 3 days max and oral 3-5 days (12/01), and on 12/02 intranasal 3 days (T@3414 12/02). Checked: no change"
  },
  {
   "deck": "la",
@@ -378,13 +396,14 @@
   "kind": "content",
   "title": "Decongestant interactions and diseases",
   "lines": [
-   "Oral decongestants cause vasoconstriction, and that action explains every entry on the table.",
+   "Dr. Lam explained the table from the vasoconstriction that oral decongestants cause, which raises blood pressure.",
    "Ergot derivatives (hypertension and vasoconstriction) and MAOIs (hypertension) are avoided, with MAOIs stopped 2 weeks before use.",
    "Uncontrolled hypertension (above 140/90), coronary or ischemic heart disease (narrowed vessels that further constriction can starve of blood), diabetes (raised blood pressure and blood sugar), hyperthyroidism (raised blood pressure), glaucoma (raised intraocular pressure) and BPH (urethral constriction that reduces urine outflow) call for caution.",
    "These cautions apply mainly to oral products; a patient with one of these conditions can try an intranasal decongestant because its systemic absorption is minimal."
   ],
-  "said": "Dr. Lam called decongestant drug and disease interactions the pharmacist's bread and butter and the question clinicians ask most (T@83061 12/01).",
-  "cite": "slide 31; T@83284 12/01; T@83507 12/01; T@83723 12/01; T@84370 12/01; T@84514 12/01"
+  "said": "Dr. Lam called decongestant drug and disease interactions the pharmacist's bread and butter and the question clinicians ask most (T@83038 12/01).",
+  "cite": "slide 31; T@83038 12/01; T@83284 12/01; T@83507 12/01; T@83723 12/01; T@84370 12/01; T@84514 12/01",
+  "notes": "Checked: 'that action explains every entry on the table' overstated; rewritten; said offset T@83061 -> T@83038."
  },
  {
   "deck": "la",
@@ -398,7 +417,7 @@
    "Phenylephrine 0.25%, 0.4% or 1%, 2 to 3 drops or sprays in each nostril up to 6 times a day, can be used in children 6 years and older."
   ],
   "cite": "slide 32; T@84966 12/01; T@85040 12/01; T@84514 12/01",
-  "notes": "The slide also prints 'not recommended for congestion treatment' for pseudoephedrine, which conflicts with its stated role (slide 30); no source explains it, so it is left out of the lines."
+  "notes": "The slide also prints 'not recommended for congestion treatment' for pseudoephedrine, which conflicts with its stated role (slide 30); no source explains it, so it is left out of the lines. Checked: no change"
  },
  {
   "deck": "la",
@@ -408,11 +427,11 @@
   "lines": [
    "Intranasal cromolyn prevents and treats allergic rhinitis symptoms but is slow: 3 to 7 days for first improvement and 2 to 4 weeks for full benefit, so it works best when started before symptoms begin.",
    "Cromolyn is used 1 spray in each nostril 3 to 6 times a day on a schedule, not as needed; it is well tolerated (sneezing, nasal stinging or burning) and used in children 2 years and older and in pregnancy.",
-   "Intranasal ipratropium is a short-acting muscarinic antagonist that dries the nose, so it treats rhinorrhea only.",
+   "Intranasal ipratropium is a short-acting muscarinic agent that dries the nose, so it treats rhinorrhea only.",
    "Because ipratropium treats one symptom, intranasal steroids and antihistamines, which cover several, are preferred, and ipratropium is added only when rhinorrhea is prominent."
   ],
   "cite": "slide 33; handout p. 10; T@85831 12/01; T@86342 12/01; T@86515 12/01; T@86929 12/01; T@87009 12/01",
-  "notes": "Onset: handout 3-7 days initial and 2-4 weeks maximal; Dr. Lam said 'takes 3 to 4 weeks' and to start 2 to 4 weeks ahead (T@85831 12/01). She also said 'allergic conjunctivitis' for cromolyn's use, a slip for allergic rhinitis (handout). Children: slide '≥ 2 years', handout '> 2 years'."
+  "notes": "Onset: handout 3-7 days initial and 2-4 weeks maximal; Dr. Lam said 'takes 3 to 4 weeks' and to start 2 to 4 weeks ahead (T@85831 12/01). She also said 'allergic conjunctivitis' for cromolyn's use, a slip for allergic rhinitis (handout). Children: slide '≥ 2 years', handout '> 2 years'. Checked: 'muscarinic antagonist' -> 'muscarinic agent' (sources say agent)."
  },
  {
   "deck": "la",
@@ -425,7 +444,7 @@
    "Its boxed warning is for serious neuropsychiatric events: agitation, aggression, depression, and suicidal thoughts and behaviors including suicide; in class she also named nightmares."
   ],
   "cite": "slide 34; handout p. 10-11; T@87241 12/01; T@87524 12/01; T@87834 12/01",
-  "notes": "Handout FYI: FDA-indicated for seasonal AR over 2 years and perennial AR over 6 years, but benefit does not outweigh risk. Dr. Lam said Dr. Smith 'raved about it' while she uses it last (T@87241 12/01); the site records a Lam vs Smith conflict on montelukast."
+  "notes": "Handout FYI: FDA-indicated for seasonal AR over 2 years and perennial AR over 6 years, but benefit does not outweigh risk. Dr. Lam said Dr. Smith 'raved about it' while she uses it last (T@87241 12/01); the site records a Lam vs Smith conflict on montelukast. Checked: no change"
  },
  {
   "deck": "la",
@@ -437,8 +456,9 @@
    "Long-term treatment, for at least three years, can improve the underlying allergy and relieve symptoms even after it stops.",
    "It is given by subcutaneous injection or sublingually; the first dose is given in the medical office under supervision because an allergen is being given, later doses can be taken at home, and the patient should have an epinephrine auto-injector."
   ],
-  "said": "The slide and handout mark immunotherapy FYI (T@87933 12/01).",
-  "cite": "slide 35; handout p. 11; T@87933 12/01; T@87992 12/01"
+  "said": "Dr. Lam presented immunotherapy (allergy shots) as FYI (T@87933 12/01).",
+  "cite": "slide 35; handout p. 11; T@87933 12/01; T@87992 12/01",
+  "notes": "Checked: said attributed the FYI label to Dr. Lam's speech instead of describing the slide."
  },
  {
   "deck": "la",
@@ -447,7 +467,7 @@
   "title": "Initial regimen divider",
   "lines": [],
   "cite": "slide 36",
-  "notes": "Section divider ('Initial Treatment Regimen')."
+  "notes": "Section divider ('Initial Treatment Regimen'). Checked: no change"
  },
  {
   "deck": "la",
@@ -462,7 +482,7 @@
   ],
   "said": "On 12/02 Dr. Lam said that for mild intermittent the guideline allows any of the three (oral antihistamine, intranasal antihistamine or intranasal steroid) because symptoms are neither severe nor frequent (T@3149 12/02).",
   "cite": "slide 37; T@88767 12/01; T@1728 12/02; T@2122 12/02; T@2909 12/02; T@7554 12/02; T@7794 12/02",
-  "notes": "Dr. Lam re-taught the algorithm on 12/02 because her 12/01 slides did not match the handout (T@535 12/02). Handout lists episodic separately (first line antihistamine, second line intranasal steroid)."
+  "notes": "Dr. Lam re-taught the algorithm on 12/02 because her 12/01 slides did not match the handout (T@535 12/02). Handout lists episodic separately (first line antihistamine, second line intranasal steroid). Checked: no change"
  },
  {
   "deck": "la",
@@ -476,7 +496,7 @@
    "Congestion adds an oral or topical decongestant, because antihistamines do not relieve it and the steroid needs time."
   ],
   "cite": "slide 38; T@89539 12/01; T@89718 12/01; T@4640 12/02",
-  "notes": "INCS on the slide is the same class as INS (intranasal corticosteroid)."
+  "notes": "INCS on the slide is the same class as INS (intranasal corticosteroid). Checked: no change"
  },
  {
   "deck": "la",
@@ -487,9 +507,10 @@
    "Persistent allergic rhinitis needs both more than 4 days a week and more than 4 weeks of symptoms.",
    "Mild persistent starts with an intranasal steroid alone; an oral or intranasal antihistamine is second line or an add-on.",
    "Moderate-severe persistent starts with the combination of intranasal steroid plus intranasal antihistamine, because the fast antihistamine relieves a patient who feels very unwell while the steroid takes effect.",
-   "A bridging antihistamine can be stopped about 2 weeks after the steroid reaches full effect, leaving the patient on the steroid alone; congestion still adds a decongestant."
+   "A bridging antihistamine can be stopped after about 2 weeks, once the steroid has reached full effect, leaving the patient on the steroid alone; congestion still adds a decongestant."
   ],
-  "cite": "slide 39; handout p. 11-12; T@90774 12/01; T@90976 12/01; T@5925 12/02; T@6395 12/02; T@7112 12/02"
+  "cite": "slide 39; handout p. 11-12; T@90774 12/01; T@90976 12/01; T@89838 12/01; T@5925 12/02; T@6395 12/02; T@7263 12/02",
+  "notes": "Checked: bridging antihistamine is stopped after about 2 weeks once the steroid works (T@89838 12/01, T@7263 12/02), not 2 weeks after full effect."
  },
  {
   "deck": "la",
@@ -503,7 +524,7 @@
    "The slide orders these 1st, 2nd and 3rd; the handout makes artificial tears plus an ophthalmic antihistamine first line together, and Dr. Lam taught them together in both lectures (T@91493 12/01; T@8491 12/02)."
   ],
   "cite": "slide 40; handout p. 12; T@91493 12/01; T@8491 12/02; T@8749 12/02",
-  "notes": "Conflict: slide ranks artificial tears 1st and ophthalmic antihistamine 2nd; handout and speech give them together as first line, oral antihistamine second."
+  "notes": "Conflict: slide ranks artificial tears 1st and ophthalmic antihistamine 2nd; handout and speech give them together as first line, oral antihistamine second. Checked: no change"
  },
  {
   "deck": "la",
@@ -518,7 +539,7 @@
   ],
   "said": "Dr. Lam's main counseling points were to tilt the head forward, insert the tip 1/4 to 1/2 inch, and spray away from the septum (T@92217 12/01).",
   "cite": "slide 41; T@91976 12/01; T@92004 12/01; T@92104 12/01; T@92217 12/01",
-  "notes": "Speech at T@92104 says '1/4 to 0.25 inch', a slip; slide and her summary say 1/4 to 1/2 inch."
+  "notes": "Speech at T@92104 says '1/4 to 0.25 inch', a slip; slide and her summary say 1/4 to 1/2 inch. Checked: no change"
  },
  {
   "deck": "la",
@@ -530,7 +551,8 @@
    "Persistent moderate-severe starts with an intranasal steroid plus an intranasal antihistamine.",
    "Nasal congestion is also present, so a decongestant is added, because neither the antihistamine nor the steroid in its first weeks relieves it."
   ],
-  "cite": "slide 42; T@9959 12/02; T@10999 12/02"
+  "cite": "slide 42; T@9959 12/02; T@10999 12/02",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -544,7 +566,7 @@
   ],
   "said": "Dr. Lam called this an old slide: a complete answer for this congested patient also adds a decongestant such as oxymetazoline or phenylephrine (T@10999 12/02).",
   "cite": "slide 43; T@11266 12/02; T@12000 12/02; T@12223 12/02",
-  "notes": "The keyed option lacks the decongestant that Dr. Lam said the case needs (T@10999, T@11266 12/02)."
+  "notes": "The keyed option lacks the decongestant that Dr. Lam said the case needs (T@10999, T@11266 12/02). Checked: no change"
  },
  {
   "deck": "la",
@@ -556,7 +578,8 @@
    "Episodic allergic rhinitis starts with an antihistamine, oral or intranasal, because it acts quickly and the exposure is short; mild or moderate-severe does not change this.",
    "An intranasal steroid is not first line here because its 1 to 2 week onset does not fit a brief exposure."
   ],
-  "cite": "slide 44; T@7554 12/02; T@7794 12/02; T@13294 12/02"
+  "cite": "slide 44; T@7554 12/02; T@7794 12/02; T@13294 12/02",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -568,7 +591,8 @@
    "Pseudoephedrine (oral) and oxymetazoline (topical) are decongestants, and this patient has no congestion.",
    "Fluticasone is an intranasal steroid, a second-line add-on for episodic symptoms because of its slow onset."
   ],
-  "cite": "slide 45; T@13550 12/02; T@7794 12/02"
+  "cite": "slide 45; T@13550 12/02; T@7794 12/02",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -577,7 +601,7 @@
   "title": "Case 2 plan poll results",
   "lines": [],
   "cite": "slide 46",
-  "notes": "Poll results screen for the same question as page 45 (0% shown); no new content."
+  "notes": "Poll results screen for the same question as page 45 (0% shown); no new content. Checked: no change"
  },
  {
   "deck": "la",
@@ -586,7 +610,7 @@
   "title": "Case 2 plan poll results",
   "lines": [],
   "cite": "slide 47",
-  "notes": "Repeat of the poll results screen on page 46; no new content."
+  "notes": "Repeat of the poll results screen on page 46; no new content. Checked: no change"
  },
  {
   "deck": "la",
@@ -595,7 +619,7 @@
   "title": "Assess and Plan part 2 divider",
   "lines": [],
   "cite": "slide 48",
-  "notes": "Section divider (PPCP wheel: identify medication-related problems, design a plan)."
+  "notes": "Section divider (PPCP wheel: identify medication-related problems, design a plan). Checked: no change"
  },
  {
   "deck": "la",
@@ -608,7 +632,7 @@
    "Rebound congestion is itself an exclusion that sends the patient to a provider."
   ],
   "cite": "slide 49; handout p. 9; T@15113 12/02; T@15549 12/02; T@16992 12/02",
-  "notes": "'Using the spray more often would extend the overuse' is drawn from the handout's link between rebound and long duration; no source states the answer to the patient's question in those words. Reviewer removed the inferred sentence about increasing the frequency."
+  "notes": "'Using the spray more often would extend the overuse' is drawn from the handout's link between rebound and long duration; no source states the answer to the patient's question in those words. Reviewer removed the inferred sentence about increasing the frequency. Checked: no change"
  },
  {
   "deck": "la",
@@ -617,10 +641,11 @@
   "title": "MRPs: indication and effectiveness",
   "lines": [
    "Medication-related problems are sorted into domains; under Indication, unnecessary drug therapy includes duplicate therapy, such as two decongestants or two intranasal steroids in the case 1 options.",
-   "Need for additional therapy covers prevention, an untreated condition and synergistic therapy, such as an untreated nasal congestion that needs a decongestant.",
+   "Need for additional therapy covers prevention, an untreated condition and synergistic therapy.",
    "Under Effectiveness, a drug can be suboptimal (a more effective drug exists, the condition is refractory, the dosage form is wrong) or its dose too low, which includes frequency, administration, interactions and an inappropriate duration."
   ],
-  "cite": "slide 50; handout p. 14; T@12000 12/02; T@14532 12/02"
+  "cite": "slide 50; handout p. 14; T@12000 12/02; T@14532 12/02",
+  "notes": "Checked: removed an example (untreated congestion as need for additional therapy) that no source gives."
  },
  {
   "deck": "la",
@@ -632,7 +657,8 @@
    "The oxymetazoline overuse in case 3 is a safety problem with an inappropriate duration.",
    "Adherence problems include not understanding instructions, preferring not to take, forgetting, product unavailable or inability to administer; cost problems are a cheaper effective drug or an unaffordable one."
   ],
-  "cite": "slide 51; handout p. 14; T@15549 12/02"
+  "cite": "slide 51; handout p. 14; T@15549 12/02",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -646,7 +672,8 @@
    "Switching to an intranasal steroid, with or without an oral decongestant, is the fourth option; recovery takes 2 to 6 weeks."
   ],
   "said": "Not tested: Dr. Lam said she will not test these management options, though they are common in practice (T@15732 12/02).",
-  "cite": "slide 52; handout p. 15; T@15892 12/02; T@16015 12/02; T@16296 12/02; T@16521 12/02; T@16688 12/02"
+  "cite": "slide 52; handout p. 15; T@15892 12/02; T@16015 12/02; T@16296 12/02; T@16521 12/02; T@16688 12/02",
+  "notes": "Checked: no change"
  },
  {
   "deck": "la",
@@ -659,7 +686,7 @@
    "The recommendation is to continue the steroid and add an antihistamine as bridging therapy, either intranasal (azelastine) or oral (loratadine, desloratadine, cetirizine, fexofenadine)."
   ],
   "cite": "slide 53; T@17543 12/02; T@17663 12/02; T@18743 12/02",
-  "notes": "Case says 'moderate persistent'; the regimen slide's first line for persistent moderate-severe is the steroid plus intranasal antihistamine combination, which the added antihistamine supplies."
+  "notes": "Case says 'moderate persistent'; the regimen slide's first line for persistent moderate-severe is the steroid plus intranasal antihistamine combination, which the added antihistamine supplies. Checked: no change"
  },
  {
   "deck": "la",
@@ -672,7 +699,8 @@
    "Once symptoms are controlled, moderate-severe persistent allergic rhinitis is treated at a reduced dose for one more month and then stopped; the dose is lowered gradually because symptoms may rebound.",
    "Other severities continue the drug as needed."
   ],
-  "said": "Dr. Lam said an exam question would only ask to decrease the dose, not to build a tapering schedule (T@20772 12/02).",
-  "cite": "slide 54; handout p. 15; T@18279 12/02; T@19568 12/02; T@19766 12/02; T@20429 12/02; T@20649 12/02; T@21019 12/02"
+  "said": "Dr. Lam said an exam question would only ask to decrease the dose, not to build a tapering schedule (T@20755 12/02).",
+  "cite": "slide 54; handout p. 15; T@18279 12/02; T@19568 12/02; T@19766 12/02; T@20429 12/02; T@20649 12/02; T@20755 12/02; T@21019 12/02",
+  "notes": "Checked: said offset T@20772 -> T@20755."
  }
 ]
