@@ -8,6 +8,14 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-04 (later: the professors' Exam 4 emails)
+
+- Exam 4 practice papers have 60 questions, 30 new and 30 from Exams 1 to 3, as Dr. Patel's email states.
+- Exam 4 papers carry two fill-in-the-blank questions on mechanism of action, as Dr. Smith announced.
+- Dr. Sikazwe's questions on slides outside his Exam 4 reading list are kept for practice but left off papers.
+- Atlas tiles from slides outside Dr. Sikazwe's Exam 4 list are labelled "Not on the assigned pages".
+- The Exam 4 card lists Dr. Smith's study tips and Dr. Sikazwe's reading list.
+
 ## 2026-12-04 (Dr. Lam's 12/03 lecture)
 
 - Dr. Lam's 12/03 lecture: fever, cough medicines, anaphylaxis and motion sickness, with the reasons given in class.

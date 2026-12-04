@@ -285,22 +285,24 @@ const COURSE = {
        {key:'lam', name:'Dr. Lam: glaucoma therapeutics', marks:18, filter:{exam:3, prof:'Lam'}},
      ]},
     {id:'exam4', name:'Exam 4', date:'Mon 12/07, 9:00–10:30 AM', when:'2026-12-07T09:00',
-     questions:50, minutes:90, sata:null, typed:true,
+     questions:60, minutes:90, sata:null, typed:true, blanks:2,
      // typed: Dr. Lam (12/03 T@42704, T@56887): Exam 4 has fever dose calculations (dose and volume from the child's weight, keyed as a range).
-     // 12/03 T@300 (Dr. Sikazwe): the 50/50 new/old split is confirmed by Dr. Patel's email; old material is what each professor assigned for Exams 1 to 3.
-     // Syllabus p. 6: "Final Exam 4, Monday 12/7, 9-10:30 AM, Lectures 14-18 (50%), Prior material (50%)", "(60 questions)", worth 30% of the grade.
-     // Louis (2026-11-30): the exam will have 50 questions in total, with cumulative questions (how many not yet known). The syllabus prints 60.
-     blurb:'Cumulative final. Lectures 14–18 (Dr. Smith 11/24, Dr. Sikazwe 11/30 and 12/01, Dr. Lam 12/01 to 12/03) count for 50% and prior material (Exams 1 to 3) for the other 50%, per the syllabus. Practice coverage: the Lectures 14–18 questions so far and every earlier question.',
-     facts:[['Covers', 'Final Exam 4: Lectures 14–18 (50%) and prior material (50%), syllabus p. 6.'],
+     // Dr. Patel's email (pasted by Louis 2026-12-04): "the final exam will consist of 60 questions-50% of new material and 50% from Exam 1-3",
+     // as the syllabus p. 6 prints ("(60 questions)"). This replaces the 50 Louis gave on 2026-11-30.
+     // blanks: Dr. Smith's Exam 4 hints (email pasted 2026-12-04): "I have a couple fill in the blank questions on this exam. They are questions regarding mechanism of action."
+     blurb:'Cumulative final, 60 questions: Lectures 14–18 (Dr. Smith 11/24, Dr. Sikazwe 11/30 and 12/01, Dr. Lam 12/01 to 12/03) count for 50% and prior material (Exams 1 to 3) for the other 50%, as Dr. Patel\'s email and the syllabus state. Practice papers carry two fill-in-the-blank questions on mechanism of action, as Dr. Smith announced, and Dr. Lam\'s dose calculations.',
+     facts:[['Covers', 'Final Exam 4: Lectures 14–18 (50%) and prior material from Exams 1 to 3 (50%).'],
             ['When', 'Mon 12/07, 9:00–10:30 AM.'],
-            ['Questions', 'Louis: 50 questions in total. The syllabus table prints 60; this practice paper uses 50, split 25 and 25 by the syllabus percentages.'],
-            ['Cumulative', 'Dr. Smith (11/24, T@2671): the exam carries cumulative questions from all professors. How many each professor writes is not known yet.'],
+            ['Questions', 'Dr. Patel (email): "the final exam will consist of 60 questions-50% of new material and 50% from Exam 1-3." That is 30 new and 30 old. How many each professor writes is not known.'],
+            ['Dr. Smith (study hints)', 'Answer the objectives in the slide deck; explain the effects of histamine when it is released and causes allergy symptoms; memorize the drugs in the drug table; know every mechanism of action and the small details that tell drugs in one class apart; list significant side effects; explain why some first-generation antihistamines are used for conditions other than allergy (the miscellaneous section of the drug table). Cumulative part: review mechanisms of action as for Exams 1 and 3. "A couple" of fill-in-the-blank questions, on mechanism of action.'],
+            ['Dr. Sikazwe (readings)', 'New material: Allergy - Inflammation slides 11-19, 26-30, 34, 35, 38-42 and 46-61. Old material: the readings he assigned for Exams 1 to 3.'],
+            ['Dr. Lam (12/03)', 'Fever dose calculations: dose and volume from the child\'s weight, with a calculator. Allergic reactions and motion sickness are one to two questions.'],
             ['Syllabus formats', 'The syllabus lists multiple-choice, select-all, short-answer, true/false and matching as possible formats and gives no count of each.']],
-     factsMain:['Covers', 'Questions', 'Cumulative'],
+     factsMain:['Covers', 'Questions', 'Dr. Smith (study hints)', 'Dr. Sikazwe (readings)'],
      pools:[
-       // 50% / 50% of 50 questions = 25 and 25 (syllabus p. 6). The split by professor inside each half is not known.
-       {key:'new', name:'Lectures 14–18: cough, cold, allergy, fever, pain', marks:25, filter:{exam:4}},
-       {key:'old', name:'Prior material: Exams 1 to 3', marks:25, filter:{exam:[1, 2, 3]}},
+       // 50% / 50% of 60 questions = 30 and 30 (Dr. Patel's email; syllabus p. 6). The split by professor inside each half is not known.
+       {key:'new', name:'Lectures 14–18: cough, cold, allergy, fever, pain', marks:30, filter:{exam:4}},
+       {key:'old', name:'Prior material: Exams 1 to 3', marks:30, filter:{exam:[1, 2, 3]}},
      ]},
   ],
   // Exam 1 was on Mon 11/09; the Exam view, the weighted pass and Weak spots follow Exam 2 from
@@ -392,7 +394,7 @@ const COURSE = {
           // Dr. Lam's case questions that go with the drop-down cases in her Guides (2026-12-02)
           'q74_cc_lam_ccf_cases.js', 'q75_cc_lam_ar_cases.js',
           'q76_cc_lam_slides_a.js', 'q77_cc_lam_slides_b.js', 'q78_cc_lam_ar_notes.js',
-          'q79_cc_lam_ar_1202.js', 'q80_cc_lam_ccf_1202.js', 'q81_cc_lam_1203.js',
+          'q79_cc_lam_ar_1202.js', 'q80_cc_lam_ccf_1202.js', 'q81_cc_lam_1203.js', 'q82_sik_ex4_scope.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)

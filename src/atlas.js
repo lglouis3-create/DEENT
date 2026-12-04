@@ -3511,7 +3511,7 @@ const ATLAS = (() => {
        "psrc": "p.5; p.3",
        "vnote": "Atlas = PubChem CID 6274 = ChEMBL CHEMBL17962 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -3532,7 +3532,7 @@ const ATLAS = (() => {
        "psrc": "p.5; p.3",
        "vnote": "Atlas = PubChem CID 774 = ChEMBL CHEMBL90 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      }
     ]
@@ -3558,7 +3558,7 @@ const ATLAS = (() => {
        "psrc": "p.10; p.3",
        "vnote": "Atlas = PubChem CID 3100 = ChEMBL CHEMBL657 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      }
     ]
@@ -3907,7 +3907,7 @@ const ATLAS = (() => {
        "psrc": "p.20; p.3",
        "vnote": "Atlas = PubChem CID 5284514 = ChEMBL CHEMBL1224 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -3928,7 +3928,7 @@ const ATLAS = (() => {
        "psrc": "p.20; p.3",
        "vnote": "Atlas = PubChem CID 54385 (full InChIKey). ChEMBL CHEMBL1201312 is another stereoisomer (atom index 1 of the Atlas SMILES: S here, R in ChEMBL; atom index 6 of the Atlas SMILES: R here, S in ChEMBL), not this molecule; ChEMBL records with this InChIKey: none. No ChEMBL id is given.",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -3949,7 +3949,7 @@ const ATLAS = (() => {
        "psrc": "p.20; p.3",
        "vnote": "Atlas = PubChem CID 3219 = ChEMBL CHEMBL594 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      }
     ]
@@ -3983,7 +3983,7 @@ const ATLAS = (() => {
        "psrc": "p.22; p.3",
        "vnote": "Atlas = PubChem CID 27503 = ChEMBL CHEMBL74 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4004,7 +4004,7 @@ const ATLAS = (() => {
        "psrc": "p.22; p.3",
        "vnote": "Atlas = PubChem CID 50295 = ChEMBL CHEMBL915 (full InChIKey).",
        "note": "",
-       "assigned": true,
+       "assigned": false,
        "discrepancy": {
         "lecture_shows": "On slide 22 both outer rings are drawn as chromone (pyranone) rings, each with a ring oxygen, so the molecule is a pyranochromene.",
         "verified_has": "One chromone ring and one 4-quinolone ring: a ring nitrogen carrying an ethyl group (N-ethyl) in place of the second ring oxygen (a pyranoquinoline).",
@@ -4037,7 +4037,7 @@ const ATLAS = (() => {
        "psrc": "p.23; p.3",
        "vnote": "Atlas = PubChem CID 2267 = ChEMBL CHEMBL639 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4058,7 +4058,7 @@ const ATLAS = (() => {
        "psrc": "p.23; p.3",
        "vnote": "Atlas = PubChem CID 3827 = ChEMBL CHEMBL534 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4079,7 +4079,7 @@ const ATLAS = (() => {
        "psrc": "p.23; p.3",
        "vnote": "Atlas = PubChem CID 3241 = ChEMBL CHEMBL1106 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4100,7 +4100,7 @@ const ATLAS = (() => {
        "psrc": "p.23; p.3",
        "vnote": "Atlas = PubChem CID 5281071 = ChEMBL CHEMBL1189432 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4121,7 +4121,7 @@ const ATLAS = (() => {
        "psrc": "p.23; p.3",
        "vnote": "Atlas = PubChem CID 164522 = ChEMBL CHEMBL1201758 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4142,7 +4142,7 @@ const ATLAS = (() => {
        "psrc": "p.23; p.3",
        "vnote": "Atlas = PubChem CID 19371515 = ChEMBL CHEMBL1201747 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      }
     ]
@@ -4333,7 +4333,7 @@ const ATLAS = (() => {
        "psrc": "p.31; p.3",
        "vnote": "Atlas = PubChem CID 11622443 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4524,7 +4524,7 @@ const ATLAS = (() => {
        "psrc": "p.36; p.3",
        "vnote": "Atlas = PubChem CID 4786 = ChEMBL CHEMBL61006 (full InChIKey).",
        "note": "Slide 36 draws this template with wedge bonds and no name; it is drawn here without stereochemistry.",
-       "assigned": true
+       "assigned": false
       }
      }
     ]
@@ -4558,7 +4558,7 @@ const ATLAS = (() => {
        "psrc": "p.37; p.3",
        "vnote": "Atlas = PubChem CID 2130 = ChEMBL CHEMBL660 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      },
      {
@@ -4579,7 +4579,7 @@ const ATLAS = (() => {
        "psrc": "p.37; p.3",
        "vnote": "Atlas = PubChem CID 5071 = ChEMBL CHEMBL959 (full InChIKey).",
        "note": "",
-       "assigned": true
+       "assigned": false
       }
      }
     ]
