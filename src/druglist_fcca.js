@@ -22,7 +22,7 @@
    letters): the line's text (`line`, CHART_ROWS), brands, Rx/OTC (`rx`),
    pharmacological class (`chartClass`), chemical class (CHEM) and indication
    (`chartUse`). A merged (spanning) cell gives its text to every line it
-   covers. Chart spellings that differ from a deck ("Singular", "Cepachol",
+   covers. Brand typos on the chart ("Singular", "Cepachol") are shown corrected (Singulair, Cepacol; Louis, 2026-12-04); other chart spellings that differ from a deck (
    "Vistaril" vs Sikazwe's "Vistril") are kept as printed; the card says so.
 
    Brand names: `brands` are the brand names in the line's brackets; where the
@@ -205,9 +205,9 @@ const DRUGLIST_FCCA = (() => {
     notes: [SPELL('Dr. Lam\'s handout prints the brand as "Rx-Dysmista".', 'lam', 'Lam Allergic Rhinitis slide 8')], cov: {ar: '8', ars: '29'}});
   add({id: 'cromolyn', name: 'Cromolyn Sodium', alt: ['Cromolyn'], brands: ['NasalCrom'], page: 1, dz: 'al', cls: 'mcs', rx: 'OTC', use: 'Allergic Rhinitis', chem: 'p1crom', tgt: 'fc-crom',
     line: 'Cromolyn Sodium (NasalCrom)', q: 'cromolyn|nasalcrom', cov: {s: '22', k: '22', ar: '10', ars: '33'}});
-  add({id: 'montelukast', name: 'Montelukast', brands: ['Singular'], page: 1, dz: 'al', cls: 'ltra', rx: 'Rx', use: 'Allergic Rhinitis', chem: 'p1mont', tgt: 'fc-mont',
+  add({id: 'montelukast', name: 'Montelukast', brands: ['Singulair'], page: 1, dz: 'al', cls: 'ltra', rx: 'Rx', use: 'Allergic Rhinitis', chem: 'p1mont', tgt: 'fc-mont',
     line: 'Montelukast (Singular)', q: 'montelukast|singulair|singular',
-    notes: [NOTE('The chart prints the brand as "Singular"; the product is Singulair. Dr. Lam\'s handout also prints "Montelukast (Singular)" (slide 10); Dr. Smith\'s slide 28 gives no brand.')],
+    notes: [NOTE('The brand is Singulair. The chart and Dr. Lam\'s handout (slide 10) print "Singular", a typo; Dr. Smith\'s slide 28 gives no brand.')],
     cov: {s: '28', ar: '10', ars: '34'}});
 
   /* ---------- p. 2: fever ---------- */
@@ -261,9 +261,9 @@ const DRUGLIST_FCCA = (() => {
   const LA = {page: 3, dz: 'cc', cls: 'na', rx: 'OTC', chem: 'p3la'};
   add({id: 'menthol', name: 'Menthol', brands: ['Vicks Cough Drops'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-menth', line: 'Menthol (Vicks Cough Drops)',
     q: '(?:^|[^ ]|(?:^|[^d&]) )menthol|vicks cough drop', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA);
-  add({id: 'benzocaine', name: 'Benzocaine', brands: ['Cepachol', 'Chloraseptic'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-la', line: 'Benzocaine (Cepachol & Chloraseptic',
+  add({id: 'benzocaine', name: 'Benzocaine', brands: ['Cepacol', 'Chloraseptic'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-la', line: 'Benzocaine (Cepachol & Chloraseptic',
     q: 'benzocaine|cepacol|cepachol',
-    notes: [NOTE('The chart prints the line as "Benzocaine (Cepachol & Chloraseptic" (no closing bracket).'), SPELL('Dr. Lam\'s handout spells the brand "Cepacol"; the chart prints "Cepachol".', 'lam', 'Lam Cough Cold Fever slide 11')],
+    notes: [NOTE('The chart prints the line as "Benzocaine (Cepachol & Chloraseptic" (no closing bracket).'), SPELL('The brand is Cepacol, as Dr. Lam\'s handout spells it; the chart prints "Cepachol", a typo.', 'lam', 'Lam Cough Cold Fever slide 11')],
     cov: {k: '31', ccf: '11', ccfs: '42, 68'}}, LA);
   add({id: 'camph-menth', name: 'Camphor & Menthol', brands: ['Vicks Vapo Rub'], use: 'Symptomatic Relief of Cough & Nasal/Chest Congestion', tgt: 'fc-menth',
     line: 'Camphor & Menthol (Vicks Vapo Rub)', q: 'camphor|vaporub|vapo rub', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA);

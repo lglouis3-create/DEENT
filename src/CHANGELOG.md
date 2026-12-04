@@ -10,6 +10,8 @@ Every update adds its bullets here in the same commit that makes the change.
 
 ## 2026-12-04 (later: the professors' Exam 4 emails)
 
+- Drug list: the brand names Singulair and Cepacol are spelled correctly (the chart misprints them).
+
 - Exam 4 practice papers have 60 questions, 30 new and 30 from Exams 1 to 3, as Dr. Patel's email states.
 - Exam 4 papers carry two fill-in-the-blank questions on mechanism of action, as Dr. Smith announced.
 - Dr. Sikazwe's questions on slides outside his Exam 4 reading list are kept for practice but left off papers.
