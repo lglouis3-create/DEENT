@@ -72,10 +72,15 @@ const LIKELY_UI = (() => {
   const examOf = q => { const l = (typeof lecOf === 'function' ? lecOf(q) : null) || q._lec; return EXAM_OF[l && l.id ? l.id : l]; };
   const PROFS = [['all', 'All'], ['smith', 'Smith'], ['sikazwe', 'Sikazwe'], ['patel', 'Patel'], ['lam', 'Lam']];
   const profOf = q => ((q.prof || '').toLowerCase().match(/smith|sikazwe|patel|lam/) || [''])[0];
+  /* A cumulative active exam (a pool whose filter lists earlier exams, as Exam 4's "old" pool does) gets an "Old half" chip:
+     the stars of those earlier exams together (added 2026-12-04, so the final's old half is one tap from Start). */
+  const ACTIVE = (COURSE.exams || []).find(x => x.id === COURSE.activeExam) || {};
+  const OLD = ((ACTIVE.pools || []).map(pl => pl.filter && pl.filter.exam).find(Array.isArray) || []).map(Number);
   const select = (exam, prof) => {
     let r = pool().filter(q => {
       const e = examOf(q);
-      return (exam === 'all' || e === +exam || (+exam === 2 && e === 1)) && (prof === 'all' || profOf(q) === prof);
+      const inExam = exam === 'all' || (exam === 'old' ? OLD.includes(e) : (e === +exam || (+exam === 2 && e === 1)));
+      return inExam && (prof === 'all' || profOf(q) === prof);
     });
     return r;
   };
@@ -91,16 +96,20 @@ const LIKELY_UI = (() => {
     const chip = (grp, val, label, n, on, off) => `<button type="button" class="lkchip${on ? ' on' : ''}" data-grp="${grp}" data-val="${val}"${off ? ' disabled' : ''} aria-pressed="${on}">${label}${n == null ? '' : ' · ' + n}</button>`;
     const draw = () => {
       const sel = select(st.exam, st.prof);
+      const oldN = OLD.length ? select('old', 'all').length : 0;
+      const oldLab = 'Old half (Exams ' + OLD.slice().sort((a, b) => a - b).join(', ').replace(/, (\d+)$/, ' and $1') + ')';
       const examChips = chip('exam', 'all', 'All', all.length, st.exam === 'all') + exams.map(e =>
-        chip('exam', e, 'Exam ' + e, select(String(e), 'all').length, st.exam === String(e))).join('');
+        chip('exam', e, 'Exam ' + e, select(String(e), 'all').length, st.exam === String(e))
+        + (OLD.length && String(e) === act && oldN ? chip('exam', 'old', oldLab, oldN, st.exam === 'old') : '')).join('');
       const profChips = PROFS.map(([k, lab]) => chip('prof', k, lab, k === 'all' ? null : select(st.exam, k).length, st.prof === k)).join('');
-      const what = (st.exam === 'all' ? 'All exams' : 'Exam ' + st.exam) + (st.prof === 'all' ? ', all professors' : ', Dr. ' + PROFS.find(x => x[0] === st.prof)[1]);
+      const what = (st.exam === 'all' ? 'All exams' : st.exam === 'old' ? (ACTIVE.name || 'This exam') + ', old half' : 'Exam ' + st.exam) + (st.prof === 'all' ? ', all professors' : ', Dr. ' + PROFS.find(x => x[0] === st.prof)[1]);
+      const halfNote = OLD.length && st.exam === act ? '; new material only, tap Old half for the starred questions from earlier exams' : '';
       const carry = +st.exam === 2 ? sel.filter(q => examOf(q) === 1).length : 0;
       d.innerHTML = `<div class="subs">
         <div class="subrow"><span class="sname"><b>★ Starred: likely on the exam</b><small>${esc(NOTE)}</small></span></div>
         <div class="lklab">Exam</div><div class="lkchips">${examChips}</div>
         <div class="lklab">Professor</div><div class="lkchips">${profChips}</div>
-        <div class="subrow"><span class="sname">${esc(what)}<small>${sel.length ? sel.length + ' questions' + '' + (carry ? '; ' + carry + ' of them are Exam 1 material, labelled on the question' : '') : 'No questions starred for this choice yet'}</small></span>
+        <div class="subrow"><span class="sname">${esc(what)}<small>${sel.length ? sel.length + ' questions' + '' + (carry ? '; ' + carry + ' of them are Exam 1 material, labelled on the question' : '') + halfNote : 'No questions starred for this choice yet'}</small></span>
           <button type="button" data-lk="go"${sel.length ? '' : ' disabled'}>Start${sel.length ? ' (' + sel.length + ')' : ''}</button></div>
       </div>`;
       d.querySelectorAll('button.lkchip').forEach(b => b.onclick = () => { st[b.dataset.grp] = b.dataset.val; draw(); });

@@ -9,8 +9,9 @@
       under "More about this exam"). The rows' text is course.js's exam
       `facts` ([label, sentence] pairs); they are used only when their sentences
       joined with spaces are exactly the exam's `blurb` plus its full stop, so
-      the card can never say something the blurb does not. Otherwise the blurb
-      is one "About" row. The paper, date, countdown and bank counts are the
+      the card can never say something the blurb does not, or when the exam sets
+      `factsStandalone: true` (its facts then are the source, with more in them
+      than the short blurb). Otherwise the blurb is one "About" row. The paper, date, countdown and bank counts are the
       core's own values (EXAM, examCountdown, conceptsIn, requiredQs). The card
       stays a <p class="sub"> (the element the core and nullexam.js read for the
       exam line), with its rows as spans; an exam field that is not set is left
@@ -31,6 +32,7 @@
 #v-topics .xcard .xrow+.xrow{border-top:1px solid var(--line-soft,var(--line))}
 #v-topics .xcard .xk{font-weight:600;color:var(--text-dim)}
 #v-topics .xcard .xv{min-width:0;overflow-wrap:anywhere}
+#v-topics .xcard ul.xlist{margin:0;padding-left:1.1em}#v-topics .xcard ul.xlist li{margin:0 0 3px}
 #v-topics details.xmore{margin:0 0 16px}
 #v-topics details.xmore>summary{cursor:pointer;color:var(--accent);font-size:14px;min-height:44px;display:flex;align-items:center;
   list-style:none;user-select:none}
@@ -55,12 +57,16 @@
     const cd = typeof examCountdown === 'function' ? examCountdown() : '';
     if (EXAM.date || cd) main.push(['When', [EXAM.date ? e(EXAM.date) : '', cd ? `<b>${e(cd)}</b>` : ''].filter(Boolean).join('. ')]);
     const facts = Array.isArray(EXAM.facts) ? EXAM.facts : [];
-    const exact = facts.length && EXAM.blurb && facts.every(f => Array.isArray(f) && f.length >= 2)
-      && facts.map(f => f[1]).join(' ') === EXAM.blurb + '.';
-    if (exact) {
+    const formed = facts.length && facts.every(f => Array.isArray(f) && f.length >= 2);
+    const exact = formed && EXAM.blurb && facts.map(f => f[1]).join(' ') === EXAM.blurb + '.';
+    // factsStandalone (2026-12-04): the exam's facts carry more than its short blurb (the professors' study hints),
+    // so they are shown as written in course.js instead of falling back to the blurb.
+    if (exact || (formed && EXAM.factsStandalone === true)) {
       const top = Array.isArray(EXAM.factsMain) ? EXAM.factsMain : null;
-      facts.forEach(f => (top && !top.includes(f[0]) ? more : main).push([f[0], e(f[1])]));
-    } else if (EXAM.blurb) more.push(['About', e(EXAM.blurb) + '.']);   // the full paragraph sits under "More about this exam", closed
+      // a fact given as a list of short points (factsStandalone exams) is drawn as a bullet list, not one long sentence
+      const val = v => Array.isArray(v) ? `<ul class="xlist">${v.map(x => `<li>${e(x)}</li>`).join('')}</ul>` : e(v);
+      facts.forEach(f => (top && !top.includes(f[0]) ? more : main).push([f[0], val(f[1])]));
+    } else if (EXAM.blurb) more.push(['About', e(EXAM.blurb) + (/[.!?]$/.test(EXAM.blurb) ? '' : '.')]);   // the full paragraph sits under "More about this exam", closed
     const req = typeof requiredQs === 'function' ? requiredQs().length : QUESTIONS.length;
     more.push(['Bank', `${QUESTIONS.length} questions across ${conceptsIn(QUESTIONS).length} concepts${
       req < QUESTIONS.length ? `, ${QUESTIONS.length - req} of them in optional topics outside ${e(EXAM.name)}` : ''}`]);
