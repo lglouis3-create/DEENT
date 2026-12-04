@@ -50,7 +50,7 @@ const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '
     await click('[data-dl="uexam"][data-k="12"]'); r = await rows();
     check(r.length === 79 && r.includes('tacrolimus') && !r.includes('ey-timolol'), `${tag}: Exams 1–2 chip lists the 79 skin drugs`, String(r.length));
     check(await q(() => [...document.querySelectorAll('[data-dl="uarea"]')].map(x => x.dataset.k).join(',')) === ',sun,ad,acne,pso,ster', `${tag}: the area chips follow the exam`);
-    await click('[data-dl="uexam"][data-k="all"]'); r = await rows(); check(r.length === 79 + 42 + 19, `${tag}: All lists skin, eye and Dr. Lam's extra drugs`, String(r.length));
+    await click('[data-dl="uexam"][data-k="all"]'); r = await rows(); check(r.length === 79 + 42 + 19 + 50, `${tag}: All lists skin, eye, Dr. Lam's extra drugs and the 50 Exam 4 chart lines`, String(r.length));
     await click('[data-dl="uexam"][data-k="3"]'); await click('[data-dl="uarea"][data-k="gl"]');
     // row content
     const row = await q(() => { const r = document.querySelector('details.dlu[data-id="ey-latanoprost"]'); const g = s => (r.querySelector(s) || {}).textContent || ''; return {n: g('.dln'), rx: g('.dlrx'), tag: g('.dlfq'), dose: g('.dldo'), key: g('.dlpe'), cls: g('.dlcl')}; });

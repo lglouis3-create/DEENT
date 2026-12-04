@@ -87,6 +87,11 @@
    under `<NS>:drugList` ("derm" or "eye") with direct localStorage calls inside try/catch; without it the list follows the active
    exam (exam3: Eye). With Dermatology selected the tab is as it was.
 
+   A third list (Exam 4, 2026-12-04): Cough, cold, allergy, fever (DL: DRUGLIST_FCCA, druglist_fcca.js; chart images
+   chart/fcca-N.webp with CHART_BOXES_FCCA, chart_boxes_fcca.js), stored under the same key as "fcca"; without a stored choice
+   it is the list for exam4. isAlt() is true for either list that is not Dermatology (the eye and Exam 4 charts share the
+   same shape: no boxed-warning, photo or bank-answer fields); LIST === FCCA picks the Exam 4 wording where it differs.
+
    Storage: none otherwise (the Chart view's page, zoom and highlight included). Nothing else is written to localStorage, sessionStorage or
    IndexedDB, and nothing goes into the core's progress or history: quiz
    answers, the score, typed recall text and the Forgot / Partly / Knew
@@ -103,17 +108,19 @@ const DRUGLIST_UI = (() => {
   const ID = 'drugs';
   const DERM = {key: 'derm', DL: DRUGLIST, CB: typeof CHART_BOXES !== 'undefined' ? CHART_BOXES : null};
   const EYE = typeof DRUGLIST_EYE !== 'undefined' ? {key: 'eye', DL: DRUGLIST_EYE, CB: typeof CHART_BOXES_EYE !== 'undefined' ? CHART_BOXES_EYE : null} : null;
+  const FCCA = typeof DRUGLIST_FCCA !== 'undefined' ? {key: 'fcca', DL: DRUGLIST_FCCA, CB: typeof CHART_BOXES_FCCA !== 'undefined' ? CHART_BOXES_FCCA : null} : null;
+  const byKey = k => (k === 'eye' && EYE) || (k === 'fcca' && FCCA) || DERM;
   // the core's NS (COURSE.ns, plus '-preview' in /preview/); NS itself is not defined yet when this file loads
   const LKEY = () => { let ns = (typeof COURSE !== 'undefined' && COURSE.ns) || 'drill'; try { if (BUILD.preview) ns += '-preview'; } catch (e) { /* not a preview */ } return ns + ':drugList'; };
   const chosenList = () => {
     let v = null;
     try { v = localStorage.getItem(LKEY()); } catch (e) { /* this visit only */ }
-    if (v === 'derm' || (v === 'eye' && EYE)) return v;
-    try { return EYE && COURSE.activeExam === 'exam3' ? 'eye' : 'derm'; } catch (e) { return 'derm'; }
+    if (v === 'derm' || (v === 'eye' && EYE) || (v === 'fcca' && FCCA)) return v;
+    try { return EYE && COURSE.activeExam === 'exam3' ? 'eye' : FCCA && COURSE.activeExam === 'exam4' ? 'fcca' : 'derm'; } catch (e) { return 'derm'; }
   };
-  let LIST = chosenList() === 'eye' ? EYE : DERM;
+  let LIST = byKey(chosenList());
   let DL = LIST.DL;
-  const isEye = () => LIST === EYE;
+  const isAlt = () => LIST !== DERM;   // the eye or the Exam 4 list
   const RF_EYE = ['target', 'mech', 'cls', 'use', 'chem', 'rx', 'brand'];
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const NOFILTER = {q: '', dz: '', cls: '', page: '', status: '', boxed: false, photo: false, hasq: false};
@@ -375,9 +382,10 @@ const DRUGLIST_UI = (() => {
     }
     return QCACHE[d.id];
   };
-  const byName = {smith: 'Dr. Smith', sikazwe: 'Dr. Sikazwe', chart: 'Drug chart'};
+  const byName = {smith: 'Dr. Smith', sikazwe: 'Dr. Sikazwe', lam: 'Dr. Lam', chart: 'Drug chart'};
   const src = s => `<span class="dlsrc ${esc(s.by)}">${esc(byName[s.by] || s.by)} · ${esc(String(s.cite).replace(/\bref-[a-z0-9-]+/g, 'Reference table'))}</span>`;
-  const cap = t => String(t).charAt(0).toUpperCase() + String(t).slice(1);
+  // a Greek letter stays lower case: "α2 agonists", not "Α2" (which reads as A2)
+  const cap = t => /^[α-ω]/.test(String(t)) ? String(t) : String(t).charAt(0).toUpperCase() + String(t).slice(1);
   const li = s => `<li>${esc(cap(s.t))}${src(s)}</li>`;
   const field = (cls, label, items) => items && items.length ? `<div class="dlf ${cls}"><b>${esc(label)}</b><ul>${items.map(li).join('')}</ul></div>` : '';
   // uses kept out of the wrong options that a slide or transcript names (DL.OFF_CHART)
@@ -430,7 +438,7 @@ const DRUGLIST_UI = (() => {
         ${Q.own.length ? `<button type="button" class="chip" data-dl="drill" data-id="${esc(d.id)}">${Q.own.length} question${Q.own.length > 1 ? 's' : ''} on ${esc(d.name)}</button>` : '<span class="meta">no question in the bank names this drug</span>'}
         ${Q.cls.length ? `<button type="button" class="chip" data-dl="cdrill" data-id="${esc(d.id)}">${Q.cls.length} on the class</button>` : ''}</div>
       <div class="dlrow"><span class="meta">Read:</span>
-        <button type="button" class="chip" data-dl="ref" data-a="${esc(isEye() ? ((targets()[d.tgt] || {}).anchor || 'ref-ey-gl') : d.tgt)}">${isEye() ? 'Reference: eye drug table' : 'Reference: target table'}</button>
+        <button type="button" class="chip" data-dl="ref" data-a="${esc(isAlt() ? ((targets()[d.tgt] || {}).anchor || (LIST === FCCA ? 'ref-ex4-histamine' : 'ref-ey-gl')) : d.tgt)}">${LIST === FCCA ? 'Reference: Exam 4 drug tables' : isAlt() ? 'Reference: eye drug table' : 'Reference: target table'}</button>
         ${links.map(([v, a, t]) => `<button type="button" class="chip" data-jump="${esc(v)}:${esc(a)}">${esc(t)}</button>`).join('')}
         ${atlasKey(d) ? `<button type="button" class="chip" data-dl="atlas" data-key="${esc(atlasKey(d))}">Atlas: structure</button>` : ''}</div>`;
   }
@@ -477,11 +485,15 @@ const DRUGLIST_UI = (() => {
 
   /* ---------- Browse by category: folder per chart category, band per class, one line per drug ---------- */
   const CATS_EYE = [{id: 'gl', t: 'Glaucoma treatment', pages: [1, 2]}, {id: 'ac', t: 'Allergic conjunctivitis treatment', pages: [3]}, {id: 'de', t: 'Dry eye treatment', pages: [4]}];
-  let CATS = isEye() ? CATS_EYE : null;
+  // Exam 4: the chart's four sections (Fever and Cough & cold share page 2, so a card's section is its dz)
+  const CATS_FCCA = [{id: 'al', t: 'Allergy treatment', dz: 'al', pages: [1]}, {id: 'fe', t: 'Fever treatment', dz: 'fe', pages: [2]},
+    {id: 'cc', t: 'Cough & cold treatment', dz: 'cc', pages: [2, 3]}, {id: 'mi', t: 'Miscellaneous drugs', dz: 'mi', pages: [4]}];
+  const catsOf = () => LIST === FCCA ? CATS_FCCA : isAlt() ? CATS_EYE : CATS_DERM;
+  let CATS = isAlt() ? catsOf() : null;
   const CATS_DERM = [{id: 'sun', t: 'Sun protection and sunburn relief', pages: [1]}, {id: 'ad', t: 'Atopic dermatitis', pages: [2]},
     {id: 'acne', t: 'Acne', pages: [3]}, {id: 'pso', t: 'Psoriasis', pages: [4, 5]}, {id: 'ster', t: 'Topical steroids', pages: [6]}];
   if (!CATS) CATS = CATS_DERM;
-  const catOf = d => (CATS.find(c => c.pages.includes(d.page)) || CATS[CATS.length - 1]).id;
+  const catOf = d => (CATS.find(c => c.dz ? [].concat(d.dz)[0] === c.dz : c.pages.includes(d.page)) || CATS[CATS.length - 1]).id;
   const classText = d => d.chartClass || DL.CLASSES[d.cls] || '';
   /* the chemical class as the chart has it where it is aligned, the slide's word where the chart's cell is off */
   function chemText(d){
@@ -531,9 +543,9 @@ const DRUGLIST_UI = (() => {
   }
   /* ---------- List: every drug of both charts and Dr. Lam's extra drugs in one list ---------- */
   const DOSE = typeof DRUGLIST_DOSE !== 'undefined' ? DRUGLIST_DOSE : null;
-  const AREAS = {gl: 'Glaucoma', ac: 'Allergic conjunctivitis', de: 'Dry eye', ear: 'Ear', mouth: 'Mouth',
+  const AREAS = {al: 'Allergy', fe: 'Fever', cc: 'Cough and cold', mi: 'Miscellaneous (motion sickness, itching, sleep)', gl: 'Glaucoma', ac: 'Allergic conjunctivitis', de: 'Dry eye', ear: 'Ear', mouth: 'Mouth',
     sun: 'Sun protection', ad: 'Atopic dermatitis', acne: 'Acne', pso: 'Psoriasis', ster: 'Topical steroids'};
-  const XCHIPS = [['3', 'Exam 3', ['gl', 'ac', 'de', 'ear', 'mouth']], ['12', 'Exams 1–2 (skin)', ['sun', 'ad', 'acne', 'pso', 'ster']], ['all', 'All', null]];
+  const XCHIPS = [...(FCCA ? [['4', 'Exam 4 chart', ['al', 'fe', 'cc', 'mi']]] : []), ['3', 'Exam 3', ['gl', 'ac', 'de', 'ear', 'mouth']], ['12', 'Exams 1–2 (skin)', ['sun', 'ad', 'acne', 'pso', 'ster']], ['all', 'All', null]];
   const AREA_NOTE = {'3': 'Eye, ear and mouth: Drs. Smith, Lam and Sikazwe', '12': 'Skin: Drs. Smith, Sikazwe and Patel'};
   const SHORT_EYE = {beta: 'β-blocker', a2: 'α2 agonist', chol: 'Cholinergic agonist', ache: 'Cholinesterase inhibitor', ca: 'Carbonic anhydrase inhibitor',
     pg: 'Prostaglandin analog', rho: 'Rho kinase inhibitor', comb: 'Combination', h1: 'H1 inverse agonist, some mast cell stabilizing', a2h1: 'α2 agonist / H1 inverse agonist',
@@ -547,7 +559,13 @@ const DRUGLIST_UI = (() => {
   function buildItems(){
     const out = [];
     const mk = (src, d) => {
-      const L = src === 'derm' ? DERM : EYE;
+      const L = byKey(src);
+      if (src === 'fcca') return withList(L, () => {
+        const T = targets(), row = (d.tgt && T[d.tgt] && T[d.tgt].parts.find(p => p.kind === 'tg'));
+        return {key: d.id, src, d, ov: null, area: [].concat(d.dz)[0], exam: '4', name: d.name, alt: d.alt || [], brands: d.brands || [], rx: d.rx || '',
+          cls: d.chartClass || '', tg: DL.hasTarget(d) && row ? row.t : '', use: d.chartUse || DL.DISEASES[[].concat(d.dz)[0]] || '', freq: [], dose: '', limit: '',
+          pearl: '', sub: DL.CLASSES[d.cls] || '', class2: DL.CLASSES[d.cls] || ''};
+      });
       return withList(L, () => {
         const T = targets(), ov = (DOSE && src === 'eye' && DOSE.OVERLAY[d.id]) || null;
         const cls = src === 'eye' ? (SHORT_ID[d.id] || SHORT_EYE[d.cls] || classText(d)) : (d.chartClass || DL.CLASSES[d.cls] || '');
@@ -564,6 +582,7 @@ const DRUGLIST_UI = (() => {
     };
     DERM.DL.D.forEach(d => out.push(mk('derm', d)));
     if (EYE) EYE.DL.D.forEach(d => out.push(mk('eye', d)));
+    if (FCCA) FCCA.DL.D.forEach(d => out.push(mk('fcca', d)));
     if (DOSE) DOSE.EXTRA.forEach(x => out.push({key: x.id, src: 'x', x, area: x.area, exam: '3', name: x.name, alt: x.alias || [], brands: x.brands || [], rx: x.rx || '', cls: x.cls, tg: '', use: x.use,
       freq: [].concat(x.freq || []), dose: x.dose || '', limit: x.limit || '', pearl: x.pearl || '', sub: x.sub, class2: ''}));
     out.forEach(it => {
@@ -579,7 +598,7 @@ const DRUGLIST_UI = (() => {
     const sv = {LIST, DL, CB, CATS, DF, TGT, QCACHE, FCACHE, CPAGES, COV};
     LCACHE[LIST.key] = {TGT, QCACHE, FCACHE, COV};
     const c = LCACHE[L.key] || {};
-    LIST = L; DL = L.DL; CB = L.CB; CATS = isEye() ? CATS_EYE : CATS_DERM; DF = isEye() ? null : DF0; TGT = c.TGT || null; QCACHE = c.QCACHE || null; FCACHE = c.FCACHE || {}; COV = c.COV || null;
+    LIST = L; DL = L.DL; CB = L.CB; CATS = catsOf(); DF = isAlt() ? null : DF0; TGT = c.TGT || null; QCACHE = c.QCACHE || null; FCACHE = c.FCACHE || {}; COV = c.COV || null;
     try { CPAGES = cpagesOf(); } catch (e) { /* chart pages are not needed here */ }
     try { return fn(); }
     finally {
@@ -587,7 +606,7 @@ const DRUGLIST_UI = (() => {
       LIST = sv.LIST; DL = sv.DL; CB = sv.CB; CATS = sv.CATS; DF = sv.DF; TGT = sv.TGT; QCACHE = sv.QCACHE; FCACHE = sv.FCACHE; CPAGES = sv.CPAGES; COV = sv.COV;
     }
   }
-  const listOf = it => it.src === 'derm' ? DERM : EYE;
+  const listOf = it => byKey(it.src);
   const lev = (a, b) => {
     const m = a.length, n = b.length; let prev = Array.from({length: n + 1}, (_, j) => j);
     for (let i = 1; i <= m; i++) { const cur = [i]; for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = cur; }
@@ -656,7 +675,7 @@ const DRUGLIST_UI = (() => {
       if (!sg) g.subs.push(sg = {sub: it.sub, rows: []});
       sg.rows.push(it);
     }
-    const order = ['gl', 'ac', 'de', 'ear', 'mouth', 'sun', 'ad', 'acne', 'pso', 'ster'];
+    const order = ['al', 'fe', 'cc', 'mi', 'gl', 'ac', 'de', 'ear', 'mouth', 'sun', 'ad', 'acne', 'pso', 'ster'];
     groups.sort((a, b) => order.indexOf(a.area) - order.indexOf(b.area));
     const one = groups.length === 1 && list.length <= 12;
     return `<div class="dlbrowse dl2">` + groups.map(g => {
@@ -667,7 +686,7 @@ const DRUGLIST_UI = (() => {
     }).join('') + `</div>`;
   }
   function ucontrols(){
-    const ex = XCHIPS.find(e => e[0] === st.uexam), areas = ex[2] || [].concat(XCHIPS[0][2], XCHIPS[1][2]);
+    const ex = XCHIPS.find(e => e[0] === st.uexam), areas = ex[2] || [].concat(...XCHIPS.filter(e => e[2]).map(e => e[2]));
     const counts = k => items().filter(it => (st.uexam === 'all' || it.exam === st.uexam) && (k === '' || it.area === k)).length;
     return `<section class="dlfilters dlu2" aria-label="Find a drug">
       <div class="dlfld"><label for="dluq">Search by generic or brand name, class or use</label>
@@ -729,6 +748,7 @@ const DRUGLIST_UI = (() => {
     if (f === 'potency') return d.potency ? field('f-note', 'Potency class', DL.potSrc(d, false)) : none('f-note', 'Potency class', 'No potency class: not a topical steroid (potency classes are on chart p. 6 only).');
     if (f === 'brand') return d.brands.length ? field('f-note', 'Brand', DL.brandSrc(d).concat([DL.BRAND_QUOTE])) : none('f-note', 'Brand', 'No brand on its chart line.');
     if (L.use.length) return field('f-use', 'Indication', L.use) + offChart(DL.OFF_CHART[d.id] || []);
+    if (isAlt()) return none('f-use', 'Indication', "The chart's indication cell for this line is blank.");
     return `<div class="dlf f-use"><b>Indication</b><ul><li>No indication on the chart line (chart p. 5 columns are misaligned)${d.dz.length ? ': listed on the ' + esc(DL.PAGES[d.page]) + ' page' : ''}.</li></ul></div>` + offChart(DL.OFF_CHART[d.id] || []);
   }
   /* the worked example: a drug outside the current list, so it gives no cue (for the chart
@@ -739,7 +759,7 @@ const DRUGLIST_UI = (() => {
   function recallExample(){
     const f = st.rfield, on = new Set(filtered().map(d => d.id)), out = DL.D.filter(d => !on.has(d.id));
     const ex = (who, t) => `For example, ${esc(RFIELDS[f].toLowerCase())} of ${esc(who)}: <i>${esc(t)}</i>.`;
-    if (isEye() && ['cls', 'use', 'chem', 'rx', 'brand'].includes(f)) return `Type ${esc(RLABEL[f])} as the chart prints it.`;
+    if (isAlt() && ['cls', 'use', 'chem', 'rx', 'brand'].includes(f)) return `Type ${esc(RLABEL[f])} as the chart prints it.`;
     if (P7[f]) return ex(...P7[f]);
     if (f === 'potency') { const d = out.find(x => x.potency); return d ? ex(d.name.toLowerCase(), DL.POTENCY[d.potency[0]]) : 'Type a class from 1 (very high potency) to 7 (least potent).'; }
     for (const d of (f === 'why' || f === 'ae') ? [] : out) {
@@ -892,7 +912,7 @@ const DRUGLIST_UI = (() => {
 
   /* ---------- Chart: the original pages, find and highlight ---------- */
   let CB = LIST.CB;
-  const cpagesOf = () => isEye() ? Object.assign({}, DL.PAGES) : Object.assign({}, DL.PAGES, {5: 'Psoriasis, continued from page 4', 7: 'Lice and scabies'});
+  const cpagesOf = () => isAlt() ? Object.assign({}, DL.PAGES) : Object.assign({}, DL.PAGES, {5: 'Psoriasis, continued from page 4', 7: 'Lice and scabies'});
   let CPAGES = cpagesOf();
   const ZOOMS = [1, 1.5, 2, 3];
   const chartBase = () => { try { return BUILD.preview ? '../' : ''; } catch (e) { return ''; } };
@@ -1037,7 +1057,7 @@ const DRUGLIST_UI = (() => {
           <div class="dlchips"><button type="button" class="btn sm" data-dl="back">Back to the filtered list</button></div></section>` : ''}`;
     } else if (st.mode === 'recall') {
       modebar = `<div class="dlmodebar"><div class="dlchips" role="radiogroup" aria-label="What to recall"><span class="lab">Recall:</span>
-        ${Object.entries(RFIELDS).filter(([k]) => !isEye() || RF_EYE.includes(k)).map(([k, v]) => `<button type="button" class="chip" role="radio" data-dl="rfield" data-k="${k}" aria-checked="${st.rfield === k}" aria-pressed="${st.rfield === k}" tabindex="${st.rfield === k ? 0 : -1}">${esc(v)}</button>`).join('')}</div>
+        ${Object.entries(RFIELDS).filter(([k]) => !isAlt() || RF_EYE.includes(k)).map(([k, v]) => `<button type="button" class="chip" role="radio" data-dl="rfield" data-k="${k}" aria-checked="${st.rfield === k}" aria-pressed="${st.rfield === k}" tabindex="${st.rfield === k ? 0 : -1}">${esc(v)}</button>`).join('')}</div>
         <p>Type what you remember in the box under each drug, then press Check (or Enter). <span id="dlrex">${recallExample()}</span> Spelling and wording don't matter: compare your words with the answer yourself, then choose Forgot, Partly or Knew (only that choice counts, for this visit only).</p>
         <div class="dlchips"><button type="button" class="btn sm ghost" data-dl="revealall">Check all</button>
         <button type="button" class="btn sm ghost" data-dl="hideall">Hide all answers</button>
@@ -1045,7 +1065,7 @@ const DRUGLIST_UI = (() => {
         <p class="dlsess" id="dlsess" aria-live="polite">${sessionLine()}</p></div>`;
     } else if (st.mode === 'chart') {
       modebar = `<div class="dlmodebar"><div class="dlfld"><label for="dlcq">Find a drug on the chart (generic or brand name, or class)</label>
-        <input type="search" id="dlcq" placeholder="${isEye() ? 'e.g. timolol or Lumigan' : 'e.g. tacrolimus or Protopic'}" value="${esc(st.cq)}" autocomplete="off" enterkeyhint="search"></div>
+        <input type="search" id="dlcq" placeholder="${LIST === FCCA ? 'e.g. cetirizine or Zyrtec' : isAlt() ? 'e.g. timolol or Lumigan' : 'e.g. tacrolimus or Protopic'}" value="${esc(st.cq)}" autocomplete="off" enterkeyhint="search"></div>
         <div id="dlcres" aria-live="polite"></div></div>`;
     }
     const chart = st.mode === 'chart', lm = st.mode === 'list' && DOSE;
@@ -1055,9 +1075,9 @@ const DRUGLIST_UI = (() => {
     <div class="dlmodes" role="radiogroup" aria-label="How to study the list">
       ${MODES.filter(m => m[0] !== 'browse').map(([k, l]) => `<button type="button" role="radio" data-dl="mode" data-k="${k}" aria-checked="${(st.mode === 'browse' ? 'list' : st.mode) === k}" tabindex="${st.mode === k ? 0 : -1}">${esc(l)}</button>`).join('')}</div>
     ${lm ? `${ucontrols()}<div id="dllist"></div>` : `
-    ${EYE ? `<div class="dlmodes dllists" role="radiogroup" aria-label="Which drug list">${[[DERM, 'Dermatology'], [EYE, 'Eye (Exam 3)']].map(([L, t]) =>
+    ${EYE || FCCA ? `<div class="dlmodes dllists" role="radiogroup" aria-label="Which drug list">${[[DERM, 'Dermatology'], [EYE, 'Eye (Exam 3)'], [FCCA, 'Cough, cold, allergy, fever (Exam 4)']].filter(([L]) => L).map(([L, t]) =>
       `<button type="button" role="radio" data-dl="list" data-k="${L.key}" aria-checked="${LIST === L}" tabindex="${LIST === L ? 0 : -1}">${t}</button>`).join('')}</div>` : ''}
-    <p class="sub">${isEye() ? `Every drug on the ophthalmic drug chart, pp. 1–4 (${DL.D.length} drugs), with each line's source.` : `Every drug on the dermatology drug chart, pp. 1–6 (${DL.D.length} drugs), with each line's source.`}</p>
+    <p class="sub">${LIST === FCCA ? `Every drug on the fever, cough, cold and allergy drug chart, pp. 1–4 (${DL.D.length} drug lines), with each line's source. Dr. Smith's Exam 4 tip: "Memorize the drugs in the drug table."` : isAlt() ? `Every drug on the ophthalmic drug chart, pp. 1–4 (${DL.D.length} drugs), with each line's source.` : `Every drug on the dermatology drug chart, pp. 1–6 (${DL.D.length} drugs), with each line's source.`}</p>
     <p class="dlhow" id="dlhow">${esc(mode[2])}</p>
     ${modebar}
     ${chart ? '' : `<section class="dlfilters" aria-labelledby="dlfh">
@@ -1069,17 +1089,17 @@ const DRUGLIST_UI = (() => {
         ${sel('dldz', 'Disease', opt('', 'All diseases', st.dz) + Object.entries(DL.DISEASES).map(([k, v]) => opt(k, v, st.dz)).join(''))}
         ${sel('dlcls', 'Class', opt('', 'All classes', st.cls) + Object.entries(DL.CLASSES).map(([k, v]) => opt(k, v, st.cls)).join(''))}
         ${sel('dlpage', 'Chart page', opt('', 'All chart pages', st.page) + Object.entries(DL.PAGES).map(([k, v]) => opt(k, 'p. ' + k + ': ' + v, st.page)).join(''))}
-        ${sel('dlstatus', 'Scope', isEye() ? opt('', 'All scopes', st.status) + opt('taught', DL.SCOPES.taught, st.status) + opt('chartonly', DL.SCOPES.chartonly, st.status)
+        ${sel('dlstatus', 'Scope', isAlt() ? opt('', 'All scopes', st.status) + opt('taught', DL.SCOPES.taught, st.status) + opt('chartonly', DL.SCOPES.chartonly, st.status)
           : opt('', 'All scopes', st.status) + opt('exam', 'Exam 1 (taught + chart only)', st.status) + opt('taught', DL.SCOPES.taught, st.status) +
           opt('chartonly', DL.SCOPES.chartonly, st.status) + opt('optional', DL.SCOPES.optional, st.status))}
       </div>
       <div class="dlchips">
-        ${isEye() ? '' : `<button type="button" class="chip" data-dl="flag" data-f="boxed" aria-pressed="${st.boxed}">Has a boxed warning</button>
+        ${isAlt() ? '' : `<button type="button" class="chip" data-dl="flag" data-f="boxed" aria-pressed="${st.boxed}">Has a boxed warning</button>
         <button type="button" class="chip" data-dl="flag" data-f="photo" aria-pressed="${st.photo}">Photosensitizing</button>`}
         <button type="button" class="chip" data-dl="flag" data-f="hasq" aria-pressed="${st.hasq}">Has practice questions</button>
       </div>
     </section>`}
-    ${isEye() ? aboutEye() : `    <details class="dlnote"><summary>About this list and the chart</summary>
+    ${LIST === FCCA ? aboutFcca() : isAlt() ? aboutEye() : `    <details class="dlnote"><summary>About this list and the chart</summary>
       <p>Each professor's slides and recording decide what is examinable for that professor's material (Dr. Smith's lectures; Dr. Sikazwe's assigned pages); the chart is a guide. Each line names its source: <span class="dlsrc smith">Dr. Smith · slide</span> <span class="dlsrc sikazwe">Dr. Sikazwe · DPAW page</span> <span class="dlsrc chart">Drug chart · page</span></p>
       <p>Targets and mechanisms come from Reference, "Drug targets: write it first, then check". Not here: the lice and scabies page (chart p. 7), which is not in the Exam 1 lectures (it is shown in Chart, the original pages). Brand names are practice only: Dr. Smith, 10/29: ${esc(DL.BRAND_QUOTE.t)} (T 618–621). Every question uses the generic name except the brand kind.</p>
       <p>Topical steroids: the chart's indication cell ends "numerous others", so a condition a steroid could plausibly treat (sunburn itch, for example) is never offered as a wrong option; the remaining options are false by the slides, with the reason shown after answering.</p>
@@ -1099,6 +1119,15 @@ const DRUGLIST_UI = (() => {
       <p>Scope: ${Object.entries(DL.SCOPE_WHY).map(([k, t]) => `<b>${esc(DL.SCOPES[k])}</b>: ${esc(t)}`).join(' ')}</p>
     </details>`;
   }
+  function aboutFcca(){
+    return `<details class="dlnote"><summary>About this list and the chart</summary>
+      <p>The fever, cough, cold and allergy drug chart (4 pages: allergy; fever; cough and cold; miscellaneous) is the drug table of Dr. Smith's Exam 4 study tips ("Memorize the drugs in the drug table"). Every chart field (generic and brand names as printed, Rx/OTC, pharmacological class, chemical class, indication) is copied from the chart page, spellings included ("Singular", "Cepachol"); a card notes where a deck prints it differently. Open Chart to see each line on its page.</p>
+      <p>Each card lists the Exam 4 decks whose slides name the drug (Dr. Smith, Dr. Sikazwe, Dr. Lam). Targets and mechanisms are read from the Reference tab's Exam 4 tables, only where a table has a row for the drug or its class; the Reference row's own words are the mechanism, the target its short form. Corticosteroids, cromolyn, guaifenesin, acetylcysteine, demulcents, benzocaine and phenol have a Reference row that names no receptor or enzyme, so they have no Target question; scopolamine has no mechanism row.</p>
+      <p>Quiz me asks only what the cards state: a wrong option is another drug's value that is not also true for this drug (a combination product and its components are never each other's wrong options; uses that a class shares, such as first-generation antihistamines for motion sickness, itching and sleep, are never offered as wrong). A chemical-class cell that lists several classes is asked only where Dr. Sikazwe's slides place the drug in one of them. Blank chart cells (azelastine's indication; the class, chemical class and indication of xylometazoline and tetrahydrozoline at the top of p. 3) are not asked.</p>
+      <p>What Quiz me can ask, drug by drug:</p><ul>${coverageList()}</ul>
+      <p>Scope: ${Object.entries(DL.SCOPE_WHY).map(([k, t]) => `<b>${esc(DL.SCOPES[k])}</b>: ${esc(t)}`).join(' ')}</p>
+    </details>`;
+  }
   let COV = null;
   function coverageList(){
     COV = COV || DL.coverage(targets());
@@ -1113,7 +1142,7 @@ const DRUGLIST_UI = (() => {
 
   /* ---------- Your bank answers: read-only status per drug and field (drugfacts.js) ---------- */
   const DF0 = typeof DRUGFACTS !== 'undefined' ? DRUGFACTS : null;
-  let DF = isEye() ? null : DF0;
+  let DF = isAlt() ? null : DF0;
   let QBYID = null;
   const qById = id => { if (!QBYID) { QBYID = {}; for (const q of QUESTIONS) QBYID[q.id] = q; } return QBYID[id]; };
   // the profile on screen: the core's in-memory progress (read, never written)
@@ -1286,12 +1315,12 @@ const DRUGLIST_UI = (() => {
   /* the switch: each list keeps its own filters, quiz and this visit's ratings (page memory) while the other is shown */
   const stash = {}, STKEYS = ['q', 'dz', 'cls', 'page', 'status', 'boxed', 'photo', 'hasq', 'kinds', 'rfield', 'cpage', 'chit', 'cq', 'cfrom', 'gopen', 'ropen', 'zoom'];
   function setList(key, keep){
-    const nl = key === 'eye' && EYE ? EYE : DERM;
+    const nl = byKey(key);
     if (nl === LIST) return;
     const o = {quiz, events: events.slice(), rated: Object.assign({}, rated), checked: [...checked], typed: Object.assign({}, typed)};
     STKEYS.forEach(k => { o[k] = st[k]; });
     stash[LIST.key] = o;
-    LIST = nl; DL = nl.DL; CB = nl.CB; CATS = isEye() ? CATS_EYE : CATS_DERM; CPAGES = cpagesOf(); DF = isEye() ? null : DF0;
+    LIST = nl; DL = nl.DL; CB = nl.CB; CATS = catsOf(); CPAGES = cpagesOf(); DF = isAlt() ? null : DF0;
     TGT = null; QCACHE = null; COV = null; FCACHE = {};
     events.length = 0; checked.clear(); Object.keys(rated).forEach(k => delete rated[k]); Object.keys(typed).forEach(k => delete typed[k]);
     const s = stash[nl.key];
@@ -1303,7 +1332,7 @@ const DRUGLIST_UI = (() => {
         cpage: 1, chit: null, cq: '', zoom: null, cfrom: null, gopen: {}, ropen: {}});
       quiz = null;
     }
-    if (isEye() && !RF_EYE.includes(st.rfield)) st.rfield = 'target';
+    if (isAlt() && !RF_EYE.includes(st.rfield)) st.rfield = 'target';
     if (!keep) try { localStorage.setItem(LKEY(), nl.key); } catch (e) { /* kept for this visit */ }
   }
   function rerender(focusSel){
@@ -1321,7 +1350,7 @@ const DRUGLIST_UI = (() => {
     // a button inside an opened row of the single list acts on that row's own chart
     const urowEl = b.closest && b.closest('details.dlu');
     if (urowEl && urowEl.dataset.src && urowEl.dataset.src !== 'x' && !['mode', 'list'].includes(a)) {
-      const L = urowEl.dataset.src === 'eye' ? EYE : DERM;
+      const L = byKey(urowEl.dataset.src);
       if (a === 'only') { Object.assign(st, {uq: b.dataset.id ? (items().find(x => x.key === b.dataset.id) || {name: ''}).name : '', uarea: '', uexam: 'all', ufreq: ''}); rerender(); window.scrollTo(0, 0); return; }
       if (a === 'cls') { Object.assign(st, {uq: (L.DL.CLASSES[b.dataset.cls] || ''), uarea: '', uexam: 'all', ufreq: ''}); rerender(); window.scrollTo(0, 0); return; }
       if (a === 'chart') { st.ropen[b.dataset.id] = true; if (L !== LIST) { setList(L.key, true); return onClick(e); } }
@@ -1329,7 +1358,7 @@ const DRUGLIST_UI = (() => {
     }
     if (a === 'mode') { if (st.mode !== b.dataset.k) {
       st.mode = b.dataset.k; st.cfrom = null;
-      if (st.mode !== 'list' && st.uexam && st.uexam !== 'all') setList(st.uexam === '3' && EYE ? 'eye' : 'derm', true);
+      if (st.mode !== 'list' && st.uexam && st.uexam !== 'all') setList(st.uexam === '3' && EYE ? 'eye' : st.uexam === '4' && FCCA ? 'fcca' : 'derm', true);
       rerender(`[data-dl="mode"][data-k="${st.mode}"]`); } }
     else if (a === 'rfield') { if (st.rfield !== b.dataset.k) { st.rfield = b.dataset.k; rerender(`[data-dl="rfield"][data-k="${st.rfield}"]`); } }
     else if (a === 'kind') { st.kinds[b.dataset.k] = !st.kinds[b.dataset.k]; if (!(quiz && quiz.frozen)) quiz = null; rerender(`[data-dl="kind"][data-k="${b.dataset.k}"]`); }
@@ -1483,7 +1512,7 @@ const DRUGLIST_UI = (() => {
   } catch (e) { console.error('The Drug list tab could not be added; the rest of the page is unaffected.', e); }
   /* the search box (search_ui.js) opens a drug in Browse: its folder and its line open, the filters cleared */
   function openDrug(id){
-    if (!DL.D.find(x => x.id === id)) { const other = isEye() ? DERM : EYE; if (other && other.DL.D.find(x => x.id === id)) setList(other.key, true); }
+    if (!DL.D.find(x => x.id === id)) { const other = [DERM, EYE, FCCA].find(L => L && L !== LIST && L.DL.D.find(x => x.id === id)); if (other) setList(other.key, true); }
     const d = DL.D.find(x => x.id === id); if (!d || !pane) return false;
     if (DOSE) {
       const it = items().find(x => x.key === d.id);

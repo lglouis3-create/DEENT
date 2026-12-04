@@ -16,6 +16,7 @@ Every update adds its bullets here in the same commit that makes the change.
 - Atlas tiles from slides outside Dr. Sikazwe's Exam 4 list are labelled "Not on the assigned pages".
 - 41 questions on Dr. Smith's Exam 4 tips: histamine effects, drug table uses, details within a class, side effects.
 - Ten new fill-in-the-blank questions on mechanism of action from Dr. Smith's 11/24 lecture.
+- Drug list: the Exam 4 chart (cough, cold, allergy, fever) as a third list, with Quiz me, Recall and the chart pages.
 - 165 Exam 4 questions starred as likely on the exam, from what each professor said and assigned.
 - The Exam 4 card lists Dr. Smith's study tips and Dr. Sikazwe's reading list.
 

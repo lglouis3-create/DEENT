@@ -116,7 +116,7 @@ const DRUGLIST_FCCA = (() => {
     p2decon: '-Phenethylamines -Imidazolines',
     p3op: '-Opioids -Propylamines -p-Aminobenzoic acid (PABA)',
     p3la: '-Phenol derivatives -p-Aminobenzoic acid derivatives',
-    p3pect: '-p-Aminobenzoic acid derivatives -Polysaccharide',
+    p3pect: '- -p-Aminobenzoic acid derivatives -Polysaccharide',
     p3guai: '-Phenol derivatives',
     p3nac: '-Amino acid',
     p4: '- Amino alcohol ester -Ethanolamines -Piperazines -Propylamines -Tricyclics',
@@ -137,7 +137,8 @@ const DRUGLIST_FCCA = (() => {
   const covNotes = cov => Object.entries(cov || {}).map(([k, v]) => ({t: 'Named in this deck', by: COVSRC[k][0], cite: COVSRC[k][1] + v, cov: true}));
 
   /* a card: id, name, brands (as printed), page, dz, cls, rx (as printed), use (as printed, '' if blank), chem (CELL key | 'dash' | 'blank'), line, cov, q */
-  function add(o){
+  function add(o, shared){
+    if (shared) o = Object.assign({}, shared, o);
     const d = {id: 'fc-' + o.id, name: o.name, alt: o.alt || [], brands: o.brands || [], page: o.page, cls: o.cls, dz: [o.dz], rx: o.rx,
       rxKey: o.rx === 'PO:OTC' ? 'OTC' : /^Behind/.test(o.rx) ? 'BTC' : o.rx,
       status: o.cov && Object.keys(o.cov).length ? 'taught' : 'chart', chartClass: o.chartClass != null ? o.chartClass : CLASSES[o.cls], chartUse: o.use || '',
@@ -161,16 +162,16 @@ const DRUGLIST_FCCA = (() => {
 
   /* ---------- p. 1: allergy ---------- */
   const AH2 = {page: 1, dz: 'al', cls: 'ah2', use: 'Allergic Rhinitis Allergic Conjunctivitis', chem: 'p1ah2', tgt: 'fc-h1'};
-  add(Object.assign({id: 'cetirizine', name: 'Cetirizine', brands: ['Zyrtec'], rx: 'OTC', line: 'Cetirizine (Zyrtec)', q: '(?<!levo)cetirizine|zyrtec', sik: 'cetirizine',
-    cov: {k: '16, 19', ar: '7', ars: '27, 28'}}, AH2));
-  add(Object.assign({id: 'levocetirizine', name: 'Levocetirizine', brands: ['Xyzal'], rx: 'OTC', line: 'Levocetirizine (Xyzal)', q: 'levocetirizine|xyzal', sik: 'levocetirizine',
-    cov: {k: '16, 19', ar: '7', ars: '27'}}, AH2));
-  add(Object.assign({id: 'loratadine', name: 'Loratadine', brands: ['Claritin'], rx: 'OTC', line: 'Loratadine (Claritin)', q: '(?<!des)loratadine|claritin', sik: 'loratadine',
-    cov: {k: '16, 18', ar: '7, 13', ars: '27, 28'}}, AH2));
-  add(Object.assign({id: 'desloratadine', name: 'Desloratadine', brands: ['Clarinex'], rx: 'Rx', line: 'Desloratadine (Clarinex)', q: 'desloratadine|clarinex', sik: 'desloratadine',
-    cov: {k: '16, 18', ar: '7', ars: '27'}}, AH2));
-  add(Object.assign({id: 'fexofenadine', name: 'Fexofenadine', brands: ['Allegra'], rx: 'OTC', line: 'Fexofenadine (Allegra)', q: 'fexofenadine|allegra', sik: 'fexofenadine',
-    cov: {s: '19', k: '16, 17', ar: '7', ars: '27'}}, AH2));
+  add({id: 'cetirizine', name: 'Cetirizine', brands: ['Zyrtec'], rx: 'OTC', line: 'Cetirizine (Zyrtec)', q: '(?<!levo)cetirizine|zyrtec', sik: 'cetirizine',
+    cov: {k: '16, 19', ar: '7', ars: '27, 28'}}, AH2);
+  add({id: 'levocetirizine', name: 'Levocetirizine', brands: ['Xyzal'], rx: 'OTC', line: 'Levocetirizine (Xyzal)', q: 'levocetirizine|xyzal', sik: 'levocetirizine',
+    cov: {k: '16, 19', ar: '7', ars: '27'}}, AH2);
+  add({id: 'loratadine', name: 'Loratadine', brands: ['Claritin'], rx: 'OTC', line: 'Loratadine (Claritin)', q: '(?<!des)loratadine|claritin', sik: 'loratadine',
+    cov: {k: '16, 18', ar: '7, 13', ars: '27, 28'}}, AH2);
+  add({id: 'desloratadine', name: 'Desloratadine', brands: ['Clarinex'], rx: 'Rx', line: 'Desloratadine (Clarinex)', q: 'desloratadine|clarinex', sik: 'desloratadine',
+    cov: {k: '16, 18', ar: '7', ars: '27'}}, AH2);
+  add({id: 'fexofenadine', name: 'Fexofenadine', brands: ['Allegra'], rx: 'OTC', line: 'Fexofenadine (Allegra)', q: 'fexofenadine|allegra', sik: 'fexofenadine',
+    cov: {s: '19', k: '16, 17', ar: '7', ars: '27'}}, AH2);
   add({id: 'azelastine', name: 'Azelastine', brands: ['Astepro Allergy'], page: 1, dz: 'al', cls: 'ah2', chartClass: 'Second Generation antihistamine or H1 inverse agonist', rx: 'OTC', use: '',
     chem: 'p1multi', tgt: 'fc-h1', line: 'Azelastine (OTC – Astepro Allergy)', q: 'azelastine|astepro',
     notes: [NOTE('The chart prints the line as "Azelastine (OTC – Astepro Allergy)"; Astepro Allergy is the brand.'),
@@ -182,21 +183,21 @@ const DRUGLIST_FCCA = (() => {
       SPELL('Dr. Sikazwe\'s slide spells it "Olopatidine HCl (in Patanol)" and lists it with the first-generation tricyclics; slide 23 names dual-acting agents.', 'sikazwe', 'Sikazwe ACC slide 14, 23')],
     cov: {k: '14', ar: '8', ars: '29'}});
   const STER = {page: 1, dz: 'al', cls: 'ster', use: 'Allergic Rhinitis', chem: 'p1ster', tgt: 'fc-ster'};
-  add(Object.assign({id: 'triamcinolone', name: 'Triamcinolone', brands: ['Nasacort'], rx: 'OTC', line: 'Triamcinolone (OTC – Nasacort)', q: 'triamcinolone|nasacort',
+  add({id: 'triamcinolone', name: 'Triamcinolone', brands: ['Nasacort'], rx: 'OTC', line: 'Triamcinolone (OTC – Nasacort)', q: 'triamcinolone|nasacort',
     notes: [NOTE('The chart prints the line as "Triamcinolone (OTC – Nasacort)".'), SPELL('Dr. Lam\'s handout prints triamcinolone (Nasacort) "OTC/Rx; ≥2 years"; the chart prints OTC.', 'lam', 'Lam Allergic Rhinitis slide 6')],
-    cov: {ar: '6, 13', ars: '25, 26'}}, STER));
-  add(Object.assign({id: 'flu-prop', name: 'Fluticasone propionate', brands: ['Flonase'], rx: 'OTC', line: 'Fluticasone propionate (Flonase)', q: 'fluticasone(?! furoate)|flonase(?! sensimist)',
-    cov: {ar: '6, 15', ars: '25, 26, 53'}}, STER));
-  add(Object.assign({id: 'flu-furo', name: 'Fluticasone furoate', brands: [], rx: 'Rx', line: 'Fluticasone furoate', q: 'fluticasone furoate|sensimist|veramyst',
+    cov: {ar: '6, 13', ars: '25, 26'}}, STER);
+  add({id: 'flu-prop', name: 'Fluticasone propionate', brands: ['Flonase'], rx: 'OTC', line: 'Fluticasone propionate (Flonase)', q: 'fluticasone(?! furoate)|flonase(?! sensimist)',
+    cov: {ar: '6, 15', ars: '25, 26, 53'}}, STER);
+  add({id: 'flu-furo', name: 'Fluticasone furoate', brands: [], rx: 'Rx', line: 'Fluticasone furoate', q: 'fluticasone furoate|sensimist|veramyst',
     notes: [NOTE('The chart prints no brand for this line.'), SPELL('Dr. Lam\'s handout prints fluticasone furoate (Flonase Sensimist/Veramyst) as OTC, ≥2 years; the chart prints Rx.', 'lam', 'Lam Allergic Rhinitis slide 6')],
-    cov: {ar: '6', ars: '25'}}, STER));
-  add(Object.assign({id: 'budesonide', name: 'Budesonide', brands: ['Rhinocort Aqua'], rx: 'OTC/Rx', line: 'Budesonide (Rhinocort Aqua)', q: 'budesonide|rhinocort',
+    cov: {ar: '6', ars: '25'}}, STER);
+  add({id: 'budesonide', name: 'Budesonide', brands: ['Rhinocort Aqua'], rx: 'OTC/Rx', line: 'Budesonide (Rhinocort Aqua)', q: 'budesonide|rhinocort',
     notes: [SPELL('Dr. Lam\'s handout prints "Budesonide (Rhinocort Allergy)" as Rx; the chart prints "Rhinocort Aqua" and OTC/Rx.', 'lam', 'Lam Allergic Rhinitis slide 6')],
-    cov: {ar: '6, 7, 13', ars: '25, 26'}}, STER));
-  add(Object.assign({id: 'mometasone', name: 'Mometasone', brands: ['Nasonex'], rx: 'OTC/Rx', line: 'Mometasone (Nasonex)', q: 'mometasone|nasonex',
-    cov: {ar: '6, 8', ars: '25, 26, 29'}}, STER));
-  add(Object.assign({id: 'beclomethasone', name: 'Beclomethasone', brands: ['Qnasl'], rx: 'Rx', line: 'Beclomethasone (Qnasl)', q: 'beclomethasone|qnasl',
-    cov: {ar: '6', ars: '25, 26'}}, STER));
+    cov: {ar: '6, 7, 13', ars: '25, 26'}}, STER);
+  add({id: 'mometasone', name: 'Mometasone', brands: ['Nasonex'], rx: 'OTC/Rx', line: 'Mometasone (Nasonex)', q: 'mometasone|nasonex',
+    cov: {ar: '6, 8', ars: '25, 26, 29'}}, STER);
+  add({id: 'beclomethasone', name: 'Beclomethasone', brands: ['Qnasl'], rx: 'Rx', line: 'Beclomethasone (Qnasl)', q: 'beclomethasone|qnasl',
+    cov: {ar: '6', ars: '25, 26'}}, STER);
   add({id: 'dymista', name: 'Azelastine/Fluticasone', brands: ['Dymista'], page: 1, dz: 'al', cls: 'ah2ster', rx: 'Rx', use: 'Allergic rhinitis', chem: 'p1dym', tgt: 'fc-h1', tgt2: 'fc-ster',
     line: 'Azelastine/Fluticasone (Dymista)', q: 'dymista|dysmista|azelastine ?(\\/|\\+|and) ?fluticasone',
     notes: [SPELL('Dr. Lam\'s handout prints the brand as "Rx-Dysmista".', 'lam', 'Lam Allergic Rhinitis slide 8')], cov: {ar: '8', ars: '29'}});
@@ -215,18 +216,18 @@ const DRUGLIST_FCCA = (() => {
     notes: [NOTE('The chart prints the line as "Ibuprofen (Advil, Ibuprofen)"; the brand is Advil.')], cov: {s: '4, 51', k: '45, 60, 63', ccf: '22, 23', ccfs: '89, 92, 99'}});
 
   /* ---------- p. 2-3: cough and cold ---------- */
-  const AH1 = {page: 2, dz: 'cc', cls: 'ah1', rx: 'OTC', use: 'Rhinorrhea Cough due to postnasal drip', chem: 'p2ah1', tgt: 'fc-h1cough'};
-  add(Object.assign({id: 'dph-cc', name: 'Diphenhydramine (cough and cold, p. 2)', alt: ['Diphenhydramine'], brands: ['Benadryl'], rx: 'PO:OTC', line: 'Diphenhydramine (Benadryl)',
+  const AH1 = {page: 2, dz: 'cc', cls: 'ah1', use: 'Rhinorrhea Cough due to postnasal drip', chem: 'p2ah1', tgt: 'fc-h1cough'};
+  add({id: 'dph-cc', name: 'Diphenhydramine (cough and cold, p. 2)', alt: ['Diphenhydramine'], brands: ['Benadryl'], rx: 'PO:OTC', line: 'Diphenhydramine (Benadryl)',
     q: 'diphenhydramine|benadryl', sik: 'diphenhydramine', sub: 'cough and cold line, p. 2',
     notes: [NOTE('The chart prints the Rx/OTC cell as "PO:OTC" (oral: OTC).'),
       NOTE('Diphenhydramine is on the chart twice: this p. 2 line (Benadryl, cough and cold) and the p. 4 line (PM drugs, Nytol, Sominex; dermal itching). Each is its own card.')],
-    cov: {s: '17, 43', k: '9, 10', ar: '13', ccf: '10, 11', rx: '3, 9', ccfs: '37, 39, 68', rxs: '14, 37'}}, AH1));
-  add(Object.assign({id: 'chlorpheniramine', name: 'Chlorpheniramine', brands: ['Chlor-Trimeton'], line: 'Chlorpheniramine (Chlor-Trimeton)', q: '(?<!dex)chlorpheniramine|chlor-trimeton',
-    sik: 'chlorpheniramine', cov: {k: '9, 13', ccf: '10, 11', ccfs: '37, 38, 39, 68'}}, AH1));
-  add(Object.assign({id: 'brompheniramine', name: 'Brompheniramine', brands: ['Bromax', 'Dimetane Extentab'], line: 'Brompheniramine (Bromax, Dimetane Extentab)', q: '(?<!dex)brompheniramine|bromax|dimetane',
-    sik: 'brompheniramine', cov: {k: '9, 13', ccf: '10', ccfs: '37'}}, AH1));
-  add(Object.assign({id: 'clemastine', name: 'Clemastine', brands: [], line: 'Clemastine', q: 'clemastine|tavist', sik: 'clemastine',
-    notes: [NOTE('The chart prints no brand for this line.')], cov: {k: '9, 10', ccf: '10, 11', ccfs: '37, 39, 68'}}, AH1));
+    cov: {s: '17, 43', k: '9, 10', ar: '13', ccf: '10, 11', rx: '3, 9', ccfs: '37, 39, 68', rxs: '14, 37'}}, AH1);
+  add({id: 'chlorpheniramine', name: 'Chlorpheniramine', rx: 'OTC', brands: ['Chlor-Trimeton'], line: 'Chlorpheniramine (Chlor-Trimeton)', q: '(?<!dex)chlorpheniramine|chlor-trimeton',
+    sik: 'chlorpheniramine', cov: {k: '9, 13', ccf: '10, 11', ccfs: '37, 38, 39, 68'}}, AH1);
+  add({id: 'brompheniramine', name: 'Brompheniramine', rx: 'OTC', brands: ['Bromax', 'Dimetane Extentab'], line: 'Brompheniramine (Bromax, Dimetane Extentab)', q: '(?<!dex)brompheniramine|bromax|dimetane',
+    sik: 'brompheniramine', cov: {k: '9, 13', ccf: '10', ccfs: '37'}}, AH1);
+  add({id: 'clemastine', name: 'Clemastine', rx: 'OTC', brands: [], line: 'Clemastine', q: 'clemastine|tavist', sik: 'clemastine',
+    notes: [NOTE('The chart prints no brand for this line.')], cov: {k: '9, 10', ccf: '10, 11', ccfs: '37, 39, 68'}}, AH1);
   add({id: 'pseudoephedrine', name: 'Pseudoephedrine', brands: ['Sudafed'], page: 2, dz: 'cc', cls: 'a1', rx: 'Behind the Counter (OTC)', use: 'Allergic Rhinitis', chem: 'p2pse', tgt: 'fc-a1',
     line: 'Pseudoephedrine (Sudafed)', q: 'pseudoephedrine|sudafed(?! PE)', cov: {s: '34, 35', ar: '8, 9, 13', ccf: '9, 11, 16', ars: '30, 32', ccfs: '30, 55, 68'}});
   add({id: 'phenylephrine', name: 'Phenylephrine', brands: ['Neo-Synephrine'], page: 2, dz: 'cc', cls: 'a1', rx: 'OTC', use: 'Allergic Rhinitis', chem: 'p2decon', tgt: 'fc-phe',
@@ -242,36 +243,36 @@ const DRUGLIST_FCCA = (() => {
   add({id: 'tetrahydrozoline', name: 'Tetrahydrozoline', brands: ['Tyzine'], page: 3, dz: 'cc', cls: 'blankcls', chartClass: '', rx: 'Rx', use: '', chem: 'blank', tgt: 'fc-a2',
     line: 'Tetrahydrozoline (Tyzine)', q: 'tetrahydrozoline|tyzine', notes: [NOTE(P3BL), SM37], cov: {s: '37'}});
   const OP = {page: 3, dz: 'cc', use: 'Symptomatic Relief of Nonproductive Cough', chem: 'p3op'};
-  add(Object.assign({id: 'dxm', name: 'Dextromethorphan', alt: ['DXM'], brands: ['Delsym'], cls: 'delta', rx: 'OTC', tgt: 'fc-dxm', line: 'Dextromethorphan (Delsym)', q: 'dextromethorphan|delsym|\\bDM\\b',
-    cov: {s: '41, 43', ccf: '7, 13, 14, 16', ccfs: '44, 46, 47, 51, 55, 68'}}, OP));
-  add(Object.assign({id: 'cod-guai', name: 'Codeine + guaifenesin', brands: ['Robitussin AC', 'Cheratussin AC'], cls: 'muexp', rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-guai',
+  add({id: 'dxm', name: 'Dextromethorphan', alt: ['DXM'], brands: ['Delsym'], cls: 'delta', rx: 'OTC', tgt: 'fc-dxm', line: 'Dextromethorphan (Delsym)', q: 'dextromethorphan|delsym|\\bDM\\b',
+    cov: {s: '41, 43', ccf: '7, 13, 14, 16', ccfs: '44, 46, 47, 51, 55, 68'}}, OP);
+  add({id: 'cod-guai', name: 'Codeine + guaifenesin', brands: ['Robitussin AC', 'Cheratussin AC'], cls: 'muexp', rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-guai',
     line: 'Codeine + guaifenesin (Robitussin AC, Cheratussin AC)', q: 'codeine ?(\\+|and|with) ?guaifenesin|guaifenesin AC|robitussin AC|cheratussin',
-    cov: {s: '41, 43, 47', ccf: '13, 14, 16'}}, OP));
-  add(Object.assign({id: 'cod-prom', name: 'Codeine and promethazine', brands: ['Phenergan with codeine'], cls: 'muah', rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-h1cough',
-    line: 'Codeine and promethazine (Phenergan with codeine)', q: 'codeine ?(\\+|and) ?promethazine|phenergan with codeine', cov: {s: '41, 43', k: '14'}}, OP));
-  add(Object.assign({id: 'hyd-cpm', name: 'Hydrocodone + Chlorpheniramine', brands: ['Tussionex'], cls: 'muah', chartClass: 'Mu agonist + + First Generation Antihistamines (or H1 inverse agonists',
+    cov: {s: '41, 43, 47', ccf: '13, 14, 16'}}, OP);
+  add({id: 'cod-prom', name: 'Codeine and promethazine', brands: ['Phenergan with codeine'], cls: 'muah', rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-h1cough',
+    line: 'Codeine and promethazine (Phenergan with codeine)', q: 'codeine ?(\\+|and) ?promethazine|phenergan with codeine', cov: {s: '41, 43', k: '14'}}, OP);
+  add({id: 'hyd-cpm', name: 'Hydrocodone + Chlorpheniramine', brands: ['Tussionex'], cls: 'muah', chartClass: 'Mu agonist + + First Generation Antihistamines (or H1 inverse agonists',
     rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-h1cough', line: 'Hydrocodone + Chlorpheniramine (Tussionex)', q: 'hydrocodone|tussionex',
     notes: [NOTE('The chart prints the class as "Mu agonist + + First Generation Antihistamines (or H1 inverse agonists" (a doubled "+" and no closing bracket).')],
-    cov: {s: '41, 43', k: '13'}}, OP));
-  add(Object.assign({id: 'benzonatate', name: 'Benzonatate', brands: ['Tessalon Perles'], cls: 'na', rx: 'Rx', tgt: 'fc-benzo', line: 'Benzonatate (Tessalon Perles)', q: 'benzonatate|tessalon',
-    cov: {s: '42, 43', k: '28', ccf: '12', ccfs: '44, 45, 67, 68'}}, OP));
+    cov: {s: '41, 43', k: '13'}}, OP);
+  add({id: 'benzonatate', name: 'Benzonatate', brands: ['Tessalon Perles'], cls: 'na', rx: 'Rx', tgt: 'fc-benzo', line: 'Benzonatate (Tessalon Perles)', q: 'benzonatate|tessalon',
+    cov: {s: '42, 43', k: '28', ccf: '12', ccfs: '44, 45, 67, 68'}}, OP);
   const LA = {page: 3, dz: 'cc', cls: 'na', rx: 'OTC', chem: 'p3la'};
-  add(Object.assign({id: 'menthol', name: 'Menthol', brands: ['Vicks Cough Drops'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-menth', line: 'Menthol (Vicks Cough Drops)',
-    q: '(?<!camphor (and|&) )menthol|vicks cough drop', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA));
-  add(Object.assign({id: 'benzocaine', name: 'Benzocaine', brands: ['Cepachol', 'Chloraseptic'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-la', line: 'Benzocaine (Cepachol & Chloraseptic',
+  add({id: 'menthol', name: 'Menthol', brands: ['Vicks Cough Drops'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-menth', line: 'Menthol (Vicks Cough Drops)',
+    q: '(?<!camphor (and|&) )menthol|vicks cough drop', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA);
+  add({id: 'benzocaine', name: 'Benzocaine', brands: ['Cepachol', 'Chloraseptic'], use: 'Symptomatic Relief of Cough & Sore Throat', tgt: 'fc-la', line: 'Benzocaine (Cepachol & Chloraseptic',
     q: 'benzocaine|cepacol|cepachol',
     notes: [NOTE('The chart prints the line as "Benzocaine (Cepachol & Chloraseptic" (no closing bracket).'), SPELL('Dr. Lam\'s handout spells the brand "Cepacol"; the chart prints "Cepachol".', 'lam', 'Lam Cough Cold Fever slide 11')],
-    cov: {k: '31', ccf: '11', ccfs: '42, 68'}}, LA));
-  add(Object.assign({id: 'camph-menth', name: 'Camphor & Menthol', brands: ['Vicks Vapo Rub'], use: 'Symptomatic Relief of Cough & Nasal/Chest Congestion', tgt: 'fc-menth',
-    line: 'Camphor & Menthol (Vicks Vapo Rub)', q: 'camphor|vaporub|vapo rub', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA));
-  add(Object.assign({id: 'phenol', name: 'Phenol', brands: ['Chloraseptic Spray'], use: 'Symptomatic Relief of Sore Throat', tgt: 'fc-la', line: 'Phenol (Chloraseptic Spray)',
-    q: '\\bphenol\\b(?! derivative)|chloraseptic', cov: {ccf: '11, 12', ccfs: '42, 68'}}, LA));
+    cov: {k: '31', ccf: '11', ccfs: '42, 68'}}, LA);
+  add({id: 'camph-menth', name: 'Camphor & Menthol', brands: ['Vicks Vapo Rub'], use: 'Symptomatic Relief of Cough & Nasal/Chest Congestion', tgt: 'fc-menth',
+    line: 'Camphor & Menthol (Vicks Vapo Rub)', q: 'camphor|vaporub|vapo rub', cov: {s: '45', ccf: '7, 12', ccfs: '43, 68'}}, LA);
+  add({id: 'phenol', name: 'Phenol', brands: ['Chloraseptic Spray'], use: 'Symptomatic Relief of Sore Throat', tgt: 'fc-la', line: 'Phenol (Chloraseptic Spray)',
+    q: '\\bphenol\\b(?! derivative)|chloraseptic', cov: {ccf: '11, 12', ccfs: '42, 68'}}, LA);
   const DEM = {page: 3, dz: 'cc', cls: 'demul', rx: 'OTC', use: 'Symptomatic Relief of Sore Throat', tgt: 'fc-demul'};
   const NOTDECK = {t: 'Dr. Smith\'s slide 46 and Dr. Sikazwe\'s slide 25 describe demulcents without naming this drug; no Exam 4 deck names it.', by: 'remark'};
-  add(Object.assign({id: 'dyclonine', name: 'Dyclonine', brands: ['Sucrets'], chem: 'dash', line: 'Dyclonine (Sucrets)', q: 'dyclonine|sucrets',
-    notes: [NOTE('The chart prints "-" in the chemical-class cell of this line.'), NOTDECK]}, DEM));
-  add(Object.assign({id: 'pectin', name: 'Pectin', brands: ['Halls Fruit Breezers'], chem: 'p3pect', line: 'Pectin (Halls Fruit Breezers)', q: 'pectin|halls',
-    notes: [NOTDECK]}, DEM));
+  add({id: 'dyclonine', name: 'Dyclonine', brands: ['Sucrets'], chem: 'p3pect', line: 'Dyclonine (Sucrets)', q: 'dyclonine|sucrets',
+    notes: [NOTE('Dyclonine and pectin share one chemical-class cell, printed "- -p-Aminobenzoic acid derivatives -Polysaccharide".'), NOTDECK]}, DEM);
+  add({id: 'pectin', name: 'Pectin', brands: ['Halls Fruit Breezers'], chem: 'p3pect', line: 'Pectin (Halls Fruit Breezers)', q: 'pectin|halls',
+    notes: [NOTDECK]}, DEM);
   add({id: 'guaifenesin', name: 'Guaifenesin', brands: ['Mucinex'], page: 3, dz: 'cc', cls: 'exp', rx: 'OTC', use: 'Symptomatic Relief of Productive Cough', chem: 'p3guai', tgt: 'fc-guai',
     line: 'Guaifenesin (Mucinex)', q: '(?<!codeine \\+ )guaifenesin|mucinex', cov: {s: '47', ccf: '14, 16, 17', ccfs: '51, 55, 62, 65, 66, 68'}});
   add({id: 'nac', name: 'N-acetylcysteine', alt: ['NAC', 'Acetylcysteine'], brands: [], page: 3, dz: 'cc', cls: 'muco', rx: 'Rx', use: 'Treatment of APAP overdose', chem: 'p3nac', tgt: 'fc-nac',
@@ -283,30 +284,30 @@ const DRUGLIST_FCCA = (() => {
     line: 'Scopolamine (Transderm Scōp)', q: 'scopolamine|transderm',
     notes: [NOTE('The chemical-class cell is one cell for all ten drugs of p. 4.')], cov: {rx: '8, 9, 10', rxs: '34, 35, 36, 39'}});
   const AH1M = {page: 4, dz: 'mi', cls: 'ah1', chartClass: 'First-Generation Antihistamines Or H1 inverse agonists', chem: 'p4', tgt: 'fc-h1'};
-  add(Object.assign({id: 'dimenhydrinate', name: 'Dimenhydrinate', brands: ['Dramamine'], rx: 'OTC', use: 'Motion sickness', line: 'Dimenhydrinate (Dramamine)', q: 'dimenhydrinate|dramamine(?! less)',
-    sik: 'dimenhydrinate', cov: {s: '17', k: '9, 10', rx: '9', rxs: '37'}}, AH1M));
-  add(Object.assign({id: 'cyclizine', name: 'Cyclizine', brands: ['Marezine'], rx: 'OTC', use: 'Motion sickness', line: 'Cyclizine (Marezine)', q: '(?<!chlor)cyclizine|marezine',
-    sik: 'cyclizine', cov: {k: '9, 12'}}, AH1M));
-  add(Object.assign({id: 'meclizine', name: 'Meclizine', brands: ['Bonine', 'Antivert'], rx: 'OTC/Rx', use: 'Motion sickness, nausea/vomiting, vertigo', line: 'Meclizine (Bonine, Antivert)',
+  add({id: 'dimenhydrinate', name: 'Dimenhydrinate', brands: ['Dramamine'], rx: 'OTC', use: 'Motion sickness', line: 'Dimenhydrinate (Dramamine)', q: 'dimenhydrinate|dramamine(?! less)',
+    sik: 'dimenhydrinate', cov: {s: '17', k: '9, 10', rx: '9', rxs: '37'}}, AH1M);
+  add({id: 'cyclizine', name: 'Cyclizine', brands: ['Marezine'], rx: 'OTC', use: 'Motion sickness', line: 'Cyclizine (Marezine)', q: '(?<!chlor)cyclizine|marezine',
+    sik: 'cyclizine', cov: {k: '9, 12'}}, AH1M);
+  add({id: 'meclizine', name: 'Meclizine', brands: ['Bonine', 'Antivert'], rx: 'OTC/Rx', use: 'Motion sickness, nausea/vomiting, vertigo', line: 'Meclizine (Bonine, Antivert)',
     q: 'meclizine|bonine|antivert|dramamine less', sik: 'meclizine',
     notes: [SPELL('Dr. Lam\'s handout gives "Meclizine (Dramamine Less Drowsy) – OTC"; the chart prints Bonine, Antivert and OTC/Rx.', 'lam', 'Lam Allergic Reactions page 9')],
-    cov: {k: '9, 12', rx: '9, 10', rxs: '37'}}, AH1M));
+    cov: {k: '9, 12', rx: '9, 10', rxs: '37'}}, AH1M);
   const HYD_N = NOTE('Hydroxyzine is on the chart twice, as the HCl (Atarax) and the pamoate (Vistaril); each is its own card. Dr. Sikazwe\'s slide 12 prints "Hydroxyzine (Vistril)".');
-  add(Object.assign({id: 'hydroxyzine-hcl', name: 'Hydroxyzine HCl', alt: ['Hydroxyzine'], brands: ['Atarax'], rx: 'Rx', use: 'Dermal itching, Nausea/vomiting', line: 'Hydroxyzine HCl (Atarax)',
-    q: 'hydroxyzine|atarax', sik: 'hydroxyzine', notes: [HYD_N], cov: {k: '9, 12, 16, 19'}}, AH1M));
-  add(Object.assign({id: 'hydroxyzine-pam', name: 'Hydroxyzine Pamoate', alt: ['Hydroxyzine'], brands: ['Vistaril'], rx: 'Rx', use: 'Dermal itching, Nausea/vomiting', line: 'Hydroxyzine Pamoate (Vistaril)',
-    q: 'hydroxyzine|vistaril|vistril', sik: 'hydroxyzine', notes: [HYD_N], cov: {k: '9, 12, 16, 19'}}, AH1M));
-  add(Object.assign({id: 'promethazine', name: 'Promethazine', brands: ['Phenergan'], rx: 'Rx', use: 'Dermal itching, Nausea/vomiting', line: 'Promethazine (Phenergan)',
-    q: 'promethazine(?! ?(\\+|and) ?codeine)|phenergan(?! with)', sik: 'promethazine', cov: {s: '43', k: '9, 14', rx: '9', rxs: '37'}}, AH1M));
-  add(Object.assign({id: 'cyproheptadine', name: 'Cyproheptadine', brands: ['Periactin'], rx: 'Rx', use: 'Eating disorders, Cachexia', line: 'Cyproheptadine (Periactin)',
-    q: 'cyproheptadine|periactin', sik: 'cyproheptadine', cov: {k: '9, 14'}}, AH1M));
-  add(Object.assign({id: 'dph-misc', name: 'Diphenhydramine (miscellaneous, p. 4)', alt: ['Diphenhydramine'], brands: ['Nytol', 'Sominex'], rx: 'OTC', use: 'Dermal itching',
+  add({id: 'hydroxyzine-hcl', name: 'Hydroxyzine HCl', alt: ['Hydroxyzine'], brands: ['Atarax'], rx: 'Rx', use: 'Dermal itching, Nausea/vomiting', line: 'Hydroxyzine HCl (Atarax)',
+    q: 'hydroxyzine|atarax', sik: 'hydroxyzine', notes: [HYD_N], cov: {k: '9, 12, 16, 19'}}, AH1M);
+  add({id: 'hydroxyzine-pam', name: 'Hydroxyzine Pamoate', alt: ['Hydroxyzine'], brands: ['Vistaril'], rx: 'Rx', use: 'Dermal itching, Nausea/vomiting', line: 'Hydroxyzine Pamoate (Vistaril)',
+    q: 'hydroxyzine|vistaril|vistril', sik: 'hydroxyzine', notes: [HYD_N], cov: {k: '9, 12, 16, 19'}}, AH1M);
+  add({id: 'promethazine', name: 'Promethazine', brands: ['Phenergan'], rx: 'Rx', use: 'Dermal itching, Nausea/vomiting', line: 'Promethazine (Phenergan)',
+    q: 'promethazine(?! ?(\\+|and) ?codeine)|phenergan(?! with)', sik: 'promethazine', cov: {s: '43', k: '9, 14', rx: '9', rxs: '37'}}, AH1M);
+  add({id: 'cyproheptadine', name: 'Cyproheptadine', brands: ['Periactin'], rx: 'Rx', use: 'Eating disorders, Cachexia', line: 'Cyproheptadine (Periactin)',
+    q: 'cyproheptadine|periactin', sik: 'cyproheptadine', cov: {k: '9, 14'}}, AH1M);
+  add({id: 'dph-misc', name: 'Diphenhydramine (miscellaneous, p. 4)', alt: ['Diphenhydramine'], brands: ['Nytol', 'Sominex'], rx: 'OTC', use: 'Dermal itching',
     line: 'Diphenhydramine (PM drugs, Nytol, Sominex)', q: 'diphenhydramine|nytol|sominex', sik: 'diphenhydramine', sub: 'miscellaneous line, p. 4',
     notes: [NOTE('The chart prints the line as "Diphenhydramine (PM drugs, Nytol, Sominex)"; "PM drugs" is not a brand.'),
       NOTE('Diphenhydramine is on the chart twice: this p. 4 line (dermal itching) and the p. 2 line (Benadryl, cough and cold). Each is its own card.')],
-    cov: {s: '17, 43', k: '9, 10', ar: '13', ccf: '10, 11', rx: '3, 9', ccfs: '37, 39, 68', rxs: '14, 37'}}, AH1M));
-  add(Object.assign({id: 'doxylamine', name: 'Doxylamine', brands: ['Unisom'], rx: 'OTC', use: 'Sleep', line: 'Doxylamine (Unisom)', q: 'doxylamine|unisom', sik: 'doxylamine',
-    cov: {k: '9, 10'}}, AH1M));
+    cov: {s: '17, 43', k: '9, 10', ar: '13', ccf: '10, 11', rx: '3, 9', ccfs: '37, 39, 68', rxs: '14, 37'}}, AH1M);
+  add({id: 'doxylamine', name: 'Doxylamine', brands: ['Unisom'], rx: 'OTC', use: 'Sleep', line: 'Doxylamine (Unisom)', q: 'doxylamine|unisom', sik: 'doxylamine',
+    cov: {k: '9, 10'}}, AH1M);
 
   const CHART_ROWS = D.map(d => [d.page, d.line, d.id]);
   const CHEM = chemDef;
@@ -335,7 +336,7 @@ const DRUGLIST_FCCA = (() => {
     'fc-mont':    {sec: 'ref-ex4-mast-lt', table: 0, row: /^Montelukast/, mech: 1, tg: 'Cysteinyl leukotriene receptor (CysLT)', must: /Inhibits the cysteinyl leukotriene receptor \(CysLT\)/},
     'fc-a1':      {sec: 'ref-ex4-decon', table: 0, row: /^Pseudoephedrine/, mech: 1, mrow: /^Alpha agonists in the nose/, tg: 'α1-adrenergic receptor', must: /^Alpha-1 agonist/},
     'fc-phe':     {sec: 'ref-ex4-decon', table: 0, row: /^Phenylephrine/, mech: 1, mrow: /^Alpha agonists in the nose/, tg: 'α1-adrenergic receptor', must: /^Smith: alpha-1/},
-    'fc-a2':      {sec: 'ref-ex4-decon', table: 0, row: /^Oxymetazoline/, mech: 1, mrow: /^Alpha agonists in the nose/, tg: 'α2-adrenergic receptor', must: /xylometazoline, tetrahydrozoline.*alpha-2 agonists used topically/},
+    'fc-a2':      {sec: 'ref-ex4-decon', table: 0, row: /^Oxymetazoline/, mech: 1, mrow: /^Alpha agonists in the nose/, tg: 'α2-adrenergic receptor', must: /alpha-2 agonists used topically/},
     'fc-mu':      {sec: 'ref-ex4-cough', table: 0, row: /^Codeine, hydrocodone/, mech: 1, tg: 'Mu opioid receptor', must: /^Mu opioid receptors in the medullary cough center/},
     'fc-dxm':     {sec: 'ref-ex4-cough', table: 0, row: /^Dextromethorphan/, mech: 1, tg: 'Delta opioid receptor (probably also NMDA receptor antagonism)', must: /delta opioid agonist; probably also NMDA antagonist/},
     'fc-benzo':   {sec: 'ref-ex4-cough', table: 0, row: /^Benzonatate/, mech: 1, tg: 'Sodium channel', must: /sodium channel blocker/},
