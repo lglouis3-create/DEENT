@@ -8,6 +8,10 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-04 (night: topic page buttons)
+
+- The "On this page" buttons inside a topic page's reading now jump to their part of the page.
+
 ## 2026-12-04 (evening: Exam 4 search, topic drugs, stars)
 
 - Search finds the Exam 4 drugs (cough, cold, allergy, fever chart) and the eye drugs, and opens them in the Drug list.
