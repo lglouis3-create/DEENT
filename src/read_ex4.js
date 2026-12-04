@@ -27,5 +27,5 @@ function readEx4(){
   if (typeof window !== 'undefined') window.READ_EX4 = {n};
 }
 if (typeof document === 'undefined') return;
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', readEx4); else setTimeout(readEx4, 0);
+try { if (document.readyState === 'loading' && document.addEventListener) document.addEventListener('DOMContentLoaded', readEx4); else setTimeout(readEx4, 0); } catch (e) {}
 })();

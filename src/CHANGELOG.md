@@ -19,6 +19,7 @@ Every update adds its bullets here in the same commit that makes the change.
 - The Atlas note on hidden hydrogens now gives the four-bond rule, which also covers double bonds and rings.
 - The professor filter reads "All professors" instead of "Both".
 - A drug list class with a doubled "+" and an unclosed bracket now reads correctly in the quiz.
+- Three Exam 4 questions on corticosteroid side effects were filed under Exam 1; they are now in the Exam 4 set.
 
 ## 2026-12-04 (night: topic page buttons)
 

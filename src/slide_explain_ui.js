@@ -6,7 +6,7 @@
    A "Read more in the Guides" button closes the viewer and opens that part of the Guides.
    It reads no stored data and writes none. */
 const SLIDE_EX = (() => {
-  if (typeof document === 'undefined') return null;
+  if (typeof document === 'undefined' || !document.createElement) return null;
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   // a source line for readers: slides as written, transcript offsets as the lecture date
   const src = c => String(c || '')
@@ -63,7 +63,7 @@ const SLIDE_EX = (() => {
 .slx-go{font:inherit;font-size:14px;min-height:40px;text-align:left;border:1px solid var(--line,#d5dbe3);border-radius:8px;background:var(--paper,#fff);color:var(--accent,#2F5FA8);padding:6px 10px;cursor:pointer;max-width:100%;overflow-wrap:anywhere}
 @media (max-height:480px) and (min-width:560px) and (min-aspect-ratio:5/3){.slv-ex{grid-column:1/3;grid-row:4}}
 .slv-win .slv-ex{flex:0 1 auto;max-height:42%;overflow:auto;margin:6px 0 0;padding-right:40px}`;
-  document.head.appendChild(css);
+  const host = document.head || document.documentElement; if (host) host.appendChild(css);
   return {fill};
 })();
 if (typeof window !== 'undefined') window.SLIDE_EX = SLIDE_EX;

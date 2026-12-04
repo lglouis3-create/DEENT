@@ -21,7 +21,8 @@
   const run = () => { queued = false; try { fix(document); } catch (e) { console.error('coretext_ui', e); } };
   const start = () => {
     run();
-    new MutationObserver(() => { if (!queued) { queued = true; requestAnimationFrame(run); } }).observe(document.body, {childList: true, subtree: true});
+    if (!document.body) return;
+    new MutationObserver(() => { if (!queued) { queued = true; (typeof requestAnimationFrame === 'function' ? requestAnimationFrame : setTimeout)(run); } }).observe(document.body, {childList: true, subtree: true});
   };
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  try { if (document.readyState === 'loading' && document.addEventListener) document.addEventListener('DOMContentLoaded', start); else start(); } catch (e) {}
 })();
