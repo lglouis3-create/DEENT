@@ -28,7 +28,9 @@ const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '
     console.log(`=== ${tag} ${w}px ===`);
     check(await q(() => document.querySelector('#v-drugs [data-dl="mode"][aria-checked="true"]').textContent) === 'List', `${tag}: the tab opens on List`);
     check(await q(() => [...document.querySelectorAll('#v-drugs [data-dl="mode"]')].map(x => x.textContent).join('|')) === 'List|Quiz me|Recall|Chart', `${tag}: mode switch is List | Quiz me | Recall | Chart`);
-    check(await q(() => document.querySelector('[data-dl="uexam"][aria-pressed="true"]').textContent) === 'Exam 3', `${tag}: the exam chip starts on the active exam (Exam 3)`);
+    const act = await q(() => ({exam3: '3', exam4: 'all'})[COURSE.activeExam] || '12');   // Exam 4 is cumulative: the list opens on All
+    check(await q(() => document.querySelector('[data-dl="uexam"][aria-pressed="true"]').dataset.k) === act, `${tag}: the exam chip starts on the active exam's list (${act})`);
+    await click('[data-dl="uexam"][data-k="3"]');
     const all3 = await rows();
     check(all3.length > 50 && all3.includes('ey-timolol') && all3.includes('lx-saliva') && !all3.includes('tacrolimus'), `${tag}: Exam 3 lists eye, ear and mouth drugs, no skin drug`, String(all3.length));
     check(await q(() => document.documentElement.scrollWidth <= innerWidth + 1), `${tag}: no sideways scroll`);
