@@ -135,13 +135,13 @@ const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= i
     for (const [t, n] of [['guide', 'Guides'], ['ref', 'Reference'], ['tell', 'Tell apart']]) {
       await go(t);
       const nChips = await p.evaluate(t => document.querySelectorAll('#v-' + t + ' .lkbar [data-lkexam]').length, t);
-      check(nChips === 4, `${tag}: ${n}: the starred view offers All exams, Exam 1, Exam 2 and Exam 3`, nChips);
+      check(nChips === 5, `${tag}: ${n}: the starred view offers All exams and Exams 1 to 4`, nChips);
       const res = {};
-      for (const e of [1, 2, 3, 0]) {
+      for (const e of [1, 2, 3, 4, 0]) {
         await p.click('#v-' + t + ' .lkbar [data-lkexam="' + e + '"]'); await p.waitForTimeout(150);
         res[e] = await p.evaluate(t => [...document.querySelectorAll('#v-' + t + ' > details.rfold')].map(f => !f.hasAttribute('data-lkh')), t);
       }
-      check(res[1][0] && !res[1][1] && !res[1][2] && !res[2][0] && res[2][1] && !res[2][2] && !res[3][0] && !res[3][1] && res[3][2] && res[0].slice(0, 3).every(Boolean), `${n}: each exam chip shows only that exam's folder, All exams shows the three starred exams (the Exam 4 folder has no reading-tab stars yet, 2026-12-04)`, JSON.stringify(res));
+      check([1, 2, 3, 4].every(e => res[e].slice(0, 4).every((v, i) => v === (i === e - 1))) && res[0].slice(0, 4).every(Boolean), `${n}: each exam chip shows only that exam's folder, All exams shows the four starred exams`, JSON.stringify(res));
       await only(t);
     }
     // ---------- Diseases ----------

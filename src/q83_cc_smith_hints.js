@@ -59,7 +59,8 @@
 
    Gaps not filled, and why:
    (a) Corticosteroid side effects (objective "List the common side effects of these medications"): slide 25 says "Refer to slides on
-       corticosteroids in our previous lectures" and the 11/24 lecture names none (T@44391-45314); the Exam 1 skin items cover them.
+       corticosteroids in our previous lectures" and the 11/24 lecture names none (T@44391-45314). Filled 2026-12-04 from that earlier
+       slide (Skin-PCol-Students-2026.pdf slide 12, read this session) [SH-032, SH-033, SH-034].
    (b) Desloratadine, chlorpheniramine, brompheniramine, clemastine, phenol, dyclonine and the six intranasal steroids: never named by her on
        11/24; their chart rows give only class and indication, and Dr. Lam's and Dr. Sikazwe's files ask them.
    (c) The second generation drugs and CYP3A4: slide 14 says "some", she named fexofenadine as the drug of most concern (T@27511) and
@@ -454,7 +455,35 @@ mb('SHB-010','mech','sa-gen','pd','b-sh-cypro-h1','SH-016',
  'Cyproheptadine is used for eating disorders because blocking central ___ receptors increases appetite.',
  ['H1', 'H1 receptor', 'histamine H1', 'H-1', 'histamine 1'],
  'In class: histamine makes people not hungry, and "eating is because of the H1 receptor" (T@31128, T@31590 11/24); slide 17 lists increased appetite. Cyproheptadine is listed for eating disorders and cachexia (Exam 4 drug table p. 4).',
- 'slide 17; ' + CH + ' p. 4; T@31590 11/24')
+ 'slide 17; ' + CH + ' p. 4; T@31590 11/24'),
+
+// ---------- hint 5 / objective: corticosteroid side effects (slide 25 points back to her earlier corticosteroid slides) ----------
+mk('SH-032','sa-mc','cs','adverse',['hard','list'],'sh-cs-systemic-ae',
+ 'Which adverse effect of corticosteroids is systemic rather than local?', 1, [
+ ['Hyperglycemia','Her earlier corticosteroid slide lists hyperglycemia among the systemic adverse effects, with HPA axis suppression, infections, cataracts, glaucoma and growth retardation in children (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Perioral dermatitis','Perioral dermatitis is on the local list of that slide, with striae, atrophy, acne, rosacea, telangiectasias, purpura and focal hypertrichosis (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Skin atrophy with striae','Striae and skin atrophy head the local list of that slide; the systemic list starts with hypothalamic-pituitary-adrenal axis suppression (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Telangiectasias','Telangiectasias are a local effect on that slide, where the steroid is applied; the systemic effects include hyperglycemia and HPA axis suppression (Skin-PCol-Students-2026.pdf slide 12).']],
+ 'Slide 25 of the 11/24 deck: "Refer to slides on corticosteroids in our previous lectures." That earlier slide splits the adverse effects into local (striae and atrophy, perioral dermatitis, acne, rosacea, telangiectasias, purpura, focal hypertrichosis, allergic contact dermatitis) and systemic (HPA axis suppression, infections, hyperglycemia, cataracts, glaucoma, growth retardation in children). On 11/24 she kept oral steroids for severe responses "considering the side effect" profile (T@44723 11/24).',
+ 'slide 25; T@44723 11/24; Skin-PCol-Students-2026.pdf slide 12'),
+
+mk('SH-033','sa-mc','cs','adverse',['hard'],'sh-cs-eye-ae',
+ 'Which two eye conditions are systemic adverse effects of corticosteroids?', 2, [
+ ['Cataracts and glaucoma','Her earlier corticosteroid slide lists cataracts and glaucoma among the systemic adverse effects (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Dry eye and conjunctivitis','Neither is on the corticosteroid list; a corticosteroid (loteprednol) is used to treat dry eye, and the systemic list names cataracts and glaucoma (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Cataracts and dry eye','Cataracts are on the systemic list, but dry eye is not; the second eye condition listed is glaucoma (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Glaucoma and conjunctivitis','Glaucoma is on the systemic list, but conjunctivitis is not; the second eye condition listed is cataracts (Skin-PCol-Students-2026.pdf slide 12).']],
+ 'Systemic adverse effects of corticosteroids on her earlier slide: HPA axis suppression, infections, hyperglycemia, cataracts, glaucoma and growth retardation in children; slide 25 of the 11/24 deck refers back to it.',
+ 'slide 25; Skin-PCol-Students-2026.pdf slide 12'),
+
+mk('SH-034','sa-mc','cs','adverse',['hard'],'sh-cs-child-ae',
+ 'Which systemic adverse effect of corticosteroids is specific to children?', 0, [
+ ['Growth retardation','Her earlier corticosteroid slide lists "growth retardation (in children)" among the systemic adverse effects (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Hyperglycemia','Hyperglycemia is a systemic adverse effect on that slide, but it is not limited to children; growth retardation is (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Infections','Infections are a systemic adverse effect on that slide for any patient; the one marked for children is growth retardation (Skin-PCol-Students-2026.pdf slide 12).'],
+ ['Cataracts','Cataracts are a systemic adverse effect on that slide for any patient; the one marked for children is growth retardation (Skin-PCol-Students-2026.pdf slide 12).']],
+ 'Her earlier corticosteroid slide (slide 25 of the 11/24 deck refers back to it) lists growth retardation in children with HPA axis suppression, infections, hyperglycemia, cataracts and glaucoma; the risk relates to potency, site, occlusion, body surface area and duration.',
+ 'slide 25; Skin-PCol-Students-2026.pdf slide 12')
 
 );
 })();

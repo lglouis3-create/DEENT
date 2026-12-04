@@ -70,6 +70,19 @@ const SEARCH_UI = (() => {
           boost: (DRUGLIST.scopeOf && DRUGLIST.scopeOf(d) === 'taught') ? 6 : 3});
       });
     } catch (e) { /* no drug list */ }
+    // the eye list (Exam 3) and the cough, cold, allergy and fever list (Exam 4): ids carry 'ey-' and 'fc-', so they never meet the skin list's
+    [[typeof DRUGLIST_EYE !== 'undefined' ? DRUGLIST_EYE : null, 'Eye drug list (Exam 3)'],
+     [typeof DRUGLIST_FCCA !== 'undefined' ? DRUGLIST_FCCA : null, 'Cough, cold, allergy, fever drug list (Exam 4)']].forEach(([L, where]) => {
+      try {
+        if (!L || !L.D) return;
+        L.D.forEach(d => {
+          const cls = (L.CLASSES && L.CLASSES[d.cls]) || '', use = [d.chartUse].concat((d.use || []).map(u => u.t)).filter(Boolean).join('; ');
+          add(list, {type: 'drug', label: 'Drug list', id: d.id, title: d.name + ((d.brands || []).length ? ' (' + d.brands.join(', ') + ')' : ''),
+            kw: (d.alt || []).join(' ') + ' ' + cls + ' ' + (d.chartClass || '') + ' ' + (d.sub || ''), text: use,
+            sub: [where, d.chartClass || cls, use].filter(Boolean).join(' · '), boost: 5});
+        });
+      } catch (e) { /* that list is not loaded */ }
+    });
     // disease cards and terms
     try {
       DZ.cards.forEach(c => add(list, {type: 'dz', label: 'Diseases', id: c.id, title: c.name, text: (c.short || []).join(' ') + ' ' + (c.steps || []).map(s => (s.title || '') + ' ' + (s.q || '')).join(' '),
