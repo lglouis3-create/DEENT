@@ -63,7 +63,7 @@
    (b) Desloratadine, chlorpheniramine, brompheniramine, clemastine, phenol, dyclonine and the six intranasal steroids: never named by her on
        11/24; their chart rows give only class and indication, and Dr. Lam's and Dr. Sikazwe's files ask them.
    (c) The second generation drugs and CYP3A4: slide 14 says "some", she named fexofenadine as the drug of most concern (T@27511) and
-       said fruits inhibit its 3A4 metabolism as well as OATP (T@37000); not keyed (as in q53 and q54).
+       said oranges, apples and grapefruit interact through its 3A4 metabolism (T@37000), while slide 19 names OATP; not keyed (as in q53 and q54).
    (d) Hint 6 for diphenhydramine: the chart's row reads "Diphenhydramine (PM drugs, Nytol, Sominex)" with the indication "Dermal itching",
        while the brands are sleep aids and doxylamine carries "Sleep"; no item keys diphenhydramine's chart indication.
    (e) The antiparkinsonian effect: she tied it to serotonin blockade (T@28238, T@29800); not asked, as in q54.
@@ -111,7 +111,7 @@ QUESTIONS.push(
 // ---------- hint 2: what histamine does in an allergic response (slide 11) ----------
 mk('SH-001','sa-hist','h1','patho',['hard','poll','reasoning'],'sh-hist-poll',
  'Which effect of released histamine contributes to the symptoms of allergic rhinitis?', 2, [
- ['It stimulates the cough reflex at H1 receptors','Slide 11 lists "Stimulates the cough reflex" under the H1 receptor, among the effects that "contribute to allergic rhinitis, allergic conjunctivitis, and general allergies"; in class she called this the correct choice (T@104075, T@104894 11/24).'],
+ ['It stimulates the cough reflex at H1 receptors','Slide 11 lists "Stimulates the cough reflex" under the H1 receptor, among the effects that "contribute to allergic rhinitis, allergic conjunctivitis, and general allergies"; in class: "histamine hitting the H1 receptor, it can stimulate the cough reflex. That\'s true, and that could be part of our allergic response" (T@104609 11/24).'],
  ['It stimulates acid secretion at H2 receptors in the gut','True of histamine at H2 receptors in the gut, but it plays no part in allergy symptoms: "that doesn\'t have an impact on our allergies" (T@105112 11/24).'],
  ['It decreases pain and itching at H1 receptors on nerve endings','At H1 receptors on peripheral nerves histamine increases pain and itching, it does not decrease them (slide 11, "Mediates pain and itching"; T@104894 11/24).'],
  ['It relaxes the airways at H1 receptors in the lungs','At H1 receptors in the lungs histamine contracts the bronchi, which can bring on an asthma attack; it does not relax them (slide 11; T@104609 11/24).']],
@@ -233,8 +233,8 @@ mk('SH-014','sa-ah','uses','class',['drug-table','close-options'],'sh-misc-mecli
  'For which conditions is meclizine used?', 1, [
  ['Motion sickness, nausea/vomiting and vertigo','The drug table gives meclizine (Bonine, Antivert, OTC/Rx) "Motion sickness, nausea/vomiting, vertigo" (DrugChart_FCCA.pdf p. 4).'],
  ['Dermal itching and nausea/vomiting','Dermal itching with nausea/vomiting is the listing for hydroxyzine and promethazine (DrugChart_FCCA.pdf p. 4).'],
- ['Eating disorders and cachexia','Eating disorders and cachexia are cyproheptadine\'s uses (DrugChart_FCCA.pdf p. 4).'],
- ['Motion sickness and sleep','Sleep is doxylamine\'s listing; meclizine adds nausea/vomiting and vertigo to motion sickness (DrugChart_FCCA.pdf p. 4).']],
+ ['Eating disorders, cachexia and nausea/vomiting','Eating disorders and cachexia are cyproheptadine\'s uses, with no nausea/vomiting on its row (DrugChart_FCCA.pdf p. 4).'],
+ ['Sleep, nausea/vomiting and dermal itching','Sleep is doxylamine\'s listing and dermal itching that of hydroxyzine and promethazine; meclizine adds nausea/vomiting and vertigo to motion sickness (DrugChart_FCCA.pdf p. 4).']],
  'Meclizine: motion sickness, nausea/vomiting, vertigo. Its antinausea action is thought to come from muscarinic and serotonin blockade and a central action (DrugChart_FCCA.pdf p. 4; T@29451 11/24).',
  'slide 6; ' + CH + ' p. 4; T@29451 11/24', 'slide'),
 
@@ -277,9 +277,9 @@ mk('SH-018','sa-gen','pd','mech',['hard','two-facts'],'sh-misc-prometh-nv',
 mk('SH-019','sa-gen','pd','mech',['hard','two-facts'],'sh-misc-hydroxyzine-itch',
  'Hydroxyzine is used for dermal itching. Besides H1 inverse agonism, which action of first generation antihistamines helps relieve itching?', 1, [
  ['Local anesthetic sodium channel blockade','"The local anesthetic effect that these medications have is one of the ways they help with the itchiness": they block sodium channels on the nerves of the skin (slide 17; T@31647 11/24).'],
- ['Serotonin receptor blockade','Serotonin blockade helps with nausea and vomiting (T@29714 11/24), not itching.'],
- ['Muscarinic receptor blockade','Muscarinic blockade gives drying, anti-SLUDGE effects (T@30080 11/24), not relief of itch.'],
- ['Alpha-1 adrenoceptor blockade','Alpha-1 blockade causes orthostatic hypotension (slide 17; T@30681 11/24).']],
+ ['Serotonin receptor blockade in the brain','Serotonin blockade helps with nausea and vomiting (T@29714 11/24), not itching.'],
+ ['Muscarinic receptor blockade in glands','Muscarinic blockade gives drying, anti-SLUDGE effects such as less nose dripping (T@30080 11/24), not relief of itch.'],
+ ['Alpha adrenoceptor blockade in vessels','Alpha blockade causes orthostatic hypotension (slide 17; T@30681 11/24), not relief of itch.']],
  'Itching is relieved two ways: H1 inverse agonism (histamine at H1 "mediates pain and itching", slide 11) and sodium channel block in skin nerves, a local anesthetic effect (slide 17; T@31647 11/24). Hydroxyzine HCl and pamoate are listed for dermal itching and n/v (DrugChart_FCCA.pdf p. 4).',
  'slides 11, 17; ' + CH + ' p. 4; T@31647 11/24'),
 
@@ -332,10 +332,10 @@ mk('SH-024','sa-dec','a1','adverse',['hard','tell'],'sh-dec-class-ae',
 // ---------- antitussive combinations on the drug table, dextromethorphan detail ----------
 mk('SH-025','sb-cough','mech','mech',['hard','drug-table','two-facts'],'sh-cough-codprom',
  'Codeine with promethazine combines which actions against cough?', 3, [
- ['Mu opioid agonism, plus H1 inverse agonism and muscarinic block','Codeine acts on mu opioid receptors in the medullary cough center; first generation antihistamines such as promethazine are H1 inverse agonists and muscarinic antagonists on the cough center and respiratory tract (slide 41; DrugChart_FCCA.pdf p. 3).'],
- ['Delta opioid agonism, plus sodium channel block','Delta opioid agonism is dextromethorphan\'s action and sodium channel block is benzonatate\'s (slides 41-42).'],
- ['Mu opioid agonism, plus NMDA receptor antagonism','NMDA antagonism belongs to dextromethorphan (slide 41), not to promethazine.'],
- ['Mu opioid antagonism, plus muscarinic agonism','Codeine is a mu agonist and promethazine a muscarinic antagonist; both directions here are reversed (slide 41; DrugChart_FCCA.pdf p. 3).']],
+ ['Mu agonism, H1 inverse agonism and muscarinic antagonism','Codeine acts on mu opioid receptors in the medullary cough center; first generation antihistamines such as promethazine are H1 inverse agonists and muscarinic antagonists on the cough center and respiratory tract (slide 41; DrugChart_FCCA.pdf p. 3).'],
+ ['Delta agonism, NMDA antagonism and muscarinic antagonism','Delta opioid agonism and NMDA antagonism are dextromethorphan\'s actions (slide 41); codeine acts on mu receptors.'],
+ ['Mu agonism, NMDA antagonism and sodium channel block','NMDA antagonism belongs to dextromethorphan (slide 41) and sodium channel block to benzonatate (slide 42), not to promethazine.'],
+ ['Mu antagonism, H1 agonism and muscarinic agonism','Codeine is a mu agonist and promethazine an H1 inverse agonist and muscarinic antagonist; every direction here is reversed (slide 41; DrugChart_FCCA.pdf p. 3).']],
  'Codeine + promethazine (Phenergan with codeine, Rx) is listed as "Mu agonist + First Generation Antihistamines (or H1 inverse agonists)" for nonproductive cough (DrugChart_FCCA.pdf p. 3; slide 41; T@64803, T@66230 11/24).',
  'slide 41; ' + CH + ' p. 3; T@64803 11/24; T@66230 11/24'),
 
@@ -380,7 +380,7 @@ mk('SH-029','sb-apod','nomo','tell',['hard','drug-table','two-facts'],'sh-nac-tw
 mk('SH-030','sb-nsaid','ae','adverse',['hard','recall'],'sh-nsaid-main-ae',
  'Which two groups of NSAID adverse effects are the most significant?', 0, [
  ['Cardiovascular and gastrointestinal','"Probably the most significant are the possible cardiovascular side effects and then the gastrointestinal side effects" (slide 52; T@86896 11/24).'],
- ['Hepatic and hematologic','Slide 52 lists abnormal liver tests, rare liver failure and rare blood dyscrasias, but these were not named as the most significant (T@86896 11/24).'],
+ ['Hepatic and hematologic','Slide 52 lists abnormal liver tests, rare liver failure and rare thrombocytopenia, neutropenia or aplastic anemia, but these were not named as the most significant (T@86896 11/24).'],
  ['Renal and pulmonary','Renal insufficiency, hyperkalemia and asthma are on slide 52; the most significant named were cardiovascular and GI (T@86896 11/24).'],
  ['Central nervous system and skin','Headache, tinnitus, dizziness and rashes are on slide 52, but not named as the most significant (T@86896 11/24).']],
  'NSAID adverse effects span CNS, cardiovascular, GI, hematologic, hepatic, pulmonary, skin and renal systems (slide 52); the most significant are cardiovascular and GI, and patients with liver or kidney problems need watching (T@86896 11/24).',

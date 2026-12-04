@@ -14,6 +14,9 @@ Every update adds its bullets here in the same commit that makes the change.
 - Exam 4 papers carry two fill-in-the-blank questions on mechanism of action, as Dr. Smith announced.
 - Dr. Sikazwe's questions on slides outside his Exam 4 reading list are kept for practice but left off papers.
 - Atlas tiles from slides outside Dr. Sikazwe's Exam 4 list are labelled "Not on the assigned pages".
+- 41 questions on Dr. Smith's Exam 4 tips: histamine effects, drug table uses, details within a class, side effects.
+- Ten new fill-in-the-blank questions on mechanism of action from Dr. Smith's 11/24 lecture.
+- 165 Exam 4 questions starred as likely on the exam, from what each professor said and assigned.
 - The Exam 4 card lists Dr. Smith's study tips and Dr. Sikazwe's reading list.
 
 ## 2026-12-04 (Dr. Lam's 12/03 lecture)

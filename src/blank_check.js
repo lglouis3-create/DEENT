@@ -28,6 +28,12 @@ const L = loadBank(src);
 ctx.QUESTIONS = L.Q;  // since kit #101 gradeBlank reads the bank (another item's accepted answer is plain wrong)
 const B = L.Q.filter(q => q.type === 'blank');
 const W = {
+  // Exam 4, Dr. Smith's hints (q83), 2026-12-04
+  'SHB-001': ['intrinsic', 'agonist', 'partial'],   'SHB-002': ['membrane', 'H1', 'G protein'],
+  'SHB-003': ['alpha 1', 'beta 2', 'beta 1'],       'SHB-004': ['nicotinic', 'H2', 'dopamine'],
+  'SHB-005': ['volume', 'disulfide', 'DNA'],        'SHB-006': ['inhibits', 'methylates', 'acylates'],
+  'SHB-007': ['irreversibly', 'selectively', 'competitively'],   'SHB-008': ['lipoxygenase', 'phospholipase', 'COX-3'],
+  'SHB-009': ['potassium', 'calcium', 'chloride'],  'SHB-010': ['H2', 'H4', 'serotonin'],
   // Exam 4, Dr. Smith (q54, q57), 2026-12-02
   'SAB-001': ['leukotriene B4', 'histamine', 'prostaglandin'],
   'SAB-002': ['active', 'open', 'bound'],
