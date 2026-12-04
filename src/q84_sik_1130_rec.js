@@ -7,6 +7,8 @@
    images (DEENT_11.30_Sikazwe_Frames.pdf) and, at P03 07:08, P03 19:07, P04 00:30, P05 03:58, against the video itself.
    All twelve items cite slides on his Exam 4 reading list (11-19, 26-30). Audit of the existing items on slides 2-33 against
    the recording (2026-12-04): no keyed answer conflicts with what he says.
+   Review 2026-12-04 (later): SKR-005's stem said "overdosing", from a caption line that reads "you can't overdose this guy" (P03 16:01);
+   the next captions are about repeated dosing (P03 16:08 to 16:29), so the stem now says repeated dosing.
    Not used: recorded slide 22 (lodoxamide, pemirolast) is not in the Fall 2026 deck; the handwritten "R-isomer" on his 2025
    slide 19 is ink, not print, and no item keys an isomer letter. */
 (() => {
@@ -58,7 +60,7 @@ mk('SKR-004','ka-g2','pipd','adverse','ka-h-terfenadine-withdrawn',
  'slide 17; ' + R + ', P03 10:03'),
 
 mk('SKR-005','ka-g2','tri','pk','ka-h-loratadine-overdose',
- 'Why does repeated overdosing of loratadine make side effects more pronounced?', 2, [
+ 'Why can repeated dosing of loratadine make its side effects more pronounced?', 2, [
  ['Its long-lived active metabolite desloratadine accumulates','Slide 18: desloratadine is the "long DOA active metabolite". He said repeated dosing lands at that long-lived metabolite, so its side effects are more pronounced: "pay attention to this" (' + R + ', P03 16:01 to 16:29).'],
  ['Unchanged loratadine accumulates because it is not metabolized','Loratadine is almost completely converted by 3A4/2D6 to desloratadine (slide 18; ' + R + ', P03 14:37); the metabolite is what accumulates.'],
  ['Loratadine inhibits its own conversion by 3A4','No self-inhibition is described; 3A4 and 2D6 convert loratadine to the long-lived desloratadine (slide 18).'],
