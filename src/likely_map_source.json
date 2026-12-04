@@ -52,7 +52,7 @@
    ]
   },
   "chosen": {
-   "guide": 101,
+   "guide": 102,
    "guideBlock": 56,
    "reference": 31,
    "tell": 67,
@@ -1614,6 +1614,40 @@
     "quotes": [],
     "added": "2026-12-04"
    },
+   "gobj-ska-2": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KA1-017:sik-q-ex4",
+     "KA1-018:sik-q-ex4",
+     "KA1-020:sik-q-ex4",
+     "SKR-001:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-ska-4": {
+    "lv": 2,
+    "qStars": 5,
+    "ev": [
+     "KA1-031:sik-q-ex4",
+     "KA1-032:sik-q-ex4",
+     "KA1-033:sik-q-ex4",
+     "SKR-005:sik-rec-ex4",
+     "SKR-007:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "gobj-ska-6": {
+    "lv": 1,
+    "qStars": 1,
+    "ev": [
+     "SKR-009:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
    "gobj-sca-4": {
     "lv": 3,
     "qStars": 10,
@@ -1732,28 +1766,6 @@
      "KA1-027:sik-q-ex4",
      "KA1-029:sik-q-ex4",
      "KA1-026:sik-q-ex4"
-    ],
-    "quotes": [],
-    "added": "2026-12-04"
-   },
-   "gobj-ska-4": {
-    "lv": 2,
-    "qStars": 3,
-    "ev": [
-     "KA1-031:sik-q-ex4",
-     "KA1-032:sik-q-ex4",
-     "KA1-033:sik-q-ex4"
-    ],
-    "quotes": [],
-    "added": "2026-12-04"
-   },
-   "gobj-ska-2": {
-    "lv": 2,
-    "qStars": 3,
-    "ev": [
-     "KA1-017:sik-q-ex4",
-     "KA1-018:sik-q-ex4",
-     "KA1-020:sik-q-ex4"
     ],
     "quotes": [],
     "added": "2026-12-04"
@@ -4622,27 +4634,31 @@
     "quotes": [],
     "added": "2026-12-04"
    },
-   "ref-ex4-ah-gen": {
+   "ref-ex4-ah-chem": {
     "lv": 3,
-    "qStars": 10,
+    "qStars": 14,
     "ev": [
-     "SAB-007:smith-hint-ex4",
-     "SA2-010:smith-hint-ex4",
-     "SA2-011:smith-hint-ex4",
-     "SA2-014:smith-hint-ex4",
-     "SA2-017:smith-hint-ex4",
-     "SA1-017:smith-obj-ex4",
-     "SA1-018:smith-ex4-cue",
-     "SA1-034:smith-ex4-cue",
-     "SA2-015:smith-ex4-cue",
-     "SA2-018:smith-ex4-cue"
+     "KA1-023:sik-q-ex4",
+     "KA1-025:sik-q-ex4",
+     "KA1-027:sik-q-ex4",
+     "KA1-029:sik-q-ex4",
+     "KA1-031:sik-q-ex4",
+     "KA1-032:sik-q-ex4",
+     "KA1-033:sik-q-ex4",
+     "KA1-026:sik-q-ex4",
+     "KA1-017:sik-q-ex4",
+     "KA1-018:sik-q-ex4",
+     "KA1-020:sik-q-ex4",
+     "SKR-001:sik-rec-ex4",
+     "SKR-005:sik-rec-ex4",
+     "SKR-007:sik-rec-ex4"
     ],
     "quotes": [],
     "added": "2026-12-04"
    },
    "ref-ex4-cough": {
     "lv": 3,
-    "qStars": 15,
+    "qStars": 16,
     "ev": [
      "LCX-005:lam-ex4",
      "LCC-021:lam-ex4",
@@ -4658,7 +4674,26 @@
      "SBB-006:smith-ex4-cue",
      "SBB-007:smith-ex4-cue",
      "SB2-018:smith-ex4-cue",
-     "SB2-015:smith-ex4-cue"
+     "SB2-015:smith-ex4-cue",
+     "SKR-009:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04"
+   },
+   "ref-ex4-ah-gen": {
+    "lv": 3,
+    "qStars": 10,
+    "ev": [
+     "SAB-007:smith-hint-ex4",
+     "SA2-010:smith-hint-ex4",
+     "SA2-011:smith-hint-ex4",
+     "SA2-014:smith-hint-ex4",
+     "SA2-017:smith-hint-ex4",
+     "SA1-017:smith-obj-ex4",
+     "SA1-018:smith-ex4-cue",
+     "SA1-034:smith-ex4-cue",
+     "SA2-015:smith-ex4-cue",
+     "SA2-018:smith-ex4-cue"
     ],
     "quotes": [],
     "added": "2026-12-04"
@@ -4702,25 +4737,6 @@
      "KT-026:sik-ex4",
      "KB2-023:sik-ex4",
      "KB2-027:sik-ex4"
-    ],
-    "quotes": [],
-    "added": "2026-12-04"
-   },
-   "ref-ex4-ah-chem": {
-    "lv": 3,
-    "qStars": 11,
-    "ev": [
-     "KA1-023:sik-q-ex4",
-     "KA1-025:sik-q-ex4",
-     "KA1-027:sik-q-ex4",
-     "KA1-029:sik-q-ex4",
-     "KA1-031:sik-q-ex4",
-     "KA1-032:sik-q-ex4",
-     "KA1-033:sik-q-ex4",
-     "KA1-026:sik-q-ex4",
-     "KA1-017:sik-q-ex4",
-     "KA1-018:sik-q-ex4",
-     "KA1-020:sik-q-ex4"
     ],
     "quotes": [],
     "added": "2026-12-04"
@@ -5901,16 +5917,30 @@
    },
    "tell-ex4-antihistamines#r1": {
     "lv": 2,
-    "qStars": 4,
+    "qStars": 5,
     "ev": [
      "KA1-017:sik-q-ex4",
      "LCX-001:lam-ex4",
      "SA2-010:smith-hint-ex4",
-     "SA2-009:smith-hint-ex4"
+     "SA2-009:smith-hint-ex4",
+     "SKR-001:sik-rec-ex4"
     ],
     "quotes": [],
     "added": "2026-12-04",
     "label": "First generation vs second generation"
+   },
+   "tell-ex4-antihistamines#r4": {
+    "lv": 2,
+    "qStars": 4,
+    "ev": [
+     "KA1-018:sik-q-ex4",
+     "LT-013:lam-ex4",
+     "LA1-025:lam-ex4",
+     "SKR-005:sik-rec-ex4"
+    ],
+    "quotes": [],
+    "added": "2026-12-04",
+    "label": "Terfenadine vs fexofenadine ; loratadine vs desloratadine"
    },
    "tell-ex4-antihistamines#r6": {
     "lv": 2,
@@ -6059,18 +6089,6 @@
     "quotes": [],
     "added": "2026-12-04",
     "label": "Ethanolamines vs ethylenediamines"
-   },
-   "tell-ex4-antihistamines#r4": {
-    "lv": 2,
-    "qStars": 3,
-    "ev": [
-     "KA1-018:sik-q-ex4",
-     "LT-013:lam-ex4",
-     "LA1-025:lam-ex4"
-    ],
-    "quotes": [],
-    "added": "2026-12-04",
-    "label": "Terfenadine vs fexofenadine ; loratadine vs desloratadine"
    },
    "tell-ex4-antihistamines#r3": {
     "lv": 2,

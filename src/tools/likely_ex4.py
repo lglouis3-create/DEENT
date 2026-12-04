@@ -14,7 +14,7 @@ import json, re, sys, os
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 S = json.load(open(sys.argv[1]))
 OWN = ('sik-q-ex4', 'lam-q4')
-ORDER = ['sik-q-ex4', 'lam-q4', 'lam-ex4', 'smith-hint-ex4', 'smith-obj-ex4', 'smith-ex4-cue', 'sik-ex4']
+ORDER = ['sik-q-ex4', 'lam-q4', 'lam-ex4', 'smith-hint-ex4', 'smith-obj-ex4', 'smith-ex4-cue', 'sik-ex4', 'sik-rec-ex4']
 
 hub = open(os.path.join(HERE, 'hub_data_ex4.js')).read()
 GUIDE = {m.group(1): re.findall(r"'([^']+)'", m.group(2)) for m in re.finditer(r"'([a-z0-9-]+)': \{guide: \[([^\]]*)\]\}", hub)}
