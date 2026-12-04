@@ -141,7 +141,7 @@ const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= i
         await p.click('#v-' + t + ' .lkbar [data-lkexam="' + e + '"]'); await p.waitForTimeout(150);
         res[e] = await p.evaluate(t => [...document.querySelectorAll('#v-' + t + ' > details.rfold')].map(f => !f.hasAttribute('data-lkh')), t);
       }
-      check(res[1][0] && !res[1][1] && !res[1][2] && !res[2][0] && res[2][1] && !res[2][2] && !res[3][0] && !res[3][1] && res[3][2] && res[0].every(Boolean), `${n}: each exam chip shows only that exam's folder, All exams shows all three`, JSON.stringify(res));
+      check(res[1][0] && !res[1][1] && !res[1][2] && !res[2][0] && res[2][1] && !res[2][2] && !res[3][0] && !res[3][1] && res[3][2] && res[0].slice(0, 3).every(Boolean), `${n}: each exam chip shows only that exam's folder, All exams shows the three starred exams (the Exam 4 folder has no reading-tab stars yet, 2026-12-04)`, JSON.stringify(res));
       await only(t);
     }
     // ---------- Diseases ----------

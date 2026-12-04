@@ -19,7 +19,7 @@ let fails = 0; const check = (ok, name, extra) => { console.log((ok ? '  ok    '
     });
     const chips = await p.evaluate(() => [...document.querySelectorAll('.lkcard .lkchip')].map(c => c.textContent.trim()));
     check(chips.includes('All · ' + exp.all) && chips.includes('Exam 3 · ' + exp.e3) && chips.includes('Exam 2 · ' + (exp.e2 + exp.e1)) && chips.includes('Exam 1 · ' + exp.e1), `${t}: exam chips count the stars (Exam 2 takes the Exam 1 stars)`, chips.join(' | '));
-    check(await p.evaluate(() => document.querySelector('.lkchip.on[data-grp=exam]').dataset.val) === '3', `${t}: opens on the active exam`);
+    check(await p.evaluate(() => document.querySelector('.lkchip.on[data-grp=exam]').dataset.val) === String(await p.evaluate(() => COURSE.exams.findIndex(x => x.id === COURSE.activeExam) + 1)), `${t}: opens on the active exam`);
     await p.click('.lkchip[data-grp=exam][data-val="2"]'); await p.click('.lkchip[data-grp=prof][data-val="smith"]');
     const go = await p.evaluate(() => document.querySelector('.lkcard button[data-lk=go]').textContent);
     check(go === `Start (${exp.e1s})`, `${t}: Exam 2 + Smith starts only Smith's Exam 1 stars`, go);
