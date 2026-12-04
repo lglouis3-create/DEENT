@@ -12,7 +12,9 @@
    (3) Dextromethorphan from 2 years if a physician instructs (slide 13) against no OTC cough and cold products under 4 (slides 6, 8). No item gives it to a child.
    (4) Pediatric doses in mg, not mL (slide 17) against mg and mL (slide 24). No item asks a volume.
    (5) Ibuprofen "only approved >6 months" (slide 22) against "≥6 months" (slide 23). No child is exactly 6 months old.
-   (6) Her chesty-cough case question 2 (flu or COVID signs in a COPD patient) and the 20-month-old without seizure history (she is also irritable, a slide 20 referral sign) are not keyed. */
+   (6) Her chesty-cough case question 2 (flu or COVID signs in a COPD patient) and the 20-month-old without seizure history (she is also irritable, a slide 20 referral sign) are not keyed.
+   12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: the durations of acute, subacute and chronic cough (T@37466) and the complementary therapy slides (T@29866); lowYield: LCC-005, LCC-011, LCC-024, LCC-025, LCC-026 (set at the end of this file).
+   */
 (() => {
 const D = 'Lectures 17–18 (Cough_Cold_Fever.pdf)';
 const POS = [2, 0, 3, 1, 1, 3, 0, 2, 3, 1, 2, 0, 0, 2, 3, 1];
@@ -278,4 +280,6 @@ mk('LCC-030','lc-fever-rx','follow','epi',['case','hard','two-facts'],'adult-fev
  ['Only if her dose exceeds 4 g a day','Her 2.6 g a day is under 4 g (slide 22); the timeframe is 3 days (slide 23).']],
  'Fever follow up: adults 3 days, children under 2 within 24 hours; also signs of severe infection, rash, spots, stiff neck, refusing fluids.', 'slides 22-23'),
 );
+// lowYield (12/03): Dr. Lam said these points will not be tested (header).
+for (const q of QUESTIONS) if (['LCC-005', 'LCC-011', 'LCC-024', 'LCC-025', 'LCC-026'].includes(q.id)) q.lowYield = true;
 })();

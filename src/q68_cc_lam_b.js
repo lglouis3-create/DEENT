@@ -21,7 +21,9 @@
    (8) Mechanisms (receptor targets of oxymetazoline, dextromethorphan, benzonatate) are Dr. Smith's material; Dr. Lam's slides do not state them, so none is asked here.
    (9) Lines too incomplete to ask: guaifenesin "Cannot be used in children < 2 years" next to the printed benzonatate, dextromethorphan pregnancy rows with no comment (blank cells), the page 12 benzocaine
        "do not eat or drink" row is asked once. Interaction tables (slides 9, 11, 13, 14) are asked only where the reason is printed.
-   (10) The page 8 lines about looking up a dose for a child of 2 to 4 years are used in the harder file only. Slide 24 questions 1 to 7 are her case prompts; the harder file builds on them. */
+   (10) The page 8 lines about looking up a dose for a child of 2 to 4 years are used in the harder file only. Slide 24 questions 1 to 7 are her case prompts; the harder file builds on them.
+   12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: the complementary therapy slides (T@29866; slide 54 is FYI) and the risk factors for a recurrent febrile seizure (T@66521); lowYield: LC1-067, LC1-068, LC1-069, LC1-087 (set at the end of this file).
+   */
 (() => {
 const D = 'Cough_Cold_Fever.pdf';
 const POS = [2, 0, 3, 1, 1, 3, 0, 2, 3, 1, 2, 0, 0, 2, 1, 3];
@@ -558,4 +560,6 @@ mk('LC1-100','lc-fever-rx','follow','epi','fact','fever-followup',
  ['Adults over 65 years old','Adults over 65 are not the 24-hour follow-up group; children under 2 are (slide 23).']],
  'Also follow up for signs of severe infection, rash, spots, stiff neck, refusing fluids or vomiting that prevents hydration.', 'slide 23'),
 );
+// lowYield (12/03): Dr. Lam said these points will not be tested (header).
+for (const q of QUESTIONS) if (['LC1-067', 'LC1-068', 'LC1-069', 'LC1-087'].includes(q.id)) q.lowYield = true;
 })();

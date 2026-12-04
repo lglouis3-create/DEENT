@@ -9,7 +9,9 @@
    lowYield (12/02): LA2-030 (management of rebound congestion: she listed four options and said "I'm not going to test you on this", T@15736 12/02).
    12/02 lecture (DEENT_Lecture_12.02_transcript.txt, "12/02"): she worked the spring case (LA2-003), the oxymetazoline case (LA2-029) and the fluticasone day-5 case (LA2-023) in class; her reasons are added to those items.
    Arithmetic items (LA2-027 maoi, LA2-028 pseudoephedrine month, epinephrine and steroid doses, patch times) use only numbers printed on the slides.
-   Left out on purpose: the diphenhydramine-before-famotidine order, famotidine child dose, any hypersensitivity delay time, Dymista/Ryaltris OTC status, and the fluticasone day-5 "medication therapy problem" label (no key on the slide). */
+   Left out on purpose: the diphenhydramine-before-famotidine order, famotidine child dose, any hypersensitivity delay time, Dymista/Ryaltris OTC status, and the fluticasone day-5 "medication therapy problem" label (no key on the slide).
+   - 12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: anaphylaxis doses other than epinephrine (T@77217); epinephrine products (T@79110); lowYield: LA2-038, LA2-039, LA2-045.
+   */
 
 QUESTIONS.push(
 {id:"LA2-001", skill:"case", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-assess", sub:"sev", concept:"la2-001-episodic-case",
@@ -397,7 +399,7 @@ QUESTIONS.push(
  teach:"In hospital: children 15 to 30 kg 0.01 mg/kg (max 0.3 mg) IM every 5 to 30 minutes; over 30 kg 0.5 mg IM every 10 to 20 minutes.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 3"},
 
-{id:"LA2-038", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"steroid", concept:"la2-038-mp-80kg",
+{id:"LA2-038", skill:"dose", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-treat", sub:"steroid", concept:"la2-038-mp-80kg",
  tags:["hard", "numbers"], source:'slide',
  stem:"A provider orders methylprednisolone 1 to 2 mg/kg per dose for an 80-kg adult. Which range stays within the limit?",
  options:[
@@ -409,7 +411,7 @@ QUESTIONS.push(
  teach:"Methylprednisolone 1 to 2 mg/kg/dose (up to 125 mg).",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slide 4"},
 
-{id:"LA2-039", skill:"dose", prof:'Lam', tier:'new', topic:"la-ah-treat", sub:"anti", concept:"la2-039-dph-20kg",
+{id:"LA2-039", skill:"dose", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-treat", sub:"anti", concept:"la2-039-dph-20kg",
  tags:["hard", "numbers"], source:'slide',
  stem:"A 20-kg child with hives is to receive diphenhydramine at the pediatric dose. What dose is that?",
  options:[
@@ -481,7 +483,7 @@ QUESTIONS.push(
  teach:"Anterolateral thigh, device at a 90-degree angle, thumb and fingers away from the orange end.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slides 4, 6"},
 
-{id:"LA2-045", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"la2-045-symjepi",
+{id:"LA2-045", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-couns", sub:"inj", concept:"la2-045-symjepi",
  tags:["hard", "case", "two-facts"], source:'slide',
  stem:"A patient is prescribed Symjepi. After injecting into the middle of the outer thigh, which hold and follow-up is correct?",
  options:[

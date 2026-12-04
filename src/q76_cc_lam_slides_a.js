@@ -6,7 +6,9 @@
    Polls kept verbatim once: LAS-009 (non-drug, slide 40), LAS-010/011 (classification, slides 15 and 17; "None of the above" dropped from slide 15 so options stay within 2:1),
    LAS-012/013 (initial treatment, slides 42 and 44), LAS-008 (the 5-year-old, slide 46). LAS-007 is rebuilt: the slide 41 key is the longest option there.
    Left unkeyed: the medication therapy problem label of slide 53 (Task 1; no key on the slide); slide 40's 1st/2nd/3rd ordering for conjunctivitis only
-   (the updated regimen starts tears with the eye drop together; shown in guide_ex4_lna.js). */
+   (the updated regimen starts tears with the eye drop together; shown in guide_ex4_lna.js).
+   - 12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: epinephrine products (T@79110); lowYield: LAS-003, LAS-004, LAS-005.
+   */
 
 QUESTIONS.push(
 {id:"LAS-001", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"las-001-epipen-hold",
@@ -33,7 +35,7 @@ QUESTIONS.push(
  teach:"EpiPen: blue off, orange end to the outer mid-thigh (through clothing is allowed), push until it clicks, hold 3 seconds.",
  cite:"(Lam_AllergicReaction_MotionSickness_slides.pdf) slide 19; Lam_AllergicReactions_MotionSickness.pdf page 4"},
 
-{id:"LAS-003", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"las-003-neffy-route",
+{id:"LAS-003", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-couns", sub:"inj", concept:"las-003-neffy-route",
  tags:["recall", "fact"], source:'slide',
  stem:"Which self-administered epinephrine product is given into the nostril rather than injected?",
  options:[
@@ -45,7 +47,7 @@ QUESTIONS.push(
  teach:"Slide 18 lists EpiPen, Auvi-Q, Symjepi and Neffy for self-administration.",
  cite:"(Lam_AllergicReaction_MotionSickness_slides.pdf) slides 18–21; Lam_AllergicReactions_MotionSickness.pdf page 4"},
 
-{id:"LAS-004", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"las-004-neffy-second",
+{id:"LAS-004", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-couns", sub:"inj", concept:"las-004-neffy-second",
  tags:["hard", "case"], source:'slide',
  stem:"A 34-year-old used Neffy in her right nostril for a reaction to shrimp and called 911. Two minutes later her throat still feels tight. What is the advice for a second dose?",
  options:[
@@ -57,7 +59,7 @@ QUESTIONS.push(
  teach:"Neffy steps: remove one spray, hold it correctly, right hand for the right nostril (left for left), press the plunger until it snaps up, call 911, a second dose after at least 5 minutes in the same nostril.",
  cite:"(Lam_AllergicReaction_MotionSickness_slides.pdf) slide 21; Lam_AllergicReactions_MotionSickness.pdf page 4"},
 
-{id:"LAS-005", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"las-005-neffy-911",
+{id:"LAS-005", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-couns", sub:"inj", concept:"las-005-neffy-911",
  tags:["recall", "fact"], source:'slide',
  stem:"Right after spraying Neffy, what is the next step?",
  options:[

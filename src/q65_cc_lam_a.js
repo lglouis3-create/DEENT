@@ -14,7 +14,9 @@
    - 12/02 lecture (src/decks/DEENT_Lecture_12.02_transcript.txt): she listed four ways to manage rebound congestion and said "I'm not going to test you on this" (T@15736 12/02); LA1-043 is lowYield. LA1-026, 030 and 043 now also cite 12/02 (source 'both').
    Second review 2026-12-02: LA1-037 and LA1-041 removed as duplicates (kept: LC1-050, LT-023); LA1-022 key is now budesonide; options rebalanced so the key does not stand out. Montelukast ages versus Dr. Smith were not addressed (she called it a last line agent, T@87388): still not keyed.
    - Slide 16 is a link to an algorithm and holds no content; slide 10 practice question 2 (scopolamine counseling) has no option that matches slide 9, so it is not used.
-   Facts not asked: skin eruption with antihistamines, lactation and elderly comments, the sneezing, cough and loss of taste rows of the symptom table, immunotherapy details (FYI), the MTP category rows other than the domains and duplicate therapy. */
+   Facts not asked: skin eruption with antihistamines, lactation and elderly comments, the sneezing, cough and loss of taste rows of the symptom table, immunotherapy details (FYI), the MTP category rows other than the domains and duplicate therapy.
+   - 12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: epinephrine products (T@79110); lowYield: LA1-057.
+   */
 
 QUESTIONS.push(
 {id:"LA1-001", skill:"patho", prof:'Lam', lowYield:true, tier:'new', topic:"la-ar-patho", sub:"phase", concept:"la1-001-sens-ab",
@@ -665,7 +667,7 @@ QUESTIONS.push(
  teach:"For an uncooperative child, hold the leg firmly to avoid bending or breaking the needle.",
  cite:"Lam_AllergicReactions_MotionSickness.pdf slides 4, 6"},
 
-{id:"LA1-057", skill:"counsel", prof:'Lam', tier:'new', topic:"la-ah-couns", sub:"inj", concept:"la1-057-auvi-q",
+{id:"LA1-057", skill:"counsel", prof:'Lam', lowYield:true, tier:'new', topic:"la-ah-couns", sub:"inj", concept:"la1-057-auvi-q",
  tags:["foundation", "recall", "counsel"], source:'slide',
  stem:"How long is the black end of the Auvi-Q held against the outer thigh?",
  options:[

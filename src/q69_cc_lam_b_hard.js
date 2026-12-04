@@ -26,7 +26,9 @@
    (8) Blank cells in her table (COVID-19 fever, COVID-19 loss of taste or smell) are not used. Her case question 2 (flu or COVID symptoms in a COPD patient) is not keyed: shortness of
        breath also comes from COPD.
    (9) Slide 7 lists "Non-mediated hard candy/lozenges" for cough and rhinorrhea; the spelling "mediated" on slide 8 refers to medicated lozenges; both are kept as the slides print them only in teach text.
-   Coverage: slides 2-24; the topics, product families and doses that have a foundation item (q68) are built on here, not repeated. */
+   Coverage: slides 2-24; the topics, product families and doses that have a foundation item (q68) are built on here, not repeated.
+   12/03 lecture (src/decks/DEENT_Lecture_12.03_transcript.txt): Dr. Lam said these will not be tested: the durations of acute, subacute and chronic cough (T@37466), avoiding guaifenesin with dextromethorphan (T@26336) and the risk factors for a recurrent febrile seizure (T@66521); lowYield: LC2-005, LC2-031, LC2-044 (set at the end of this file).
+   */
 (() => {
 const D = 'Cough_Cold_Fever.pdf';
 const POS = [1, 3, 0, 2, 2, 0, 3, 1, 0, 3, 1, 2, 3, 1, 2, 0];
@@ -504,4 +506,6 @@ mk('LC2-058','lc-fever-rx','follow','epi',['case','hard'],'adult-3days',
  ['Wait another week with non-drug measures only','Adults are referred when a fever lasts beyond 3 days, so waiting another week is wrong (slide 23).']],
  'Follow up for fever: not resolved in 3 days for adults, within 24 hours for children under 2, signs of severe infection, rash, spots or stiff neck, refusing fluids.', 'slide 23'),
 );
+// lowYield (12/03): Dr. Lam said these points will not be tested (header).
+for (const q of QUESTIONS) if (['LC2-005', 'LC2-031', 'LC2-044'].includes(q.id)) q.lowYield = true;
 })();

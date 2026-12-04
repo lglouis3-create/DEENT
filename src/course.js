@@ -285,7 +285,9 @@ const COURSE = {
        {key:'lam', name:'Dr. Lam: glaucoma therapeutics', marks:18, filter:{exam:3, prof:'Lam'}},
      ]},
     {id:'exam4', name:'Exam 4', date:'Mon 12/07, 9:00–10:30 AM', when:'2026-12-07T09:00',
-     questions:50, minutes:90, sata:null,
+     questions:50, minutes:90, sata:null, typed:true,
+     // typed: Dr. Lam (12/03 T@42704, T@56887): Exam 4 has fever dose calculations (dose and volume from the child's weight, keyed as a range).
+     // 12/03 T@300 (Dr. Sikazwe): the 50/50 new/old split is confirmed by Dr. Patel's email; old material is what each professor assigned for Exams 1 to 3.
      // Syllabus p. 6: "Final Exam 4, Monday 12/7, 9-10:30 AM, Lectures 14-18 (50%), Prior material (50%)", "(60 questions)", worth 30% of the grade.
      // Louis (2026-11-30): the exam will have 50 questions in total, with cumulative questions (how many not yet known). The syllabus prints 60.
      blurb:'Cumulative final. Lectures 14–18 (Dr. Smith 11/24, Dr. Sikazwe 11/30 and 12/01, Dr. Lam 12/01 to 12/03) count for 50% and prior material (Exams 1 to 3) for the other 50%, per the syllabus. Practice coverage: the Lectures 14–18 questions so far and every earlier question.',
@@ -390,7 +392,7 @@ const COURSE = {
           // Dr. Lam's case questions that go with the drop-down cases in her Guides (2026-12-02)
           'q74_cc_lam_ccf_cases.js', 'q75_cc_lam_ar_cases.js',
           'q76_cc_lam_slides_a.js', 'q77_cc_lam_slides_b.js', 'q78_cc_lam_ar_notes.js',
-          'q79_cc_lam_ar_1202.js', 'q80_cc_lam_ccf_1202.js',
+          'q79_cc_lam_ar_1202.js', 'q80_cc_lam_ccf_1202.js', 'q81_cc_lam_1203.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)
