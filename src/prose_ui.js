@@ -7,17 +7,31 @@
    are the same, in the same order, and so is the text (the space after a full stop stays at the end of its
    sentence); inline elements (bold, links, stars) move with the sentence they sit in. A full stop after an
    abbreviation (Dr., vs., e.g., i.e., a single capital letter) does not end a sentence. Nothing is stored.
+   2026-12-04: a sentence that opens with a short label ("Exam cue: ...") shows the label in bold (b.psl).
    It runs on what a view adds to the page (a MutationObserver on the three views), before the slide-link pass reads
    the text nodes, and marks a paragraph it has handled with data-psn so it is handled once. */
 (function proseUi(){
   'use strict';
   if (typeof document === 'undefined' || !document.createElement || typeof MutationObserver !== 'function') return;
-  const VIEWS = ['v-guide', 'v-ref', 'v-tell'];
-  const MIN = 300;
+  const VIEWS = ['v-guide', 'v-ref', 'v-tell', 'v-topics'];
+  // 2026-12-04 (Louis: "I don't like excessive paragraph text"): the threshold went from 300 to 180 characters, the topic
+  // pages' readings (#v-topics .hub-pb, copies of the Guides) are split too, and a split paragraph shows as bullet points
+  // ("Bullet points" layout, the default). The earlier layout, one sentence to a line, stays one tap away ("Lines");
+  // the choice is kept in localStorage <NS>:proseLayout ("lines" or "points").
+  const MIN = 180;
+  const HUBONLY = '.hub-pb';
   const BLOCK = 'p,ul,ol,table,div,details,h1,h2,h3,h4,h5,h6,section,pre,blockquote,figure,button';
 
   const css = document.createElement('style'); css.id = 'proseuicss';
-  css.textContent = '.psn{display:block;margin:0 0 .55em}.psn:last-child{margin-bottom:0}';
+  css.textContent = '.psn{display:block;margin:0 0 .55em}.psn:last-child{margin-bottom:0}' +
+    'html.prose-pts .psn{display:list-item;list-style:disc outside;margin:0 0 .4em 1.2em}' +
+    'html.prose-pts .psn::marker{color:var(--accent,#2b5fb3)}' +
+    'html.prose-pts li>.psn{display:block;list-style:none;margin-left:0}' +
+    'b.psl{font-weight:inherit}html.prose-pts b.psl{font-weight:700}' +
+    'html.prose-pts .psn.pcue::marker{color:#c2410c}html.prose-pts .psn.pcue>.psl{color:#c2410c}' +
+    '.prose-tog{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 10px;font-size:13px;color:var(--text-dim,#5b6475)}' +
+    '.prose-tog button{border:1px solid var(--line,#d9deea);border-radius:999px;padding:4px 12px;background:transparent;color:inherit;font:inherit;cursor:pointer;min-height:32px}' +
+    '.prose-tog button[aria-pressed="true"]{background:var(--ink,#1c2230);color:var(--bg,#fff);border-color:var(--ink,#1c2230)}';
   (document.head || document.documentElement).appendChild(css);
 
   // a full stop, "?" or "!" (then a closing quote or bracket) and a space, before a capital letter, a number or an opening mark
@@ -57,14 +71,52 @@
       cur.appendChild(document.createTextNode(t.slice(from)));
       c.remove();
     });
-    groups.forEach(g => el.appendChild(g));
+    groups.forEach(g => { lead(g); el.appendChild(g); });
+  }
+
+  /* a point that opens with a short label ("Exam cue: ...", "Salicylic acid (SA): ...") gets the label in bold, and an
+     exam cue gets its own marker colour; the words stay the same */
+  const LEAD = /^(\s*)([A-Z][^.:;!?]{1,38}):(\s)/;
+  function lead(g) {
+    const f = g.firstChild;
+    if (!f || f.nodeType !== 3) return;
+    const m = LEAD.exec(f.nodeValue); if (!m) return;
+    const b = document.createElement('b'); b.className = 'psl'; b.textContent = m[2] + ':';
+    const rest = f.nodeValue.slice(m[0].length - m[3].length);
+    g.insertBefore(document.createTextNode(m[1]), f); g.insertBefore(b, f); f.nodeValue = rest;
+    if (/exam cue|on the exam|know this|stressed|test/i.test(m[2])) g.classList.add('pcue');
   }
 
   function scan(root) {
     if (!root || root.nodeType !== 1) return;
+    const inTopics = !!(root.closest && root.closest('#v-topics')) || root.id === 'v-topics';
+    if (inTopics) {   // on Start and the topic pages, only the readings copied from the Guides
+      if (root.matches && root.matches('p,li') && root.closest(HUBONLY)) split(root);
+      if (root.querySelectorAll) root.querySelectorAll(HUBONLY + ' p,' + HUBONLY + ' li').forEach(split);
+      toggleIn(root.closest && root.closest('#v-topics') ? document.querySelector('#v-topics #hub-learn') : root.querySelector && root.querySelector('#hub-learn'), 'h3');
+      return;
+    }
     if (root.matches && root.matches('p,li')) split(root);
     if (root.querySelectorAll) root.querySelectorAll('p,li').forEach(split);
+    if (root.id === 'v-guide') toggleIn(root, null);
   }
+
+  /* the layout choice: bullet points (default) or one sentence to a line */
+  const KEY = () => { let ns; try { ns = NS; } catch (e) { ns = (typeof COURSE !== 'undefined' && COURSE.ns) || 'drill'; } return ns + ':proseLayout'; };
+  const getMode = () => { try { return localStorage.getItem(KEY()) === 'lines' ? 'lines' : 'points'; } catch (e) { return 'points'; } };
+  const apply = m => { document.documentElement.classList.toggle('prose-pts', m === 'points');
+    document.querySelectorAll('.prose-tog button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.pm === m))); };
+  function toggleIn(host, afterSel) {
+    if (!host || host.querySelector(':scope > .prose-tog')) return;
+    const m = getMode(), d = document.createElement('div');
+    d.className = 'prose-tog';
+    d.innerHTML = '<span>Reading layout</span><button type="button" data-pm="points" aria-pressed="' + (m === 'points') + '">Bullet points</button>' +
+      '<button type="button" data-pm="lines" aria-pressed="' + (m === 'lines') + '">Lines</button>';
+    d.querySelectorAll('button').forEach(b => b.onclick = () => { try { localStorage.setItem(KEY(), b.dataset.pm); } catch (e) {} apply(b.dataset.pm); });
+    const ref = afterSel ? host.querySelector(':scope > ' + afterSel) : null;
+    if (ref) ref.after(d); else host.insertBefore(d, host.firstChild);
+  }
+  apply(getMode());
 
   let busy = false;
   function watch(view) {
