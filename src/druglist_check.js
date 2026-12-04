@@ -52,7 +52,7 @@ let src = here('course.js') + '\n';
 for (const f of files) src += here(f) + '\n';
 // the Exam 4 list: read from its own files until they are in course.js files
 for (const f of ['chart_boxes_fcca.js', 'druglist_fcca.js']) if (!files.includes(f) && fs.existsSync(path.join(__dirname, f))) src += here(f) + '\n';
-src += here('reference.js') + '\nthis.X = {QUESTIONS, DRUGLIST, DRUGLIST_EYE, CHART_BOXES_EYE, DRUGLIST_FCCA: typeof DRUGLIST_FCCA !== "undefined" ? DRUGLIST_FCCA : null, CHART_BOXES_FCCA: typeof CHART_BOXES_FCCA !== "undefined" ? CHART_BOXES_FCCA : null, REFERENCE_HTML, ATLAS: typeof ATLAS !== "undefined" ? ATLAS : null, DRUGFACTS: typeof DRUGFACTS !== "undefined" ? DRUGFACTS : null};';
+src += here('reference.js') + '\nthis.X = {QUESTIONS, DRUGLIST, DRUGLIST_EYE, CHART_BOXES_EYE, DRUGLIST_FCCA: typeof DRUGLIST_FCCA !== "undefined" ? DRUGLIST_FCCA : null, CHART_BOXES_FCCA: typeof CHART_BOXES_FCCA !== "undefined" ? CHART_BOXES_FCCA : null, REFERENCE_HTML, ATLAS: typeof ATLAS !== "undefined" ? ATLAS : null, DRUGFACTS: typeof DRUGFACTS !== "undefined" ? DRUGFACTS : null, DRUGFACTS_EYE: typeof DRUGFACTS_EYE !== "undefined" ? DRUGFACTS_EYE : null, DRUGFACTS_FCCA: typeof DRUGFACTS_FCCA !== "undefined" ? DRUGFACTS_FCCA : null};';
 vm.runInContext(src, sb);
 const {QUESTIONS, DRUGLIST: DL, REFERENCE_HTML, ATLAS, DRUGLIST_EYE: EY, CHART_BOXES_EYE: EYB, DRUGLIST_FCCA: FC, CHART_BOXES_FCCA: FCB} = sb.X;
 const ids = new Set(DL.D.map(d => d.id));
@@ -616,6 +616,38 @@ console.log('=== Fact map (drugfacts.js) and status words ===');
     check(!/\bDB\s*(\.[\w$]+|\[[^\]]+\])*\s*(=[^=]|\+\+|--|\.push\(|\.splice\()|\b(record|save|markShaky|markGuessed|markSure|st)\(/.test(ui.replace(/\.st\(|state: st/g, '')) &&
       !/\bDB\b/.test(code('drugfacts.js')), 'the Drug list reads the core\'s progress (DB) only: no assignment, record() or save()');
   }
+}
+
+console.log('=== Fact maps of the eye and Exam 4 lists (drugfacts_alt.js) ===');
+{
+  const ui = code('druglist_ui.js');
+  check(C.files.indexOf('drugfacts_alt.js') === C.files.indexOf('drugfacts.js') + 1 && C.files.indexOf('drugfacts_alt.js') < C.files.indexOf('druglist_ui.js'),
+    'drugfacts_alt.js is in course.js files, right after drugfacts.js and before the tab');
+  check(/DRUGFACTS_EYE/.test(ui) && /DRUGFACTS_FCCA/.test(ui) && !/DF = isAlt\(\) \? null/.test(ui) && /not mapped for this list yet/.test(ui),
+    'the tab picks the map by list (skin, eye, Exam 4) and keeps the "not mapped" line for a list with no map');
+  const qb = {}; QUESTIONS.forEach(q => { qb[q.id] = q; });
+  const corr = q => (q.options || []).filter(o => o.correct).map(o => o.t).join(' ');
+  for (const [name, M, L] of [['eye', sb.X.DRUGFACTS_EYE, sb.X.DRUGLIST_EYE], ['Exam 4', sb.X.DRUGFACTS_FCCA, sb.X.DRUGLIST_FCCA]]) {
+    check(!!M && !!L && typeof M.status === 'function' && typeof M.dayOf === 'function', `the ${name} map is defined, with the status words of drugfacts.js`);
+    if (!M || !L) continue;
+    const badM = [], links = Object.entries(M.MAP).flatMap(([qid, fs]) => fs.map(f => [qid, ...f.split(':')]));
+    for (const [qid, id, f] of links) {
+      const q = qb[qid], d = L.D.find(x => x.id === id);
+      if (!q) { badM.push(qid + ' not in bank'); continue; }
+      if (!d) { badM.push(qid + ' ' + id + ' no card'); continue; }
+      if (!M.FIELDS[f]) badM.push(qid + ' ' + f + ' no field');
+      if (q.lowYield) badM.push(qid + ' lowYield');
+      if (!new RegExp(d.q, 'i').test(q.stem + ' • ' + corr(q))) badM.push(`${qid} does not name ${id}`);
+    }
+    check(!badM.length, `${name}: every mapping (${links.length} on ${Object.keys(M.MAP).length} questions) names a bank question that is in scored practice and names its drug in the stem or keyed answer`, badM.slice(0, 8).join('; '));
+    const dup = links.map(l => l.join(':')).filter((x, i, a) => a.indexOf(x) !== i);
+    check(!dup.length, `${name}: no mapping is listed twice`, dup.join(', '));
+    const by = links.reduce((n, [qid, id, f]) => n + ((M.BY[id] || {})[f] || []).filter(x => x === qid).length, 0);
+    check(by === links.length, `${name}: BY lists exactly the mappings of MAP`, `${by} vs ${links.length}`);
+    const facts = Object.values(M.BY).reduce((n, o) => n + Object.keys(o).length, 0);
+    console.log(`  ${name}: ${links.length} mappings on ${Object.keys(M.MAP).length} questions, ${facts} facts on ${Object.keys(M.BY).length} of ${L.D.length} cards`);
+  }
+  check(!/\bDB\b|localStorage|sessionStorage|indexedDB/.test(code('drugfacts_alt.js')), 'drugfacts_alt.js reads no progress and writes no storage');
 }
 
 console.log('=== The original chart pages (chart/, chart_boxes.js) ===');
