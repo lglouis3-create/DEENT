@@ -291,14 +291,41 @@ const COURSE = {
      // as the syllabus p. 6 prints ("(60 questions)"). This replaces the 50 Louis gave on 2026-11-30.
      // blanks: Dr. Smith's Exam 4 hints (email pasted 2026-12-04): "I have a couple fill in the blank questions on this exam. They are questions regarding mechanism of action."
      blurb:'Cumulative final, 60 questions: Lectures 14–18 (Dr. Smith 11/24, Dr. Sikazwe 11/30 and 12/01, Dr. Lam 12/01 to 12/03) count for 50% and prior material (Exams 1 to 3) for the other 50%, as Dr. Patel\'s email and the syllabus state. Practice papers carry two fill-in-the-blank questions on mechanism of action, as Dr. Smith announced, and Dr. Lam\'s dose calculations.',
+     // factsStandalone: these rows carry the professors' Exam 4 hints, which the short blurb leaves out, so the Start card shows
+     // them as written here (topics_ui.js). The date and countdown come from `date`, so there is no 'When' row.
+     // Dr. Lam rows (added 2026-12-04, checked against the 12/03 transcript and her deck Cough, cold, fever.pdf): calculator and
+     // dose-and-volume questions T@42704, T@56887; range key T@67546; whole mL T@68564; ibuprofen concentration given and
+     // 160 mg/5 mL memorized T@57906, T@59803; doses slides 89 and 90 ("MUST KNOW"); 1 or 2 questions on allergic reactions and
+     // motion sickness T@70756, 1 on motion sickness T@79573; not tested T@26336, T@29866, T@37466, T@66521, T@77217, T@79110;
+     // old questions first T@87159, T@87908.
+     factsStandalone: true,
      facts:[['Covers', 'Final Exam 4: Lectures 14–18 (50%) and prior material from Exams 1 to 3 (50%).'],
-            ['When', 'Mon 12/07, 9:00–10:30 AM.'],
             ['Questions', 'Dr. Patel (email): "the final exam will consist of 60 questions-50% of new material and 50% from Exam 1-3." That is 30 new and 30 old. How many each professor writes is not known.'],
-            ['Dr. Smith (study hints)', 'Answer the objectives in the slide deck; explain the effects of histamine when it is released and causes allergy symptoms; memorize the drugs in the drug table; know every mechanism of action and the small details that tell drugs in one class apart; list significant side effects; explain why some first-generation antihistamines are used for conditions other than allergy (the miscellaneous section of the drug table). Cumulative part: review mechanisms of action as for Exams 1 and 3. "A couple" of fill-in-the-blank questions, on mechanism of action.'],
-            ['Dr. Sikazwe (readings)', 'New material: Allergy - Inflammation slides 11-19, 26-30, 34, 35, 38-42 and 46-61. Old material: the readings he assigned for Exams 1 to 3.'],
-            ['Dr. Lam (12/03)', 'Fever dose calculations: dose and volume from the child\'s weight, with a calculator. Allergic reactions and motion sickness are one to two questions.'],
+            ['Dr. Smith (study hints)', ['Answer the objectives in her slide deck.',
+              'Explain what histamine does when it is released and causes allergy symptoms.',
+              'Memorize the drugs in the drug table.',
+              'Know every mechanism of action and the small details that tell drugs in one class apart.',
+              'List the significant side effects.',
+              'Explain why some first-generation antihistamines are used for conditions other than allergy (the drug table\'s miscellaneous section).',
+              '"A couple" of fill-in-the-blank questions, on mechanism of action.',
+              'Old half: review mechanisms of action as for Exams 1 and 3.']],
+            ['Dr. Sikazwe (readings)', ['New: Allergy - Inflammation slides 11-19, 26-30, 34, 35, 38-42 and 46-61.',
+              'Old half: the readings he assigned for Exams 1 to 3.']],
+            ['Dr. Lam (12/03)', ['Fever dose calculations: dose in mg and volume in mL from the child\'s weight. Bring a calculator.',
+              'Her key accepts a range; she usually asks for a whole number of mL, so check where each question says to round.',
+              'Memorize slides 89-90 ("must know"): children, ibuprofen 5-10 mg/kg every 6-8 h (max 40 mg/kg/day); acetaminophen 10-15 mg/kg every 4-6 h (max 75 mg/kg/day).',
+              'She gives the ibuprofen concentration; memorize acetaminophen 160 mg/5 mL.',
+              'Allergic reactions and motion sickness: probably 1 or 2 questions together.']],
+            ['Studying the old half', ['Dr. Lam (12/03): go back over your Exam 1 to 3 questions and study first the topics and kinds of question (assessment, plan, drug facts) you missed most.',
+              'Here: Review weak concepts, and the starred questions under the Old half chip.']],
+            ['Not tested (Dr. Lam, 12/03)', ['Durations of acute, subacute and chronic cough.',
+              'The complementary therapy slides (vitamin C, zinc, echinacea).',
+              'Avoiding guaifenesin with dextromethorphan.',
+              'Risk factors for another febrile seizure.',
+              'Anaphylaxis doses other than epinephrine (know the three-drug regimen and epinephrine dosing).',
+              'The different epinephrine products.']],
             ['Syllabus formats', 'The syllabus lists multiple-choice, select-all, short-answer, true/false and matching as possible formats and gives no count of each.']],
-     factsMain:['Covers', 'Questions', 'Dr. Smith (study hints)', 'Dr. Sikazwe (readings)'],
+     factsMain:['Covers', 'Questions', 'Dr. Smith (study hints)', 'Dr. Sikazwe (readings)', 'Dr. Lam (12/03)'],
      pools:[
        // 50% / 50% of 60 questions = 30 and 30 (Dr. Patel's email; syllabus p. 6). The split by professor inside each half is not known.
        {key:'new', name:'Lectures 14–18: cough, cold, allergy, fever, pain', marks:30, filter:{exam:4}},
