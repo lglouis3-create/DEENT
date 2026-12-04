@@ -50,9 +50,11 @@ const sb = {console, window: {}};
 vm.createContext(sb);
 let src = here('course.js') + '\n';
 for (const f of files) src += here(f) + '\n';
-src += here('reference.js') + '\nthis.X = {QUESTIONS, DRUGLIST, DRUGLIST_EYE, CHART_BOXES_EYE, REFERENCE_HTML, ATLAS: typeof ATLAS !== "undefined" ? ATLAS : null, DRUGFACTS: typeof DRUGFACTS !== "undefined" ? DRUGFACTS : null};';
+// the Exam 4 list: read from its own files until they are in course.js files
+for (const f of ['chart_boxes_fcca.js', 'druglist_fcca.js']) if (!files.includes(f) && fs.existsSync(path.join(__dirname, f))) src += here(f) + '\n';
+src += here('reference.js') + '\nthis.X = {QUESTIONS, DRUGLIST, DRUGLIST_EYE, CHART_BOXES_EYE, DRUGLIST_FCCA: typeof DRUGLIST_FCCA !== "undefined" ? DRUGLIST_FCCA : null, CHART_BOXES_FCCA: typeof CHART_BOXES_FCCA !== "undefined" ? CHART_BOXES_FCCA : null, REFERENCE_HTML, ATLAS: typeof ATLAS !== "undefined" ? ATLAS : null, DRUGFACTS: typeof DRUGFACTS !== "undefined" ? DRUGFACTS : null};';
 vm.runInContext(src, sb);
-const {QUESTIONS, DRUGLIST: DL, REFERENCE_HTML, ATLAS, DRUGLIST_EYE: EY, CHART_BOXES_EYE: EYB} = sb.X;
+const {QUESTIONS, DRUGLIST: DL, REFERENCE_HTML, ATLAS, DRUGLIST_EYE: EY, CHART_BOXES_EYE: EYB, DRUGLIST_FCCA: FC, CHART_BOXES_FCCA: FCB} = sb.X;
 const ids = new Set(DL.D.map(d => d.id));
 const qids = new Set(QUESTIONS.map(q => q.id));
 
@@ -787,6 +789,130 @@ d=pymupdf.open(sys.argv[1]); print(json.dumps([p.get_text() for p in d]))`, path
   }
   const ui = code('druglist_ui.js');
   check(/Dermatology/.test(ui) && /Eye \(Exam 3\)/.test(ui) && /COURSE\.activeExam === 'exam3'/.test(ui), 'the tab has the Dermatology / Eye (Exam 3) switch and defaults to Eye while exam3 is active');
+}
+
+console.log('=== Exam 4 list (druglist_fcca.js, Fever, Cough, Cold, and Allergy chart) ===');
+if (!FC) check(false, 'druglist_fcca.js defines DRUGLIST_FCCA');
+else {
+  const FD = FC.D, FT = FC.parseTargets(REFERENCE_HTML);
+  const chartTxt = require('child_process').spawnSync('python3', ['-I', '-c', `import pymupdf,sys,json
+d=pymupdf.open(sys.argv[1]); print(json.dumps([p.get_text().replace(chr(0xf061), 'α') for p in d]))`, path.join(__dirname, 'decks', 'DrugChart_FCCA.pdf')], {encoding: 'utf8'});
+  const chartPages = chartTxt.status === 0 ? JSON.parse(chartTxt.stdout) : null;
+  check(FD.length === 50, `the Exam 4 list has 50 cards, one per chart line (${FD.length})`);
+  const byPage = {}, byDz = {}; FD.forEach(d => { byPage[d.page] = (byPage[d.page] || 0) + 1; byDz[d.dz[0]] = (byDz[d.dz[0]] || 0) + 1; });
+  check(JSON.stringify(byPage) === '{"1":16,"2":9,"3":15,"4":10}', 'cards per chart page: p. 1 16, p. 2 9, p. 3 15, p. 4 10 (' + JSON.stringify(byPage) + ')');
+  check(JSON.stringify(byDz) === '{"al":16,"fe":2,"cc":22,"mi":10}', 'cards per chart section: allergy 16, fever 2, cough and cold 22, miscellaneous 10 (' + JSON.stringify(byDz) + ')');
+  check(new Set(FD.map(d => d.id)).size === FD.length && FD.every(d => d.id.startsWith('fc-')), 'Exam 4 card ids are unique and prefixed fc-');
+  check(!FD.some(d => ids.has(d.id) || EY.D.some(e => e.id === d.id)), 'no Exam 4 id equals a dermatology or eye id');
+  check(FC.CHART_ROWS.length === 50 && FC.CHART_ROWS.every(([p, , id]) => id && FD.some(d => d.id === id)), 'every Exam 4 chart line goes to a card');
+  const miss = FD.filter(d => !d.name || !d.rx || !d.cls || !d.dz.length || !d.line || !FC.CHEM[d.id] || !FC.DISEASES[d.dz[0]] || !FC.CLASSES[d.cls]);
+  check(!miss.length, 'every card has name, Rx/OTC, a class key, a chart section, a chemical-class record and its chart line', miss.map(d => d.id).join(', '));
+  const blankUse = FD.filter(d => !d.chartUse).map(d => d.id).sort().join(), blankCls = FD.filter(d => !d.chartClass).map(d => d.id).sort().join();
+  check(blankUse === 'fc-azelastine,fc-tetrahydrozoline,fc-xylometazoline' && blankCls === 'fc-tetrahydrozoline,fc-xylometazoline',
+    'blank chart cells kept blank: indication of azelastine, xylometazoline, tetrahydrozoline; class of xylometazoline, tetrahydrozoline');
+  check(FD.every(d => ['Rx', 'OTC', 'OTC/Rx', 'PO:OTC', 'Behind the Counter (OTC)'].includes(d.rx)), 'Rx/OTC is one of the chart\'s printed values on every card');
+  // every chart field against the chart's own cells (chart_boxes_fcca.js, read from the PDF by render_chart_fcca.py)
+  if (FCB) {
+    const n = t => String(t).replace(/\s+/g, ' ').replace(/- /g, '-').trim().toLowerCase();
+    const bad = [];
+    for (const d of FD) {
+      const b = (FCB.drugs[d.id] || [])[0]; if (!b) { bad.push(d.id + ': no box'); continue; }
+      const cell = k => (b.cells.find(c => c.col === k) || {}).text;
+      const ch = FC.CHEM[d.id];
+      const pairs = [['Drug', d.line], ['Rx/OTC', d.rx], ['Pharmacological Class', d.chartClass], ['Indication', d.chartUse]].concat(ch.no ? [] : [['Chemical Class', ch.cell || ch.t]]);
+      for (const [k, v] of pairs) if (n(cell(k)) !== n(v)) bad.push(`${d.id} ${k}: "${v}" vs chart "${cell(k)}"`);
+      if (!ch.no && ch.cell && !n(ch.cell).includes(n(ch.t).replace(/s$/, '').slice(0, 6))) bad.push(d.id + ': keyed chemical class not in its cell');
+      for (const br of d.brands) if (!n(d.line).replace(/- /g, '-').includes(n(br))) bad.push(d.id + ': brand ' + br + ' not in its line');
+    }
+    check(!bad.length, 'every card\'s line, Rx/OTC, class, indication and chemical-class cell equals the chart\'s own cell, character for character; every brand is in its line', bad.slice(0, 6).join('; '));
+  }
+  if (chartPages) {
+    const flat = t => t.replace(/\s+/g, '').toLowerCase();
+    const pg = chartPages.map(flat);
+    const badB = []; for (const d of FD) for (const b of d.brands) if (!pg[d.page - 1].includes(flat(b))) badB.push(d.id + ':' + b);
+    check(!badB.length, 'every brand name is in the chart text of its page, as printed (Singular, Cepachol)', badB.join(', '));
+    const badL = FD.filter(d => !pg[d.page - 1].includes(flat(d.line.split('(')[0])));
+    check(!badL.length, 'every card\'s generic is in the chart text of its page', badL.map(d => d.id).join(', '));
+  } else console.log('  NOT RUN: chart text checks (pymupdf or src/decks/DrugChart_FCCA.pdf not available)');
+  // spellings kept as printed, with the deck's spelling stated
+  const mo = FD.find(d => d.id === 'fc-montelukast'), bz = FD.find(d => d.id === 'fc-benzocaine');
+  check(mo.brands[0] === 'Singular' && mo.notes.some(x => /Singulair/.test(x.t)) && bz.brands[0] === 'Cepachol' && bz.notes.some(x => /Cepacol/.test(x.t)),
+    'chart spellings kept ("Singular", "Cepachol"), each card stating the product\'s or deck\'s spelling');
+  // lecturer coverage: every 'taught' card names at least one deck, every cite names one of the five Exam 4 decks
+  const covBad = [];
+  for (const d of FD) {
+    const cv = d.notes.filter(x => x.cov);
+    if ((d.status === 'taught') !== (cv.length > 0)) covBad.push(d.id + ': status vs coverage');
+    for (const x of cv) if (!/^(Smith Cough Cold Allergy slide|Sikazwe ACC slide|Lam (Allergic Rhinitis slide|Cough Cold Fever slide|Allergic Reactions page|AR slides|CCF slides|Reactions slides)) [\d, ]+$/.test(x.cite) || !['smith', 'sikazwe', 'lam'].includes(x.by)) covBad.push(d.id + ': ' + x.cite);
+  }
+  check(!covBad.length, 'every card names the Exam 4 decks that name it (status taught) or none (chart only: dyclonine, pectin)', covBad.join(', '));
+  check(FD.filter(d => d.status === 'chart').map(d => d.id).sort().join() === 'fc-dyclonine,fc-pectin', 'chart-only cards: dyclonine and pectin');
+  const stm = []; for (const d of FD) for (const x of d.notes) if (x.by !== 'remark' && !(x.cite && x.by)) stm.push(d.id);
+  check(!stm.length, 'every sourced note on an Exam 4 card names its source', stm.join(', '));
+  // targets read from the Exam 4 Reference tables
+  const bs = Object.keys(FC.TARGET_SPEC).filter(k => !FT[k]);
+  check(!bs.length, `every target spec finds its Reference row (${Object.keys(FC.TARGET_SPEC).length})`, bs.join(', '));
+  const bt = [];
+  for (const [k, sp] of Object.entries(FC.TARGET_SPEC)) {
+    const r = FT[k]; if (!r) continue;
+    if (sp.tg && !sp.must) bt.push(k + ': a target with no pattern');
+    if (sp.must && !sp.must.test(r.cells[sp.mech])) bt.push(k + ': pattern not met');
+    if (!r.parts.every(p => p.by === 'smith' && /^Reference ref-ex4-/.test(p.cite))) bt.push(k + ': part without a Reference cite');
+  }
+  check(!bt.length, 'every stated target meets its pattern in the Reference cell; every part cites the Exam 4 Reference table', bt.join('; '));
+  const noT = FD.filter(d => d.tgt && !FT[d.tgt] || d.tgt2 && !FT[d.tgt2]);
+  check(!noT.length, 'every card\'s target keys exist', noT.map(d => d.id).join(', '));
+  check(!FD.find(d => d.id === 'fc-scopolamine').tgt, 'scopolamine has no target (no Reference mechanism row)');
+  // questions
+  const rng0 = seed => { let s = seed; return () => { s = (s * 16807) % 2147483647; return s / 2147483647; }; };
+  let nq = 0; const bq = [];
+  for (const d of FD) for (const k of Object.keys(FC.KINDS)) for (let i = 1; i <= 40; i++) {
+    const q = FC.makeQuestion(d, FT, k, rng0(i * 97 + 3));
+    if (!q) continue;
+    nq++;
+    const right = q.options.filter(o => o.correct), wrong = q.options.filter(o => !o.correct).map(o => o.t);
+    if (right.length !== 1) bq.push(`${q.id}: ${right.length} correct`);
+    if (new Set(q.options.map(o => FC.norm(o.t))).size !== q.options.length) bq.push(`${q.id}: duplicate options`);
+    if (!(q.src || []).length || !q.src.every(x => x.by && x.cite)) bq.push(`${q.id}: no source`);
+    if (q.options.length !== (k === 'rx' ? 3 : 4)) bq.push(`${q.id}: ${q.options.length} options`);
+    if (k === 'target') { const tv = [d.tgt, d.tgt2].filter(Boolean).flatMap(id => FT[id].parts).filter(p => p.kind === 'tg').map(p => FC.family(p.t)).concat(FC.TGT_ALSO[d.cls] || []); if (wrong.some(w => tv.includes(FC.family(w)))) bq.push(`${q.id}: a wrong target is true`); }
+    if (k === 'use') { const tu = FC.truthUse(d); if (wrong.some(w => [...FC.toks(w)].some(t => tu.has(t)))) bq.push(`${q.id}: a wrong indication shares a use of the drug`); }
+    if (k === 'useRev') { const kt = FC.toks(d.chartUse); if (wrong.some(w => { const o = FD.find(x => x.name === w); return [...FC.truthUse(o)].some(t => kt.has(t)); })) bq.push(`${q.id}: a wrong drug has the use`); }
+    if (k === 'cls') { const oc = FD.filter(x => wrong.includes(x.chartClass)).map(x => x.cls); if (oc.some(c => FC.conflicts(c, d.cls))) bq.push(`${q.id}: a wrong class overlaps`); }
+    if (k === 'clsRev') { if (wrong.some(w => FC.conflicts(FD.find(x => x.name === w).cls, d.cls))) bq.push(`${q.id}: a wrong drug is in the class`); }
+    if (k === 'chem') { const c = FC.CHEM[d.id]; if (c.no) bq.push(`${q.id}: asked from a cell that is not keyed`); }
+    if (k === 'brand' && q.dir === 'fwd') { const own = d.brands.map(b => FC.norm(b).split(' ')[0]); if (wrong.some(w => own.includes(FC.norm(w).split(' ')[0]))) bq.push(`${q.id}: own brand offered as wrong`); }
+    if (k === 'brand' && q.dir === 'rev') { const g = n => FC.norm(n.replace(/ \(.*\)$/, '')); if (wrong.some(w => g(w) === g(d.name))) bq.push(`${q.id}: the same drug offered as wrong`); }
+    if (['cls', 'clsRev'].includes(k) && d.cls === 'blankcls') bq.push(`${q.id}: asked from a blank class cell`);
+    if (['use', 'useRev'].includes(k) && !d.chartUse) bq.push(`${q.id}: asked from a blank indication cell`);
+  }
+  check(nq > 1000 && !bq.length, `Exam 4 questions (${nq} generated over 8 kinds x 50 drugs x 40 draws): one correct answer, no duplicates, a source, no wrong option true for the drug`, bq.slice(0, 5).join('; '));
+  const cov = FC.coverage(FT);
+  console.log('  coverage: ' + Object.entries(cov).map(([k, o]) => `${k} ${o.n}`).join(', '));
+  check(cov.target.n === 36 && cov.cls.n === 48 && cov.use.n === 45 && cov.rx.n === 50 && cov.brand.n === 47 && cov.chem.n >= 30 && cov.useRev.n === 47 && cov.clsRev.n === 48,
+    'Exam 4 coverage: target 36, class 48, indication 45, Rx/OTC 50, brand 47, chemical class 30 or more, indication → drug 47, class → drug 48');
+  const pq = FD.filter(d => { try { new RegExp(d.q, 'i'); return false; } catch (e) { return true; } });
+  check(!pq.length, 'every Exam 4 question pattern compiles', pq.map(d => d.id).join(', '));
+  const withQ = FD.filter(d => FC.questionsFor(d, QUESTIONS).length);
+  console.log(`  ${withQ.length} of ${FD.length} Exam 4 cards have bank questions that name them`);
+  // chart images and boxes
+  check(!!FCB, 'chart_boxes_fcca.js defines CHART_BOXES_FCCA');
+  if (FCB) {
+    const root = path.join(__dirname, '..', 'chart');
+    check(Object.keys(FCB.pages).length === 4 && Object.entries(FCB.pages).every(([p, g]) => g.file === `fcca-${p}.webp` && fs.existsSync(path.join(root, g.file))), 'the four Exam 4 chart pages exist as chart/fcca-N.webp');
+    const missB = FD.filter(d => !(FCB.drugs[d.id] || []).some(b => b.page === d.page));
+    check(!missB.length, 'every Exam 4 card has a box on its own chart page', missB.map(d => d.id).join(', '));
+    const allB = Object.values(FCB.drugs).flat(), outB = allB.concat(allB.flatMap(b => b.cells)).filter(b => b.x0 < 0 || b.y0 < 0 || b.x1 > 1 || b.y1 > 1 || b.x1 <= b.x0 || b.y1 <= b.y0);
+    check(!outB.length && FCB.other.length === 0 && allB.every(b => b.cells.length === 5), 'every box and cell lies inside its page image; five cells per line; no line without a card');
+    const rowShare = {};
+    Object.entries(FCB.drugs).forEach(([id, bs]) => bs.forEach(b => { const k = b.page + ':' + b.y0; (rowShare[k] = rowShare[k] || []).push(id); }));
+    check(Object.values(rowShare).every(a => a.length === 1), 'each chart row belongs to one card');
+  }
+  const ui = code('druglist_ui.js');
+  check(/Cough, cold, allergy, fever \(Exam 4\)/.test(ui) && /FCCA && COURSE\.activeExam === 'exam4' \? 'fcca'/.test(ui) && /v === 'fcca' && FCCA/.test(ui),
+    'the tab has the Exam 4 list in its switch, stored as "fcca", and defaults to it while exam4 is active');
+  const hits = code('druglist_fcca.js').match(/localStorage|sessionStorage|indexedDB|\.setItem\(|document\.cookie|caches\.open/g);
+  check(!hits, 'druglist_fcca.js writes to no storage', hits && hits.join(', '));
 }
 
 console.log('=== Storage and stub DOM ===');

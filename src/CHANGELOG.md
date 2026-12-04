@@ -8,6 +8,18 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-04 (later: the professors' Exam 4 emails)
+
+- Exam 4 practice papers have 60 questions, 30 new and 30 from Exams 1 to 3, as Dr. Patel's email states.
+- Exam 4 papers carry two fill-in-the-blank questions on mechanism of action, as Dr. Smith announced.
+- Dr. Sikazwe's questions on slides outside his Exam 4 reading list are kept for practice but left off papers.
+- Atlas tiles from slides outside Dr. Sikazwe's Exam 4 list are labelled "Not on the assigned pages".
+- 41 questions on Dr. Smith's Exam 4 tips: histamine effects, drug table uses, details within a class, side effects.
+- Ten new fill-in-the-blank questions on mechanism of action from Dr. Smith's 11/24 lecture.
+- Drug list: the Exam 4 chart (cough, cold, allergy, fever) as a third list, with Quiz me, Recall and the chart pages.
+- 165 Exam 4 questions starred as likely on the exam, from what each professor said and assigned.
+- The Exam 4 card lists Dr. Smith's study tips and Dr. Sikazwe's reading list.
+
 ## 2026-12-04 (Dr. Lam's 12/03 lecture)
 
 - Dr. Lam's 12/03 lecture: fever, cough medicines, anaphylaxis and motion sickness, with the reasons given in class.
