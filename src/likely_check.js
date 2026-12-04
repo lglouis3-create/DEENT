@@ -3,7 +3,7 @@
    ==========================================================================
    Reads the course's own source files in node (no build needed) and checks:
    - every starred id exists in the bank, once;
-   - every starred question is in the pool of Exam 1, Exam 2 or Exam 3 (Dr. Smith's eye stars, added 2026-11-18, and
+   - every starred question is in the pool of Exam 1, Exam 2, Exam 3 or Exam 4 (Exam 4: new material only, added 2026-12-04; Dr. Smith's eye stars, added 2026-11-18, and
      Dr. Sikazwe's otic/oral/ophthalmic stars, added 2026-11-19, never on his FYI slides 10-13; their
      lecture entry in course.js names the exam) and, for Exam 1, not lowYield, not
      unassigned, not in an optional topic, not one of the items held out of
@@ -55,8 +55,8 @@ check(!multi.length, `one star per concept (${Object.keys(byConcept).length} con
 // filters above; Exam 2 is Dr. Patel's; Exam 3 is Dr. Smith's eye lectures (L09, deck Smith_Eye_Glaucoma_AllergicConj_DryEye.pdf)
 const lecOf = q => (C.lectures || []).find(l => String(q.cite).includes(l.deck));
 const examOf = id => { const l = QB[id] && lecOf(QB[id]); return l ? l.exam : null; };
-const noPool = ids.filter(i => QB[i] && ![1, 2, 3].includes(examOf(i)));
-check(!noPool.length, 'every star is in the pool of Exam 1, Exam 2 or Exam 3 (its lecture entry names the exam)', noPool.join(', '));
+const noPool = ids.filter(i => QB[i] && ![1, 2, 3, 4].includes(examOf(i)));
+check(!noPool.length, 'every star is in the pool of Exam 1, Exam 2, Exam 3 or Exam 4 (its lecture entry names the exam)', noPool.join(', '));
 console.log('=== Reasons and sources ===');
 const noReason = L.items.filter(x => !x.reason || x.reason.trim().length < 12 || !x.ref);
 check(!noReason.length, 'every star has a reason and a reference', noReason.map(x => x.id).join(', '));
@@ -140,6 +140,36 @@ const lamSrc = lamGl.filter(i => !/^lam-(q|ex3)$/.test(L.items.find(y => y.id ==
 check(!lamSrc.length, "Dr. Lam's glaucoma stars use her sources (lam-q, lam-ex3)", lamSrc.join(', '));
 const lamSrc2 = lamNew.filter(i => !/^lam-(q2|ex3b)$/.test(L.items.find(y => y.id === i).source));
 check(!lamSrc2.length, "Dr. Lam's 11/20 stars use her sources (lam-q2, lam-ex3b)", lamSrc2.join(', '));
+// Exam 4 stars (added 2026-12-04): the new material of Exam 4 only (lectures with exam:4 in course.js; the old-material half keeps the
+// Exam 1-3 stars above). Each is Dr. Smith's (CoughColdAllergyFever2026Students.pdf), Dr. Sikazwe's (f26DEENTACCFlu-FPImc.pdf) or
+// Dr. Lam's (AllergicRhinitis.pdf, Lam_AllergicReactions_MotionSickness.pdf, Cough_Cold_Fever.pdf); not lowYield, unassigned or optional;
+// each source is one of that professor's Exam 4 sources; each reference names a slide or a transcript place (T@n) with the date of that
+// professor's lecture (Smith 11/24; Sikazwe 12/01, before T@49600 where Dr. Lam begins; Lam 12/01, 12/02 or 12/03). Dr. Sikazwe's stars
+// cite only slides of his Exam 4 reading list (email 2026-12-04: slides 11-19, 26-30, 34, 35, 38-42, 46-61) or his Self Assessment
+// slides 65-72, at least one of them from the reading list.
+const ex4 = ids.filter(i => examOf(i) === 4);
+const EX4 = {Smith: {decks: ['CoughColdAllergyFever2026Students.pdf'], src: /^smith-(hint-ex4|obj-ex4|ex4-cue)$/, date: /11\/24/},
+             Sikazwe: {decks: ['f26DEENTACCFlu-FPImc.pdf'], src: /^sik-(q-ex4|ex4)$/, date: /12\/01/},
+             Lam: {decks: ['AllergicRhinitis.pdf', 'Lam_AllergicReactions_MotionSickness.pdf', 'Cough_Cold_Fever.pdf'], src: /^lam-(ex4|q4)$/, date: /12\/0[123]/}};
+const ex4Bad = ex4.filter(i => { const q = QB[i], e = EX4[q.prof], l = lecOf(q);
+  return !e || !l || !e.decks.includes(l.deck) || q.lowYield || q.unassigned || optionalTopics.has(q.topic); });
+check(ex4.length > 0 && !ex4Bad.length, `the ${ex4.length} Exam 4 stars are Dr. Smith's, Dr. Sikazwe's or Dr. Lam's new-material questions, none lowYield, unassigned or optional`, ex4Bad.join(', '));
+const ex4Src = ex4.filter(i => { const e = EX4[QB[i].prof]; return !e || !e.src.test(L.items.find(y => y.id === i).source); });
+check(!ex4Src.length, "every Exam 4 star uses one of its professor's Exam 4 sources (smith-hint-ex4, smith-obj-ex4, smith-ex4-cue; sik-q-ex4, sik-ex4; lam-ex4, lam-q4)", ex4Src.join(', '));
+const ex4Ref = ex4.filter(i => { const e = EX4[QB[i].prof], r = String(L.items.find(y => y.id === i).ref);
+  const ts = (r.match(/T@(\d+)/g) || []).map(t => +t.slice(2));
+  if (!e || !(slidesIn(r).length || ts.length)) return true;
+  if (ts.length && !e.date.test(r)) return true;
+  return QB[i].prof === 'Sikazwe' && ts.some(t => t > 49600); });
+check(!ex4Ref.length, "each Exam 4 star names a slide or a transcript place dated to its professor's lecture (Dr. Sikazwe's before T@49600 of 12/01)", ex4Ref.join(', '));
+const SIK4 = new Set([...Array.from({length: 9}, (_, k) => 11 + k), ...Array.from({length: 5}, (_, k) => 26 + k), 34, 35,
+                      ...Array.from({length: 5}, (_, k) => 38 + k), ...Array.from({length: 16}, (_, k) => 46 + k)]);
+const SA4 = n => n >= 65 && n <= 72;
+const sik4 = ex4.filter(i => QB[i].prof === 'Sikazwe');
+const sik4Bad = sik4.filter(i => { const sl = pagesOf(QB[i].cite), rs = slidesIn(L.items.find(y => y.id === i).ref);
+  return !sl.length || sl.some(n => !SIK4.has(n) && !SA4(n)) || !sl.some(n => SIK4.has(n)) || rs.some(n => !SIK4.has(n) && !SA4(n)); });
+check(!sik4Bad.length, `Dr. Sikazwe's ${sik4.length} Exam 4 stars cite only slides of his Exam 4 reading list (or his Self Assessment slides 65-72)`, sik4Bad.map(i => i + ' (' + pagesOf(QB[i].cite).join(',') + ')').join('; '));
+
 const eyeNoElig = ex3.filter(i => !(QB[i] && !QB[i].lowYield && !QB[i].unassigned && !optionalTopics.has(QB[i].topic)));
 check(!eyeNoElig.length, 'no Exam 3 star (Smith or Sikazwe) is lowYield, unassigned or in an optional topic', eyeNoElig.join(', '));
 
@@ -183,7 +213,7 @@ check(!optLeak.length, 'no reason uses a distinctive word of any option', [...ne
 
 console.log('=== Counts ===');
 const count = {};
-L.items.forEach(x => { const q = QB[x.id]; if (!q) return; const k = q.prof + ' · ' + (q.cite.match(/\(([^)]+\.pdf)\)/) || [, q.cite.split(',')[0]])[1]; count[k] = (count[k] || 0) + 1; });
+L.items.forEach(x => { const q = QB[x.id]; if (!q) return; const k = q.prof + ' · ' + (q.cite.match(/\(([^)]+\.pdf)\)/) || q.cite.match(/([A-Za-z0-9_.\-]+\.pdf)/) || [, q.cite.split(',')[0]])[1]; count[k] = (count[k] || 0) + 1; });
 Object.entries(count).forEach(([k, v]) => console.log(`  ${k}: ${v}`));
 
 const code = f => here(f).replace(/\/\*[\s\S]*?\*\//g, '').replace(/(^|[^:'"`])\/\/.*$/gm, '$1');
