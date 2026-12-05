@@ -24,6 +24,11 @@
       QUESTIONS.forEach(q => {
         if (q.lowYield || q.type || q.multi || !Array.isArray(q.options) || q.options.filter(o => o.correct).length !== 1) return;
         if (q.options.length < 3) return;
+        // a question whose structure is drawn by another renderer (compare pairs, figures) is left out, and so is one that
+        // points at a picture it does not carry; a slide crop (img) or a structure (fg) is drawn in the card (Louis,
+        // 2026-12-05: it "doesn't work without an image of the structure")
+        if (q.cmp || q.figure) return;
+        if (!q.img && !q.fg && /\b(?:shown|below|numbered|circled|structures? [A-Z]\b|which number)/i.test(q.stem || '')) return;
         const ctx = P.questionCtx(q.cite || '');
         (P.scan(q.cite || '', ctx).links || []).forEach(l => {
           const to = l.to || l.n;
@@ -53,6 +58,13 @@
     return cands[0];
   }
 
+  function pic(q){
+    try {
+      if (q.img && typeof IMAGES !== 'undefined' && IMAGES[q.img]) return `<img class="qck-img" src="${IMAGES[q.img]}" alt="Structure for this question">`;
+      if (q.fg && typeof fgShow === 'function') return `<div class="qck-fg">${fgShow(q.fg)}</div>`;
+    } catch (e) {}
+    return '';
+  }
   function draw(p, q){
     used.add(q.id);
     const box = document.createElement('div');
@@ -61,7 +73,7 @@
     // order from a hash of the question id and option text: the same order on every visit, the key at no set place
     const ord = q.options.map((o, i) => i).sort((a, b) => h(q.id + '|' + plain(q.options[a].t)) - h(q.id + '|' + plain(q.options[b].t)));
     box.innerHTML = `<div class="qck-h">Try it <small>one question on this slide · not saved</small></div>` +
-      `<div class="qck-s">${esc(plain(q.stem))}</div>` +
+      `<div class="qck-s">${esc(plain(q.stem))}</div>` + pic(q) +
       `<div class="qck-o">${ord.map(i => `<button type="button" class="qck-b" data-i="${i}">${esc(plain(q.options[i].t))}</button>`).join('')}</div>` +
       `<div class="qck-r" hidden></div>`;
     box.addEventListener('click', e => {
@@ -107,6 +119,7 @@
 .qck-h{font-weight:700;font-size:14px;color:var(--accent,#2F5FA8);margin:0 0 4px}.qck-h small{font-weight:400;color:var(--text-dim,#5b6877);margin-left:6px}
 .qck-s{font-weight:600;margin:0 0 8px;line-height:1.45}
 .qck-o{display:grid;gap:6px}
+.qck-img{display:block;max-width:100%;height:auto;margin:0 auto 8px;background:#fff;border-radius:6px}.qck-fg{margin:0 0 8px}
 .qck-b{font:inherit;text-align:left;min-height:44px;padding:8px 12px;border:1px solid var(--line,#d5dbe3);border-radius:8px;background:var(--paper,#fff);color:var(--text,#1c2430);cursor:pointer}
 .qck-b:disabled{cursor:default}.qck-b.ok{border-color:#1f8a4c;background:#e8f6ee}.qck-b.no{border-color:#c2410c;background:#fdeee6}
 .qck-r{margin-top:8px;font-size:14.5px;line-height:1.5}.qck-r p{margin:0 0 6px}.qck-v.ok{color:#1f6b3d;font-weight:700}.qck-v.no{color:#9a3412}

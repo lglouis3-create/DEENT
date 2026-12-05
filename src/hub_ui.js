@@ -301,19 +301,27 @@ const HUB_UI = (() => {
       // piece that links it
       const DNAME = (() => { const m = {}; try { (SLIDES.names || []).forEach(r => { if (!m[r[1]] && !r[2]) m[r[1]] = r[0]; }); } catch (e) {} return m; })();
       const cut = (t, n) => { t = String(t || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t; };
-      const xrow = x => {
-        const k = x.r.deck + ':' + x.r.page, w = why[k] || {qs: [], pieces: new Set()};
-        let title = ''; try { const E = SLIDE_EXPLAIN[x.r.deck] && SLIDE_EXPLAIN[x.r.deck][x.r.page]; if (E && E.t) title = E.t; } catch (e) {}
-        const reasons = [];
-        if (w.qs.length) reasons.push(`<li><b>${w.qs.length === 1 ? 'A question here uses it' : w.qs.length + ' questions here use it'}:</b> ${w.qs.slice(0, 2).map(q => '&ldquo;' + esc2(cut(q.stem, 110)) + '&rdquo;').join('; ')}</li>`);
-        [...w.pieces].slice(0, 2).forEach(p => reasons.push(`<li><b>The reading links it:</b> ${esc2(p)}</li>`));
-        return `<div class="hub-slxr">${btn(x)}<div class="hub-slxt"><div class="hub-slxh">${esc2((DNAME[x.r.deck] || x.deck) + ' slide ' + x.n)}${title ? ': ' + esc2(title) : ''}</div>` +
-          (reasons.length ? `<ul>${reasons.join('')}</ul>` : '') + `</div></div>`;
-      };
+      // 2026-12-05 (Louis: the list of rows "looks very crowded"): the borrowed slides are a grid of small cards in two
+      // groups, by why they are here; a card shows the slide, its title and a count; tapping it opens the questions that
+      // use it (with a Practice button) or the reading that links it. The source of a group is named once, in its heading.
+      const kOf = x => x.r.deck + ':' + x.r.page;
+      const ttl = x => { try { const E = SLIDE_EXPLAIN[x.r.deck] && SLIDE_EXPLAIN[x.r.deck][x.r.page]; if (E && E.t) return E.t; } catch (e) {} return ''; };
+      const card = (x, body, badge) => `<details class="hub-slc"><summary>${btn(x)}<span class="hub-slct"><b>Slide ${x.n}</b>${ttl(x) ? ' ' + esc2(ttl(x)) : ''}</span>` +
+        (badge ? `<span class="hub-slcb">${esc2(badge)}</span>` : '') + `</summary><div class="hub-slcd">${body}</div></details>`;
+      const withQ = extra.filter(x => (why[kOf(x)] || {qs: []}).qs.length);
+      const onlyR = extra.filter(x => !(why[kOf(x)] || {qs: []}).qs.length);
+      const qCard = x => { const qs = why[kOf(x)].qs;
+        return card(x, `<ul>${qs.slice(0, 4).map(q => '<li>' + esc2(cut(q.stem, 140)) + '</li>').join('')}</ul>` +
+          `<button type="button" class="chip g2-primary" data-qids="${esc2(qs.map(q => q.id).join(' '))}" data-qlabel="${esc2((DNAME[x.r.deck] || x.deck) + ' slide ' + x.n)}" data-qwho="${esc2(qs[0].prof ? 'Dr. ' + qs[0].prof : 'Dr. Sikazwe')}">Practice ${qs.length === 1 ? 'this question' : 'these ' + qs.length}</button>`,
+          qs.length === 1 ? '1 question' : qs.length + ' questions'); };
+      const rSrc = [...new Set(onlyR.flatMap(x => [...((why[kOf(x)] || {}).pieces || [])]))];
+      const rCard = x => `<div class="hub-slc hub-slcr">${btn(x)}<span class="hub-slct"><b>Slide ${x.n}</b>${ttl(x) ? ' ' + esc2(ttl(x)) : ''}</span></div>`;
+      const grp = (h, sub, list, f) => list.length ? `<div class="hub-slgh">${h} <small>${sub}</small></div><div class="hub-slg">${list.slice(0, 24).map(f).join('')}</div>` : '';
       box.innerHTML = `<div class="hub-slh">Slides of this topic <small>${shown.length}${mainItems.length > shown.length ? ' of ' + mainItems.length : ''} · tap one to open it; Previous and Next page through the deck</small></div>` +
         `<div class="hub-slrow">${shown.map(btn).join('')}</div>` +
-        (extra.length ? `<details class="hub-slmore"><summary>Slides from other lessons used on this page (${extra.length}) <small>each one says what it is and why it is here</small></summary>` +
-          `<div class="hub-slx">${extra.slice(0, 30).map(x => xrow(x)).join('')}</div></details>` : '');
+        (extra.length ? `<details class="hub-slmore"><summary>Slides from other lessons (${extra.length}) <small>used by a question on this page or linked from its reading</small></summary>` +
+          grp(`Questions on this page use these (${withQ.length})`, 'tap a card to see which questions', withQ, qCard) +
+          grp(`The reading links these (${onlyR.length})`, rSrc.length ? 'from ' + esc2(rSrc.slice(0, 2).join('; ')) : '', onlyR, rCard) + `</details>` : '');
       box.hidden = false;
       // a page whose reading is still being linked: look once more for slides that appear later
       if (tries < 3) { tries = 3; setTimeout(fill, 1500); }
@@ -410,7 +418,7 @@ details.hub-piece>summary small{flex:1 1 100%;margin-left:23px;font-weight:400;c
 .hub-walk .wkbars{margin:0 0 6px}
 .hub-slides{margin:0 0 10px}
 .hub-slh{font-weight:600;margin:0 0 6px}.hub-slh small{display:block;font-weight:400;color:var(--text-dim);font-size:13px}
-.hub-slmore{margin:2px 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff)}.hub-slmore>summary{cursor:pointer;font-size:14px;font-weight:600;padding:8px 12px;min-height:40px}.hub-slmore>summary small{display:block;font-weight:400;font-size:12.5px;color:var(--text-dim,#5b6475)}.hub-slx{display:grid;gap:8px;padding:0 10px 10px}.hub-slxr{display:grid;grid-template-columns:132px minmax(0,1fr);gap:10px;align-items:start;border-top:1px solid var(--line);padding-top:8px}.hub-slxh{font-weight:600;font-size:14px;line-height:1.35}.hub-slxt ul{margin:4px 0 0;padding-left:1.1em;font-size:13.5px;line-height:1.4}.hub-slxt li{margin:0 0 3px}@media (max-width:420px){.hub-slxr{grid-template-columns:104px minmax(0,1fr)}.hub-slxr .hub-sl,.hub-slxr .hub-sl img{width:104px}.hub-slxr .hub-sl img{height:78px}}
+.hub-slmore{margin:2px 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff)}.hub-slmore>summary{cursor:pointer;font-size:14px;font-weight:600;padding:8px 12px;min-height:40px}.hub-slmore>summary small{display:block;font-weight:400;font-size:12.5px;color:var(--text-dim,#5b6475)}.hub-slgh{font-weight:600;font-size:13.5px;margin:6px 12px 6px}.hub-slgh small{display:block;font-weight:400;font-size:12px;color:var(--text-dim,#5b6475)}.hub-slg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:0 10px 10px}.hub-slc{border:1px solid var(--line);border-radius:8px;background:var(--paper,#fff);min-width:0}.hub-slc>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:6px}.hub-slc>summary::-webkit-details-marker{display:none}.hub-slc .hub-sl,.hub-slc .hub-sl img{width:100%}.hub-slc .hub-sl img{height:auto;aspect-ratio:16/9}.hub-slc .hub-sl span{display:none}.hub-slct{font-size:12.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.hub-slcb{align-self:flex-start;font-size:11.5px;font-weight:600;color:var(--accent,#2F5FA8);border:1px solid currentColor;border-radius:999px;padding:0 7px}.hub-slc[open]{grid-column:1/-1}.hub-slc[open]>summary{flex-direction:row;align-items:flex-start}.hub-slc[open] .hub-sl,.hub-slc[open] .hub-sl img{width:150px;flex:0 0 150px}.hub-slc[open] .hub-slct{-webkit-line-clamp:unset;font-size:13.5px}.hub-slcr{display:flex;flex-direction:column;gap:4px;padding:6px}.hub-slcd{padding:0 10px 10px;font-size:13.5px;line-height:1.4}.hub-slcd ul{margin:0 0 8px;padding-left:1.1em}.hub-slcd li{margin:0 0 4px}
 .hub-slrow{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
 .hub-sl{flex:0 0 auto;width:132px;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface,#fff);cursor:pointer;scroll-snap-align:start;display:flex;flex-direction:column;overflow:hidden;font:inherit;color:var(--text)}
 .hub-sl img{width:132px;height:99px;object-fit:contain;background:#fff;display:block}
