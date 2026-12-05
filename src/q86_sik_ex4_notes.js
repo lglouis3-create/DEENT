@@ -23,7 +23,7 @@ function mk(id, topic, sub, skill, tags, concept, stem, k, opts, teach, cite, ex
 QUESTIONS.push(
 
 // ---- decongestants (slides 34-36) ----
-mk('KN-001','ka-decon','logp','reason',['hard','reasoning'],'kn-decon-hydrophilic-nonmao',
+mk('KN-001','ka-decon','logp','chem',['hard','reasoning'],'kn-decon-hydrophilic-nonmao',
  'Among the four decongestants, which one is both hydrophilic (log P under 1) and not a substrate for monoamine oxidase?', 1, [
  ['Pseudoephedrine','Its log P is below 1, so it is hydrophilic, and it carries the alpha-methyl group, so it resists MAO (slide 34; T@5534-6250).'],
  ['Phenylephrine','Phenylephrine is also hydrophilic (log P below 1), but it lacks the alpha-methyl group and is vulnerable to MAO and to phase 2 metabolism (slide 34; T@9300-10010).'],
@@ -42,7 +42,7 @@ mk('KN-002','ka-decon','route','chem',['hard','chem'],'kn-decon-not-phenethylami
  'slide 34; T@7391 12/01'),
 
 // ---- anti-influenza prodrugs (slides 40, 42) ----
-mk('KN-003','kb-nai','adme','reason',['hard','reasoning'],'kn-nai-ce-contrast',
+mk('KN-003','kb-nai','adme','pk',['hard','reasoning'],'kn-nai-ce-contrast',
  'Oseltamivir and baloxavir marboxil are both prodrugs activated by hydrolysis. Which statement contrasts the enzymes that activate them?', 0, [
  ['Carboxylesterases activate oseltamivir; AADAC activates baloxavir marboxil','Oseltamivir is an ester hydrolyzed by carboxylesterases to its acid; baloxavir marboxil is a carbonate cleaved by intestinal AADAC, which is not a carboxylesterase (slides 40, 42; T@16107, T@18188).'],
  ['Carboxylesterases activate both drugs to their active forms','Baloxavir marboxil is cleaved by intestinal AADAC, a deacetylase, not by a carboxylesterase (slide 42; T@18188).'],
@@ -52,7 +52,7 @@ mk('KN-003','kb-nai','adme','reason',['hard','reasoning'],'kn-nai-ce-contrast',
  'slides 40, 42; T@18188 12/01'),
 
 // ---- acetaminophen (slide 51) ----
-mk('KN-005','kb-apap','met','reason',['hard','reasoning'],'kn-apap-alcohol-2e1',
+mk('KN-005','kb-apap','met','pk',['hard','reasoning'],'kn-apap-alcohol-2e1',
  'A patient who drinks alcohol regularly takes an overdose of acetaminophen and is at greater risk of liver injury than a non-drinker. Which change explains the higher risk?', 1, [
  ['Alcohol induces CYP2E1, which converts more acetaminophen to NAPQI','Alcohol raises CYP2E1 activity, so more of the overdose is oxidized to the reactive electrophile NAPQI (slide 51; T@31900-32247).'],
  ['Alcohol inhibits CYP2E1, so acetaminophen lingers and is cleared slowly','Regular alcohol use raises, not lowers, CYP2E1 activity, and the problem is more NAPQI, not slower clearance of the parent drug (slide 51; T@32158-32247).'],
