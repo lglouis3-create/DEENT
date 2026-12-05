@@ -496,7 +496,9 @@
      1163,
      "Antihistamines-13"
     ]
-   ]
+   ],
+   "pair": true,
+   "pairNote": "The recording shows last term's slides, numbered one lower. Where this year's slide 15 has a chart, the recording shows a pill-bottle picture; where this year's slide 16 lists Emedastine, the recording lists Multi-cyclics."
   },
   "e4cs": {
    "file": "video/sik-ex4-cough-throat-slides-26-30.mp4",
@@ -529,7 +531,9 @@
      460,
      "Cough/Sore Throat-5"
     ]
-   ]
+   ],
+   "pair": true,
+   "pairNote": "The recording shows last term's slides; their numbers match this year's."
   },
   "e4dc": {
    "file": "video/sik-ex4-decongestants-slides-34-35.mp4",
@@ -986,7 +990,7 @@
   "gdeck-ska": {
    "id": "vidbox-sk4a",
    "title": "Watch Dr. Sikazwe on the assigned slides",
-   "sub": "His recorded explanation of the Exam 4 slides he asked us to focus on: antihistamines (11–19), cough and sore throat (26–30) and decongestants (34, 35). The first two recordings are from an earlier term and have no sound; they show his words as captions and an earlier version of the slides, whose printed numbers are one lower on the antihistamine slides. The slide buttons use this year's numbers.",
+   "sub": "His recorded explanation of the Exam 4 slides he asked us to focus on: antihistamines (11–19), cough and sore throat (26–30) and decongestants (34, 35). The first two recordings are from an earlier term and have no sound; they show his words as captions and last term's slides, so this year's slide is shown beside them and changes with the recording, with notes on what he says and draws. The slide buttons use this year's numbers.",
    "clips": [
     "e4ah",
     "e4cs",

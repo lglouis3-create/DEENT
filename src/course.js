@@ -504,7 +504,7 @@ const COURSE = {
           // Intro to Pharmacology drill's layout toggle; temporary until the kit has it)
           'topic_list_ui.js', 'topicbar_ui.js',
           // Topic hub (course-level, 2026-11-25): one page to study one topic (Learn, Check yourself, Challenge); data first, then the page; after topicbar_ui.js
-          'hub_data.js', 'handout_map.js', 'hub_data_ex4.js', 'read_ex4.js', 'coretext_ui.js', 'video_data.js', 'video_ui.js', 'hub_ui.js',
+          'hub_data.js', 'handout_map.js', 'hub_data_ex4.js', 'read_ex4.js', 'coretext_ui.js', 'video_data.js', 'video_notes.js', 'video_ui.js', 'hub_ui.js',
           'gloss_ui.js',   // glossary.js entries marked cs:true (RARE) are glossed in their own case only (wraps the core's glossify)
           // "See it on the structure": annotated structure figures in the explanations of
           // Dr. Sikazwe's structure/SAR questions, shown after an answer (course-level, Louis
