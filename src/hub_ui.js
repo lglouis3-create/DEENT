@@ -238,14 +238,14 @@ const HUB_UI = (() => {
       try {
         qsOf(id).forEach(q => {
           const ctx = P.questionCtx(q.cite || '');
-          (P.scan(q.cite || '', ctx).links || []).forEach(l => out.push(l));
+          (P.scan(q.cite || '', ctx).links || []).forEach(l => out.push(Object.assign({q}, l)));
           // Dr. Lam's typed handouts: "slide N" is handout page N; HANDOUT_SLIDES gives the slides with the same text
           if (ctx.handout && typeof HANDOUT_SLIDES !== 'undefined') Object.keys(HANDOUT_SLIDES).forEach(h => {
             const c = q.cite || '', at = c.indexOf(h); if (at < 0) return;
             const H = HANDOUT_SLIDES[h], seg = c.slice(at + h.length).split(/[;(]|\.pdf/)[0];
             (seg.match(/\d+(?:\s*[-–]\s*\d+)?/g) || []).forEach(r => {
               const [a, b] = r.split(/\s*[-–]\s*/).map(Number);
-              for (let pg = a; pg <= Math.min(b || a, a + 4); pg++) (H.pages[pg] || []).forEach(n => out.push({deck: H.deck, n, printed: false}));
+              for (let pg = a; pg <= Math.min(b || a, a + 4); pg++) (H.pages[pg] || []).forEach(n => out.push({q, deck: H.deck, n, printed: false}));
             });
           });
         });
@@ -261,19 +261,67 @@ const HUB_UI = (() => {
         const k = r.deck + ':' + r.page; if (seen.has(k)) return; seen.add(k);
         items.push({deck, n, printed, r});
       };
+      // 2026-12-04: the strip leads with the topic's own slides: those its guide reading links to, those inside the
+      // slide range its topic line names ("slides 43–47"), and those 3 or more of its questions cite. Slides that only a
+      // Tell apart or Reference row, or one or two questions, point to (another topic's slides, cited for a contrast)
+      // go to a closed "Also referenced" row below, so nothing is lost. When no slide qualifies, the strip is as before.
+      const why = {};
+      const core = new Set(), mark = (deck, n, printed) => { const r = P.resolve(deck, n, printed); if (r) core.add(r.deck + ':' + r.page); };
       root.querySelectorAll('#hub-learn .slk[data-deck]').forEach(b => {
         const n = +b.getAttribute('data-n'), to = +b.getAttribute('data-to') || n, pr = b.hasAttribute('data-printed');
-        for (let i = n; i <= Math.min(to, n + 5); i++) add(b.getAttribute('data-deck'), i, pr);
+        const own = !!b.closest('details.hub-piece[data-piece="guide"]');
+        const pc = b.closest('details.hub-piece'), pt = pc && pc.querySelector('.hub-pt') ? pc.querySelector('.hub-pt').textContent.trim() : '';
+        for (let i = n; i <= Math.min(to, n + 5); i++) { add(b.getAttribute('data-deck'), i, pr); if (own) mark(b.getAttribute('data-deck'), i, pr);
+          else if (pt && to - n <= 3) { const r = P.resolve(b.getAttribute('data-deck'), i, pr); if (r) { const k = r.deck + ':' + r.page; (why[k] = why[k] || {qs: [], pieces: new Set()}).pieces.add(pt); } } }
       });
       const qs = fromQs().sort((a, b) => a.deck === b.deck ? a.n - b.n : 0);
-      qs.forEach(l => { const to = l.to || l.n; for (let i = l.n; i <= Math.min(to, l.n + 5); i++) add(l.deck, i, !!l.printed); });
+      const qn = {};
+      qs.forEach(l => { const to = l.to || l.n; for (let i = l.n; i <= Math.min(to, l.n + 5); i++) { add(l.deck, i, !!l.printed); const r = P.resolve(l.deck, i, !!l.printed); if (r) { const k = r.deck + ':' + r.page; qn[k] = (qn[k] || 0) + 1; const w = (why[k] = why[k] || {qs: [], pieces: new Set()}); if (l.q && !w.qs.includes(l.q)) w.qs.push(l.q); } } });
+      Object.keys(qn).forEach(k => { if (qn[k] >= 3) core.add(k); });
+      try {
+        const tc = String((typeof TOPICS !== 'undefined' ? (TOPICS.find(t => t.id === id) || {}).cite : '') || '');
+        const rng = tc.match(/slides?\s+(\d+)(?:\s*[-–]\s*(\d+))?/i);
+        if (rng) { const a = +rng[1], b = +(rng[2] || rng[1]); items.forEach(x => { if (x.n >= a && x.n <= b) core.add(x.r.deck + ':' + x.r.page); }); }
+      } catch (e) {}
       if (!items.length) { if (++tries < 12) setTimeout(fill, 350); return; }
       const order = [...new Set(items.map(x => x.r.deck))];
       items.sort((a, b) => order.indexOf(a.r.deck) - order.indexOf(b.r.deck) || a.r.page - b.r.page);
-      const shown = items.slice(0, 30);
-      box.innerHTML = `<div class="hub-slh">Slides of this topic <small>${shown.length}${items.length > shown.length ? ' of ' + items.length : ''} · tap one to open it; Previous and Next page through the deck</small></div>` +
-        `<div class="hub-slrow">${shown.map(x => `<button type="button" class="hub-sl" data-sl-deck="${esc2(x.deck)}" data-sl-n="${x.n}"${x.printed ? ' data-sl-printed="1"' : ''} aria-label="${esc2('Open slide ' + x.n)}">` +
-          `<img loading="lazy" alt="" src="${esc2(base + P.file(x.r.deck, x.r.page))}"><span>${x.n}</span></button>`).join('')}</div>`;
+      const isCore = x => core.has(x.r.deck + ':' + x.r.page);
+      const mainItems = core.size && items.some(isCore) ? items.filter(isCore) : items;
+      // a borrowed slide is listed only with a reason: a question here cites it, or a reading piece links it on its own
+      // or in a range of up to four slides (a citation of a whole lecture, such as "slides 27-71", names no slide)
+      const hasWhy = x => { const w = why[x.r.deck + ':' + x.r.page]; return !!(w && (w.qs.length || w.pieces.size)); };
+      const extra = mainItems === items ? [] : items.filter(x => !isCore(x) && hasWhy(x));
+      const shown = mainItems.slice(0, 30);
+      const btn = x => `<button type="button" class="hub-sl" data-sl-deck="${esc2(x.deck)}" data-sl-n="${x.n}"${x.printed ? ' data-sl-printed="1"' : ''} aria-label="${esc2('Open slide ' + x.n)}">` +
+          `<img loading="lazy" alt="" src="${esc2(base + P.file(x.r.deck, x.r.page))}"><span>${x.n}</span></button>`;
+      // 2026-12-05 (Louis: "I'm having trouble seeing what slide suppose to reference to what or why"): each slide
+      // borrowed from another lesson is a row: its picture, its deck and title (the slide explanations' title), and the
+      // reason it is on this page: the questions of this topic that cite it (their stems, shortened) or the reading
+      // piece that links it
+      const DNAME = (() => { const m = {}; try { (SLIDES.names || []).forEach(r => { if (!m[r[1]] && !r[2]) m[r[1]] = r[0]; }); } catch (e) {} return m; })();
+      const cut = (t, n) => { t = String(t || '').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t; };
+      // 2026-12-05 (Louis: the list of rows "looks very crowded"): the borrowed slides are a grid of small cards in two
+      // groups, by why they are here; a card shows the slide, its title and a count; tapping it opens the questions that
+      // use it (with a Practice button) or the reading that links it. The source of a group is named once, in its heading.
+      const kOf = x => x.r.deck + ':' + x.r.page;
+      const ttl = x => { try { const E = SLIDE_EXPLAIN[x.r.deck] && SLIDE_EXPLAIN[x.r.deck][x.r.page]; if (E && E.t) return E.t; } catch (e) {} return ''; };
+      const card = (x, body, badge) => `<details class="hub-slc"><summary>${btn(x)}<span class="hub-slct"><b>Slide ${x.n}</b>${ttl(x) ? ' ' + esc2(ttl(x)) : ''}</span>` +
+        (badge ? `<span class="hub-slcb">${esc2(badge)}</span>` : '') + `</summary><div class="hub-slcd">${body}</div></details>`;
+      const withQ = extra.filter(x => (why[kOf(x)] || {qs: []}).qs.length);
+      const onlyR = extra.filter(x => !(why[kOf(x)] || {qs: []}).qs.length);
+      const qCard = x => { const qs = why[kOf(x)].qs;
+        return card(x, `<ul>${qs.slice(0, 4).map(q => '<li>' + esc2(cut(q.stem, 140)) + '</li>').join('')}</ul>` +
+          `<button type="button" class="chip g2-primary" data-qids="${esc2(qs.map(q => q.id).join(' '))}" data-qlabel="${esc2((DNAME[x.r.deck] || x.deck) + ' slide ' + x.n)}" data-qwho="${esc2(qs[0].prof ? 'Dr. ' + qs[0].prof : 'Dr. Sikazwe')}">Practice ${qs.length === 1 ? 'this question' : 'these ' + qs.length}</button>`,
+          qs.length === 1 ? '1 question' : qs.length + ' questions'); };
+      const rSrc = [...new Set(onlyR.flatMap(x => [...((why[kOf(x)] || {}).pieces || [])]))];
+      const rCard = x => `<div class="hub-slc hub-slcr">${btn(x)}<span class="hub-slct"><b>Slide ${x.n}</b>${ttl(x) ? ' ' + esc2(ttl(x)) : ''}</span></div>`;
+      const grp = (h, sub, list, f) => list.length ? `<div class="hub-slgh">${h} <small>${sub}</small></div><div class="hub-slg">${list.slice(0, 24).map(f).join('')}</div>` : '';
+      box.innerHTML = `<div class="hub-slh">Slides of this topic <small>${shown.length}${mainItems.length > shown.length ? ' of ' + mainItems.length : ''} · tap one to open it; Previous and Next page through the deck</small></div>` +
+        `<div class="hub-slrow">${shown.map(btn).join('')}</div>` +
+        (extra.length ? `<details class="hub-slmore"><summary>Slides from other lessons (${extra.length}) <small>used by a question on this page or linked from its reading</small></summary>` +
+          grp(`Questions on this page use these (${withQ.length})`, 'tap a card to see which questions', withQ, qCard) +
+          grp(`The reading links these (${onlyR.length})`, rSrc.length ? 'from ' + esc2(rSrc.slice(0, 2).join('; ')) : '', onlyR, rCard) + `</details>` : '');
       box.hidden = false;
       // a page whose reading is still being linked: look once more for slides that appear later
       if (tries < 3) { tries = 3; setTimeout(fill, 1500); }
@@ -370,6 +418,7 @@ details.hub-piece>summary small{flex:1 1 100%;margin-left:23px;font-weight:400;c
 .hub-walk .wkbars{margin:0 0 6px}
 .hub-slides{margin:0 0 10px}
 .hub-slh{font-weight:600;margin:0 0 6px}.hub-slh small{display:block;font-weight:400;color:var(--text-dim);font-size:13px}
+.hub-slmore{margin:2px 0 8px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff)}.hub-slmore>summary{cursor:pointer;font-size:14px;font-weight:600;padding:8px 12px;min-height:40px}.hub-slmore>summary small{display:block;font-weight:400;font-size:12.5px;color:var(--text-dim,#5b6475)}.hub-slgh{font-weight:600;font-size:13.5px;margin:6px 12px 6px}.hub-slgh small{display:block;font-weight:400;font-size:12px;color:var(--text-dim,#5b6475)}.hub-slg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;padding:0 10px 10px}.hub-slc{border:1px solid var(--line);border-radius:8px;background:var(--paper,#fff);min-width:0}.hub-slc>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:6px}.hub-slc>summary::-webkit-details-marker{display:none}.hub-slc .hub-sl,.hub-slc .hub-sl img{width:100%}.hub-slc .hub-sl img{height:auto;aspect-ratio:16/9}.hub-slc .hub-sl span{display:none}.hub-slct{font-size:12.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.hub-slcb{align-self:flex-start;font-size:11.5px;font-weight:600;color:var(--accent,#2F5FA8);border:1px solid currentColor;border-radius:999px;padding:0 7px}.hub-slc[open]{grid-column:1/-1}.hub-slc[open]>summary{flex-direction:row;align-items:flex-start}.hub-slc[open] .hub-sl,.hub-slc[open] .hub-sl img{width:150px;flex:0 0 150px}.hub-slc[open] .hub-slct{-webkit-line-clamp:unset;font-size:13.5px}.hub-slcr{display:flex;flex-direction:column;gap:4px;padding:6px}.hub-slcd{padding:0 10px 10px;font-size:13.5px;line-height:1.4}.hub-slcd ul{margin:0 0 8px;padding-left:1.1em}.hub-slcd li{margin:0 0 4px}
 .hub-slrow{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 8px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
 .hub-sl{flex:0 0 auto;width:132px;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface,#fff);cursor:pointer;scroll-snap-align:start;display:flex;flex-direction:column;overflow:hidden;font:inherit;color:var(--text)}
 .hub-sl img{width:132px;height:99px;object-fit:contain;background:#fff;display:block}

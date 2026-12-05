@@ -100,7 +100,7 @@ mk('EB-010','mech','ey-out','pg','b-ey-pg-receptor','EO-016',
 
 mk('EB-011','mech','ey-out','rock','b-ey-rhoa-target','EO-028',
  'Netarsudil lowers intraocular pressure by inhibiting the activity of ___ kinase.',
- ['RhoA', 'Rho', 'RhoA kinase', 'Rho kinase', 'ROCK', 'Rho associated kinase', 'Rho associated protein kinase'],
+ ['RhoA', 'Rho', 'RhoA kinase', 'Rho kinase', 'ROCK', 'Rho associated kinase', 'Rho associated protein kinase', 'Rho kinase RhoA', 'RhoA Rho kinase'],
  'Slide 41: the drug "inhibits RhoA kinase activity"; RhoA is a GTP-binding protein. In class: "this medication inhibits a protein called RhoA, and it has kinasing activity" (T@35051 11/17).',
  'slide 41; T@35051 11/17'),
 

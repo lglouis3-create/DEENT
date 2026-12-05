@@ -8,6 +8,23 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-05 (Exam 3 models, Sikazwe notes items)
+- Naproxen: his "hydroxylation" is the drawn O-demethylation; no answer choice uses it as a wrong step now.
+- Fill-ins: netarsudil accepts "Rho kinase RhoA"; the PGF2α drug blank accepts the class name (prostaglandin analog).
+- Crisaborole (Guides): log P 3 does not carry it through the skin; the benzyl alcohol also goes to phase 2 (slide 9).
+- After an answer, a picture of the slide it cites sits under the explanation; tap it to open the slide.
+- 29 harder Exam 3 questions (Smith, Sikazwe, Lam) built on the real Exam 3 items, for the old half of Exam 4.
+- Dr. Sikazwe Exam 4: 10 harder questions on decongestants, flu prodrug enzymes, APAP, loratadine and the NSAID acids.
+- In Guides, a point that follows from the one before starts with an arrow; a contrast with a two-way arrow.
+- Under some longer Guides paragraphs, one practice question on the same slide (Try it); answers are not saved.
+- Slides from other lessons on a topic page are cards grouped by why they are there; tap one to see its questions.
+
+## 2026-12-04 (night: reading layout)
+
+- Guides and topic-page readings show long paragraphs as bullet points; "Lines" at the top keeps one sentence a line.
+- A point that opens with a label ("Exam cue:", "Poll slide:") shows the label in bold; exam cues are orange.
+- A topic's slide strip shows its own slides first; slides from other topics sit under "Also referenced".
+
 ## 2026-12-04 (night: slide explanations, exam fixes)
 - Decongestant items say "intranasal" (his correction on 12/01); phenylephrine is no longer called oral.
 - Drug list: more eye and Exam 4 cards show your answers per fact, and List view shows your facts-practiced count.

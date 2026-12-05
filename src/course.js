@@ -421,7 +421,7 @@ const COURSE = {
           // Dr. Lam's case questions that go with the drop-down cases in her Guides (2026-12-02)
           'q74_cc_lam_ccf_cases.js', 'q75_cc_lam_ar_cases.js',
           'q76_cc_lam_slides_a.js', 'q77_cc_lam_slides_b.js', 'q78_cc_lam_ar_notes.js',
-          'q79_cc_lam_ar_1202.js', 'q80_cc_lam_ccf_1202.js', 'q81_cc_lam_1203.js', 'q82_sik_ex4_scope.js', 'q83_cc_smith_hints.js', 'q84_sik_1130_rec.js',
+          'q79_cc_lam_ar_1202.js', 'q80_cc_lam_ccf_1202.js', 'q81_cc_lam_1203.js', 'q82_sik_ex4_scope.js', 'q83_cc_smith_hints.js', 'q84_sik_1130_rec.js', 'q85_ex3_models.js', 'q86_sik_ex4_notes.js',
           // foundation items for Dr. Smith's skin lectures: one direct fact each, written for the gaps of the coverage audit (2026-11-25)
           'q48_found_smith_skin.js',
           // Dr. Smith, Lectures 9-10 (Exam 3): the eye (topics first, then the question files)
@@ -459,7 +459,7 @@ const COURSE = {
           'ftu_ui.js',
           // Slide links (Louis, 2026-11-13): a slide citation opens that slide from the clean decks in deck/
           // (slide_data.js: the page map and tables, written by slide_map.py; slide_check.js, slide_test.js)
-          'slide_data.js', 'slide_alias.js', 'slide_ui.js', 'slide_explain.js', 'slide_guide_idx.js', 'slide_explain_ui.js',
+          'slide_data.js', 'slide_alias.js', 'slide_ui.js', 'slide_explain.js', 'slide_guide_idx.js', 'slide_explain_ui.js', 'slide_peek_ui.js',
           // "Likely on the exam" stars (course-level, Louis 2026-11-08): data, then presentation
           'likely_data.js', 'likely_ui.js',
           // Narration player (course-level, Louis 2026-11-08, path B of reviews/NARRATION_PLAN.md
@@ -498,7 +498,7 @@ const COURSE = {
           // one sanitizer for every view: no transcript codes, file names or working notes on screen (2026-11-23)
           // a long paragraph in Guides, Reference and Tell apart shown one sentence to a line (Louis's layout rule, 2026-11-26)
           'guide_ex4_lna.js', 'guide_ex4_lnb.js', 'guide_ex4_lnc.js', 'guide_ex4_sca.js', 'guide_ex4_scb.js', 'guide_ex4_ska.js', 'guide_ex4_skb.js', 'ref_ex4.js', 'tell_ex4.js', 'dd_ui.js',
-          'prose_ui.js', 'mol_ui.js',
+          'prose_ui.js', 'qcheck_ui.js', 'mol_ui.js',
           'clean_ui.js',
           // Quiz: "One at a time | All on one page" (course-level, Louis 2026-11-08, after his
           // Intro to Pharmacology drill's layout toggle; temporary until the kit has it)
