@@ -1,0 +1,487 @@
+[
+ {
+  "deck": "mc",
+  "page": 36,
+  "kind": "content",
+  "title": "Monoclonal antibody ADME",
+  "lines": [
+   "The systemic biologicals listed are all Rx: abatacept and etanercept, and the -mab drugs such as adalimumab, infliximab, ustekinumab and secukinumab, which the slide groups under MAb (monoclonal antibody) ADME.",
+   "MAbs have poor oral bioavailability because they penetrate the GI tract poorly and are degraded by proteases.",
+   "Their size and polarity keep distribution low, so they accumulate in the vasculature and the interstitial space.",
+   "At 150 kDa a MAb is above the kidney's size limit of 55 kDa, so it is not eliminated intact through the kidneys; it is broken down by proteolysis and eliminated as short peptides.",
+   "Their half-life in humans is long, 11-30 days."
+  ],
+  "said": "Dr. Sikazwe told the class not to worry about this slide and to skip it (T@17779–17972 11/04). Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 37; T@17779–17972 11/04",
+  "notes": "The site lists this slide as material he excluded (q5_L04.js header); no question uses it. The -mab reading is from the slide's highlighted suffix and the 'MAb ADME' heading. Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: first sentence no longer infers that every -mab name is a MAb beyond the slide's grouping; '150 kDa' as printed (was 'about 150 kDa')."
+ },
+ {
+  "deck": "mc",
+  "page": 37,
+  "kind": "skip",
+  "title": "Study aid: psoriasis",
+  "lines": [],
+  "cite": "slide 38",
+  "notes": "Study-aid list of the psoriasis section headings (topical agents; systemic non-biologicals and biologicals); no content of its own. Checked: no change (skip page)."
+ },
+ {
+  "deck": "mc",
+  "page": 38,
+  "kind": "skip",
+  "title": "Questions",
+  "lines": [],
+  "cite": "slide 39",
+  "notes": "Closing page of the psoriasis section: 'Questions... Any' with a picture; no content. Checked: no change (skip page)."
+ },
+ {
+  "deck": "mc",
+  "page": 39,
+  "kind": "content",
+  "title": "Acne terminology",
+  "lines": [
+   "Acne vulgaris, common acne, is a condition caused by changes in the pilosebaceous units, each a small hair follicle plus a sebaceous gland.",
+   "Sebum is the oily secretion of the sebaceous glands, and hyperkeratinization is the epithelial cell turnover that can clog pores; Propionibacterium acnes (P. acnes) is the principal acne bacterium.",
+   "Retinoids are vitamin A1 analogs, and photoaging is skin aging caused by exposure to sunlight.",
+   "Ultraviolet radiation (UVR) comprises UVA, UVB and UVC, and solar UVR is about 10% UVA/UVB, as the slide prints it.",
+   "Sunblockers are physical agents that reflect, absorb or scatter UVR, and sunscreens are agents applied topically to reflect, absorb or scatter UVR."
+  ],
+  "said": "He asked the class to carry acne vulgaris, sebaceous glands and P. acnes with them (T@18180–18380 11/04). Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 40; T@18084–18431 11/04",
+  "notes": "The sebum line is cut off on the clean slide ('produced by the'); 'of the sebaceous glands' is from the site text (S4-051 teach). Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: UVR line restated as printed ('Solar UVR is ≈ 10% (UVA/UVB)') instead of the reading 'UVA and UVB make up about 10% of solar radiation'."
+ },
+ {
+  "deck": "mc",
+  "page": 40,
+  "kind": "content",
+  "title": "Acne components and goals",
+  "lines": [
+   "Acne has four major components: increased sebum production, excessive follicular keratinization, growth of the bacterium P. acnes, and inflammation.",
+   "Each component has a matching treatment goal: decrease sebaceous gland activity, normalize follicular keratinization, decrease P. acnes colonization and decrease inflammation.",
+   "P. acnes lives harmlessly on the skin; when sebum and keratin build up in the follicle it flourishes and drives inflammation, so lowering it with antibiotics lowers inflammation.",
+   "The drug groups follow the goals: hormones act on sebum, keratolytics and retinoids on keratinization, and antibiotics on P. acnes."
+  ],
+  "said": "Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 41; T@18431–19387, T@18700–18950, T@18950–19400 11/04",
+  "notes": "Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 41,
+  "kind": "content",
+  "title": "Acne drug groups",
+  "lines": [
+   "Acne pharmacotherapy falls into four groups: keratolytics, retinoids, hormones and antibiotics.",
+   "Keratolytics break up keratin and so promote desquamation, the shedding of the skin; the four listed are glycolic acid (an alpha-hydroxy acid, AHA), salicylic acid, sulfur and benzoyl peroxide.",
+   "The four keratolytics act at the skin surface, and benzoyl peroxide also releases a radical that kills bacteria."
+  ],
+  "said": "Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 42; T@19387–20199, T@19463–19560 11/04",
+  "notes": "Printed slide 41; his assigned list starts at printed 42. Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: said rewritten from a sentence about where the site lists it to the plain statement."
+ },
+ {
+  "deck": "mc",
+  "page": 42,
+  "kind": "content",
+  "title": "Glycolic acid and salicylic acid",
+  "lines": [
+   "Glycolic acid (GA), HO-CH2-COOH, is an alpha-hydroxy acid: its OH sits on the carbon next to the carboxylic acid.",
+   "GA is hydrophilic, with pKa about 3 and log P about 1, so as a small water-soluble acid it acts mostly on the skin surface; higher concentrations give deeper skin peels.",
+   "Drug-metabolizing enzymes (DMEs) metabolize it only minimally, by two enzymes, alcohol dehydrogenase and aldehyde dehydrogenase, to a product with two carboxylic acids.",
+   "Salicylic acid (SA) increases hydration: its low pH makes the lower skin layers swell, soften and desquamate, and its aromatic ring makes it more lipophilic than glycolic acid (log P 1 to 2).",
+   "In SA the ring carbon next to the acid carries no OH; the OH is on the following carbon, so SA is a beta-hydroxy acid, and 75% of what reaches the systemic circulation is conjugated with the amino acid glycine (the product behind the slide's question mark)."
+  ],
+  "said": "He asked how many enzymes turn glycolic acid into its two-acid product: two (T@20877-21100 11/04).",
+  "cite": "slide 43; T@20585-20762, T@20877-21100, T@22163-22241, T@22359-22480 11/04",
+  "notes": "Checked: 'made in two steps ... and then' changed to 'by two enzymes' as the guide states (T@20877-21100)."
+ },
+ {
+  "deck": "mc",
+  "page": 43,
+  "kind": "content",
+  "title": "Hydroxy acid SAR",
+  "lines": [
+   "The structure-activity relationship (SAR) of the hydroxy acid keratolytics has three parts: a COOH group or groups; an OH on the alpha carbon, the carbon next to the CO2H, on most of them; and an R group, mostly alkyl.",
+   "R can also be an aromatic group, and alkyl groups on that same alpha carbon still give molecules that work.",
+   "The position of the OH names the acid: OH on the alpha carbon gives an alpha-hydroxy acid such as glycolic acid, and OH one carbon farther gives a beta-hydroxy acid such as salicylic acid."
+  ],
+  "said": "He set the next slide's poll as the exercise for this definition: how many alpha-hydroxy acids are in a figure (T@23288-23412 11/04).",
+  "cite": "slide 44; T@22949-23234 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 44,
+  "kind": "content",
+  "title": "Poll: counting alpha-hydroxy acids",
+  "lines": [
+   "The poll asks how many of five small carboxylic acids are alpha-hydroxy acids, with options One to Four.",
+   "Each structure is tested the same way: find the carboxylic acid, step to the carbon next to it (the alpha carbon) and look for an OH on that carbon.",
+   "Three qualify: the four-carbon diacid with an OH beside each COOH, glycolic acid, and the cyclopropane compound whose CH(OH) carbon sits next to a COOH.",
+   "Two do not: (CH3)2CH-COOH has no OH apart from the acid's own, and in the cyclohexane compound the OH is on ring carbon 2, one carbon farther than alpha."
+  ],
+  "cite": "slide 45; T@23505-23631, T@23723-23868 11/04",
+  "notes": "The count (three) is the site's answer by his definition; he did not state the count aloud (guide, T@23723-23868 11/04; q5_L04.js header, T@23865). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 45,
+  "kind": "content",
+  "title": "Sulfur",
+  "lines": [
+   "Sulfur is used alone or in mixtures: sulfur with sodium sulfacetamide (Plexion, Avar) or sulfur with zinc oxide.",
+   "Its chemical basis of drug action (CBDA) is thiolysis: sulfur reduces or breaks the disulfide (S-S) bonds between cysteine residues in keratin, a protein, leaving free SH groups.",
+   "The evidence for it is anecdotal and the mechanism less clear.",
+   "Particle size matters: the sulfur must be small, and large-particle sulfur is less effective."
+  ],
+  "said": "He named the drawbacks of sulfur as allergies and its smell (T@24147-24273 11/04).",
+  "cite": "slide 46; T@25122-25268, T@25475-25542, T@24663-24748 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 46,
+  "kind": "content",
+  "title": "Benzoyl peroxide",
+  "lines": [
+   "Benzoyl peroxide (BPO), in Oxy-10, Clearasil and ProActiv products, belongs to the peroxide chemical class.",
+   "With log P = 3.5 it has a lipophilic part, so it penetrates the skin well.",
+   "In the skin its peroxide (O-O) bond breaks into two products with two jobs: benzoic acid lowers the skin pH, which supports keratolytic activity, and the benzoyl radical kills bacteria.",
+   "The benzoic acid formed is excreted in urine."
+  ],
+  "said": "He gave its CBDA as two actions, lowering pH and forming free radicals (T@25789-25871 11/04).",
+  "cite": "slide 47; T@25789-25871, T@26093-26289 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 47,
+  "kind": "content",
+  "title": "Retinoids: vitamin A derivatives",
+  "lines": [
+   "Tretinoin, isotretinoin, acitretin, adapalene, tazarotene and trifarotene are all derivatives of vitamin A1 (retinol), which has a trimethylcyclohexene ring, a chain of alternating alkenes and a terminal CH2-OH.",
+   "They are agonists at the retinoic acid receptors, RAR and RXR, with anti-inflammatory and anti-proliferative effects and decreased sebum production.",
+   "They are also teratogenic, able to cause birth defects, so not everyone can use a retinoid; this is the major limitation of these potent molecules.",
+   "Part of the risk depends on concentration: less concentrated products may be usable, but the caution remains."
+  ],
+  "said": "He called teratogenicity a caution the class must carry with them (T@27363-27440 11/04).",
+  "cite": "slide 48; T@27032-27143, T@27255-27358, T@27552-27629 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 48,
+  "kind": "content",
+  "title": "First-generation retinoids",
+  "lines": [
+   "First-generation retinoids are non-aromatic: like the parent compound retinol, tretinoin and isotretinoin have no aromatic ring.",
+   "Tretinoin (Retin-A products), the first retinoid for acne, is all-trans retinoic acid: every alkene in the chain is trans and the chain ends in a carboxylic acid.",
+   "Isotretinoin (for example Accutane) is 13-cis retinoic acid: the alkene at carbon 13 is cis, the only difference from tretinoin.",
+   "The two are geometric isomers, with the same atoms and a different orientation at that one alkene; tretinoin is used topically and isotretinoin orally."
+  ],
+  "cite": "slide 49; T@27663-27821, T@27822-27902, T@28384-28481, T@28609-28725 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 49,
+  "kind": "content",
+  "title": "Second-generation retinoids",
+  "lines": [
+   "Second-generation retinoids are mono-aromatic: etretinate and acitretin carry one aromatic ring (with an OMe and three methyls) on a polyene chain.",
+   "Etretinate is an ethyl ester prodrug that carboxylesterases (CEs) bioactivate to acitretin (Soriatane), the free carboxylic acid and active form.",
+   "Etretinate is highly lipophilic, with a T1/2 of 120 days, a narrow therapeutic index (TI) and teratogenicity, and it was removed from the U.S. market in 1998.",
+   "Acitretin keeps some teratogenicity, but not to the extent of etretinate, and it is now used directly."
+  ],
+  "cite": "slide 50; T@28978-29088, T@29089-29206, T@29296-29382 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 50,
+  "kind": "content",
+  "title": "Third-generation retinoids",
+  "lines": [
+   "Third-generation retinoids are poly-aromatic: adapalene (Differin), the first synthetic retinoid, trifarotene (Aklief) and tazarotene (Tazorac).",
+   "Adapalene and trifarotene carry an exposed carboxylic acid and are active as given.",
+   "Tazarotene is an ethyl ester prodrug; the step marked ?? is a carboxylesterase, which hydrolyzes it to tazarotenic acid, the active form.",
+   "All three are lipophilic with low systemic absorption, which means fewer systemic adverse effects; they are retained in the skin, for reasons not clearly explained."
+  ],
+  "cite": "slide 51; T@30169-30310, T@30325-30472 11/04",
+  "notes": "The structure label prints 'Tazarac'; the bullet prints Tazorac. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 51,
+  "kind": "content",
+  "title": "Estrogens in oral contraceptives",
+  "lines": [
+   "Oral contraceptives (OCs) act against hormonal triggers of acne and are used as hormonal adjunct therapy in females: ethinyl estradiol with norgestimate (Ortho Tri-Cyclen Lo) and ethinyl estradiol with drospirenone (Yasmin, Yaz).",
+   "Ethinylestradiol, norgestimate and drospirenone all share the four-ring A-D steroid nucleus, so structurally all three are steroids.",
+   "Ethinylestradiol has an aromatic A ring with a 3-OH and a 17-ethynyl (an alkyne); norgestimate carries an oxime at C3 and a 17-acetate; drospirenone carries cyclopropane rings and a spiro lactone at C17.",
+   "Their effect in acne is to suppress sebum oil production by normalizing the hormones."
+  ],
+  "said": "He stressed that all three are steroids, recognizable by the A, B, C, D rings (T@31021-31165 11/04).",
+  "cite": "slide 52; T@31579-31687 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 52,
+  "kind": "content",
+  "title": "Antiandrogens",
+  "lines": [
+   "Antiandrogens (AAs) come in two structural types: the steroidal AA spironolactone (Aldactone), a steroid with a spiro-lactone and a 7alpha-thioacetyl group, and the non-steroidal AAs flutamide (Eulexin) and ketoconazole.",
+   "Spironolactone and ketoconazole diminish testosterone biosynthesis, while flutamide prevents testosterone from binding to its receptor, so testosterone cannot activate its pathways.",
+   "Ketoconazole is an azole, and azoles are strong CYP3A4 inhibitors.",
+   "Both the estrogenic and the anti-androgenic agents regulate androgen levels and prevent excess sebum production."
+  ],
+  "said": "His take-home point: there is a steroidal and a non-steroidal approach, told apart by how they work (T@32970-33126 11/04).",
+  "cite": "slide 53; T@32865-32969, T@32466-32636, T@33442-33571 11/04",
+  "notes": "'Diminish testosterone biosynthesis' for spironolactone and ketoconazole is the guide's 'slide's note on both'; that note is not printed on the clean slide. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 53,
+  "kind": "content",
+  "title": "Azelaic acid, clindamycin, erythromycin",
+  "lines": [
+   "The target organism is P. acnes, a gram-positive bacterium, and the three agents run from a small linear molecule to a large cyclic one.",
+   "Azelaic acid (Azelex) is a linear C9 bi-carboxylic acid (a diacid) and an anti-inflammatory agent.",
+   "Clindamycin is a lincomycin, a sulfur antibiotic from S. lincolnensis, used topically because of its GI toxicity.",
+   "Erythromycin is a macrolide, a large ring with two sugars attached; it has poor PO absorption and is unstable at pH 4 or lower, so structural modifications as acid salts and esters are made to increase water and lipid solubilities."
+  ],
+  "said": "He left the antibiotic detail to the infectious disease course and did not belabor it (T@34387-34539 11/04).",
+  "cite": "slide 54; T@34747-35019, T@35047–35100 11/04",
+  "notes": "The sources do not state which group of erythromycin forms the salt or the ester. Checked: removed the sentence reading the red and blue circles as the salt and ester groups (colour only, no source); removed T@34274-34382 from cite (its fact, the order he gave the agents, is not in the lines)."
+ },
+ {
+  "deck": "mc",
+  "page": 54,
+  "kind": "content",
+  "title": "Tetracyclines",
+  "lines": [
+   "Tetracycline is broad spectrum and chelates metal ions (Al3+, Ca2+, Mg2+, Fe3+, Zn, Bi3+), forming insoluble salts.",
+   "Bone and enamel hold a lot of calcium; the drug chelates it, and the insoluble salts stay, weaken the bone or enamel and stain the teeth, as the photo shows.",
+   "Food such as dairy affects tetracycline absorption, and its T1/2 is 8.5h; doxycycline and minocycline were made to overcome the food problem, and they are lipophilic and longer acting (doxycycline t1/2 = 11-13h; minocycline 14-22h).",
+   "A patient allergic to tetracycline is likely to react to doxycycline and minocycline too, because of their structural similarity.",
+   "The four rings of a tetracycline lie in one line, whereas a steroid's four rings are stacked."
+  ],
+  "said": "He said the class can identify tetracyclines visually and tell them apart from steroids (T@36805-36941 11/04).",
+  "cite": "slide 55; T@35302-35426, T@35525-36094, T@36180-36389, T@36630-36781 11/04",
+  "notes": "The slide prints Zn3+; the guide gives Zn (printed Zn3+). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 55,
+  "kind": "skip",
+  "title": "Study aid: acne",
+  "lines": [],
+  "cite": "slide 56",
+  "notes": "Study-aid list of the acne section headings (keratolytics, retinoids, hormones, antibiotics); no content of its own. Checked: no change (skip page)."
+ },
+ {
+  "deck": "mc",
+  "page": 56,
+  "kind": "skip",
+  "title": "Wrinkle section divider",
+  "lines": [],
+  "cite": "slide 57",
+  "notes": "Section title page 'Wrinkle' with two photos; no content. Checked: no change (skip page)."
+ },
+ {
+  "deck": "mc",
+  "page": 57,
+  "kind": "content",
+  "title": "Causes of wrinkles; UV bands",
+  "lines": [
+   "Fine and coarse wrinkles and pigmentary changes in the skin are caused by UV radiation, smoking and xenobiotic (chemical) exposure.",
+   "In the figure UVC (100-290 nm on the figure's scale) usually does not get through the Earth's ozone layer.",
+   "UVB reaches the skin surface and can cause tanning, burning and signs of aging.",
+   "UVA, the longest band (320-400 nm on the figure), penetrates deep into the skin, releasing free radicals and causing DNA changes that can result in skin cancer."
+  ],
+  "said": "He said the environment plays a big role: UV radiation, habits like smoking, and exposure to chemicals (T@37350–37500). Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 58; T@37300–37511 11/04",
+  "notes": "UV band limits: the figure gives UVA as 320-400 nm; his sunscreen slides give 315-400 nm (noted in S4-096). Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: said reworded to match the quoted statement (environment as the frame, not a fourth cause)."
+ },
+ {
+  "deck": "mc",
+  "page": 58,
+  "kind": "content",
+  "title": "Poll: most penetrating UV band",
+  "lines": [
+   "The poll asks which UVR band penetrates the skin most: 100-280 nm (UVC), 280-320 nm (UVB), 320-400 nm (UVA) or 400-700 nm (visible light).",
+   "UVA, 320-400 nm, is the answer: it reaches and disrupts the deeper skin layers.",
+   "UVB reaches the skin surface but penetrates less deeply than UVA, UVC usually does not get through the ozone layer, and 400-700 nm is visible light, not a UVR band."
+  ],
+  "said": "He said a question could simply ask which UV band is more skin penetrating, and answered UVA (T@37511–37611 11/04). Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 59; T@37511–37700 11/04",
+  "notes": "Poll ranges (320-400 nm for UVA) differ from the 315-400 nm on the sunscreen slides. Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 59,
+  "kind": "content",
+  "title": "Wrinkle protection and treatments",
+  "lines": [
+   "Six groups are used against photoaging and wrinkles: inorganic chemical sunblocks, organic chemical sunscreens, hydroquinone, OH acids, hyaluronic acid and retinoids.",
+   "The drawing compares 100 photons reaching unprotected skin (0% protection) with protected skin, where most photons are turned away (>90% protection).",
+   "The inorganic sunblocks reflect or scatter UV, the organic sunscreens absorb it, hydroquinone inhibits melanin synthesis, AHAs and topical retinoids stimulate collagen production, and hyaluronic acid holds moisture in the skin."
+  ],
+  "said": "Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 60",
+  "notes": "The clean page prints the number 51 (slide_tables.json 'printed'). The third sentence summarizes the following slides (61-70) as the site text states them. Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: said rewritten from a sentence about where the site lists it to the plain statement."
+ },
+ {
+  "deck": "mc",
+  "page": 60,
+  "kind": "content",
+  "title": "Sunblocks: zinc oxide and titanium dioxide",
+  "lines": [
+   "The inorganic chemical sunblocks zinc oxide (ZnO) and titanium dioxide (TiO2) are metal oxides that physically reflect or scatter light, whereas the organic sunscreens absorb it.",
+   "They are broad spectrum, covering both UVA and UVB, and they are inert, so they do not irritate the skin; they come in micronized formulations.",
+   "Particle size matters: the larger the particle, the better the reflection, for both zinc oxide and titanium oxide.",
+   "Large ZnO particles leave a white film, as on one side of the face in the photo; nanosized particles are transparent but lose some of their reflective power."
+  ],
+  "cite": "slide 61; T@38555-38725, T@38730-38821, T@39280-39359, T@39024-39153 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 61,
+  "kind": "content",
+  "title": "Organic sunscreens: UVA absorbers",
+  "lines": [
+   "Organic chemical sunscreens contain chromophores, functional groups that absorb UVA and UVB and convert that light energy into harmless heat.",
+   "Two classes absorb UVA (315-400 nm): the dibenzoylmethanes, with avobenzone (a 1,3-diketone between a methoxyphenyl and a tert-butylphenyl ring), and the anthranilates, with meradimate (a menthyl ester of anthranilic acid).",
+   "Avobenzone absorbs the full spectrum of UVA and some UVB, has low skin absorption, so it does not reach the systemic circulation, and is rapidly degraded by UVA.",
+   "Photodegradation means the light the molecule absorbs also breaks it down; avobenzone's photodegradation half-life (t1/2) is about 2 hours, so the person reapplies about every 2 hours.",
+   "Meradimate is degraded even more rapidly than avobenzone, which is the point that separates the two classes."
+  ],
+  "cite": "slide 62; T@39833-40096, T@40552-40744, T@40745-40936, T@41334-41480 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 62,
+  "kind": "content",
+  "title": "Organic sunscreens: cinnamates and PABAs",
+  "lines": [
+   "Cinnamates and PABAs (p-aminobenzoic acids) both absorb UVB (280-315 nm).",
+   "Octinoxate, the cinnamate drawn (a 4-methoxycinnamate 2-ethylhexyl ester), is absorbed through the skin, and its photodegradation half-life is 1-2 hours; cinoxate is the other cinnamate listed.",
+   "PABA and padimate O, its 2-ethylhexyl ester, are rarely used because some people are allergic to PABA."
+  ],
+  "cite": "slide 63; T@41651-41752, T@41911-42233 11/04",
+  "notes": "Per the guide he also mentioned photosensitivity but gave PABA allergy as the reason. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 63,
+  "kind": "content",
+  "title": "Organic sunscreens: salicylates and benzimidazoles",
+  "lines": [
+   "Salicylates and benzimidazoles both absorb UVB (280-315 nm).",
+   "Homosalate and octisalate carry the salicylic acid functional group, which absorbs UVB and provides analgesia; as esters of salicylic acid they can be hydrolyzed to salicylic acid.",
+   "Salicylates are supposed to be photostable, but Dr. Sikazwe treated that as uncertain.",
+   "Ensulizole (2-phenylbenzimidazole-5-sulfonic acid) is more photostable than the earlier agents (photodegradation t1/2 about 12 h, log P = 1).",
+   "Its sulfonic acid makes ensulizole water soluble, so the product has to be reapplied after the person comes out of water."
+  ],
+  "cite": "slide 64; T@42538-42620, T@42621-42728, T@42798-42926, T@42927-43017, T@43273-43344 11/04",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 64,
+  "kind": "content",
+  "title": "Benzophenones and octocrylene",
+  "lines": [
+   "Benzophenones absorb full UVB and considerable UVA: oxybenzone (benzophenone-3, drawn as 2-hydroxy-4-methoxybenzophenone), sulisobenzone (benzophenone-4) and dioxybenzone (benzophenone-8).",
+   "Benzophenones have log P about 4 and are highly absorbed through the skin, which is the concern, because what they do after absorption is not known.",
+   "Octocrylene, a cinnamate that absorbs full UVB and UVA, is a 2-ethylhexyl ester with a cyano group and two phenyl rings; it is the most photostable agent here (t1/2 about 90 h), and it is lipophilic and oily, so it stays on the skin after swimming.",
+   "Octocrylene is used as an additive, co-formulated with other sunscreens such as oxybenzone to give them photostability.",
+   "The esters hydrolyze to inactive acids that are eliminated in urine; some octocrylene may reach the systemic circulation, but it is hydrolyzed."
+  ],
+  "said": "He called octocrylene's role as an additive sunscreen very important (T@44526-44856 11/04).",
+  "cite": "slide 65; T@43565-43694, T@43941-44086, T@44526-44856, T@44989-45089 11/04",
+  "notes": "Conflict: the slide's ADMET line reads 'Lipophilic/Hydrophilic'; per the guide he struck 'hydrophilic' as misleading, so the line is given as lipophilic. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 65,
+  "kind": "content",
+  "title": "Bemotrizinol",
+  "lines": [
+   "Methoxybenzene and triazine sunscreens absorb UVB and UVA; the example is bemotrizinol (BEMT), a 1,3,5-triazine core carrying two 2-hydroxyphenyl rings with 2-ethylhexyloxy chains and a 4-methoxyphenyl.",
+   "Bemotrizinol is photostable (t1/2 = 4-8 hrs) and lipophilic.",
+   "Its high molecular weight (MW 627.81) keeps it from passing into the skin well.",
+   "The slide says there is no skin absorption because of the high MW; in class Dr. Sikazwe corrected this to low skin absorption."
+  ],
+  "cite": "slide 66; T@45123-45298, T@45549-45658 11/04",
+  "notes": "Conflict: slide 'no skin absorption due to high MW' vs lecture 'low' (guide key: low; q5_L04.js header, T@45290). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 66,
+  "kind": "content",
+  "title": "Hydroquinone",
+  "lines": [
+   "Hydroquinone is used topically for whitening or depigmentation of aged spots.",
+   "It inhibits melanin biosynthesis by inhibiting the enzyme tyrosinase.",
+   "Exposed to light and air, hydroquinone oxidizes to colored molecules such as benzoquinone, which is inactive, so it is stored in an amber bottle protected from light and O2."
+  ],
+  "said": "He told the class that a pharmacy selling it should keep it well protected (T@45882–45995 11/04). Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 67; T@45749–46250, T@45882–46160 11/04",
+  "notes": "Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 67,
+  "kind": "content",
+  "title": "Alpha-hydroxy acids for wrinkles",
+  "lines": [
+   "Alpha-hydroxy acids (AHAs) promote removal of dead skin cells and stimulate collagen production at the same time.",
+   "They are hydrophilic acids from natural sources: glycolic (sugar cane/beet), lactic (milk), tartaric (grapes), malic (apples/grapes) and citric acids.",
+   "Each drawn acid carries an OH on a carbon next to a COOH (marked alpha), which is what makes it an AHA; lactic acid, for example, is 2-hydroxypropanoic acid."
+  ],
+  "said": "Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 68; T@46324–46700, T@46900–47060 11/04",
+  "notes": "Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 68,
+  "kind": "content",
+  "title": "Hyaluronic acid",
+  "lines": [
+   "Hyaluronic acid (HA) is an endogenous mucopolysaccharide, a repeating polysaccharide of glucuronic acid and N-acetylglucosamine units, and part of the skin, important for moisture, elasticity and plumpness.",
+   "Because it is made in the body, it is non-antigenic and non-immunogenic.",
+   "Applied topically it creates a hygroscopic viscoelastic film that maintains skin moisture.",
+   "Molecular weight decides where it acts: high MW HA stays on the skin surface, and low MW HA penetrates into deeper skin, re-establishing HA content that falls with age."
+  ],
+  "said": "He noted these are over-the-counter products a patient may ask about (T@47917–48370 11/04). Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 69; T@47069–47750, T@47917–48370 11/04",
+  "notes": "The slide misspells glucuronic acid as 'Gucuronic Acid'. Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 69,
+  "kind": "content",
+  "title": "Topical retinoids for wrinkles",
+  "lines": [
+   "Topical retinoids stimulate the skin's collagen production: tretinoin or ATRA (Renova, Retin-A, Altreno), isotretinoin (e.g. Accutane) and tazarotene (Avage, Tazorac).",
+   "Retinoids normalize keratin and act in the same way on collagen production.",
+   "The teratogenicity worry of the retinoids remains with these products."
+  ],
+  "said": "Outside Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 70; T@48376–48760 11/04",
+  "notes": "The title's 'slides 46-49' refers to the retinoid slides, which the site cites as DPAW slides 48-51 (guide: 'corrected in class', T@6327-6380 11/04). Clean page P is cited by the site as slide P+1 (the annotated file Louis holds repeats printed slide 21; slide_map.py OVERRIDES). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 70,
+  "kind": "skip",
+  "title": "Study aid: wrinkle",
+  "lines": [],
+  "cite": "slide 71",
+  "notes": "Study-aid list of the wrinkle section headings (sunscreens, AHAs, HA, topical retinoids); no content of its own. Checked: no change (skip page)."
+ }
+]

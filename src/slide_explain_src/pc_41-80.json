@@ -1,0 +1,534 @@
+[
+ {
+  "deck": "pc",
+  "page": 41,
+  "kind": "skip",
+  "title": "Section divider: Antibiotics/Antimicrobials",
+  "lines": [],
+  "cite": "slide 41",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 42,
+  "kind": "content",
+  "title": "Where acne antibiotics hit the ribosome",
+  "lines": [
+   "Antibiotics treat acne because a bacterium, P. acnes, contributes to the disease, and these drugs stop it from making proteins.",
+   "The bacterial ribosome (70S) has a large 50S and a small 30S subunit: a charged tRNA brings the next amino acid to the acceptor site (step 1), the growing chain is joined to it by a peptide bond (step 2), the emptied tRNA leaves (step 3), and the chain shifts over in translocation (step 4).",
+   "Tetracyclines (T) bind the 30S subunit and stop the incoming charged tRNA from binding the acceptor site, so no new amino acid can be added.",
+   "Chloramphenicol (C) and the macrolides (M) bind the 50S subunit; the figure caption says they block peptide bond formation (step 2), while slide 47 says the macrolides prevent translocation."
+  ],
+  "cite": "slide 42; T1030 574-609; T1103 20-26",
+  "notes": "Conflict held on the site (OPEN_QUESTIONS Lecture 2 item 3, Lecture 3 item 14): macrolide step is peptide bond formation in this caption but translocation on slide 47; the site keys only the 50S subunit for macrolides. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 43,
+  "kind": "content",
+  "title": "Tetracyclines: 30S binding",
+  "lines": [
+   "Sarecycline, minocycline and doxycycline belong to the tetracycline class.",
+   "They bind the 30S subunit of the bacterial ribosome irreversibly and block aminoacyl-tRNA from binding the acceptor site on the mRNA-ribosome complex, which stops bacterial protein synthesis.",
+   "They enter bacteria by passive diffusion and by active transport, and susceptible organisms concentrate the drug inside the cell.",
+   "They are broad spectrum, acting on many kinds of bacteria, and bacteriostatic, keeping bacteria from multiplying rather than killing them."
+  ],
+  "cite": "slide 43; T1103 26-36",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 44,
+  "kind": "content",
+  "title": "Oral tetracycline side effects",
+  "lines": [
+   "Oral tetracyclines cause nausea, vomiting and diarrhea and can cause pseudomembranous colitis, an inflammation of the colon.",
+   "They discolor bones and teeth and impair growth in the young.",
+   "They cause photosensitivity in fair-skinned people, so those patients burn quickly in the sun and need sun protection counseling.",
+   "They increase the incidence of superinfections, new infections that are hard to treat."
+  ],
+  "said": "Dr. Smith said a patient who sees blood in the stool stops the drug, and that overuse has led to resistance and superinfections (T1103 36-46).",
+  "cite": "slide 44; T1103 36-46",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 45,
+  "kind": "content",
+  "title": "Tetracyclines: distinguishing facts",
+  "lines": [
+   "Tetracyclines are effective and inexpensive, but they are not used in pregnancy or in patients younger than 8 years.",
+   "Their benefit in acne may depend more on anti-inflammatory activity than on killing bacteria.",
+   "Minocycline, doxycycline and sarecycline are better absorbed from the gut than tetracycline, and doxycycline and minocycline are more lipid soluble, so they penetrate the pilosebaceous follicle more efficiently.",
+   "P. acnes shows less resistance to the tetracyclines than to the macrolides and clindamycin.",
+   "Minocycline alone can cause ototoxicity; minocycline and sarecycline may be less photosensitizing than tetracycline or doxycycline, and sarecycline's narrower spectrum may disturb the vulvovaginal and GI microbiome less."
+  ],
+  "cite": "slide 45; T1103 46-52",
+  "notes": "No reason given in the sources for the lower resistance of P. acnes to tetracyclines. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 46,
+  "kind": "content",
+  "title": "Clindamycin: 50S, prevents translocation",
+  "lines": [
+   "Clindamycin attaches to the 50S subunit of the bacterial ribosome and prevents translocation, the shift of the growing chain that protein synthesis needs; it is bacteriostatic.",
+   "Taken by mouth it can cause pseudomembranous colitis, nausea, vomiting and diarrhea, impaired liver function and, rarely, neutropenia.",
+   "Applied to the skin, about 10% of a dose is absorbed, so pseudomembranous colitis remains a rare risk even with a topical product.",
+   "Hydroalcoholic vehicles and the foam (Evoclin) may dry and irritate the skin, with burning and stinging, while water-based gels and lotions are well tolerated and less likely to irritate; resistance is now a problem."
+  ],
+  "cite": "slide 46; T1103 53-65",
+  "notes": "Dr. Smith's 'binding together of the amino acids' (T 54-55) was resolved on the site to the slide's 'prevents translocation' (OPEN_QUESTIONS Lecture 3 item 13). T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: 'dry and irritate' softened to the slide's 'may cause drying and irritation'; water-based forms worded as on the slide."
+ },
+ {
+  "deck": "pc",
+  "page": 47,
+  "kind": "content",
+  "title": "Macrolides: erythromycin, azithromycin",
+  "lines": [
+   "Erythromycin and azithromycin attach to the same 50S ribosomal subunit as clindamycin; this slide says they prevent translocation, while the slide 42 caption says macrolides block peptide bond formation.",
+   "They are bacteriostatic, stopping bacterial growth without killing the bacteria.",
+   "By mouth they cause nausea, vomiting, diarrhea and epigastric pain, and they have many drug interactions because of how they are metabolized.",
+   "On the skin they burn and dry, especially when combined with benzoyl peroxide, and resistance is now a problem."
+  ],
+  "said": "In the 11/03 class Dr. Smith said only that the macrolides attach to the 50S subunit (T1103 67).",
+  "cite": "slide 47; T1103 65-73",
+  "notes": "Conflict held on the site: step of macrolide action (translocation here, peptide bond formation in the slide 42 caption); items key only the 50S subunit (OPEN_QUESTIONS Lecture 2 item 3, Lecture 3 item 14). T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 48,
+  "kind": "content",
+  "title": "Trimethoprim/sulfamethoxazole mechanisms",
+  "lines": [
+   "Trimethoprim and sulfamethoxazole are two drugs in one product, and each blocks a different step of the bacterial folate pathway.",
+   "Sulfamethoxazole competes with para-aminobenzoic acid (PABA), so the bacterium makes less dihydrofolic acid.",
+   "Trimethoprim reversibly inhibits dihydrofolate reductase, the enzyme that converts dihydrofolic acid into tetrahydrofolic acid.",
+   "Without tetrahydrofolic acid the bacteria cannot make purines for DNA, so they cannot divide."
+  ],
+  "cite": "slide 48; T1103 73-89",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 49,
+  "kind": "content",
+  "title": "Sequential block of folate synthesis",
+  "lines": [
+   "Bacteria build tetrahydrofolic acid in steps: pteridine and PABA are joined by dihydropteroate synthase, glutamate is added by dihydrofolate synthase to give dihydrofolic acid, and dihydrofolate reductase uses NADPH to make tetrahydrofolic acid.",
+   "Sulfonamides block the first step, at dihydropteroate synthase, and trimethoprim blocks the last step, at dihydrofolate reductase.",
+   "Two blocks in sequence on the same pathway cut tetrahydrofolate production, so the combination is much more effective than either agent alone."
+  ],
+  "cite": "slide 49; T1103 73-89",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 50,
+  "kind": "content",
+  "title": "Dapsone: leprosy and acne",
+  "lines": [
+   "Dapsone is used by mouth for leprosy and as a topical gel for acne.",
+   "In leprosy it acts like the sulfonamides: it competes with PABA and prevents the bacteria from using PABA to make folic acid.",
+   "In acne its anti-inflammatory activity is the useful action; the mechanism is not fully understood, and neutrophils and neutrophil products may be its site of action.",
+   "The slide says this anti-inflammatory action does not appear to be associated with its antibacterial action; in class Dr. Smith said the acne effect is associated a bit with an antibacterial action, with fewer acne bacteria (11/03, T 94-96)."
+  ],
+  "cite": "slide 50; T1103 89-102",
+  "notes": "Conflict held on the site (OPEN_QUESTIONS Lecture 3 item 3): slide vs speech on dapsone's antibacterial action in acne; L3-024 keys only the anti-inflammatory/neutrophil point. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 51,
+  "kind": "content",
+  "title": "Metronidazole: topical, mechanism unknown",
+  "lines": [
+   "Metronidazole is used topically, and in class Dr. Smith said it is usually used for rosacea.",
+   "Its mechanism is unknown: it may inhibit Demodex brevis, a skin mite, or act as an anti-inflammatory through a direct effect on neutrophil function.",
+   "The slide says water-based gels cause dry skin, redness and watering of the eyes, and that creams and lotions may be better tolerated.",
+   "In class Dr. Smith first called the gels water-based (11/03, T 110) and then said gels are irritating and alcohol-based (11/03, T 112); the slide says water-based."
+  ],
+  "said": "Dr. Smith said metronidazole is usually used for rosacea (11/03, T 103-104).",
+  "cite": "slide 51; T1103 102-112",
+  "notes": "Two conflicts held on the site (OPEN_QUESTIONS Lecture 3 items 5 and 6): the drug chart lists metronidazole in the Acne table while she said rosacea; gel base water-based (slide) vs alcohol-based (speech). T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: line 4 attributed both 'irritating' and 'alcohol-based' to T 110 and T 112; corrected to what each line says (water-based at T 110, alcohol-based at T 112), as reviews/OPEN_QUESTIONS.md item 6 quotes."
+ },
+ {
+  "deck": "pc",
+  "page": 52,
+  "kind": "skip",
+  "title": "Section divider: Antipsoriatic cytotoxic agents",
+  "lines": [],
+  "cite": "slide 52",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 53,
+  "kind": "content",
+  "title": "Coal tar mechanism",
+  "lines": [
+   "Cytotoxic agents for psoriasis share one action: they decrease the rate of epidermal cell turnover.",
+   "Coal tar is antiproliferative and anti-inflammatory, and it cross-links with DNA, which inhibits cell division (an antimitotic action).",
+   "Its mechanism is not fully known; in class Dr. Smith explained that coal tar is a sticky mixture of many petroleum components, which makes its mechanism hard to determine.",
+   "Its phenolic constituents give it antipruritic properties, and part of its effect may be a placebo effect."
+  ],
+  "cite": "slide 53; T1103 118-145",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 54,
+  "kind": "content",
+  "title": "Coal tar side effects, cautions",
+  "lines": [
+   "Coal tar is photosensitizing and carcinogenic, so patients need sun protection and long-term users need regular checks by a dermatologist.",
+   "It also causes irritation, stinging and burning, folliculitis (particularly of the axilla and groin) and contact dermatitis, stains light skin and hair and smells unpleasant, but systemic side effects do not occur.",
+   "Its use in pregnancy has not been studied, little is known about excretion into breast milk, and the slide says its safety in children has not been established; in class Dr. Smith said children should not use it (11/03, T 151-152).",
+   "Even low concentration products are avoided in acute dermatitis with vesiculation and oozing, because open skin would let the tar be absorbed systemically."
+  ],
+  "cite": "slide 54; T1103 145-155",
+  "notes": "Conflicts held on the site (OPEN_QUESTIONS Lecture 3 items 7 and 8): children (not established vs should not use); oozing skin (slide: avoid even low concentration; speech, T 152-153: use low concentration products). T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 55,
+  "kind": "content",
+  "title": "Anthralin mechanism",
+  "lines": [
+   "Anthralin is a synthetic version of chrysarobin, a compound from the bark of the Brazilian araroba tree.",
+   "Its exact mechanism is not known; it may act directly on epidermal keratinocytes by affecting their mitochondria, which reduces mitotic activity.",
+   "It also prevents T-lymphocyte activation.",
+   "The net pharmacological effect is suppression of hyperplastic keratinocyte growth in plaques."
+  ],
+  "cite": "slide 55; T1103 155-166",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: removed the unsupported clause 'so it acts on the immune side of psoriasis as well as on keratinocytes'."
+ },
+ {
+  "deck": "pc",
+  "page": 56,
+  "kind": "content",
+  "title": "Anthralin side effects, SCAT",
+  "lines": [
+   "Anthralin causes local irritation that may be significant, folliculitis, allergic contact dermatitis, erythema of the normal skin around lesions and severe conjunctivitis if it reaches the eye; systemic side effects do not occur.",
+   "It stains skin, hair and clothes a dark brown or black color.",
+   "In short-contact anthralin therapy (SCAT), zinc oxide ointment or a nonmedicated stiff paste is applied first to the surrounding normal skin to protect it, and the anthralin ointment goes only on thick plaques for 2 hours or less before it is wiped off.",
+   "It is used with caution, if at all, on the face and intertriginous areas such as skin folds, where the skin is thin, because of severe skin irritation."
+  ],
+  "cite": "slide 56; T1103 166-183",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 57,
+  "kind": "content",
+  "title": "Shale tar, selenium sulfide, zinc pyrithione",
+  "lines": [
+   "Shale tar (ichthammol) is cytotoxic, but its mechanism is unknown, and no clinical study has shown it to be effective, although it gives symptomatic relief.",
+   "Unlike coal tar, shale tar is less irritating and has no photosensitizing activity.",
+   "Shale tar is also used for eczema, rosacea and acute otitis externa.",
+   "Selenium sulfide and zinc pyrithione have cytostatic and antifungal activity, and their mechanism is not known."
+  ],
+  "said": "Dr. Smith said the antifungal activity of selenium sulfide and zinc pyrithione might be helping in dandruff shampoos (T1103 183-201).",
+  "cite": "slide 57; T1103 183-201",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 58,
+  "kind": "skip",
+  "title": "Section divider: Dihydrofolate reductase inhibitor",
+  "lines": [],
+  "cite": "slide 58",
+  "notes": "Section title page with no content. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 59,
+  "kind": "content",
+  "title": "Methotrexate mechanism",
+  "lines": [
+   "Methotrexate treats psoriasis by acting on the patient's own cells: it is a folic acid analog that inhibits dihydrofolate reductase (DHFR), the enzyme that makes tetrahydrofolate (THF).",
+   "THF is needed for de novo synthesis of purine nucleotides, so rapidly dividing keratinocytes run short of DNA building blocks, stop proliferating and die.",
+   "It may also have a direct anti-inflammatory action, and it reduces the number of T cells.",
+   "Trimethoprim blocks the bacterial form of DHFR (slide 48), while methotrexate blocks the human enzyme."
+  ],
+  "cite": "slide 59; T1103 212-228",
+  "notes": "Dr. Smith's 'inhibit the activity of tetrahydrofolate, the reductase' (T 218-219) was resolved on the site to DHFR (OPEN_QUESTIONS Lecture 3 item 13). T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 60,
+  "kind": "content",
+  "title": "The folate cycle methotrexate blocks",
+  "lines": [
+   "In the figure, folate reductase reduces folic acid to dihydrofolate, and folate reductase, which is dihydrofolate reductase (DHFR), then turns dihydrofolate into tetrahydrofolate.",
+   "Tetrahydrofolate becomes N5,N10-methylenetetrahydrofolate, which supplies the purines and, through thymidylate synthase (dUMP to dTMP), thymidine for DNA synthesis.",
+   "In the figure, the thymidylate synthase reaction returns the folate as dihydrofolate, which folate reductase must convert back to tetrahydrofolate.",
+   "Methotrexate blocks the dihydrofolate-to-tetrahydrofolate step, which reduces both purine and thymidine supply and so DNA synthesis in dividing cells."
+  ],
+  "cite": "slide 60 (Katzung Fig 33-3); T1103 228-237",
+  "notes": "The figure's numbered reactions 1 (cobalamin/homocysteine to methionine) and 3 (folic acid to dihydrofolate) are not explained further in the sources. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: line 1 said dietary folates go to dihydrofolate; in the figure dietary folates enter as N5-methyltetrahydrofolate and only folic acid is reduced to dihydrofolate; rewritten from the figure and moa_figs.js fig-folate-cycle."
+ },
+ {
+  "deck": "pc",
+  "page": 61,
+  "kind": "content",
+  "title": "Methotrexate side effects",
+  "lines": [
+   "Cumulative liver toxicity is the most significant adverse effect of methotrexate: the damage depends on the total dose received over time, so the total is tracked and the drug is stopped once the limit is reached.",
+   "Other side effects are nausea and pulmonary toxicity, with rare pancytopenia, acute myelosuppression, megaloblastic anemia and an increase in lymphoma, which are watched for with regular blood counts.",
+   "Methotrexate is an abortifacient and teratogenic, so it is contraindicated in pregnancy and in anyone trying to conceive."
+  ],
+  "cite": "slide 61; T1103 237-247",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 62,
+  "kind": "skip",
+  "title": "Section divider: Biologics and small molecules",
+  "lines": [],
+  "cite": "slide 62",
+  "notes": "Section title page (fusion proteins, monoclonals and small molecule inhibitors) with no content; walk_pc.js pc-13 defines fusion protein and monoclonal antibody for it. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 63,
+  "kind": "content",
+  "title": "Abatacept blocks co-stimulation",
+  "lines": [
+   "The figure shows the signals between an antigen-presenting cell and a T cell: MHC engaging the T cell receptor (TCR), and CD80/86 on the antigen-presenting cell, the source of signal two.",
+   "In the positive form of signal two, CD80/86 engage CD28 on the T cell and confirm activation; when they engage CTLA-4 instead, the T cell does not activate.",
+   "Abatacept is a fusion protein, the extracellular domain of CTLA-4 fused to the Fc portion of human IgG, so it binds CD80/CD86 the way CTLA-4 does.",
+   "With CD80/86 occupied, CD28 cannot bind, no positive signal two (co-stimulation) occurs and the T cell is not stimulated, which answers the slide's question: abatacept affects signal two."
+  ],
+  "said": "Dr. Smith said abatacept probably binds CD80 and CD86 more strongly than CD28 does (T1103 314-357).",
+  "cite": "slide 63 (Katzung Fig 55-7); slide 25; T1103 269-308; T1103 274-281, 314-357",
+  "notes": "MHC class in signal one held on the site (OPEN_QUESTIONS Lecture 3 item 1: 'MHC1' on 11/03 vs MHC II on slide 25 and 10/30); not stated here. The figure also shows alefacept, ipilimumab and efalizumab, which the sources do not teach. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 64,
+  "kind": "content",
+  "title": "Dupilumab: IL-4 receptor alpha",
+  "lines": [
+   "Dupilumab is a human monoclonal IgG4 antibody that binds the IL-4 receptor alpha subunit, which is shared by the IL-4 and IL-13 receptor complexes.",
+   "Because both receptors use that subunit, one antibody blocks IL-4 signaling through the Type I receptor and both IL-4 and IL-13 signaling through the Type II receptor.",
+   "IL-4 and IL-13 promote IgE synthesis and recruit inflammatory cells, so blocking them lowers proinflammatory cytokines, chemokines and IgE.",
+   "It is approved for adults with moderate-to-severe atopic dermatitis not adequately controlled with topical therapies, is injected SQ, and its adverse effects are generally mild: nasopharyngitis and headache most often, plus injection site reactions and eye effects such as conjunctivitis, blepharitis, keratitis and dry eye."
+  ],
+  "cite": "slide 64; T1103 365-398; PP 16",
+  "notes": "Held on the site (OPEN_QUESTIONS Lecture 3 item 2): in class Dr. Smith said she was pretty sure the table lists dupilumab off label for psoriasis (T 382-383); slide 64 and the drug chart give atopic dermatitis only. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 65,
+  "kind": "content",
+  "title": "Why IL-17 matters in psoriasis",
+  "lines": [
+   "Keratinocytes are the major target of IL-17 in psoriasis.",
+   "IL-17 makes keratinocytes express more inflammatory cytokines and has other effects that contribute to epidermal hyperproliferation and barrier dysfunction.",
+   "Psoriatic plaques contain elevated concentrations of IL-17A.",
+   "Clinical trials have shown IL-17 inhibitors to be very efficacious for plaque psoriasis."
+  ],
+  "cite": "slide 65; T1103 398-406",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: removed the inference 'so blocking IL-17 acts where the disease is driven'."
+ },
+ {
+  "deck": "pc",
+  "page": 66,
+  "kind": "content",
+  "title": "Secukinumab, ixekizumab, brodalumab",
+  "lines": [
+   "The three IL-17 inhibitors differ in what they bind: secukinumab (human IgG1) and ixekizumab (humanized IgG4) bind the IL-17A cytokine, while brodalumab (human IgG2) binds the IL-17 receptor A.",
+   "Because brodalumab blocks the receptor, it stops the receptor's interaction with several cytokines: IL-17A, IL-17F, IL-17C, the IL-17A/F heterodimer and IL-25.",
+   "A human antibody is entirely human protein, a humanized one is mostly human and a chimeric one has mouse portions; the more mouse protein, the more likely an allergic reaction.",
+   "Secukinumab is given SQ and reduces the number and size of plaques; it raises infection risk, so patients are evaluated for tuberculosis first, nasopharyngitis occurs in about 12%, and it may exacerbate Crohn's disease."
+  ],
+  "cite": "slide 66; T1103 406-443",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 67,
+  "kind": "content",
+  "title": "Ustekinumab: IL-12/IL-23 p40",
+  "lines": [
+   "Ustekinumab is a fully human IgG monoclonal antibody to the p40 protein subunit shared by IL-12 and IL-23, so it keeps both from binding the IL-12 receptor b1 on CD4 T cells and NK cells.",
+   "Blocking these cytokines suppresses formation of proinflammatory TH1 and TH17 cells, which reduces the number and size of the plaques; it is given SQ.",
+   "Upper respiratory tract infection is the most common side effect; serious allergic reactions, including angioedema and anaphylaxis (caution with allergy immunotherapy), rare serious infections, especially from mycobacterial organisms (tuberculosis evaluation first), and rare malignancy can occur.",
+   "Live vaccines would not work during treatment, so it is stopped at least 15 weeks before a live vaccine and resumed at least 2 weeks after.",
+   "The slide reports one case of reversible posterior leukoencephalopathy syndrome; in class Dr. Smith spoke of a couple of cases (11/03, T 461)."
+  ],
+  "cite": "slide 67; T1103 443-469",
+  "notes": "Count conflict held on the site (OPEN_QUESTIONS Lecture 3 item 10); not asked. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: 'rare serious mycobacterial infections' narrowed the slide's 'serious infections, especially from mycobacterial organisms (rare)'; reworded to the slide and added angioedema and anaphylaxis from the slide."
+ },
+ {
+  "deck": "pc",
+  "page": 68,
+  "kind": "content",
+  "title": "Guselkumab, tildrakizumab: IL-23 p19",
+  "lines": [
+   "Guselkumab (human IgG1 lambda) and tildrakizumab-asmn (humanized IgG1/k) bind the p19 subunit of IL-23 and so inhibit IL-23 only.",
+   "Binding p19 stops the subunit from interacting with the IL-23 receptor, so the release of proinflammatory cytokines and chemokines falls.",
+   "Ustekinumab binds p40, shared with IL-12, so it blocks both cytokines, whereas the p19 binders inhibit IL-23 only."
+  ],
+  "cite": "slide 68; T1103 469-480",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 69,
+  "kind": "content",
+  "title": "Risankizumab: IL-23 p19",
+  "lines": [
+   "Risankizumab is a humanized IgG1 monoclonal antibody that selectively binds the p19 subunit of IL-23 and so inhibits IL-23-dependent proinflammatory effects.",
+   "It is given SQ and IV for moderate to severe plaque psoriasis.",
+   "Its most common side effects are fatigue, arthralgia, nasopharyngitis, headache, skin rashes and local injection reactions; less common are severe infections, reactivation of tuberculosis and skin cancer."
+  ],
+  "cite": "slide 69; T1103 480-486",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 70,
+  "kind": "content",
+  "title": "TNF-alpha and its inhibitors",
+  "lines": [
+   "TNF-alpha is an inflammatory cytokine made by macrophages and monocytes during acute inflammation; it has a role in necrosis and apoptosis and is important for resistance to infection and cancers.",
+   "All TNF-alpha inhibitors bind TNF-alpha and keep it from interacting with TNF receptors on inflammatory cells, which reduces the number and size of psoriatic plaques.",
+   "Because TNF-alpha normally defends against infection and cancer, the class carries black box warnings for serious infections that may lead to hospitalization or death, and for lymphoma and other malignancies, some fatal, in children and adolescents."
+  ],
+  "said": "In class Dr. Smith pointed out the TNF-alpha inhibitors' black box warning, and at the end of the lecture she asked students to focus on each drug's target, what differs between the drugs in a class, and whether she mentioned a black box warning (T 497–500; T 584–586).",
+  "cite": "slide 70; T1103 486-500",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: said attributed a black box cue to her Exam 1 hints (STYLE.md); her Exam 1 hints do not mention black box warnings; replaced with the 11/03 class cues STYLE.md records (T 497–500, T 584–586)."
+ },
+ {
+  "deck": "pc",
+  "page": 71,
+  "kind": "content",
+  "title": "Etanercept: a fusion protein",
+  "lines": [
+   "Etanercept is a fusion protein, not an antibody: two p75-soluble TNF receptors linked to an Fc fragment of human IgG1.",
+   "The receptor portions bind TNF, making it biologically inactive and preventing it from reaching the cell-surface TNF receptors that would lead to cell activation.",
+   "It is given by subcutaneous injection; side effects are usually rare, with local injection-site reactions and case reports of pancytopenia and neurologic demyelinating syndromes such as multiple sclerosis."
+  ],
+  "cite": "slide 71; T1103 501-511",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 72,
+  "kind": "content",
+  "title": "Infliximab: a chimeric antibody",
+  "lines": [
+   "Infliximab is a chimeric antibody combining portions of mouse and human IgG1; it binds TNF and prevents its interaction with TNF receptors on inflammatory cells, and it is given by IV infusion.",
+   "Because of its mouse portions, patients make antibodies against the drug, which reduce its efficacy and cause infusion reactions, acute (within 24 hours) or delayed (24 hours to 14 days), with fever, chills, pruritus and rash, so patients are premedicated; rarely the reaction is severe or anaphylactic.",
+   "The slide gives antibody formation in 14% to 40% of patients; in class Dr. Smith said up to 40% (11/03, T 518).",
+   "It increases infection risk, and autoantibodies with a lupus-like syndrome have been reported; Dr. Smith explained that the strong immune response against the mouse protein may also produce antibodies against the body's own tissues."
+  ],
+  "cite": "slide 72; T1103 511-542",
+  "notes": "Rate conflict held on the site (OPEN_QUESTIONS Lecture 3 item 9); no option uses a number. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 73,
+  "kind": "content",
+  "title": "Adalimumab: a human antibody",
+  "lines": [
+   "Adalimumab is a human IgG1 antibody to TNF, given subcutaneously.",
+   "Being entirely human protein, it is less antigenic than infliximab, so it is less likely to provoke antibodies against itself.",
+   "Local injection-site reactions were the most common adverse reactions in clinical trials, and it increases the risk of infections."
+  ],
+  "cite": "slide 73; T1103 542-545",
+  "notes": "T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 74,
+  "kind": "content",
+  "title": "Golimumab and certolizumab pegol",
+  "lines": [
+   "Golimumab is a human antibody to TNF-alpha.",
+   "Certolizumab pegol is a recombinant Fab fragment, the antigen-binding part, of a humanized anti-TNF-alpha monoclonal antibody, attached to polyethylene glycol.",
+   "Attaching polyethylene glycol greatly lengthens the drug's half-life, so it is injected subcutaneously every other week, and after the first three doses dosing may be extended to every 4 weeks.",
+   "Its most common adverse reactions are upper respiratory infections, rash and urinary tract infections."
+  ],
+  "cite": "slide 74; T1103 545-556",
+  "notes": "Slide says humanized; Dr. Smith did not say humanized (OPEN_QUESTIONS Lecture 3 item 15); not keyed. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 75,
+  "kind": "content",
+  "title": "How JAK inhibitors work",
+  "lines": [
+   "A cytokine binds its receptor, and Janus kinase (JAK), attached to the receptor inside the cell, phosphorylates STAT proteins.",
+   "Phosphorylated STATs pair, move into the nucleus and switch on transcription of inflammatory cytokine genes.",
+   "JAK inhibitors block this enzyme, so the cytokine signal stops inside the cell and fewer inflammatory cytokines are produced.",
+   "They are small molecules, which can enter the cell to reach JAK, whereas monoclonal antibodies are too large to get inside."
+  ],
+  "said": "Dr. Smith stressed that JAK inhibitors are small molecule inhibitors, not monoclonal antibodies (T 570-573).",
+  "cite": "slide 75; T1103 562-573",
+  "notes": "Held on the site (OPEN_QUESTIONS Lecture 3 item 11): the drug chart lists ruxolitinib and upadacitinib chemical class as 'Peptides'. The walkthrough says JAK phosphorylates the receptor; the slide figure shows phosphorylated STATs; both are stated as the figure and site text give them. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 76,
+  "kind": "content",
+  "title": "Tofacitinib, ruxolitinib, upadacitinib",
+  "lines": [
+   "Tofacitinib inhibits JAK and so the production of inflammatory cytokines; it is given orally and carries a black box warning for severe infection, lymphoma and other malignancies, like the TNF-alpha inhibitors, and caution in patients at high risk for GI perforation.",
+   "Ruxolitinib inhibits JAK1 and JAK2; the slide says it is used topically and orally, while in class Dr. Smith said these drugs are given orally (11/03, T 578-579) and the drug chart lists ruxolitinib as topical for atopic dermatitis.",
+   "Upadacitinib, in isolated enzyme assays, inhibited JAK1 and JAK2 more potently than JAK3 and TYK2, and in leukocyte assays inhibited JAK1 and JAK1/JAK3 more than JAK2/JAK2, so its selectivity is still unsettled.",
+   "Dr. Smith said upadacitinib may bind more JAK types, but whether that gives it an efficacy advantage is not known."
+  ],
+  "cite": "slide 76; T1103 573-581",
+  "notes": "Route conflict held on the site (OPEN_QUESTIONS Lecture 3 item 4). No reason given in the sources for the GI perforation caution. T references are the line numbers of the lecture transcripts as the site's walk_pc.js and reviews/OPEN_QUESTIONS.md write them (T1103 = the 11/03 lecture; T1030 = the 10/30 lecture); no T@ offsets exist for this deck. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 77,
+  "kind": "skip",
+  "title": "Section divider: Psoralen chromophores",
+  "lines": [],
+  "cite": "slide 77",
+  "notes": "Section title page with no content. Slides 77-80 were deferred from the 11/03 class to Dr. Smith's recorded Sun Exposure lecture; Sun 2-4 repeat PCol 77-79 (guide.js). Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 78,
+  "kind": "content",
+  "title": "Methoxsalen and PUVA",
+  "lines": [
+   "PUVA combines UVA light with a photosensitizing psoralen such as methoxsalen; with UV light of 320 to 340 nm the light changes the psoralen, which then intercalates into the DNA strand.",
+   "A cell with the drug in its DNA can no longer divide, so the treatment is antiproliferative; through incompletely understood mechanisms the phototoxic reactions also stimulate melanocytes and are immunosuppressive and anti-inflammatory.",
+   "The effects are a normalized number and arrangement of keratinocytes, reorganized cutaneous blood vessels, cytotoxicity to T cells and increased melanin pigmentation."
+  ],
+  "said": "In her recorded Sun Exposure lecture, which covered the psoralen slides, Dr. Smith said the increase in melanin pigmentation is used for uneven pigmentation, not for psoriasis (audio 01:47-02:10).",
+  "cite": "slide 78; Sun 3; audio 00:29-01:20",
+  "notes": "Slide prints 'ketatinocytes' (typo for keratinocytes). Checked: said reworded (dropped the sentence about where the slide was taught); content unchanged."
+ },
+ {
+  "deck": "pc",
+  "page": 79,
+  "kind": "content",
+  "title": "Psoralen side effects",
+  "lines": [
+   "Psoralens are photosensitizers by design, and their skin side effects are pruritus, erythema and blistering, hyperpigmentation, increased skin aging and an increased risk of skin cancer.",
+   "Nausea also occurs.",
+   "Cataracts, a clouding of the lens of the eye, are a side effect outside the skin."
+  ],
+  "said": "Dr. Smith pointed out cataracts as a side effect outside the skin in her recorded Sun Exposure lecture (Sun 4; audio 00:02:02-00:02:25).",
+  "cite": "slide 79; Sun 4; audio 00:02:02-00:02:25",
+  "notes": "No reason given in the sources for each individual side effect; 'photosensitizers by design' is from walk_sun.js sun-5. Checked: no change"
+ },
+ {
+  "deck": "pc",
+  "page": 80,
+  "kind": "skip",
+  "title": "Closing page: Questions",
+  "lines": [],
+  "cite": "slide 80",
+  "notes": "Closing page; says the next lecture is on sunblocks and sunscreens. Checked: no change"
+ }
+]

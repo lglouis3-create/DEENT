@@ -1,0 +1,513 @@
+[
+ {
+  "deck": "lr",
+  "page": 1,
+  "kind": "skip",
+  "title": "Oral disorders title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name only. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives: Collect",
+  "lines": [
+   "The first Collect objective asks for the mechanism of tooth hypersensitivity (open dentin tubules) set against toothache (bacterial invasion), and for the mechanism of herpes simplex labialis.",
+   "The second asks the student to pick out, from a patient case, the risk factors or causes of dry mouth, recurrent aphthous stomatitis (canker sore) and herpes simplex labialis (cold sore).",
+   "The third asks for how each condition presents: where the lesion or pain is, what it looks like and what the patient feels."
+  ],
+  "cite": "slide 2",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives: Assess",
+  "lines": [
+   "The Assess objectives ask for the treatment goals of each of the four conditions: dry mouth, tooth hypersensitivity versus toothache, canker sore and cold sore.",
+   "They ask the student to reach the diagnosis from the patient's subjective and objective information, for example constant pain without a stimulus pointing to toothache rather than hypersensitivity.",
+   "They then ask whether the patient can self-treat or must be triaged to another professional, using each condition's exclusions to self-care."
+  ],
+  "said": "Dr. Lam said her exam form is whether the patient has an exclusion criterion, yes or no (T@51587 11/20), and that the theme of her questions is differential diagnosis, whether you can treat, and how (T@42865 11/20).",
+  "cite": "slide 3",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 4,
+  "kind": "content",
+  "title": "Objectives: Plan",
+  "lines": [
+   "The Plan objectives ask for non-drug measures for each condition, such as a soft brush and less acid for sensitive teeth or ice for a canker sore.",
+   "They ask the student to design the initial treatment regimen, for example the two-step toothpaste plan or docosanol 10% for a cold sore.",
+   "They also ask for each medication's brand and generic name, class, route, frequency, duration and adverse drug reactions."
+  ],
+  "cite": "slide 4",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 5,
+  "kind": "content",
+  "title": "Objectives: Implement, Follow up",
+  "lines": [
+   "The Implement objective asks for counseling points on purpose, administration and efficacy and safety monitoring, for example no eating or drinking for 30 minutes after an oral debriding agent.",
+   "The Follow up objective asks for a monitoring plan with time frames, such as referral when a canker sore has not healed in 14 days or sensitivity persists after 4-6 weeks of desensitizing toothpaste."
+  ],
+  "said": "For canker sores Dr. Lam said she will first ask whether the patient can be treated or needs a provider, then give a treatment option and ask for its key counseling points (T@68095 11/20).",
+  "cite": "slide 5; slide 18; slide 40",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 6,
+  "kind": "skip",
+  "title": "Tooth hypersensitivity section title",
+  "lines": [],
+  "cite": "slide 6",
+  "notes": "Section title page with a stock photo of a person holding the jaw. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 7,
+  "kind": "content",
+  "title": "Hypersensitivity: open dentin tubules",
+  "lines": [
+   "Tooth hypersensitivity begins with loss of enamel or recession of the gum, which leaves the dentin exposed.",
+   "Dentin is made of many tiny fluid-filled tubules that carry sensation to the dental pulp, and once exposed these tubules are open to both the mouth and the pulp.",
+   "A stimulus such as heat, cold, pressure or acid then moves the fluid in the tubules, which stimulates the nerve in the pulp and causes pain.",
+   "The drawing on the right sets a normal tooth beside a sensitive one with exposed dentin at the neck and a receding, inflamed gum."
+  ],
+  "cite": "slide 7; slide 9",
+  "notes": "Fluid movement stimulating the pulp nerve is from the site's guide (handout row 'Cause of pain'). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 8,
+  "kind": "skip",
+  "title": "Collect section divider",
+  "lines": [],
+  "cite": "slide 8",
+  "notes": "Section divider (PPCP wheel, Collect: clinical presentation). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 9,
+  "kind": "content",
+  "title": "Hypersensitivity versus toothache",
+  "lines": [
+   "Hypersensitivity comes from exposed, open dentin tubules, and its pain is triggered by a stimulus (heat, cold, pressure, acid).",
+   "Its pain is quick, fleeting, sharp or stabbing on exposure and stops when the stimulus stops.",
+   "Toothache comes from bacterial invasion, and the inflammatory response to the invading bacteria stimulates free nerve endings in the pulp.",
+   "Toothache pain therefore remains even without a stimulus, continuous, dull and throbbing, and nothing over the counter treats it, so the patient goes to a dentist."
+  ],
+  "said": "Dr. Lam said that with toothache the pain remains whether or not the tooth is exposed to something (T@46304 11/20).",
+  "cite": "slide 9; T@46304 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 10,
+  "kind": "skip",
+  "title": "Assess section divider",
+  "lines": [],
+  "cite": "slide 10",
+  "notes": "Section divider (PPCP wheel, Assess: differentiate, treatment goals, candidate for self-care). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 11,
+  "kind": "content",
+  "title": "Exclusions to self-care",
+  "lines": [
+   "Each exclusion is a finding the pharmacist cannot treat: toothache, fever or swelling, trauma to the mouth with bleeding, swelling and soreness, loose teeth, bleeding gums, broken or knocked-out teeth, and mouth soreness from poor-fitting dentures.",
+   "Severe tooth pain triggered or worsened by hot, cold or chewing is also an exclusion, even though mild pain with the same triggers is treatable hypersensitivity.",
+   "Dr. Lam explained that severe pain with cold drinks usually means so much gum recession that the dentist needs to do a deep cleaning."
+  ],
+  "said": "Dr. Lam said that on the exam she will write 'very severe' when the patient should see a dentist, and that mild pain is something the pharmacist can treat (T@56064 11/20).",
+  "cite": "slide 11; T@55530 11/20; T@56064 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 12,
+  "kind": "content",
+  "title": "Hypersensitivity treatment goals",
+  "lines": [
+   "The first goal is to repair the damaged tooth surface with the appropriate toothpaste: standard fluoride first, then a desensitizing toothpaste.",
+   "The second goal is to minimize abrasion, since brushing too hard is one of the stimuli; both steps of the regimen use a soft-bristle brush."
+  ],
+  "cite": "slide 12; T@47856 11/20",
+  "notes": "Checked: line 2 'this is why a soft brush is part of every step' (inference) -> both steps use a soft-bristle brush (slide 15)"
+ },
+ {
+  "deck": "lr",
+  "page": 13,
+  "kind": "skip",
+  "title": "Plan section divider",
+  "lines": [],
+  "cite": "slide 13",
+  "notes": "Section divider (PPCP wheel, Plan: non-pharmacologic therapy, initial treatment regimen). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 14,
+  "kind": "content",
+  "title": "Hypersensitivity: non-drug measures",
+  "lines": [
+   "Predisposing factors such as acidic food and drinks (the lemonade pictured) are eliminated first.",
+   "Brushing is avoided for 30-60 minutes after acidic food or drinks, because brushing right after acidic food or drink irritates the tooth further.",
+   "A low-abrasion toothbrush with standard fluoride toothpaste removes hard brushing as a stimulus, and the fluoride helps the enamel surface.",
+   "Minimizing GERD symptoms matters because the refluxed acid erodes enamel, so controlling the reflux prevents further erosion."
+  ],
+  "cite": "slide 14; T@47988 11/20; T@47856 11/20; T@48473 11/20",
+  "notes": "Checked: removed unsupported reason 'acid softens the enamel'; reason now as the guide gives it (T@47988)"
+ },
+ {
+  "deck": "lr",
+  "page": 15,
+  "kind": "content",
+  "title": "Hypersensitivity: two-step regimen",
+  "lines": [
+   "The initial regimen is a soft-bristle brush with standard fluoride toothpaste for 7 days; only if that fails is a desensitizing toothpaste added with the soft brush.",
+   "Potassium nitrate 5%, sodium fluoride and stannous fluoride act by depolarizing the excited nerves in the tubules.",
+   "Arginine 8% acts by sealing the exposed dentin, which minimizes the flow of fluid in the tubules.",
+   "Potassium nitrate 5% is not for children under 12 years old, so a younger child needs a product without it."
+  ],
+  "said": "Dr. Lam said the guidelines put the soft brush with regular fluoride first and add the desensitizing toothpaste only if that has not worked after one week, even though people often skip to the paste (T@53915 11/20; T@54201 11/20). She gave no brand names, because brands carry different ingredients (T@49448 11/20).",
+  "cite": "slide 15; T@53915 11/20; T@49740 11/20",
+  "notes": "The handout prints 'arginine calcium' for arginine 8% (per the site's guide). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 16,
+  "kind": "skip",
+  "title": "Implement section divider",
+  "lines": [],
+  "cite": "slide 16",
+  "notes": "Section divider (PPCP wheel, Implement: counseling points). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 17,
+  "kind": "content",
+  "title": "Desensitizing toothpaste counseling",
+  "lines": [
+   "Desensitizing toothpaste needs continuous use: a single application gives no benefit.",
+   "The patient applies a 1-inch strip and brushes at least twice daily, and benefit takes 4-6 weeks to appear.",
+   "Use is long-term and continues until the sensitivity subsides or for as long as the dentist recommends."
+  ],
+  "said": "Dr. Lam said one-time use gives no benefit and the paste must be used continuously, 1 inch at least twice a day (T@50584 11/20).",
+  "cite": "slide 17; T@50584 11/20; T@50793 11/20",
+  "notes": "The 4-6 weeks to benefit is from the handout p. 5 and T@50793 11/20, as the site's guide gives it; the slide prints no time. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 18,
+  "kind": "content",
+  "title": "Hypersensitivity follow up",
+  "lines": [
+   "The patient is referred to a dentist if the pain persists or worsens, or if new symptoms develop, after 4-6 weeks of treatment.",
+   "The 4-6 weeks is the time a desensitizing toothpaste needs to show its benefit, so the dentist is the next step when the paste has had that time and the pain remains."
+  ],
+  "said": "Dr. Lam added that everyone should see the dentist at least every 6 months (T@51086 11/20).",
+  "cite": "slide 18; T@50793 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 19,
+  "kind": "skip",
+  "title": "Hypersensitivity algorithm (blank)",
+  "lines": [],
+  "cite": "slide 19",
+  "notes": "The picture shows only the linked title 'Algorithm for Tooth Hypersensitivity' and a cut-off citation line; the algorithm itself is not on the page. No content to explain. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 20,
+  "kind": "content",
+  "title": "Case 1: throbbing tooth pain",
+  "lines": [
+   "A 56-year-old has throbbing tooth pain in the back of the mouth for two days, and nothing makes it worse or better.",
+   "Pain that is constant and does not depend on a stimulus is toothache from bacterial invasion, not hypersensitivity.",
+   "His GERD, controlled with Nexium OTC, and his once-daily brushing with a regular toothbrush do not change the plan, because toothache is an exclusion to self-care."
+  ],
+  "cite": "slide 20; T@53054 11/20",
+  "notes": "Checked: 'back tooth' -> 'back of the mouth' (slide wording); 'distractors' sentence reworded to the case facts"
+ },
+ {
+  "deck": "lr",
+  "page": 21,
+  "kind": "content",
+  "title": "Case 1 answer: dental referral",
+  "lines": [
+   "The key is (D), recommend a dental referral: toothache is an exclusion to self-care and nothing over the counter helps it.",
+   "Counseling on GERD, a soft brush with standard fluoride and potassium nitrate 5% toothpaste all treat hypersensitivity or its causes, and none of them treats a bacterial toothache."
+  ],
+  "cite": "slide 21; T@53054 11/20; T@46667 11/20",
+  "notes": "Poll screen shows 0% for every option (placeholder display, no class result). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 22,
+  "kind": "content",
+  "title": "Case 2: short, sharp pain",
+  "lines": [
+   "A 26-year-old woman has short, sharp, mild pain with hot or cold drinks for two days, which is pain on exposure and therefore hypersensitivity.",
+   "Her predisposing factor is acid: lemonade daily with lunch and orange juice with breakfast.",
+   "She brushes twice daily with a regular brush and fluoride toothpaste, and her dentist found no concerns one month ago, so nothing in the case is an exclusion."
+  ],
+  "cite": "slide 22; T@53915 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 23,
+  "kind": "content",
+  "title": "Case 2 answer: less acid, soft brush",
+  "lines": [
+   "The keyed initial interventions are drinking less acidic beverages and switching to a soft-bristle toothbrush with standardized fluoride toothpaste.",
+   "Potassium nitrate toothpaste is not yet appropriate, because the guideline adds a desensitizing toothpaste only after a week of the soft brush and standard fluoride.",
+   "Acid-suppressing therapy does not fit because she has no GERD, and contacting the dentist does not fit because mild pain on exposure with a recent normal visit is treatable."
+  ],
+  "cite": "slide 23; T@53915 11/20",
+  "notes": "Key (drink less acid; soft brush with standard fluoride) is the handout key as recorded in the site's guide and item LOR-006. Poll screen shows 0% for every option (placeholder display). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 24,
+  "kind": "skip",
+  "title": "Canker sore section title",
+  "lines": [],
+  "cite": "slide 24",
+  "notes": "Section title page: recurrent aphthous stomatitis (RAS). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 25,
+  "kind": "skip",
+  "title": "Collect section divider",
+  "lines": [],
+  "cite": "slide 25",
+  "notes": "Section divider (PPCP wheel, Collect: risk factors, clinical presentation). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 26,
+  "kind": "content",
+  "title": "Canker sore: precipitating factors",
+  "lines": [
+   "The exact cause of a canker sore is unknown; what is known are the triggers that set one off.",
+   "The precipitating factors are local trauma, systemic or immunologic conditions, nutritional conditions (iron, B vitamins, folic acid), medications, and others such as stress, hormones and food.",
+   "This separates the canker sore from the cold sore, which has a known cause, HSV-1."
+  ],
+  "said": "Dr. Lam said the exact cause of canker sores is not known, but there are triggers that cause them (T@57025 11/20).",
+  "cite": "slide 26; T@57025 11/20",
+  "notes": "The examples under each box (iron, B vitamins, folic acid; stress, hormones, food) come from the handout via the site's guide; the boxes on the slide are empty. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 27,
+  "kind": "content",
+  "title": "Canker sore presentation",
+  "lines": [
+   "A canker sore sits inside the mouth, on the non-keratinized mucosa of the movable mouth: tongue, floor of the mouth, soft palate and the inside of the lips and cheeks.",
+   "It looks like a round or oval, flat or crater-like ulcer, gray or grayish yellow with a red halo, as in the two ulcers on the inner lower lip pictured.",
+   "Some patients feel a pricking or burning prodrome 2-48 hours before the sore appears, pain rises with eating and drinking, and the sore heals in 7-14 days."
+  ],
+  "said": "Dr. Lam said the two sores are told apart first by location, canker sores inside the mouth and cold sores outside or around the lips, then by look, grayish and round or oval against red fluid-filled vesicles (T@73857 11/20).",
+  "cite": "slide 27; T@58747 11/20; T@73857 11/20",
+  "notes": "Location, look and symptom details are from the handout as the site's guide gives them; the slide lists only the headings. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 28,
+  "kind": "skip",
+  "title": "Assess section divider",
+  "lines": [],
+  "cite": "slide 28",
+  "notes": "Section divider (PPCP wheel, Assess: treatment goals, candidate for self-care). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 29,
+  "kind": "content",
+  "title": "Canker sore: exclusions",
+  "lines": [
+   "A canker sore normally heals by itself in 7-14 days, so a lesion present 14 days or more needs a provider.",
+   "Lesions associated with an underlying disease, frequently recurring lesions and symptoms of systemic illness (fever, rash, swelling) also exclude self-care.",
+   "Failure of prior appropriate self-care treatment is the last exclusion."
+  ],
+  "cite": "slide 29; slide 40; T@59576 11/20",
+  "notes": "The slide prints the duration as '> 14 days' with the > underlined (greater than or equal); the site's guide writes 'more than 14 days'. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 30,
+  "kind": "content",
+  "title": "Canker sore treatment goals",
+  "lines": [
+   "Because a canker sore resolves on its own, the main goal of treatment is pain relief.",
+   "The second goal is to prevent complications such as secondary infection.",
+   "Topical anesthetics and systemic analgesics are listed for pain relief only, oral rinses for preventing complications only, and debriding agents and protectants for both goals."
+  ],
+  "said": "Dr. Lam said that because it is a self-resolving condition, the treatment goal is really pain relief (T@59295 11/20).",
+  "cite": "slide 30; slide 33; T@59295 11/20",
+  "notes": "Checked: line 3 said each class answers one goal while listing rinses as also relieving pain; rewritten to slide 33's grouping"
+ },
+ {
+  "deck": "lr",
+  "page": 31,
+  "kind": "skip",
+  "title": "Plan section divider",
+  "lines": [],
+  "cite": "slide 31",
+  "notes": "Section divider (PPCP wheel, Plan: non-pharmacologic therapy, initial treatment regimen). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 32,
+  "kind": "content",
+  "title": "Canker sore: non-drug care",
+  "lines": [
+   "Spicy, acidic and sharp-textured foods are avoided until the sore heals, because they irritate the lesion.",
+   "Ice on the lesion reduces the swelling: 10 minutes at a time and no more than 20 minutes in each hour.",
+   "Heat is avoided; in class Dr. Lam said the lesion is caused by an infection and heat lets bacteria grow and spread, although she had earlier said the exact cause is unknown.",
+   "Recurrence is deterred by correcting a nutritional deficiency, with foods high in the deficient nutrient or with supplements."
+  ],
+  "cite": "slide 32; T@61060 11/20; T@61192 11/20; T@61300 11/20; T@57049 11/20",
+  "notes": "Conflict within the lecture: reason for avoiding heat (infection, T@61300) versus unknown cause (T@57049), as recorded in the site's guide. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 33,
+  "kind": "content",
+  "title": "Canker sore: drug classes by goal",
+  "lines": [
+   "To relieve pain the options are topical oral anesthetics, oral debriding or cleansing agents, topical oral protectants and systemic analgesics.",
+   "To prevent complications the options are oral debriding or cleansing agents, topical oral protectants and oral rinses.",
+   "Debriding agents and protectants appear under both goals, because cleansing and coating the sore ease pain and also guard against infection and irritation.",
+   "No product is first line: the guidelines name no order, and the choice is made to suit the patient."
+  ],
+  "said": "Dr. Lam said she will not ask which product to use first, second or third (T@68362 11/20).",
+  "cite": "slide 33; T@66752 11/20; T@68362 11/20",
+  "notes": "Faint text at the right of the picture ('Topical anesthetics +/- Debriding/cleaning agent, oral rinses, and topical protectants') is barely visible and is not explained. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 34,
+  "kind": "content",
+  "title": "Topical oral anesthetics",
+  "lines": [
+   "Topical anesthetics give temporary pain relief, applied up to 4 times a day.",
+   "The slide lists benzocaine 10-20% and benzyl alcohol 0.05-0.1%; the handout gives benzocaine as 5-20%.",
+   "These anesthetics are not combined with menthol, phenol or camphor, because the combination irritates the tissue and can damage it."
+  ],
+  "said": "Dr. Lam said an anesthetic should not be used with menthol, camphor or phenol, because the two together can be irritating and cause tissue damage (T@62374 11/20).",
+  "cite": "slide 34; T@62374 11/20",
+  "notes": "Benzocaine strength: slide 10-20%, handout 5-20%; Dr. Lam gave no number aloud (q41 header). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 35,
+  "kind": "content",
+  "title": "Oral debriding agents",
+  "lines": [
+   "Debriding agents cleanse the sore, which prevents infection and eases pain.",
+   "Carbamide peroxide 10-15% is applied directly to the sore for 1 minute and spat out, or a few drops are put on the tongue, mixed with saliva and swished for 1 minute.",
+   "Hydrogen peroxide 1.5% is applied directly for 1 minute and spat out, and hydrogen peroxide 3% is swished for one minute; the handout says the 3% is mixed with an equal amount of water."
+  ],
+  "cite": "slide 35; T@63026 11/20",
+  "notes": "Slide 35 prints 3% swished for one minute with no dilution; the handout says mixed with equal water. Carbamide peroxide direct application is 1 minute on the slide and handout and 1 or 2 minutes aloud (q41 header; no T@ given there). Dr. Lam was unsure aloud of the peroxide strengths. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 36,
+  "kind": "content",
+  "title": "Debriding agent counseling",
+  "lines": [
+   "The agent is used after meals, 3-4 times a day, because food carries bacteria and the sore has to be kept clean.",
+   "The patient does not eat or drink for at least 30 minutes after application, so the agent has time to cleanse.",
+   "Use is limited to 7 days, because over-cleansing lets opportunistic infection in; prolonged use causes tooth sensitivity, soft tissue irritation and black hairy tongue.",
+   "A patient who already has tooth hypersensitivity uses the applicator and not the rinse."
+  ],
+  "said": "Dr. Lam said the 7-day limit exists because over-cleansing lets opportunistic infection in, with black hairy tongue as a classic complaint (T@64467 11/20).",
+  "cite": "slide 36; T@68713 11/20; T@64420 11/20; T@64467 11/20; T@65178 11/20",
+  "notes": "The slide prints 'Back hairy tongue'; the site text and Dr. Lam say black hairy tongue. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 37,
+  "kind": "content",
+  "title": "Topical oral protectants",
+  "lines": [
+   "A protectant coats the sore so food and drink do not irritate or damage it, and it comes as a paste, patch or disc (the DenTek Canker Relief Patch is pictured).",
+   "It is used up to 3-4 times daily after meals and dissolves in 8-12 hours.",
+   "The patient avoids drinking for up to 30 minutes afterwards, so the patch has time to adhere.",
+   "The slide prints a disc placement time of 10-20 seconds, while the handout and the recording say 10-20 minutes."
+  ],
+  "cite": "slide 37; T@65626 11/20; T@66023 11/20",
+  "notes": "Conflict: disc placement 10-20 seconds (slide) versus 10-20 minutes (handout and recording); only lowYield LOR-070 asks it. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 38,
+  "kind": "content",
+  "title": "Oral rinses",
+  "lines": [
+   "The rinse products are an antiseptic rinse (Listerine is pictured), a saline rinse and a baking soda paste.",
+   "The saline rinse is 1-3 teaspoons of salt in 4-8 ounces of warm water, and the baking soda paste is applied to the lesion for a few minutes.",
+   "Both are used up to 4 times a day, and Dr. Lam said they soothe the ulcer and speed healing."
+  ],
+  "cite": "slide 38; T@66406 11/20",
+  "notes": "The antiseptic rinse is listed with no reason or directions given in the sources. The baking soda directions and 'Up to 4x a day' are faded on the picture (animation) and are read from the site's guide. Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 39,
+  "kind": "content",
+  "title": "Systemic analgesics",
+  "lines": [
+   "NSAIDs or acetaminophen, taken by mouth, can be used for additional relief of pain.",
+   "Aspirin is not held in the mouth or against the lesion before swallowing, because it irritates the tissue and can cause a chemical burn."
+  ],
+  "said": "Dr. Lam said the only thing not recommended is holding aspirin to the lesion, because it is irritating and can cause chemical burns (T@69704 11/20).",
+  "cite": "slide 39; T@69704 11/20",
+  "notes": "Checked: 'can add pain relief to a topical product' (inference) -> slide wording 'additional relief of pain'"
+ },
+ {
+  "deck": "lr",
+  "page": 40,
+  "kind": "content",
+  "title": "Canker sore: referral to PCP",
+  "lines": [
+   "The patient is referred when symptoms do not abate after 7 days of an oral debriding or wound-cleansing agent, which matches the 7-day limit on those agents.",
+   "A lesion that does not heal in 14 days is referred, because a canker sore normally heals by itself in 7-14 days.",
+   "Symptoms that worsen during self-treatment, or signs of systemic infection such as fever, rash or swelling, also mean referral."
+  ],
+  "cite": "slide 40; T@69914 11/20",
+  "notes": "Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 41,
+  "kind": "skip",
+  "title": "Cold sore section title",
+  "lines": [],
+  "cite": "slide 41",
+  "notes": "Section title page: herpes simplex labialis (HSL). Checked: no change"
+ },
+ {
+  "deck": "lr",
+  "page": 42,
+  "kind": "skip",
+  "title": "Collect section divider",
+  "lines": [],
+  "cite": "slide 42",
+  "notes": "Section divider (PPCP wheel, Collect: pathophysiology, risk factors, clinical presentation). Checked: no change"
+ }
+]

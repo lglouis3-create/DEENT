@@ -1,0 +1,495 @@
+[
+ {
+  "deck": "oo",
+  "page": 35,
+  "kind": "content",
+  "title": "Carbonic anhydrase makes bicarbonate",
+  "lines": [
+   "Carbonic anhydrase (CA) is a zinc metalloenzyme in the ciliary body, the part of the eye where aqueous humor is made.",
+   "CA joins carbon dioxide and water into carbonic acid (H2CO3), which is unstable and splits into bicarbonate (HCO3-) and a hydrogen ion.",
+   "Bicarbonate promotes osmotic movement of water into the posterior chamber, and that water adds to the aqueous humor.",
+   "Blocking CA therefore lowers aqueous humor production, which is how the carbonic anhydrase inhibitors (CAIs) on slides 36-38 lower eye pressure."
+  ],
+  "said": "Dr. Sikazwe said bicarbonate promotes or facilitates osmotic water movement (T@9136 11/19).",
+  "cite": "slide 35; T@8324, T@8566, T@8771, T@8890, T@9136 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 36,
+  "kind": "content",
+  "title": "Zolamides: four sulfonamide CAIs",
+  "lines": [
+   "Acetazolamide (Diamox), methazolamide (Neptazane), brinzolamide (Azopt) and dorzolamide HCl (Trusopt) are sulfonamides that competitively inhibit CA, which lowers intraocular fluid production.",
+   "All four carry a primary sulfonamide (SO2NH2), the group that binds the enzyme (slide 38).",
+   "Acetazolamide (ClogP -0.3) and methazolamide (ClogP 0.13) are the first generation: polar and hydrophilic, so they are given by mouth in high doses and reach the eye only after passing through the whole body, with high systemic side effects.",
+   "Brinzolamide (ClogP 7) and dorzolamide (ClogP 2) are the second generation: lipophilic, so they are instilled directly in the eye in very small doses, with decreased systemic side effects.",
+   "The second-generation drugs are the ones mostly used now."
+  ],
+  "said": "Dr. Sikazwe said the sulfonamide group is not there just for decoration (T@12023 11/19) and that what students mostly encounter now is the second generation (T@11339 11/19).",
+  "cite": "slide 36; T@10509, T@10702, T@11004, T@11339, T@11927, T@12023 11/19",
+  "notes": "Brinzolamide ClogP 7 is as printed on the slide; the guide also marks it 'as printed'. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 37,
+  "kind": "content",
+  "title": "CAI metabolism: N-deethylation",
+  "lines": [
+   "Brinzolamide and dorzolamide each carry an ethylamino group (a nitrogen bearing an ethyl group) on the ring system.",
+   "Cytochrome P450 enzymes remove that ethyl group (N-deethylation), which leaves a primary amine at that position.",
+   "The sulfonamide, the ring sulfone and the rest of each molecule are unchanged in the metabolites, and the N-deethylated metabolites are active.",
+   "The active metabolites probably add to the activity of the parent drugs."
+  ],
+  "said": "Dr. Sikazwe said the N-deethylated metabolites are active and that he could ask a small question asking students to work out the N-deethylation product (T@12694, T@12940 11/19).",
+  "cite": "slide 37; T@12336, T@12694, T@12940 11/19",
+  "notes": "Checked: line 3 no longer gives the unchanged groups as the reason the metabolites are active (no source states that link)."
+ },
+ {
+  "deck": "oo",
+  "page": 38,
+  "kind": "content",
+  "title": "CAI binding: SO2NH2 at zinc",
+  "lines": [
+   "The CAIs dock in the active site of carbonic anhydrase, where a zinc ion (Zn2+) is held by three histidines (His94, His96, His119).",
+   "The sulfonamide (SO2NH2) sits beside the zinc and forms an ionic interaction with it, and it forms hydrogen bonds with threonine 199 (Thr199).",
+   "Dr. Sikazwe counted three hydrogen bonds and one ionic interaction with the zinc in panel B.",
+   "This is the chemical basis of drug action (CBDA) for the class: the sulfonamide holds the drug in the active site of carbonic anhydrase."
+  ],
+  "said": "Dr. Sikazwe said the zinc is important for binding (T@14462 11/19) and told the class not to focus on panel A (T@13925 11/19).",
+  "cite": "slide 38; T@12023, T@13925, T@14362, T@14398, T@14462 11/19",
+  "notes": "Checked: said: 'crossed out panel A' replaced by the site's 'told the class not to focus on it' (T@13925); dropped the unsupported 'which is why every CAI carries it'."
+ },
+ {
+  "deck": "oo",
+  "page": 39,
+  "kind": "content",
+  "title": "Poll: which gradient CAIs slow",
+  "lines": [
+   "The poll asks which product's formation CAIs slow when they reduce aqueous humor movement: carbon dioxide, bicarbonate, proteins or oxygen.",
+   "The answer is bicarbonate: carbonic anhydrase, the enzyme the CAIs block, makes carbonic acid, which splits into bicarbonate and a hydrogen ion (slide 35).",
+   "Bicarbonate promotes osmotic movement of water into the posterior chamber, so with CA inhibited less bicarbonate forms, less aqueous humor is produced and eye pressure falls."
+  ],
+  "said": "Dr. Sikazwe showed the poll result and did not say the answer aloud.",
+  "cite": "slide 39; T@9652, T@12121, T@13439, T@13630 11/19",
+  "notes": "Answer kept: the site keys bicarbonate in q30_ooo_oph_b.js OC-003 (Polleve-2) and the guide gives it as the answer that fits his explanation; the slide marks no answer and he did not say it aloud. Checked: answer stated explicitly; line 2 no longer calls bicarbonate the enzyme's direct product (the enzyme makes carbonic acid)."
+ },
+ {
+  "deck": "oo",
+  "page": 40,
+  "kind": "content",
+  "title": "Direct-acting cholinergics",
+  "lines": [
+   "Direct-acting cholinergics raise aqueous humor outflow by activating the same muscarinic receptors as acetylcholine (ACh), which they resemble in structure.",
+   "ACh itself is not used: it is an ester that hydrolyzes immediately, its charge slows its movement to the site of action, and it acts at other sites with many adverse effects.",
+   "Carbachol (IsoptoCarbachol) is a carbamate, with NH2 on the carbonyl where ACh has CH3; it also has weak indirect effects.",
+   "Pilocarpine (IsoptoCarpine) is an ester, with the ester inside a ring, and it carries an N-methyl imidazole.",
+   "The SAR block lists an acyloxy group for H-bonding to nicotinic and muscarinic receptors, an ionizable amine, N-methyl groups and a 2-carbon spacer between O and N."
+  ],
+  "said": "Dr. Sikazwe removed the slide's SAR block on 11/19 and said not to expect a question on that SAR (T@17299 11/19); the rest of the slide is on his reading list.",
+  "cite": "slide 40; T@15226, T@15294, T@15418, T@15720, T@15865, T@15914, T@16175, T@16309, T@16464, T@17299, T@17565 11/19",
+  "notes": "Only the acyloxy line of the SAR block gives a reason (H-bonding); no reason given in the sources for the other three features. Checked: said no longer opens 'Not on Exam 3' for the whole slide (only the SAR block was removed); T@17299 added to cite."
+ },
+ {
+  "deck": "oo",
+  "page": 41,
+  "kind": "content",
+  "title": "Indirect-acting cholinergics",
+  "lines": [
+   "Indirect-acting cholinergics also raise fluid outflow, but they do not activate the receptor themselves.",
+   "They inhibit acetylcholinesterase (AChE), the enzyme that inactivates ACh by splitting it into acetic acid and choline.",
+   "With AChE blocked, ACh is not broken down, so ACh levels rise and more ACh activates the receptors.",
+   "Direct drugs take the place of ACh at the receptor, while indirect drugs raise the amount of ACh already present."
+  ],
+  "said": null,
+  "cite": "slide 41; T@18492, T@18603 11/19",
+  "notes": "Checked: said removed: the 'long activity' remark (T@19056) belongs to the irreversible inhibitor on slide 42, where it is cited."
+ },
+ {
+  "deck": "oo",
+  "page": 42,
+  "kind": "content",
+  "title": "Organophosphates and AChE inhibition",
+  "lines": [
+   "Echothiophate iodide (Phospholine Iodide) is an organophosphate and an irreversible AChE inhibitor.",
+   "The hydroxyl of serine in the AChE active site reacts with the phosphoryl group, leaving the enzyme carrying a diethyl phosphate, which makes it inactive.",
+   "In aging, water removes one ethyl group as ethanol and leaves a hydroxyl on the phosphorus; the covalent bond is then permanent and the enzyme is irreversibly inactive.",
+   "The functional group sets the extent of inhibition: phosphoryl > carbamate > ester; in lecture Dr. Sikazwe gave the same order as duration (phosphoryl longest, carbamate intermediate, amide mild, ester shortest).",
+   "The antidote for organophosphate toxicity, 2-PAM, works only before aging."
+  ],
+  "said": "Dr. Sikazwe said the advantage of an irreversible inhibitor is long activity (T@19056 11/19) and that echothiophate is the only drug they have that works in this irreversible fashion (T@20145 11/19).",
+  "cite": "slide 42; T@19056, T@19417, T@19719, T@19980, T@20145, T@20351, T@20492, T@21287, T@21483, T@21686, T@22103, T@22293 11/19",
+  "notes": "The transcript says 'serum' for the active-site amino acid; the site reads it as serine. The slide ranks 'extent'; the lecture speaks of duration and adds the amide, which the slide does not print. Checked: 'he' named as Dr. Sikazwe; long-activity remark moved here from page 41."
+ },
+ {
+  "deck": "oo",
+  "page": 43,
+  "kind": "content",
+  "title": "Question 2: intermediate AChE inhibition",
+  "lines": [
+   "The question asks which functional group gives an intermediate duration of AChE inhibition among a phosphoryl (Z), an amide (B), an ester (V) and a carbamate (H).",
+   "The ranking on slide 42 places the phosphoryl group longest and irreversible, the carbamate intermediate, the amide mild and the ester shortest.",
+   "The carbamate (H) is therefore the answer; it has an oxygen on one side of the carbonyl and a nitrogen on the other."
+  ],
+  "said": "On 11/19 Dr. Sikazwe gave the carbamate as the answer; he said 'carbonate' for it (T@22293 11/19).",
+  "cite": "slide 43; T@21287, T@21483, T@21686, T@22103, T@22293 11/19",
+  "notes": "Slide 42 ranks extent of inhibition, not duration; the duration reading comes from the lecture as stated in the site text. Checked: said: removed 'circled it on the slide' (not in the site text; the outlines on the picture are not his answer); T@22293 attached."
+ },
+ {
+  "deck": "oo",
+  "page": 44,
+  "kind": "content",
+  "title": "Prostaglandin FP agonists",
+  "lines": [
+   "The prostaglandin analogs raise aqueous humor outflow by activating the FP receptor, the receptor for prostaglandin F.",
+   "The natural parent, PGF2-alpha, is too unstable, so analogs were made; all of them have a log P above 3, which makes them highly lipophilic and potent.",
+   "Latanoprost (Xalatan), travoprost (Travatan Z) and tafluprost (Zioptan) are isopropyl esters, and latanoprostene bunod (Vyzulta) is an ester with a nitrooxy butyl group; all are prodrugs.",
+   "Bimatoprost (Lumigan) ends in an N-ethyl amide instead, and amides are active as given.",
+   "The far chain ends in a phenyl ring (latanoprost, bimatoprost, latanoprostene bunod) or a phenoxy group (travoprost, tafluprost)."
+  ],
+  "said": "Dr. Sikazwe told the class to note down that most analogs are esters and prodrugs (T@23780 11/19) and called them quite potent molecules (T@24176 11/19).",
+  "cite": "slide 44; T@22800, T@23149, T@23166, T@23780, T@23803, T@24050, T@24176, T@24186 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 45,
+  "kind": "content",
+  "title": "Latanoprost prodrug activation",
+  "lines": [
+   "Latanoprost is a prodrug: its isopropyl ester is inactive until an esterase (carboxylesterase) hydrolyzes it.",
+   "Hydrolysis turns the ester into a carboxylic acid, latanoprost acid, which is the active drug at the FP receptor; the rest of the molecule is unchanged.",
+   "The conjunctiva has enzymes that can activate a prodrug, which is why some eye drugs are given as prodrugs.",
+   "Bimatoprost needs no activation step, because its amide is active as it is."
+  ],
+  "cite": "slide 45; T@24379, T@24505 11/19; T@44299 11/18",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 46,
+  "kind": "content",
+  "title": "Prostaglandin SAR",
+  "lines": [
+   "Four places on PGF2-alpha can change: the acid end (1), the far chain (2), the bond next to the ring (3) and the C-15 hydroxyl (4).",
+   "At the acid end, acids (-COOH) and amides (-CONH-) are active drugs and esters are prodrugs.",
+   "The far chain may carry alkyl or phenyl groups, and the bond at position 3 may be single or double.",
+   "C-15 carries an OH or halogens; a halogen there prevents oxidation of the 15-OH to a ketone and stabilizes the molecule, as in tafluprost with two fluorines."
+  ],
+  "said": "Dr. Sikazwe said that preventing the oxidation stabilizes the molecule (T@25877 11/19) and gave no preference between a single and a double bond at position 3.",
+  "cite": "slide 46; T@25416, T@25877 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 47,
+  "kind": "content",
+  "title": "Omidenepag isopropyl: EP2 agonist",
+  "lines": [
+   "Omidenepag isopropyl (OMDI) is a selective agonist of the EP2 receptor, the receptor for prostaglandin E2, and it raises fluid outflow.",
+   "It is no longer a prostaglandin structure but a pyridine sulfonamide; its sulfonamide nitrogen is substituted, so it is not the primary SO2NH2 of the CAIs and does not act on carbonic anhydrase.",
+   "It is an isopropyl ester prodrug (ClogP 3): carboxylesterase (CE) hydrolyzes the ester to the carboxylic acid omidenepag (OMD), the active metabolite.",
+   "Selectivity for the EP2 receptor minimizes off-target activity."
+  ],
+  "said": "Dr. Sikazwe noted that the FDA approved it in 2022 (T@26310 11/19).",
+  "cite": "slide 47; T@26310, T@26414, T@26608, T@26894, T@27017, T@27129 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 48,
+  "kind": "content",
+  "title": "Netarsudil: Rho kinase inhibitor",
+  "lines": [
+   "Netarsudil inhibits the Rho kinase (ROCK) enzymes, of which there are mostly two, and raises fluid outflow.",
+   "Its chemical class is the isoquinoline, and its ClogP is 5.",
+   "It is an ester prodrug: hydrolysis removes the dimethylbenzoate ester and leaves a CH2-OH on the benzene ring in netarsudil-M1, the active metabolite.",
+   "The amide, the primary amine and the isoquinoline stay unchanged in the metabolite."
+  ],
+  "said": "The slide labels the activating step 'DMEs?'; in lecture Dr. Sikazwe named carboxylesterase enzymes. He thought netarsudil is non-selective between the two kinases but said he could be wrong (T@27963 11/19).",
+  "cite": "slide 48; T@27560, T@27653, T@27680, T@27850 11/19",
+  "notes": "Slide arrow reads 'DMEs?'; the lecture names CE enzymes (site text). Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 49,
+  "kind": "content",
+  "title": "Dry eye disease: three approaches",
+  "lines": [
+   "Dry eye disease is multifactorial; Dr. Sikazwe listed its components as reduced tear production, increased tear evaporation and ocular surface inflammation.",
+   "The pharmacotherapy is calcineurin inhibition (cyclosporin) and integrin LFA-1 receptor inhibition (lifitegrast), and both lower T-cell activation.",
+   "Topical corticosteroids may be used to treat the inflammation, but only for the short term.",
+   "If these fail, artificial tears are the next option."
+  ],
+  "said": "Not on Exam 3: Dr. Sikazwe's emailed reading list for Exam 3 (11/20) ends at slide 48, and dry eye disease is slides 49-51. He said steroids cannot be used on a prolonged basis (T@29379 11/19).",
+  "cite": "slide 49; T@28220, T@29379, T@29524 11/19",
+  "notes": "Checked: line 2: removed 'the drugs target the inflammation' (site says the treatments target the components); now states the two approaches."
+ },
+ {
+  "deck": "oo",
+  "page": 50,
+  "kind": "content",
+  "title": "Cyclosporin (Restasis)",
+  "lines": [
+   "Cyclosporin (Restasis) is a cyclic peptide that inhibits calcineurin, which lowers T-cell activation.",
+   "The slide labels cyclosporin a cyclic peptide prodrug; in lecture Dr. Sikazwe did not call it a prodrug.",
+   "Its LogP of 4 means it can penetrate the eye.",
+   "It is not metabolized in the eye, which gives enhanced local activity.",
+   "Its systemic exposure is low, which gives minimal systemic side effects."
+  ],
+  "said": "Not on Exam 3: Dr. Sikazwe's emailed reading list for Exam 3 (11/20) ends at slide 48, and dry eye disease is slides 49-51. In lecture Dr. Sikazwe filled the two blanks: enhanced local activity and minimal systemic side effects (T@30502 11/19).",
+  "cite": "slide 50; T@30435, T@30502 11/19",
+  "notes": "The slide labels cyclosporin a 'prodrug' but shows no activation step; in lecture he did not call it a prodrug and said it is not metabolized in the eye. Checked: slide-vs-lecture 'prodrug' conflict now stated in lines, as the site text gives it."
+ },
+ {
+  "deck": "oo",
+  "page": 51,
+  "kind": "content",
+  "title": "Lifitegrast (Xiidra)",
+  "lines": [
+   "Lifitegrast (Xiidra) is a phenylalanine derivative; the phenylalanine part is circled on the drawing.",
+   "It blocks intercellular adhesion molecule-1 (ICAM-1) from binding integrin LFA-1, which lowers T-cell activation.",
+   "Its LogP of 4 makes it lipophilic, and its systemic exposure is minimal.",
+   "What reaches the circulation is eliminated mostly unchanged."
+  ],
+  "said": "Not on Exam 3: Dr. Sikazwe's emailed reading list for Exam 3 (11/20) ends at slide 48, and dry eye disease is slides 49-51. Dr. Sikazwe said whatever gets into the system gets out intact (T@31634 11/19).",
+  "cite": "slide 51; T@31164, T@31409, T@31634 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 52,
+  "kind": "content",
+  "title": "Allergic conjunctivitis: drug classes",
+  "lines": [
+   "Allergic conjunctivitis is eye irritation with itching, redness and tearing, and histamine is the problem.",
+   "The pharmacotherapy is five classes: antihistamines, decongestants (phenylephrine is asterisked), dual-acting agents (antihistamine plus mast cell stabilizer), mast cell stabilizers and glucocorticoids."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe told the class to end the reading at slide 51 and left allergic conjunctivitis (antihistamines, decongestants, mast cell stabilizers, dual-acting agents) to the antihistamine lecture (T@32303, T@33467 11/19).",
+  "cite": "slide 52",
+  "notes": "Checked: removed the sentence that only said which slides follow."
+ },
+ {
+  "deck": "oo",
+  "page": 53,
+  "kind": "content",
+  "title": "Ophthalmic H1-antihistamines",
+  "lines": [
+   "The ophthalmic H1-antihistamines come in two generations: pheniramine maleate (in Opcon-A) is first generation, and cetirizine (Zerviate) and levocabastine HCl (Livostin) are second generation.",
+   "Cetirizine has no mast cell stabilization, so it is not a dual-acting agent and is not the one suggested for prophylactic use."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe told the class to end the reading at slide 51 and left allergic conjunctivitis (antihistamines, decongestants, mast cell stabilizers, dual-acting agents) to the antihistamine lecture (T@32303, T@33467 11/19).",
+  "cite": "slide 53",
+  "notes": "Cetirizine counseling points come from the Diseases cards (Dr. Smith's eye lecture 11/17 and Dr. Lam's ophthalmic handout), not from Dr. Sikazwe. Checked: cetirizine line reworded to the Diseases card ('only blocks histamine receptors' was not the source's wording; site calls it an H1 inverse agonist); removed the sentence that only named where the class is covered."
+ },
+ {
+  "deck": "oo",
+  "page": 54,
+  "kind": "content",
+  "title": "Antihistamine structures",
+  "lines": [
+   "Each structure has a nitrogen drawn in red: the dimethylamino nitrogen at the end of the chain in pheniramine, a piperazine ring in cetirizine and a piperidine ring in levocabastine.",
+   "Cetirizine ends in a carboxylic acid (O-CH2-COOH), and levocabastine carries a COOH and a CN group.",
+   "The SAR of these antihistamines is not taught in this deck; it is deferred to the next lecture, on allergies."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe told the class to end the reading at slide 51 and left allergic conjunctivitis (antihistamines, decongestants, mast cell stabilizers, dual-acting agents) to the antihistamine lecture (T@32303, T@33467 11/19).",
+  "cite": "slide 54",
+  "notes": "No reason given in the sources for the role of the red basic nitrogen on this slide; SAR is deferred to the Allergies lecture. Checked: removed the link to slide 57's dual-acting groups (an inference no source makes) and 'basic' for the red nitrogens (no source)."
+ },
+ {
+  "deck": "oo",
+  "page": 55,
+  "kind": "content",
+  "title": "Imidazoline decongestants",
+  "lines": [
+   "Oxymetazoline (Afrin products), xylometazoline (Clear eyes products), tetrahydrometazoline (Visine products) and naphazoline (Otrivin products) are imidazoline decongestants.",
+   "Each has an aromatic ring joined by a CH2 to an imidazoline ring, and the slide gives their mechanism as alpha-1/alpha-2 agonists.",
+   "Dr. Smith described these adrenergic agonists as vasoconstrictors that reduce redness; less leaking from the capillaries reduces edema.",
+   "The SAR line points back to the aryl imidazoline rule, where a CH2 linker fits alpha-1 activity."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe told the class to end the reading at slide 51 and left allergic conjunctivitis (antihistamines, decongestants, mast cell stabilizers, dual-acting agents) to the antihistamine lecture (T@32303, T@33467 11/19).",
+  "cite": "slide 55",
+  "notes": "The slide says 'Refer to slide #33' for the SAR; in this deck slide 33 is the beta antagonists and the aryl imidazoline rule is on slide 32 (site guide). Brand pairings differ from the ophthalmic drug chart (chart: naphazoline = Clear Eyes, tetrahydrozoline = Visine). Names as the slide spells them. Vasoconstriction line is from Dr. Smith's eye slides 56-57 (Diseases card), no T@ given there. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 56,
+  "kind": "content",
+  "title": "Mast cell stabilizers",
+  "lines": [
+   "Mast cell stabilizers inhibit the release of histamine from mast cell granules.",
+   "Cromolyn sodium (Opticrom) and nedocromil sodium (Alocril) are chromones, sodium salts of fused ring systems carrying carboxylates.",
+   "Lodoxamide tromethamine (Alomide) has two oxamic acid groups on a benzene ring, and pemirolast potassium (Alamast) is a potassium salt with a tetrazole.",
+   "Because preventing degranulation takes time, a drug with mast cell stabilization can be started before the allergen season.",
+   "The SAR of the chromone and oxamic acid mast cell stabilizers is not clearly established."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe told the class to end the reading at slide 51 and left allergic conjunctivitis (antihistamines, decongestants, mast cell stabilizers, dual-acting agents) to the antihistamine lecture (T@32303, T@33467 11/19).",
+  "cite": "slide 56",
+  "notes": "The 'started before the season' line comes from the Diseases cards (Dr. Smith eye lecture 11/17; Dr. Lam ophthalmic lecture 11/20), not from Dr. Sikazwe. The slide puts '??' beside the lodoxamide and pemirolast box without explanation. Checked: last line trimmed to what the slide states."
+ },
+ {
+  "deck": "oo",
+  "page": 57,
+  "kind": "content",
+  "title": "Dual-acting agents",
+  "lines": [
+   "Dual-acting agents combine antihistamine action with mast cell stabilization: azelastine (Astelin), ketotifen fumarate (Zaditor), epinastine (Elestat), olopatadine (Patanol), bepotastine (Bepreve) and alcaftadine (Lastacaft).",
+   "Their SAR is not clearly stated, but they are multi-cyclic agents with ionizable groups, a nitrogen and a COOH.",
+   "Every drug drawn has a nitrogen, while only olopatadine and bepotastine show a COOH, so the N and COOH describe the class as a set.",
+   "Because they stabilize mast cells, they can be used before the season starts."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe told the class to end the reading at slide 51 and left allergic conjunctivitis (antihistamines, decongestants, mast cell stabilizers, dual-acting agents) to the antihistamine lecture (T@32303, T@33467 11/19).",
+  "cite": "slide 57",
+  "notes": "The slide spells olopatadine 'Olopatidine'. Alcaftadine shows an aldehyde, not a COOH. The before-season line is from the Diseases cards (Dr. Lam ophthalmic slides 35, 37, 11/20). Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 58,
+  "kind": "content",
+  "title": "Glucocorticoid MoA and steroid numbering",
+  "lines": [
+   "Glucocorticoids activate the glucocorticoid receptor (GR) complex to produce proteins that in turn suppress pro-inflammatory proteins.",
+   "The steroid template has 27 carbons in four rings lettered A to D: methyl 19 sits on C10, methyl 18 on C13, and the side chain on C17 is numbered 20 to 27.",
+   "Stereochemistry is drawn with a hashed bond for alpha and a wedge for beta at the A/B ring junction.",
+   "This numbering and the alpha/beta convention are what the SAR on slide 60 uses (11-beta-OH, 6-alpha or 9-alpha halogen)."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe said the class is not focusing on steroids on this exam and to ignore the steroid slides (T@33729 11/19).",
+  "cite": "slide 58; T@33729 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 59,
+  "kind": "content",
+  "title": "Glucocorticoids: what to know",
+  "lines": [
+   "The slide lists three things to know for glucocorticoids: steroid C-atom numbering, stereochemistry and the anti-inflammatory SAR.",
+   "The drawing is the unnumbered steroid skeleton that question 1 on slide 63 asks students to number."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe said the class is not focusing on steroids on this exam and to ignore the steroid slides (T@33729 11/19).",
+  "cite": "slide 59; T@33729 11/19",
+  "notes": "Title reads 'Glucocorticoids - 3' although it sits before slide 60 ('Glucocorticoids - 2'); the slide's own numbering, not an error in the page order. Checked: removed the sentence that only said which slides show the numbering and SAR."
+ },
+ {
+  "deck": "oo",
+  "page": 60,
+  "kind": "content",
+  "title": "Glucocorticoid SAR",
+  "lines": [
+   "Hydrocortisone, dexamethasone, fluorometholone, prednisolone, loteprednol and rimexolone are the ophthalmic glucocorticoids shown.",
+   "Anti-inflammatory activity rises with an alkene at C1-C2, a 6-alpha or 9-alpha halogen (X) and an 11-beta-OH.",
+   "All six carry the 11-OH; hydrocortisone has one double bond in ring A while the other five have two, and dexamethasone and fluorometholone carry fluorine at C9.",
+   "Loteprednol has the C1-C2 alkene and 11-beta-OH but no ring halogen; its chlorine is on the side chain at C17."
+  ],
+  "said": "Not on Exam 3: on 11/19 Dr. Sikazwe said the class is not focusing on steroids on this exam and to ignore the steroid slides (T@33729 11/19).",
+  "cite": "slide 60; T@33729 11/19",
+  "notes": "No reason given in the sources for why each SAR feature raises anti-inflammatory activity. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 61,
+  "kind": "content",
+  "title": "Summary of the deck",
+  "lines": [
+   "The deck covers otic and oral agents (cerumenolytics; toothpastes, mouth washes, foams and fillings), glaucoma drugs, dry eye drugs and allergic conjunctivitis drugs.",
+   "The glaucoma classes are adrenergics, CA inhibitors, cholinergics, PG agonists and the Rho kinase inhibitor.",
+   "Both dry eye drugs (cyclosporin and lifitegrast) are grouped as indirect T-cell inhibitors.",
+   "The allergic conjunctivitis classes are antihistamines, decongestants, dual-acting agents (antihistamines plus mast cell stabilizers) and glucocorticoids."
+  ],
+  "cite": "slide 61",
+  "notes": "Summary slide; kept as content because it groups the classes. Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 62,
+  "kind": "skip",
+  "title": "Self assessment",
+  "lines": [],
+  "cite": "slide 62",
+  "notes": "Section divider for the self-assessment questions (slides 63-68). Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 63,
+  "kind": "content",
+  "title": "Question 1: steroid numbering",
+  "lines": [
+   "The question shows the unnumbered steroid skeleton and asks for its carbons to be identified and numbered.",
+   "The answer is the numbering on slide 58: ring carbons 1-17, methyl 19 on C10, methyl 18 on C13 and the side chain 20-27, for 27 carbons."
+  ],
+  "said": "Not on Exam 3: Dr. Sikazwe said students can skip this question because steroids are not the focus (T@33995 11/19).",
+  "cite": "slide 63; T@33995 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 64,
+  "kind": "content",
+  "title": "Question 2: dual-acting SAR groups",
+  "lines": [
+   "The question asks for the three commonest SAR groups in the multi-cyclic dual-acting agents, with the first given as aromatic (Ar) groups.",
+   "The other two come from slide 57: the ionizable nitrogen and the COOH group.",
+   "Not every drug on slide 57 carries a COOH, so the groups describe the class as a whole."
+  ],
+  "said": "Not on Exam 3: Dr. Sikazwe said to skip question two because antihistamines are not covered yet (T@34124 11/19).",
+  "cite": "slide 64; T@34124 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 65,
+  "kind": "content",
+  "title": "Question 3: the CAI key group",
+  "lines": [
+   "The question asks which key functional group the chemical basis of drug action of the CAIs involves.",
+   "Carbonic anhydrase holds a zinc ion in its active site, so the answer is the group on the drug that binds there.",
+   "That group is the sulfonamide (SO2NH2), which forms an ionic interaction with the zinc and hydrogen bonds with Thr199; all four CAIs carry it.",
+   "The ring sulfone of brinzolamide and dorzolamide is a different group, with no nitrogen on the sulfur."
+  ],
+  "said": "Dr. Sikazwe kept this question and gave the answer, the sulfonamide, on 11/19 (T@34428 11/19).",
+  "cite": "slide 65; T@33995, T@34124, T@34428 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 66,
+  "kind": "content",
+  "title": "Question 4: the imidazoline",
+  "lines": [
+   "The drawn ring has five members, two nitrogens (one carrying a hydrogen) and two saturated carbons, which makes it an imidazoline and not the aromatic imidazole of pilocarpine.",
+   "The imidazoline is the chemical class of clonidine, apraclonidine and brimonidine, the alpha-2 agonists.",
+   "The answer is therefore imidazoline, present in the alpha-2 agonists."
+  ],
+  "said": "Dr. Sikazwe framed these questions as two steps, name the group and then the class that contains it, and answered alpha 2 (T@34809, T@34825, T@34892 11/19).",
+  "cite": "slide 66; T@34809, T@34825, T@34892 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 67,
+  "kind": "content",
+  "title": "Question 5: the prostaglandin",
+  "lines": [
+   "The drawing is a cyclopentane, a ring of five carbons, carrying two long chains, which is the prostaglandin shape of PGF2-alpha.",
+   "That structure is present in the prostaglandin receptor agonists, the FP agonists such as latanoprost and bimatoprost.",
+   "The ring holds only carbons, which separates it from the imidazoline of question 4, whose ring holds two nitrogens."
+  ],
+  "said": "Dr. Sikazwe answered prostaglandin receptor agonists (T@34924, T@34976 11/19).",
+  "cite": "slide 67; T@34924, T@34976 11/19",
+  "notes": "The deck has two slides headed Question 5 (pages 67 and 68). Checked: no change."
+ },
+ {
+  "deck": "oo",
+  "page": 68,
+  "kind": "content",
+  "title": "Question 5: irreversible AChE inhibition",
+  "lines": [
+   "The question asks which functional group in cholinergic drugs gives irreversible acetylcholinesterase inhibition, among a phosphoryl (Z), an amide (B), an ester (V) and a carbamate (H).",
+   "Only the phosphoryl group forms a covalent bond with the enzyme that ages by loss of an ethyl group and then cannot be reversed, as with echothiophate.",
+   "The answer is the phosphoryl (organophosphate) group, Z; the carbamate is the answer when a question asks for intermediate inhibition (slide 43)."
+  ],
+  "said": "Dr. Sikazwe kept self-assessment questions 3, 4 and 5 on 11/19 and set questions 1 and 2 aside.",
+  "cite": "slide 68; T@21287, T@21686, T@22293, T@35177 11/19",
+  "notes": "Checked: said reworded to the site's statement (q36 header; guide T@33995, T@34124)."
+ }
+]

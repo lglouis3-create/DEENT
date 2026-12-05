@@ -1,0 +1,774 @@
+[
+ {
+  "deck": "p8s",
+  "page": 1,
+  "kind": "skip",
+  "title": "Sun exposure title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Patel, school. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives 1 to 5",
+  "lines": [
+   "Objective 1 asks the student to run the self-care interview (SCHOLAR-MAC/QuEST and the Pharmacists' Patient Care Process) for a sun-related skin problem: allergies, skin disorders, current drugs, photosensitizers and exposure pattern.",
+   "Objective 2 asks the student to name the condition from signs, symptoms and history: sunburn by its timeline, a suspicious lesion by the ABCDE rule, and photoaging as distinct from chronologic aging.",
+   "Objective 3 asks whether the patient may self-treat; sunburn has its own exclusion list, and infants under 6 months and patients allergic to all sunscreen ingredients are excluded from sunscreen.",
+   "Objectives 4 and 5 ask for the treatment goals and the non-drug measures, such as cool water within 20 minutes of a burn and avoiding the sun from 10 am to 4 pm."
+  ],
+  "said": "Dr. Patel said her learning objectives are how she creates her questions (T@46619 11/12).",
+  "cite": "slide 3; T@46619 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 4,
+  "kind": "content",
+  "title": "Objectives 6 and 7",
+  "lines": [
+   "Objective 6 asks for the best treatment with its dosing frequency and maximum days of use, onset of relief, length of treatment, common and serious adverse effects, contraindications and interactions.",
+   "The numbers in this lecture that answer it are the 40 to 80 minute sunscreen reapplication interval, systemic analgesics for the first 1 to 2 days of a sunburn, and the 3-month limit for hydroquinone.",
+   "Objective 7 asks for follow-up advice, such as referral of a sunburn not healed in 7 days."
+  ],
+  "said": "When she gives a hint, Dr. Patel said, that is what she wants the class to know (T@1183 11/12).",
+  "cite": "slide 4; T@1183 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 5,
+  "kind": "skip",
+  "title": "Poll Everywhere",
+  "lines": [],
+  "cite": "slide 5",
+  "notes": "Poll Everywhere join page; the poll questions themselves are the case on slide 35. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 6,
+  "kind": "content",
+  "title": "UVA and UVB in the skin",
+  "lines": [
+   "Ultraviolet light that reaches the skin is of two kinds, UVA and UVB.",
+   "UVA penetrates deeper, into the dermis, while UVB stays in the epidermis.",
+   "A broad-spectrum product is one that covers both UVA and UVB."
+  ],
+  "said": "Dr. Patel left the detailed UVA against UVB comparison to Dr. Smith's and Dr. Sikazwe's slides (T@47346 11/12).",
+  "cite": "slide 6; T@47346 11/12",
+  "notes": "Checked: line 3 rewritten from a where-sentence to the fact."
+ },
+ {
+  "deck": "p8s",
+  "page": 7,
+  "kind": "content",
+  "title": "UVC, UVB and UVA",
+  "lines": [
+   "UV radiation is sorted by wavelength: UVC 100-280 nm, UVB 280-320 nm and UVA 320-400 nm.",
+   "UVC has the highest energy but is blocked by the ozone layer; it is used to kill bacteria and is called germicidal.",
+   "UVB is the region most responsible for sunburn and produces more DNA lesions; the atmosphere absorbs a large part of it and most sunscreens block it.",
+   "UVA is the largest contributor of UV to sunlight, nearly all of it passes the atmosphere, and it penetrates deeper, causing skin aging; broad-spectrum sunscreens block it.",
+   "Since SPF alone does not guarantee UVA protection, broad spectrum is the term that decides the product choice."
+  ],
+  "said": "Dr. Patel called the fact that UVA is blocked by broad-spectrum sunscreens the biggest key term on this slide (T@48262 11/12).",
+  "cite": "slide 7; T@48262 11/12",
+  "notes": "Checked: 'only broad-spectrum sunscreens' -> 'broad-spectrum sunscreens' (slide has no 'only')."
+ },
+ {
+  "deck": "p8s",
+  "page": 8,
+  "kind": "content",
+  "title": "Fitzpatrick skin types",
+  "lines": [
+   "The Fitzpatrick scale grades skin from type I, very fair, always burns and cannot tan, to type VI, dark brown, never burns and always tans.",
+   "The type predicts how easily the skin burns, so it is used to tailor sun-protection advice for each patient.",
+   "Types I and II have the worst outcomes from UV radiation."
+  ],
+  "cite": "slide 8; T@48974 11/12",
+  "notes": "Checked: dropped cross-reference to the slide 52 case."
+ },
+ {
+  "deck": "p8s",
+  "page": 9,
+  "kind": "content",
+  "title": "Highest-risk patients",
+  "lines": [
+   "Patients at highest risk of UV-induced problems have fair skin (Fitzpatrick I and II), light hair, freckles, or a history of blistering sunburns.",
+   "A previous UV-caused growth, a UV-induced skin disorder (skin cancer, DNA repair deficiency, photodermatitis, vitiligo), a family member with melanoma, or autoimmune disease also places the patient here.",
+   "Tanning beds add UV exposure beyond sunlight.",
+   "Photosensitizing or immunosuppressive drugs raise the risk as well; doxycycline is the most common photosensitizing antibiotic, so a patient taking it belongs in this group."
+  ],
+  "said": "Dr. Patel named doxycycline as the most common photosensitizing antibiotic (T@50043 11/12).",
+  "cite": "slide 9; T@50043 11/12",
+  "notes": "The slide prints 'Fitzpatrick 1, 11' for types I and II. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 10,
+  "kind": "content",
+  "title": "Drugs that raise sun sensitivity",
+  "lines": [
+   "Many drug classes increase sun sensitivity: antibiotics (including ciprofloxacin, doxycycline, levofloxacin and tetracycline), antifungals, antihistamines, cholesterol-lowering drugs, diuretics, NSAIDs, combined oral contraceptives, phenothiazines, psoralens, retinoids, sulfonamides and sulfonylureas.",
+   "Alpha-hydroxy acids in cosmetics are on the list as well.",
+   "Dr. Patel singled out the drugs already used for the course's skin conditions: doxycycline and the tetracyclines, ibuprofen, combined oral contraceptives, retinoids and sulfonylureas.",
+   "A patient taking any of them needs sunscreen and protective clothing every day."
+  ],
+  "said": "Dr. Patel told the class to highlight the drugs already discussed for the dermatologic conditions (T@50187 11/12).",
+  "cite": "slide 10; T@49890 11/12; T@50187 11/12",
+  "notes": "Checked: class names 'fluoroquinolones' and 'statins' are not in the sources; replaced with the slide's drugs and wording; removed the cross-deck remark; 'the ones the patient must be warned about' was an inference; now the list the guide gives for T@49890-50187."
+ },
+ {
+  "deck": "p8s",
+  "page": 11,
+  "kind": "content",
+  "title": "Drugs that may contribute",
+  "lines": [
+   "A second group of drugs may contribute to photosensitivity: anticonvulsants, antidepressants and antipsychotics, antihypertensives and diuretics, NSAIDs, oral contraceptives and retinoids.",
+   "For this group the effect is possible rather than definite.",
+   "Diuretics, NSAIDs, oral contraceptives and retinoids appear on this list and on the list of drugs associated with increased sun sensitivity."
+  ],
+  "said": "Dr. Patel said this list is not definite in terms of whether the drugs can or cannot cause it (T@50764 11/12).",
+  "cite": "slide 11; T@50764 11/12",
+  "notes": "Checked: rephrased slide-number reference."
+ },
+ {
+  "deck": "p8s",
+  "page": 12,
+  "kind": "content",
+  "title": "Sun safety measures",
+  "lines": [
+   "UV rays are strongest between 10 am and 4 pm, so time outdoors is limited in that window.",
+   "The UV index guides exposure, and a cloudy or overcast day is not protective; patients can check the index in a phone weather app.",
+   "Physical protection adds to sunscreen: sunglasses with UV protection and side panels, a wide-brimmed hat (4 inches), tight-weave or high-SPF clothing, shade, and no tanning beds."
+  ],
+  "said": "Dr. Patel said pharmacists can educate patients to check the UV index in their weather apps (T@51217 11/12).",
+  "cite": "slide 12; T@51217 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 13,
+  "kind": "content",
+  "title": "Who uses sunscreen",
+  "lines": [
+   "Everyone should wear sunscreen, because UV radiation causes premature skin aging and skin cancers, and skin cancers increase the risk of other cancers.",
+   "Patients who believe they do not burn or tan still need it, so Fitzpatrick type does not remove the recommendation.",
+   "Only two groups are excluded: infants under 6 months of age and patients allergic to all sunscreen ingredients.",
+   "An infant under 6 months is protected with clothing, hats and shade instead."
+  ],
+  "said": "Dr. Patel stressed everybody, even anybody who thinks they will not burn or tan (T@51459 11/12).",
+  "cite": "slide 13; T@51459 11/12; T@52014",
+  "notes": "Conflict: slide says allergy to ALL sunscreen ingredients; in class she said allergic to ANY of the ingredients (T@52014). Site key follows the slide. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 14,
+  "kind": "content",
+  "title": "Choosing a sunscreen",
+  "lines": [
+   "Product choice runs through four steps: spectrum coverage, active and inert ingredients, the patient's history and Fitzpatrick score, and the planned activity.",
+   "Spectrum comes first: the product must cover both UVA and UVB.",
+   "Ingredient choice covers chemical against physical and options such as non-comedogenic, fragrance-free or hypoallergenic products.",
+   "The planned activity changes the product, so swimming or heavy sweating calls for a water-resistant sunscreen."
+  ],
+  "said": "Dr. Patel said the biggest thing to pay attention to is broad spectrum (T@52237 11/12).",
+  "cite": "slide 14; T@52237 11/12",
+  "notes": "In class she said 'waterproof'; slides 36 and 55 use 'water resistant'. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 15,
+  "kind": "content",
+  "title": "SPF and the minimum",
+  "lines": [
+   "SPF indicates only UVB protection, so a product also has to be broad spectrum to cover UVA.",
+   "The advice is at least SPF 15, with SPF 30+ preferred.",
+   "Higher SPF blocks more UVB: SPF 15 blocks 93%, SPF 30 blocks 97%, SPF 50 blocks 98% and SPF 100 blocks 99%."
+  ],
+  "said": "Dr. Patel said that for exam purposes the answer is broad spectrum SPF 15 or higher (T@53466 11/12); for a patient, the higher the SPF the better (T@53533 11/12).",
+  "cite": "slide 15; T@52976 11/12; T@53466 11/12; T@53533 11/12",
+  "notes": "Checked: removed 'but the gain narrows' (interpretation)."
+ },
+ {
+  "deck": "p8s",
+  "page": 16,
+  "kind": "content",
+  "title": "Physical and chemical sunscreens",
+  "lines": [
+   "Physical sunscreens, zinc oxide and titanium dioxide, are opaque and reflect and scatter UV rays.",
+   "Chemical sunscreens, such as padimate O, the benzophenones (oxybenzone), octinoxate, octocrylene, avobenzone and ecamsule, absorb UV and so block its transmission to the epidermis.",
+   "Because chemical ingredients absorb the radiation, they can irritate the skin and even cause burning.",
+   "Combination products contain both kinds."
+  ],
+  "said": "Dr. Patel said chemical ingredients also tend to irritate the skin (T@53859 11/12).",
+  "cite": "slide 16; T@53859 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 17,
+  "kind": "content",
+  "title": "Sensitive and photosensitive patients",
+  "lines": [
+   "A patient with sensitive skin or earlier allergic reactions avoids PABA and uses a GRASE sunscreen, zinc oxide or titanium dioxide.",
+   "Physical ingredients reflect UV rather than absorb it, and chemical ingredients tend to irritate the skin.",
+   "A patient with a sun-induced disorder or on photosensitizing drugs reduces sun exposure as much as possible and uses a broad-spectrum product, such as avobenzone with padimate O or octocrylene, meradimate, titanium dioxide or benzophenones, for UVA and UVB protection.",
+   "Few products are free of chemical ingredients, and a product pairing a chemical ingredient with titanium dioxide is a combination."
+  ],
+  "said": "Dr. Patel asked the class to know the two most effective ingredients, zinc oxide and titanium dioxide (T@55166 11/12), and called the physical ingredients most preferred (T@55941 11/12).",
+  "cite": "slide 17; T@54711–54945 11/12; T@55166 11/12; T@55941 11/12",
+  "notes": "Checked: removed causal 'so they avoid the irritation' wording, kept the two stated facts; T@54711 cite copied as the site writes it (range)."
+ },
+ {
+  "deck": "p8s",
+  "page": 18,
+  "kind": "content",
+  "title": "GRASE status of ingredients",
+  "lines": [
+   "The FDA's proposed order classes only zinc oxide and titanium dioxide as GRASE, generally recognized as safe and effective.",
+   "PABA and trolamine salicylate are classed not GRASE because of safety concerns.",
+   "The other twelve monograph ingredients, including oxybenzone, avobenzone, octinoxate and octocrylene, need more data before they can be called GRASE.",
+   "The FDA also proposed that every sunscreen of SPF 15 or above meet broad-spectrum requirements, and that sunscreen-insect repellent combinations are not GRASE because their directions for use conflict."
+  ],
+  "said": "Dr. Patel said she wants the class to understand which two ingredients are most effective (T@55141 11/12).",
+  "cite": "slide 18; T@55141 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 19,
+  "kind": "content",
+  "title": "Sun-protection history",
+  "lines": [
+   "The interview asks about allergies, skin disorders, current drugs and CAM, exclusion from sunscreen, photosensitizing agents, earlier reactions to sunscreen, and exposure pattern.",
+   "Each answer leads to a product in the decision chart: an excluded patient uses other forms of protection, and a patient on a photosensitizer or with a sun-induced disorder gets broad-spectrum SPF 30+ (adults or children over 6 months).",
+   "A patient with an earlier reaction gets a broad-spectrum SPF 30+ product, an avobenzone product (SPF 15+) or a physical sunscreen.",
+   "When nothing excludes the patient, the default is a broad-spectrum sunscreen of SPF 15 or higher."
+  ],
+  "said": "Dr. Patel said the recommendation is a broad-spectrum sunscreen of SPF 15 or higher (T@55824 11/12).",
+  "cite": "slide 19; T@55824 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 20,
+  "kind": "content",
+  "title": "Absorption into the blood",
+  "lines": [
+   "FDA testing measured the blood levels reached by six chemical sunscreen ingredients: avobenzone, homosalate, octisalate, octocrylene, octinoxate and oxybenzone.",
+   "The FDA threshold of 0.5 ng/mL is the level that indicates a chemical could cause harm, and exposure above it triggers a request for long-term toxicity testing.",
+   "Every ingredient tested exceeded the threshold, and oxybenzone reached by far the highest level.",
+   "Some products still contain oxybenzone, so the pharmacist reads the ingredient list before recommending one."
+  ],
+  "said": "Dr. Patel said it is the pharmacist's job to educate and provide the best recommendation (T@57110 11/12).",
+  "cite": "slide 20; T@57110 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 21,
+  "kind": "content",
+  "title": "How to apply sunscreen",
+  "lines": [
+   "An adult applies about 1 ounce over all exposed skin, 15 minutes before UV exposure.",
+   "Sunscreen is reapplied after moisture or towel drying and every 40 to 80 minutes.",
+   "The biggest causes of sunburn in sunscreen users are not applying enough, not often enough and not evenly, so a patient who burned despite sunscreen is asked first how it was applied."
+  ],
+  "said": "Dr. Patel said to know how much to apply and how often to apply (T@66751 11/12).",
+  "cite": "slide 21; T@57379 11/12; T@66751 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 22,
+  "kind": "content",
+  "title": "Missed skin in a coverage study",
+  "lines": [
+   "Photographs from a coverage study mark in red the skin that sunscreen did not cover.",
+   "Uncovered skin was more common in males (21.94%) than in females (13.57%) (P=0.0045).",
+   "The back and the feet were the most common misses, which is why patients are told to apply evenly as well as often."
+  ],
+  "said": "Dr. Patel said the feet tend to be the most common missed area (T@58161 11/12).",
+  "cite": "slide 22; T@58161 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 23,
+  "kind": "content",
+  "title": "Sunscreen and vitamin D",
+  "lines": [
+   "Daily broad-spectrum sunscreen with high UVA protection does not compromise vitamin D status in healthy people.",
+   "Patients who skip sunscreen or avoid going outside for vitamin D can be told this.",
+   "Vitamin D screening and supplementation are recommended in photosensitivity disorders and other high-risk groups, the elderly and Fitzpatrick IV to VI."
+  ],
+  "said": "Dr. Patel said that in general sunscreen will not compromise vitamin D levels (T@58738 11/12).",
+  "cite": "slide 23; T@58738 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 24,
+  "kind": "content",
+  "title": "Sunburn",
+  "lines": [
+   "Sunburn is peripheral vasodilation in the epidermis from UV light with an inflammatory reaction that includes lymphocyte infiltrates.",
+   "Symptoms start about 4 hours after exposure, erythema peaks at around 24 hours, and the burn may last up to 5 days.",
+   "Because of this delay, a patient feels no pain during the activity and notices the burn after coming inside."
+  ],
+  "said": "Dr. Patel said patients come inside and then notice that they are burnt (T@59006 11/12).",
+  "cite": "slide 24; T@59006 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 25,
+  "kind": "content",
+  "title": "Skin cancer burden",
+  "lines": [
+   "Skin cancer is the most common cancer in the United States: nearly 5 million people are treated each year at a cost of more than $8 billion.",
+   "Melanoma, the deadliest form, causes about 76,000 new cases and 9,000 deaths a year.",
+   "Most skin cancers can be prevented, and a CDC poster states that a base tan is not a safe tan."
+  ],
+  "said": "Dr. Patel said this can all be prevented (T@59585 11/12).",
+  "cite": "slide 25; T@59450; T@59585 11/12",
+  "notes": "Slide says 'nearly 5 million'; in class she said 'over 5 million' (T@59450). No reason given in the sources for why a base tan is not safe. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 26,
+  "kind": "content",
+  "title": "Skin and eye changes",
+  "lines": [
+   "Sun exposure produces changes in the eye (cataract, pterygium) and in the skin (age spots, melasma, wrinkles).",
+   "Each change matches a protective measure: sunglasses protect the eyes, a hat protects the face, and shade and sunscreen protect the skin."
+  ],
+  "said": "Dr. Patel linked these changes to not wearing sunglasses and not protecting the face with a hat (T@59855 11/12).",
+  "cite": "slide 26; T@59855 11/12",
+  "notes": "Checked: 'lasting' not in sources."
+ },
+ {
+  "deck": "p8s",
+  "page": 27,
+  "kind": "content",
+  "title": "Long-term UV risks",
+  "lines": [
+   "Long-term UV exposure causes three skin cancers and premature skin aging.",
+   "Squamous cell and basal cell carcinoma occur commonly on sun-exposed face, head and neck, and basal cell also on the trunk.",
+   "Melanoma can occur anywhere and is found more often on skin with intermittent intense exposure, the torso and legs; it is the darkest of the three.",
+   "An irregular border separates a cancer from an ordinary mole.",
+   "Premature aging means wrinkling and hyperpigmentation (age spots, freckles, melasma)."
+  ],
+  "said": "Dr. Patel said melanoma, the worst case, is the darkest and often found on the body (T@60354 11/12).",
+  "cite": "slide 27; T@60223 11/12; T@60354 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 28,
+  "kind": "content",
+  "title": "ABCDE rule",
+  "lines": [
+   "The ABCDE rule identifies a mole that may be skin cancer: Asymmetry, an irregular Border, uneven Color, a change in Diameter, and Evolving.",
+   "Color can include black, brown and tan with areas of white, gray, red, pink or blue.",
+   "Diameter means a change in size, usually an increase; melanomas can be tiny, but most are larger than 6 millimeters wide (about 1/4 inch).",
+   "Evolving means the mole changed over the past few weeks or months.",
+   "A lesion that meets the rule is referred to a health care provider, because early detection may mean it needs only removal."
+  ],
+  "said": "Dr. Patel said the ABCDE rule applies here again (T@60584 11/12).",
+  "cite": "slide 28; T@60584 11/12; T@60842; T@68231 11/12",
+  "notes": "Conflict: slide says most are larger than 6 mm wide; in class she said about 6 millimeters (T@60842). Key follows the slide. Colors: she named white, pink and red; the slide also lists gray and blue. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 29,
+  "kind": "content",
+  "title": "Sunburn goals and plan",
+  "lines": [
+   "Sunburn treatment aims at hydration, pain relief, physical protection, a lower chance of infection or scarring, and few drug adverse effects.",
+   "Infection and scarring are concerns once the skin peels, oozes or blisters.",
+   "The first treatment is non-drug: if the burn occurred in the past 20 minutes, the patient immerses it in cool water or uses cool wet cloths.",
+   "After that, any combination of indicated OTC products may be used, chosen by symptoms, patient preference, allergies and what has worked before."
+  ],
+  "cite": "slide 29; T@61542 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 30,
+  "kind": "content",
+  "title": "Sunburn: not self-care",
+  "lines": [
+   "A sunburn is not self-treated when it shows large areas of blistering, fever, extreme pain, headache or confusion, lightheadedness or vision changes, or severe swelling.",
+   "Signs of infection also exclude self-care: red areas or streaking moving away from open blisters, or pus draining from them.",
+   "A patient with any of these is referred instead of self-treating."
+  ],
+  "cite": "slide 30",
+  "notes": "No reason given in the sources for why each sign excludes self-care. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 31,
+  "kind": "content",
+  "title": "Recommended sunburn products",
+  "lines": [
+   "Systemic analgesics are the first recommended product, preferably one with anti-inflammatory properties (an NSAID, or acetaminophen), used for the first 1 to 2 days.",
+   "They decrease pain, erythema and edema and act longer than topical anesthetics.",
+   "Skin protectants such as cocoa butter or petrolatum help rehydration and irritation and are applied as often as needed, but only after 24 hours, because the skin is very sensitive early.",
+   "Products with alcohol or witch hazel are avoided."
+  ],
+  "said": "Dr. Patel told the class to avoid products with alcohol or witch hazel (T@62310 11/12); her case answer for sunburn pain was oral ibuprofen (T@65246 11/12).",
+  "cite": "slide 31; T@62020 11/12; T@62310 11/12; T@65246 11/12",
+  "notes": "The slide lists APAP under 'anti-inflammatory properties (NSAIDs, APAP)'; this is the slide's wording. Checked: wording 'come first' -> listed first."
+ },
+ {
+  "deck": "p8s",
+  "page": 32,
+  "kind": "content",
+  "title": "Aloe vera",
+  "lines": [
+   "Aloe vera is an alternative treatment used topically on intact skin.",
+   "It may decrease pain by inhibiting bradykinin and the inflammatory process.",
+   "It is not FDA approved for burn treatment, and it is not taken internally because of multiple drug interactions and adverse effects.",
+   "A bottle that mixes aloe juice with glycerin and other ingredients may contain only about 5% aloe, so the label should say pure aloe vera juice or pure aloe vera gel."
+  ],
+  "said": "Dr. Patel said to make sure the label says pure aloe vera juice or pure aloe vera gel (T@64152 11/12).",
+  "cite": "slide 32; T@64152 11/12",
+  "notes": "Checked: 'many products contain little aloe' generalised; now the guide's 5% example."
+ },
+ {
+  "deck": "p8s",
+  "page": 33,
+  "kind": "content",
+  "title": "Products not recommended",
+  "lines": [
+   "First aid antiseptics and topical anesthetics are not recommended for routine sunburn use by the AAD, NCEMI and Pharmacist's Letter.",
+   "Antiseptics can irritate and burn the already damaged skin further.",
+   "If used anyway, they go only on small areas (1-2% BSA) of intact skin, no more than 3 to 4 times a day; they may cause hypersensitivity reactions and systemic symptoms."
+  ],
+  "said": "Dr. Patel said first aid antiseptics can irritate and burn the skin even more (T@64451 11/12).",
+  "cite": "slide 33; T@64451 11/12",
+  "notes": "Checked: removed 'because' linking the limit to the adverse effects."
+ },
+ {
+  "deck": "p8s",
+  "page": 34,
+  "kind": "content",
+  "title": "Sunburn follow-up",
+  "lines": [
+   "A sunburn is referred to a physician if it has progressed or worsened after 24 to 48 hours.",
+   "It is also referred if it has not healed in 7 days, the same 7-day rule used earlier in the course."
+  ],
+  "said": "Dr. Patel said the 7-day policy applies here as well (T@64740 11/12).",
+  "cite": "slide 34; T@64740 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 35,
+  "kind": "content",
+  "title": "Case: sunburn",
+  "lines": [
+   "A 21-year-old Fitzpatrick 2 woman has a painful sunburn after a weekend with no sunscreen, worsening for one day, with no vesicles or peeling; she takes Yazmin.",
+   "Yazmin is a combined oral contraceptive, a drug class associated with increased sun sensitivity.",
+   "For pain and tenderness the answer is oral ibuprofen, the systemic analgesic of slide 31; for daily skin cancer prevention it is a water-resistant broad-spectrum sunscreen, SPF 50.",
+   "Her 4-month-old is under 6 months, so the infant is protected with clothing and restricted sun exposure, not sunscreen."
+  ],
+  "said": "Dr. Patel said to remember the cut-off is 6 months of age, not 7, not 8 (T@66259 11/12).",
+  "cite": "slide 35; T@65246 11/12; T@65588–65673 11/12; T@66259 11/12",
+  "notes": "Writer's inference sentence (self-care candidate) deleted by the checker. Checked: deleted the writer's marked inference (self-care candidate); replaced with the q16 fact about Yazmin; T@65588 cite copied as the site writes it (range)."
+ },
+ {
+  "deck": "p8s",
+  "page": 36,
+  "kind": "content",
+  "title": "Counseling: sunscreen use",
+  "lines": [
+   "The patient uses a broad-spectrum sunscreen with SPF 15 or higher, the most substantive one available.",
+   "About 1 ounce goes over exposed areas, avoiding eyes and mucous membranes, 15 minutes before sun exposure.",
+   "It is reapplied at least every 40 to 80 minutes as labeled, and more often with swimming, sweating or a product that is not water resistant.",
+   "Expired product is discarded because it is no longer effective, and the product is kept out of direct sunlight."
+  ],
+  "said": "Dr. Patel gave the hint broad-spectrum SPF 15 or higher, and to know how much and how often to apply (T@66751 11/12).",
+  "cite": "slide 36; T@66751 11/12; T@66812 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 37,
+  "kind": "content",
+  "title": "Counseling: other protection",
+  "lines": [
+   "Patients add a broad-brimmed hat, broad-spectrum sunglasses that block UVA (20-60%) and UVB (70-99%), and clothing over exposed skin.",
+   "Snow and sand reflect UV, so exposed skin needs protection even on a cold winter day.",
+   "A patient on a photosensitizing drug uses sunscreen and protective clothing every day.",
+   "Any product that causes redness, itching, rash or an exaggerated sunburn is stopped.",
+   "A suspicious lesion is shown to a health care provider, because a cancer caught early may need only removal."
+  ],
+  "said": "Dr. Patel said a product causing redness, itching or rash is stopped (T@68005 11/12), and that catching a lesion early is the biggest key (T@68231 11/12).",
+  "cite": "slide 37; T@68005 11/12; T@68231 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 38,
+  "kind": "skip",
+  "title": "Photoaging divider",
+  "lines": [],
+  "cite": "slide 38",
+  "notes": "Section divider: 'Photoaging'. Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 39,
+  "kind": "content",
+  "title": "Photoaging and Glogau types",
+  "lines": [
+   "Photoaging comes from cumulative sun exposure and other environmental influences, and fair North Americans show photodamaged skin by age 50.",
+   "The Glogau classification grades it by wrinkles and age: type I (mild) no wrinkles, 20-30 years; type II (moderate) wrinkles in motion, 30-40 years.",
+   "Type III (advanced) has wrinkles at rest, 50 years or older; type IV (severe) has only wrinkles with yellow-gray skin, 60 years or older."
+  ],
+  "said": "Dr. Patel said the type depends on the age of the patient as well as how severe the wrinkles are (T@68874 11/12).",
+  "cite": "slide 39; T@68874 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 40,
+  "kind": "content",
+  "title": "Aging against photoaging",
+  "lines": [
+   "Chronologic aging gives thin skin, fine wrinkles, xerosis, laxity, seborrheic keratoses and senile angiomas.",
+   "Photoaging gives atrophic, leathery skin with coarse wrinkles, lentigines, a bronzed or yellow cobblestone appearance from collagen clumps, telangiectasis, bruising and sun-induced dermatitis.",
+   "Aging happens regardless, and sun exposure advances the same processes and adds hyperpigmentation and sunspots."
+  ],
+  "said": "Dr. Patel said photoaging advances the process of aging of the skin (T@69627 11/12).",
+  "cite": "slide 40; T@69627 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 41,
+  "kind": "content",
+  "title": "Anti-aging approaches",
+  "lines": [
+   "Anti-aging approaches fall into cosmetic care, topical medications, invasive procedures, systemic agents and prevention.",
+   "Cosmetic care, daily cleansing, moisturizers and correct sun protection, is the most common option.",
+   "Prevention covers stopping smoking and reducing pollution, UV and stress, with sunscreen on the face in any weather."
+  ],
+  "said": "Dr. Patel called this a reference slide (T@70385 11/12) and said to wear sunscreen on the face no matter the weather (T@70517 11/12).",
+  "cite": "slide 41; T@70385 11/12; T@70517 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 42,
+  "kind": "content",
+  "title": "Preventing photoaging",
+  "lines": [
+   "Photoaging is prevented by reducing UV exposure with sunscreens, protective clothing, sunglasses and hats.",
+   "Exposure to other environmental risk factors, air pollution and smoking, is reduced as well."
+  ],
+  "cite": "slide 42",
+  "notes": "Writer's third sentence (combining slides 42 and 53) deleted by the checker; no source states it. Checked: deleted the writer's marked inference (cumulative -> prevention stops further damage)."
+ },
+ {
+  "deck": "p8s",
+  "page": 43,
+  "kind": "content",
+  "title": "Photoaging drug classes",
+  "lines": [
+   "Topical retinoids: OTC retinol and retinyl palmitate must be converted to retinoic acid by the skin, which limits their efficacy, while Rx tretinoin and tazarotene can reduce wrinkles and repair collagen over 6-12 months.",
+   "Keratolytics (AHAs, BHAs, polyhydroxy acids) may irritate, so they start every other night for 1 week and increase as tolerated to a maximum of twice daily.",
+   "Antioxidant vitamins E and C and coenzyme Q10 have a protective effect, and depigmenting agents (hydroquinone, monobenzone) bleach hyperpigmented areas.",
+   "Hydroquinone is the most commonly used brightening agent."
+  ],
+  "said": "Dr. Patel said the brightening agent is hydroquinone and that it is most commonly used (T@70896 11/12).",
+  "cite": "slide 43; T@70896 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 44,
+  "kind": "content",
+  "title": "Retinoids",
+  "lines": [
+   "Retinoids increase keratinocyte cell division, replacing epidermal cells, build new collagen and elastic fibers in the dermis, and reduce melanin production.",
+   "These effects improve wrinkles, pigmentary mottling and texture, but only with long-term daily use, and benefit may take months to show.",
+   "Side effects are dryness, scaling and phototoxicity.",
+   "They are reduced with a cream-based moisturizer with SPF 30+ in the daytime and the retinoid at night or on alternate days, with sunscreen applied after the skincare routine."
+  ],
+  "said": "Dr. Patel said sunscreen is always applied after the skincare routine is completed (T@71941 11/12).",
+  "cite": "slide 44; T@71941 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 45,
+  "kind": "content",
+  "title": "Alpha hydroxy acids",
+  "lines": [
+   "The alpha hydroxy acids are lactic, glycolic, citric and malic acids, also seen in the acne lecture.",
+   "They increase dermal thickness, improve collagen and elastic fibers, reduce hyperpigmentation and increase exfoliation.",
+   "Alpha-hydroxy acids in cosmetics are also among the products associated with increased sun sensitivity."
+  ],
+  "said": "Dr. Patel tied AHAs back to the acne lecture (T@72023 11/12).",
+  "cite": "slide 45; T@72023 11/12",
+  "notes": "Checked: rephrased slide-number reference."
+ },
+ {
+  "deck": "p8s",
+  "page": 46,
+  "kind": "content",
+  "title": "Chemical peels",
+  "lines": [
+   "Chemical peels are classified by depth of tissue injury: superficial (AHAs, BHAs, AKAs), medium (salicylic acid over 30%, glycolic acid 70%, TCA 30-50%) and deep (TCA over 50%, Baker-Gordon phenol peel).",
+   "The deeper the peel, the greater the risks: deep peels can cause cardiotoxicity and arrhythmia from systemic absorption of phenol, hepatotoxicity and nephrotoxicity.",
+   "Peels are done by medical spas and aestheticians, deep peels are professional medical use only, and an OTC peel for self-use is not recommended because of these side effects."
+  ],
+  "said": "Dr. Patel said deep peels are only professional medical use (T@72649 11/12) and that peels are not self-applied OTC (T@72287 11/12).",
+  "cite": "slide 46; T@72287 11/12; T@72649 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 47,
+  "kind": "content",
+  "title": "Hydroquinone",
+  "lines": [
+   "Hydroquinone reduces hyperpigmentation associated with sun exposure, such as melasma and lentigines.",
+   "Combination products contain hydroquinone 4%.",
+   "Use is limited to three months, and sunscreen is worn with it.",
+   "It is not FDA approved for OTC sale in the US, yet products are still sold, so a patient who uses one is told the strength, the 3-month limit and to start low."
+  ],
+  "said": "Dr. Patel said hydroquinone is not FDA approved for OTC sale in the US (T@73083 11/12).",
+  "cite": "slide 47; T@73083 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 48,
+  "kind": "content",
+  "title": "FDA warning on hydroquinone",
+  "lines": [
+   "Skin lightening products with hydroquinone are not FDA-approved for over-the-counter sale in the US.",
+   "They are used to correct uneven skin tone and remove dark spots, blemishes and wrinkles.",
+   "Reported serious effects are skin discoloration (ochronosis) that may be permanent, rashes and facial swelling.",
+   "The FDA says to use them only when prescribed by a licensed health care provider and to check product labels for hydroquinone."
+  ],
+  "cite": "slide 48; T@73173",
+  "notes": "Conflict: FDA sheet says use only when prescribed; in class she described counseling a patient who buys an OTC product (3 months, sunscreen, start low) (T@73173). Site key follows the FDA statements. Checked: removed 'Because of these effects' causal link the sheet does not state."
+ },
+ {
+  "deck": "p8s",
+  "page": 49,
+  "kind": "content",
+  "title": "Topical antioxidants",
+  "lines": [
+   "Topical antioxidants include niacinamide (vitamin B3), ascorbic acid (vitamin C), D-alpha-tocopherol (vitamin E), coenzyme Q-10 and alpha-lipoic acid.",
+   "There is some evidence that they protect against skin damage from sun and pollutants.",
+   "Delivering antioxidants into the skin is difficult, and no formula is proven.",
+   "Niacinamide and vitamin C are the most common in skincare products, and a product is used consistently for more than a month before judging it."
+  ],
+  "said": "Dr. Patel said a product needs at least more than a month to show efficacy (T@74891 11/12).",
+  "cite": "slide 49; T@74891 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 50,
+  "kind": "content",
+  "title": "Reading product labels",
+  "lines": [
+   "Ingredient lists of four anti-aging creams have several ingredients highlighted.",
+   "The actives that recur are ascorbic acid, niacinamide, a retinoid (retinol, retinyl palmitate), hyaluronic acid or sodium hyaluronate, and tocopherol.",
+   "Retinol and retinyl palmitate are OTC retinoids, and ascorbic acid, niacinamide and tocopherol are topical antioxidants."
+  ],
+  "said": "Dr. Patel said students will see a lot of ascorbic acid, niacinamide, retinoid and hyaluronic acid (T@74527 11/12).",
+  "cite": "slide 50; T@74527 11/12",
+  "notes": "Checked: 'active ingredients' was an assumption; rewrote slide-number sentence as the fact."
+ },
+ {
+  "deck": "p8s",
+  "page": 51,
+  "kind": "content",
+  "title": "Plant extracts",
+  "lines": [
+   "Most of the plant extracts listed have antioxidant properties; green tea epicatechins also inhibit UV-induced erythema and reduce the formation of cyclobutene pyrimidine dimers.",
+   "Soy isoflavones inhibit UV-stimulated matrix metalloproteinase and melanosome transfer, ginkgo biloba stimulates fibroblasts and collagen production, and grape seed promotes wound healing.",
+   "Coffee berry and ginseng have antioxidant properties, and ginseng is also anti-inflammatory.",
+   "They are marketed because patients want ingredients that do not irritate."
+  ],
+  "said": "Dr. Patel gave this slide as reference only (T@75069 11/12).",
+  "cite": "slide 51; T@75069 11/12",
+  "notes": "Spelling 'cyclobutene pyrimidine dimers' kept as the slide prints it. Checked: 'act mostly as antioxidants' -> slide's 'have antioxidant properties'."
+ },
+ {
+  "deck": "p8s",
+  "page": 52,
+  "kind": "content",
+  "title": "Case: photoaging",
+  "lines": [
+   "A 65-year-old Fitzpatrick IV woman with years of outdoor activity has wrinkles, a yellowish facial color, deepening fine wrinkles at the eyes and mouth, and small brown spots on the face, hands and forearms.",
+   "She quit smoking 15 years ago and takes a multivitamin and calcium 600 mg with vitamin D 400 IU; her skin is sensitive to soaps, heavy cosmetics and perfumes.",
+   "The question asked what improves her hyperpigmentation, and the answer is hydroquinone, the depigmenting agent of slide 47."
+  ],
+  "said": "Dr. Patel said the keyword is hyperpigmentation (T@76273 11/12).",
+  "cite": "slide 52; T@76273 11/12; T@76346 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 53,
+  "kind": "content",
+  "title": "Photoaging counseling",
+  "lines": [
+   "Photoaging is preventable and cumulative, so the patient protects the skin from further damage with a broad-spectrum SPF 15 or higher sunscreen every day, reapplied often.",
+   "The face is cleaned twice daily with a mild cleanser, moisturizers are used twice daily or more often, lips included, and products stay away from eyes and mucous membranes.",
+   "Products are used in the order the provider or aesthetician suggests, with a healthy lifestyle and no smoking.",
+   "Results take at least four weeks."
+  ],
+  "said": "Dr. Patel summed up: prevention is key, consistency is key (T@76403 11/12).",
+  "cite": "slide 53; T@76403 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8s",
+  "page": 54,
+  "kind": "content",
+  "title": "Hydroxy acid and retinoid use",
+  "lines": [
+   "Hydroxy acid products are applied to dry skin within 15 minutes of cleansing; adverse events are stinging, burning, itching, skin lightening and dryness.",
+   "Retinoid products are applied once at bedtime to dry skin after cleansing, with a moisturizer or foundation of SPF 30+ during the day.",
+   "Retinoid adverse events are scaling, redness, burning and dermatitis; retinoids also cause phototoxicity, and Dr. Patel said not to skip the SPF the day after a night application."
+  ],
+  "said": "Dr. Patel asked the class to review this slide thoroughly (T@76557 11/12) and not to skip the SPF the next day (T@76959 11/12).",
+  "cite": "slide 54; T@76557 11/12; T@76959 11/12",
+  "notes": "Checked: removed 'because' causal link; both facts stated as sources give them."
+ },
+ {
+  "deck": "p8s",
+  "page": 55,
+  "kind": "content",
+  "title": "Conclusions",
+  "lines": [
+   "Sunscreen ingredients are specific to UV wavelength, and products are labeled UVA, UVB, broad-spectrum or water resistant according to their ingredients.",
+   "The risks of sun exposure are real and preventable.",
+   "In her wrap-up Dr. Patel listed the specific SPF amount, the patient's age, how to prevent exposure, and how a suspected skin cancer lesion looks (the ABCDE rule)."
+  ],
+  "said": "Dr. Patel listed the specific SPF amount and the age of the patient as points to pay attention to (T@77144 11/12).",
+  "cite": "slide 55; T@77144 11/12",
+  "notes": "Checked: removed exam-advice wording."
+ },
+ {
+  "deck": "p8s",
+  "page": 56,
+  "kind": "skip",
+  "title": "References",
+  "lines": [],
+  "cite": "slide 56",
+  "notes": "Reference list. Checked: no change."
+ }
+]

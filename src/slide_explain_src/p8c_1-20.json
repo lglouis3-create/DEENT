@@ -1,0 +1,270 @@
+[
+ {
+  "deck": "p8c",
+  "page": 1,
+  "kind": "skip",
+  "title": "Warts, corns and calluses title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: lecture name, Dr. Patel, school. The site text says the printed title read 'Wounds, Corns, and Calluses' and she corrected it to warts (T@88031 11/12); the clean picture already reads 'Warts, Corns, and Calluses'. Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives 1 to 5",
+  "lines": [
+   "Objective 1 asks the student to run the self-care interview (SCHOLAR-MAC/QuEST and the Pharmacist's Patient Care Process) for a skin lesion, so that the answers that change the plan are collected: where the lesion is, what it looks like, and conditions such as diabetes or poor blood circulation.",
+   "Objective 2 asks the student to decide from signs, symptoms and history whether the lesion is a wart, a corn or a callus.",
+   "Objective 3 asks whether the patient may self-treat, which depends on the wart type and on the exclusions for salicylic acid products.",
+   "Objectives 4 and 5 ask for the treatment goals and the non-drug measures for warts and for corns and calluses."
+  ],
+  "said": "Dr. Patel said these objectives follow the pattern of her earlier lectures (T@88102 11/12).",
+  "cite": "slide 2; T@88102 11/12",
+  "notes": "Checked: said no longer attributes 'exam questions are built from them' to her speech (site text states it without a cite)."
+ },
+ {
+  "deck": "p8c",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives 6 and 7",
+  "lines": [
+   "Objective 6 asks the student to recommend the best product for each lesion with its dosing frequency and maximum days of use, the expected time to relief and the length of treatment.",
+   "For warts and for corns and calluses, the length of treatment differs by lesion: salicylic acid on a wart may be used for up to 12 weeks, while on a corn or callus it is used for no longer than 14 days.",
+   "Objective 7 asks for follow-up: when a lesion that has not resolved within the product's limit should be referred.",
+   "This deck teaches no tube-size calculation, onset, adverse effects or interactions for these products, although the objective lists them."
+  ],
+  "said": "Dr. Patel named her big points for this lecture: how many days a product is used, how many times a treatment can be repeated, and when to refer the patient (T@94913 11/12).",
+  "cite": "slide 3; slides 10, 17",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 4,
+  "kind": "content",
+  "title": "Warts: cause and spread",
+  "lines": [
+   "Warts are caused by human papillomavirus (HPV) and stay limited to the epidermis.",
+   "HPV spreads from other people, by auto-inoculation and by fomites, the surfaces of inanimate objects.",
+   "The HPV subtype and the body site decide the wart's appearance, size, shape and response to treatment: hand warts are HPV-2, HPV-4, HPV-27 and HPV-57, and foot warts are HPV-1.",
+   "Warts may resolve without treatment, and recurrent or recalcitrant warts should be referred."
+  ],
+  "said": "Dr. Patel said to know that foot warts are HPV-1 and the other subtypes are on the hands (T@88454 11/12).",
+  "cite": "slide 4; T@88454 11/12; T@88519 11/12",
+  "notes": "Slide and lecture differ on recurrence: the slide says recurrent or recalcitrant warts should be referred; in class she said a wart that comes back is when treatment is needed (T@88519 11/12). The site keys referral (slide). Checked: removed the unsourced link 'this is why the non-drug measures on slide 8 aim to stop contact and sharing'."
+ },
+ {
+  "deck": "p8c",
+  "page": 5,
+  "kind": "content",
+  "title": "Wart, corn or callus",
+  "lines": [
+   "A wart can be on any skin the virus reaches and looks rough and cauliflower-like; a plantar wart disrupts the normal skin ridges, while a callus keeps them.",
+   "A corn sits over a bony prominence of the foot, is small, raised and sharply demarcated with a central core, and is painful; a callus sits on weight-bearing areas, is broad-based and yellowish with diffuse borders, and is usually not painful.",
+   "Size separates them as well: a wart may grow to about 1 inch, a corn is a few millimeters to 1 cm, and a callus a few millimeters to several centimeters.",
+   "For a wart, the slide's modifying factors are prevention of spread and treatment with salicylic acid or cryotherapy; for a corn or a callus, they are alleviation of the causative factors and treatment with salicylic acid."
+  ],
+  "said": "Dr. Patel said corns are painful regardless, while a callus hurts when weight is put on the foot (T@89254 11/12).",
+  "cite": "slide 5; T@89254 11/12; T@89383 11/12",
+  "notes": "Callus pain: slide says usually not painful but may hurt where significant pressure occurs; in class she first said corns and calluses can be painful, then corrected to the slide's reading (T@89136-89254 11/12, per q18 header). Checked: line 4 rewritten to the slide's 'Modifying factors' row (removed the framing 'the cause sets the treatment')."
+ },
+ {
+  "deck": "p8c",
+  "page": 6,
+  "kind": "content",
+  "title": "Non-genital wart types",
+  "lines": [
+   "Only two of the six wart types are self-treatable: the common wart (verruca vulgaris) on the hands of children and adolescents, and the plantar wart (verruca plantaris) on the feet of adolescents and young adults.",
+   "Flat warts (face, children), mosaic warts (multiple closely grouped plantar warts), periungual warts (around the nail plate, in people who bite their nails) and filiform warts (face, threadlike projections) are not self-treatable.",
+   "Two of the excluded types are on the face, and slide 16 also lists warts on the face among the places not to use salicylic acid."
+  ],
+  "said": "Dr. Patel said to know which wart types are self-treatable and which are not (T@90202 11/12).",
+  "cite": "slide 6; slide 16; T@90202 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 7,
+  "kind": "content",
+  "title": "Wart treatment goals",
+  "lines": [
+   "Wart treatment aims to eliminate the signs and symptoms and to remove the lesion without scarring.",
+   "Two goals concern the virus: preventing recurrence and preventing the spread of HPV, which spreads from person to person, by auto-inoculation and on fomites (slide 4)."
+  ],
+  "cite": "slide 7; slides 4, 8",
+  "notes": "No reason given in the sources beyond the link to slides 4 and 8. Checked: deleted the inference 'the spread goal is the reason for the hygiene measures on slide 8'."
+ },
+ {
+  "deck": "p8c",
+  "page": 8,
+  "kind": "content",
+  "title": "Wart non-drug care",
+  "lines": [
+   "Cutting, shaving or picking at a wart is avoided, and hands are washed before and after treating or touching it.",
+   "A designated towel for wart-affected areas, no shared towels, razors, socks or shoes, a covered wart and foot coverings in bathrooms or public spaces complete the list; HPV spreads from other people, by auto-inoculation and on fomites (slide 4), and preventing its spread is a wart treatment goal (slide 7).",
+   "For a plantar wart, padding with lamb's wool or moleskin over pressure points may relieve discomfort, since a wart under constant pressure on the sole can hurt (slide 5)."
+  ],
+  "cite": "slide 8; slides 4-5",
+  "notes": "Checked: removed the unsourced causal clauses ('because HPV spreads by auto-inoculation', 'limit spread by fomites'); the slide 4 and 7 facts are stated without a causal claim."
+ },
+ {
+  "deck": "p8c",
+  "page": 9,
+  "kind": "content",
+  "title": "OTC wart removers",
+  "lines": [
+   "Two OTC approaches remove warts: salicylic acid, at 40% in pads, strips and patches or 17% in gel, liquid and stick, and cryotherapy, with either dimethyl ether and propane or nitrous oxide.",
+   "Cryotherapy is used for warts only; corns and calluses are treated with salicylic acid (slide 5).",
+   "Dr. Patel described cryotherapy as freezing off the wart, and said salicylic acid is used for warts, corns and calluses."
+  ],
+  "cite": "slide 9; slide 5; T@90995 11/12; T@90006 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 10,
+  "kind": "content",
+  "title": "Salicylic acid on warts",
+  "lines": [
+   "Before either strength, the patient washes hands, soaks the area in warm water for 5 minutes, then washes and dries it thoroughly.",
+   "The 40% plaster, pad or strip is trimmed to the wart, covered with occlusive tape, removed after 48 hours, and repeated every 48 hours until the wart resolves.",
+   "The 17% liquid, gel or stick is applied 1 drop at a time while healthy skin is protected from it, left to dry, covered, and repeated 1-2 times a day.",
+   "Both strengths may be used on a wart for up to 12 weeks; only the frequency differs, and this 12-week limit is longer than the 14-day limit for corns and calluses (slide 17)."
+  ],
+  "said": "Dr. Patel restated the 48 hours as the plaster staying on the wart for 2 days (T@91477 11/12).",
+  "cite": "slide 10; slide 17; T@91477 11/12",
+  "notes": "The site Guides say she gave the occlusive tape's purpose as keeping the plaster on, with no T@ cite; not stated here. Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 11,
+  "kind": "content",
+  "title": "Cryotherapy on warts",
+  "lines": [
+   "The skin is prepared as for salicylic acid (wash, 5-minute warm soak, dry), and the surface of a plantar wart may be lightly abraded with a file or pumice stone.",
+   "The activated applicator is held on the wart until a halo appears around it: approximately 20 seconds for a common wart and approximately 40 seconds for a plantar wart.",
+   "The products are flammable, so they are kept away from heat, and the canister is not held close to the face, body or clothing.",
+   "Single-use applicators are discarded, and a treatment is repeated after 2 weeks if needed, for up to 3 treatments; a wart still present after that is recalcitrant and is referred (slide 4)."
+  ],
+  "said": "Dr. Patel described the halo as a bubble around the wart and said the product may be used for only up to 3 treatments (T@92292 11/12; T@92487 11/12).",
+  "cite": "slide 11; slide 4; T@92292 11/12; T@92487 11/12",
+  "notes": "Slide says 'approximately' 20 or 40 seconds; in class she said 'within' 20 or 40 seconds (site Guides). The site keys the slide wording. Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 12,
+  "kind": "content",
+  "title": "Complementary wart therapies",
+  "lines": [
+   "Topical vitamin A rests on a case report only, and dietary zinc at 10 mg/kg/day and topical garlic chloroform extract each on a small study.",
+   "Duct tape is applied to the wart for 6 days, removed, the area washed and dried, and new tape applied every 6 days for up to 2 months until the wart resolves."
+  ],
+  "said": "Dr. Patel listed these options as available and said salicylic acid is the most effective treatment for warts (T@92731 11/12).",
+  "cite": "slide 12; T@92571 11/12; T@92731 11/12",
+  "notes": "Checked: deleted the inference 'because the evidence is limited, salicylic acid stays the first choice'; her ranking stays in said."
+ },
+ {
+  "deck": "p8c",
+  "page": 13,
+  "kind": "content",
+  "title": "Corn versus callus",
+  "lines": [
+   "A corn (clavus) is a small, raised, sharply demarcated, hyperkeratotic lesion with a central core, caused by pressure from underlying bony prominences or joints.",
+   "A callus has a broad base with relatively even thickening and is found on the bottom of the foot (heel, ball, toes) and on the sides of the foot.",
+   "The drawing places a soft corn (heloma molle) between the toes, a hard corn (heloma durum) on top of a toe, a callus (plantar heloma) on the ball of the foot, and plantar warts (verrucae) on the heel."
+  ],
+  "said": "Dr. Patel contrasted them by site: a corn is on the bony area of the foot, a callus on the sole where weight is borne (T@92796 11/12).",
+  "cite": "slide 13; T@92796 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 14,
+  "kind": "content",
+  "title": "Corn and callus goals",
+  "lines": [
+   "Treatment of corns and calluses aims at symptomatic relief and removal of the lesion.",
+   "Recurrence is prevented by correcting the underlying cause, which for these lesions is pressure or friction (slides 5, 13).",
+   "Unlike the wart goals (slide 7), these goals include no goal of preventing spread."
+  ],
+  "said": "Dr. Patel said footwear is most often the cause (T@93710 11/12).",
+  "cite": "slide 14; slides 5, 7, 13",
+  "notes": "Checked: deleted the unsourced reason 'because corns and calluses are not caused by a virus'."
+ },
+ {
+  "deck": "p8c",
+  "page": 15,
+  "kind": "content",
+  "title": "Corn and callus non-drug care",
+  "lines": [
+   "The affected skin is soaked for 5 minutes in warm water daily, and dead tissue is removed gently.",
+   "Circular foam or gel cushioning pads relieve pressure on the lesion.",
+   "Well-fitting, non-binding footwear and orthotics complete the list; slide 14 gives correcting the underlying cause as the way to prevent recurrence."
+  ],
+  "said": "Dr. Patel said footwear tends to be the most common cause, added Epsom salt or an exfoliator for removing dead tissue, and described orthotics as prescription-based footwear (T@93710, T@93344, T@93801 11/12).",
+  "cite": "slide 15; slide 14; T@93710 11/12; T@93344 11/12; T@93801 11/12",
+  "notes": "The site gives two offsets for the Epsom salt remark: T@93344 (guide.js) and T@93304 (q18 header); guide.js offset used. Checked: line 3 no longer claims footwear and orthotics 'correct the pressure that causes the lesion' (unsourced)."
+ },
+ {
+  "deck": "p8c",
+  "page": 16,
+  "kind": "content",
+  "title": "Who may not use salicylic acid",
+  "lines": [
+   "Salicylic acid corn, callus and wart removers are not used on irritated, infected or reddened skin, moles, birthmarks, warts with hair growing from them, genital warts, warts on the face, or warts on mucous membranes (inside the mouth, nose, anus, genitals or lips).",
+   "Patients with diabetes or poor blood circulation do not use these products.",
+   "The trade names in the table each contain salicylic acid at 17% (Pedinol Hydrisalic Gel, Dr. Scholl's Corn/Callus Remover Liquid) or 40% (the Dr. Scholl's Duragel removers and the Curad Mediplast pad)."
+  ],
+  "said": "Dr. Patel said a patient with diabetes is not the time to use these agents, and that salicylic acid at 17% or 40% is the main treatment (T@94074 11/12; T@94147 11/12).",
+  "cite": "slide 16; T@93973 11/12; T@94074 11/12; T@94147 11/12",
+  "notes": "No reason given in the sources for the diabetes and circulation exclusion. Slide and lecture differ: in class she listed irritated skin, moles or warts (T@93973 11/12), which read literally would rule out wart treatment; the site keys the slide list. Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 17,
+  "kind": "content",
+  "title": "Salicylic acid on corns and calluses",
+  "lines": [
+   "Before any product, the area is washed and dried, the foot is soaked 5 minutes in warm water, and the macerated white skin is scrubbed off gently while healthy skin is not debrided; resolution may take several days to months.",
+   "The 17% product in a collodion-like vehicle is applied no more than twice daily for up to 14 days, 1 drop at a time, and left to dry and harden; petroleum jelly on the surrounding skin protects it, and product that reaches healthy skin is washed off at once with soap and water.",
+   "The container is capped tightly because evaporation would leave a higher, potentially harmful concentration, and it is stored in a light-resistant container away from sunlight and heat.",
+   "The 40% plaster or pad is removed within 48 hours and reapplied every 48 hours for no longer than 14 days, that is, no more than 7 applications.",
+   "Redness or irritation, or a corn or callus still present after 14 days, needs medical attention; the 14-day limit here is far shorter than the 12-week wart limit (slide 10)."
+  ],
+  "said": "Dr. Patel said not to use the product longer than 14 days and that after 7 applications without benefit the patient is referred to the provider (T@94581 11/12; T@94630 11/12).",
+  "cite": "slide 17; slide 10; T@94581 11/12; T@94630 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 18,
+  "kind": "content",
+  "title": "Summary: selection and counseling",
+  "lines": [
+   "The summary points back to the learning objectives and to medication selection and counseling: bathing and non-drug techniques, OTC topicals, prescription topicals and referral to a dermatologist.",
+   "The counseling numbers that separate the products are the days of use (12 weeks for salicylic acid on warts, 14 days on corns and calluses), the repeats (cryotherapy up to 3 treatments, 2 weeks apart) and the point of referral.",
+   "No prescription topicals were taught for these conditions."
+  ],
+  "said": "Dr. Patel told the class to look at the objectives, and named days of use, number of repeats and when to refer as the big points of this lecture (T@94791 11/12; T@94913 11/12).",
+  "cite": "slide 18; slides 10-11, 17; T@94791 11/12; T@94913 11/12",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 19,
+  "kind": "skip",
+  "title": "References",
+  "lines": [],
+  "cite": "slide 19",
+  "notes": "Reference list (Handbook of Nonprescription Drugs chapters 43 and 44). Checked: no change."
+ },
+ {
+  "deck": "p8c",
+  "page": 20,
+  "kind": "skip",
+  "title": "Questions slide",
+  "lines": [],
+  "cite": "slide 20",
+  "notes": "Closing 'Questions?' page with Dr. Patel's name and school. Checked: no change."
+ }
+]

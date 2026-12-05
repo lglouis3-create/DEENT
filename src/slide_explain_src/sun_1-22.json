@@ -1,0 +1,294 @@
+[
+ {
+  "deck": "sun",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title page",
+  "lines": [],
+  "cite": "slide 5",
+  "notes": "Title page of the sun-exposure part (Sun 5): title only. Checked: no change; slide NN+4 numbering confirmed (slide_map.py OVERRIDES)."
+ },
+ {
+  "deck": "sun",
+  "page": 2,
+  "kind": "content",
+  "title": "Sun exposure objectives",
+  "lines": [
+   "The first objective asks for the types of ultraviolet radiation, UVA and UVB.",
+   "Two objectives ask the student to sort sunscreens and sunblocks into pharmacological or therapeutic classes and to tell apart the mechanisms of action of the products that protect from sunburn.",
+   "One objective asks for definitions of MED, SPF and substantivity.",
+   "The last objective asks the student to tell sunblocks, which reflect light, from sunscreens, which absorb it."
+  ],
+  "cite": "slide 6",
+  "notes": "No transcript emphasis on the objectives in the site text. Checked: removed 'how they differ in reach and harm' and 'the three measures used to rate and choose a product' (not on the slide); added the mechanisms objective printed on the slide."
+ },
+ {
+  "deck": "sun",
+  "page": 3,
+  "kind": "content",
+  "title": "Risk factors for sun damage",
+  "lines": [
+   "The UV index rates how much ultraviolet radiation reaches the earth's surface, and time of day, season, altitude, latitude, the ozone layer and shade all change it.",
+   "Less melanin, a sun product with too low a protection rating, and greater total lifetime sun exposure each raise the risk.",
+   "One severe sunburn before age 18 doubles the lifetime risk of skin cancer."
+  ],
+  "cite": "slide 7; audio 00:02:53-00:04:13",
+  "notes": "Slip resolved to the slide: spoken 'double the age of your risk' read as lifetime risk (walk_sun.js). Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 4,
+  "kind": "content",
+  "title": "UVA and UVB",
+  "lines": [
+   "In Dr. Smith's lecture UVB runs from 290 to 320 nm and UVA from 320 to 400 nm; Dr. Sikazwe uses different limits for these bands (DPAW 12, 18, 62-63).",
+   "The ozone layer filters about 90% of UVB and UVB does not pass through glass, while UVA is barely filtered, passes through glass and reaches the dermis.",
+   "UVB causes sunburn and makes vitamin D3 in the skin; UVA carries less energy and tends not to burn, but causes most phototoxic reactions.",
+   "Both bands cause photoaging, immunosuppression and skin cancer."
+  ],
+  "said": "Dr. Smith said UVB is the band of most concern for skin cancer (audio 00:05:00-00:06:19).",
+  "cite": "slide 8; audio 00:04:13-00:05:54; audio 00:05:00-00:06:19",
+  "notes": "Conflict between professors: Dr. Sikazwe's UV band limits differ from Dr. Smith's (DPAW 12, 18, 62-63); his numbers are not stated here, as in walk_sun.js. Checked: cite split into the two audio ranges walk_sun.js uses."
+ },
+ {
+  "deck": "sun",
+  "page": 5,
+  "kind": "content",
+  "title": "Factors in tanning",
+  "lines": [
+   "Tanning depends on how much light reaches the skin, through time of day, clouds and reflection from snow, water or sand.",
+   "It also depends on the skin itself, through the thickness of its outer layers and its existing pigment.",
+   "A tan is not protection against sun damage."
+  ],
+  "said": "Dr. Smith stressed that a deep tan does not protect against sun damage (audio 07:09-07:30).",
+  "cite": "slide 9; audio 00:06:19-00:07:30; audio 07:09-07:30",
+  "notes": "No reason given in the sources for why a tan does not protect. Checked: said cite written as the site text writes it (q6_L03c.js L3C-017, guide.js: 'audio 07:09-07:30')."
+ },
+ {
+  "deck": "sun",
+  "page": 6,
+  "kind": "content",
+  "title": "Two phases of UVA tanning",
+  "lines": [
+   "Immediate pigmentation darkens the pigment already in the skin; it appears 5-10 minutes after exposure and lasts 24-48 hours.",
+   "Delayed pigmentation takes 48-72 hours to develop, peaks at 7-10 days and lasts weeks to months.",
+   "Both immediate and delayed pigmentation are the tanning mechanism of UVA."
+  ],
+  "cite": "slide 10; audio 00:07:30-00:07:55",
+  "notes": "Checked: line 3 no longer ties the two tanning phases to UVA's reach through glass and into the dermis; no source connects them. It now states only the slide title's point (Tanning Mechanism - UVA; walk_sun.js 'U V A tanning has two phases')."
+ },
+ {
+  "deck": "sun",
+  "page": 7,
+  "kind": "content",
+  "title": "Sunburn",
+  "lines": [
+   "Sunburn is an acute inflammatory reaction to too much sunlight: the cells lining small vessels swell, red blood cells leak from capillaries, and the skin releases histamine, cytokines and prostaglandins.",
+   "The result is erythema with tenderness and swelling, and the redness peaks 12-24 hours after exposure.",
+   "Over the next 2-3 days melanogenesis can produce a tan.",
+   "A sunburn that blisters is a second-degree burn and can bring fever, chills, weakness and shock."
+  ],
+  "cite": "slide 11; audio 00:07:55-00:09:35",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 8,
+  "kind": "content",
+  "title": "Minimal erythemal dose",
+  "lines": [
+   "The minimal erythemal dose, MED, is the smallest single dose of ultraviolet radiation that produces clearly outlined erythema on exposed skin.",
+   "It is measured under controlled conditions as a very mild sunburn.",
+   "MED is the unit from which SPF is calculated."
+  ],
+  "cite": "slide 12; audio 00:09:35-00:10:28",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 9,
+  "kind": "content",
+  "title": "Sun protection factor",
+  "lines": [
+   "SPF is the MED of skin protected by the sunscreen divided by the MED of unprotected skin.",
+   "The higher the SPF, the less likely a burn and the longer a person can stay in the sun.",
+   "Because the test measures burning, which UVB causes, SPF measures UVB protection and says nothing about UVA."
+  ],
+  "cite": "slide 13; audio 00:10:28-00:12:10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 10,
+  "kind": "content",
+  "title": "Broad spectrum and critical wavelength",
+  "lines": [
+   "UVA protection is assessed by the critical wavelength method: a thin film of product is scanned from about 220 to 400 nm and the absorbed light is summed from the shortest wavelength upward.",
+   "The critical wavelength is where this running total reaches 90% of all light the product absorbs.",
+   "Under FDA rules a critical wavelength of 370 nm or more allows the label broad spectrum.",
+   "A broad-spectrum product with SPF 15 or more may claim that it decreases the risk of skin cancer and early aging caused by the sun."
+  ],
+  "cite": "slide 14; audio 00:12:10-00:14:00",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 11,
+  "kind": "content",
+  "title": "SPF and percent UVB blocked",
+  "lines": [
+   "SPF 15 blocks about 93% of incoming UVB, SPF 30 about 97% and SPF 50 about 98%.",
+   "Each step up in SPF adds less protection: 15 to 30 adds four percentage points, and 30 to 50 adds one.",
+   "Past an SPF of about 30 the added UVB blocking becomes small, and even SPF 15 blocks most incoming UVB."
+  ],
+  "cite": "slide 15; audio 00:14:25-00:15:14",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 12,
+  "kind": "content",
+  "title": "Skin types",
+  "lines": [
+   "Skin types are numbered one to six by how easily the skin burns.",
+   "Type one always burns easily and never tans, type six never burns and is deeply pigmented, and the risk of burning falls as the number rises.",
+   "Every skin type still needs counseling on sun protection."
+  ],
+  "said": "Dr. Smith said every skin type still needs counseling on sun protection (audio 00:15:43-00:16:32).",
+  "cite": "slide 16; audio 00:15:43-00:16:32",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 13,
+  "kind": "content",
+  "title": "SPF recommendations",
+  "lines": [
+   "The recommended SPF is above 30 for skin types one and two, which carry an increased skin cancer risk, above 40 for lupus, above 45 for patients on photosensitizing drugs, and 15-24 for skin types three to five.",
+   "Starting with a high SPF matters, because a higher SPF added after the skin has already received a reddening dose helps little.",
+   "The product must be applied in the correct amount at the correct time and reapplied, usually every 90-120 minutes."
+  ],
+  "said": "Dr. Smith gave the rule as start high and go low (audio 00:16:32-00:17:27).",
+  "cite": "slide 17; audio 00:16:32-00:17:27",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 14,
+  "kind": "content",
+  "title": "Drugs that cause photosensitivity",
+  "lines": [
+   "Photosensitizing drugs make the skin react abnormally to light, so patients taking them need counseling on sun protection and an SPF above 45.",
+   "Among Dr. Smith's drugs, the tetracyclines are photosensitizing in fair-skinned people, with minocycline and sarecycline possibly less so than tetracycline or doxycycline.",
+   "Coal tar is photosensitizing while shale tar is not, tazarotene is photosensitizing while adapalene is stable in light, and calcipotriene is mildly photosensitizing.",
+   "The psoralens used in PUVA are photosensitizers by design."
+  ],
+  "cite": "slide 18; audio 00:17:27-00:17:48",
+  "notes": "The slide only names APhA Table 4 behind a link; the table is not in the sources and no drug from it is named. Drugs listed come from Dr. Smith's pharmacology slides as gathered in the site text (walk_sun.js; guide gobj-sun-photo: PCol 14, 16, 18, 21-22, 44-45, 54, 57). Checked: removed 'by the previous slide' (where-written)."
+ },
+ {
+  "deck": "sun",
+  "page": 15,
+  "kind": "content",
+  "title": "Substantivity",
+  "lines": [
+   "Substantivity is how well a sunscreen sticks to the skin and stays on after contact with water and sweat.",
+   "Oil-based products have the best substantivity but are unpleasant to use, and alcohol-based products have the worst.",
+   "Cream bases stay on better than alcohol bases, and polyacrylamide bases are good because they do not wash off easily.",
+   "Waterproof, water-resistant or sweat-resistant products are the ones to choose."
+  ],
+  "cite": "slide 19; audio 00:17:48-00:18:55",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 16,
+  "kind": "content",
+  "title": "Sunblocks",
+  "lines": [
+   "Sunblocks, or physical sunscreens, contain inorganic particles that scatter or reflect visible, ultraviolet and infrared light.",
+   "The two sold in the United States, zinc oxide and titanium dioxide, protect against both UVA and UVB.",
+   "They suit prominently exposed areas such as the nose and ears and situations where sun exposure cannot be limited.",
+   "Older zinc oxide is opaque, while microsize and nanosize particles are less opaque and more cosmetically appealing."
+  ],
+  "cite": "slide 20; audio 00:18:55-00:20:30",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 17,
+  "kind": "content",
+  "title": "Sunblock drawbacks",
+  "lines": [
+   "Sunblocks often come in an oily base, so they can block pores and cause miliaria, folliculitis or acne.",
+   "They can stain clothing.",
+   "Water does not remove them easily, but they melt in hot sun, and their protection falls after two hours of direct sun."
+  ],
+  "cite": "slide 21; audio 00:20:30-00:21:10",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 18,
+  "kind": "content",
+  "title": "Organic sunscreens",
+  "lines": [
+   "Organic, or chemical, sunscreens absorb ultraviolet radiation in the UVB range, the UVA range or both, and convert it to heat.",
+   "Some ingredients absorb mostly UVA and others mostly UVB, so many products combine ingredients to cover both bands.",
+   "A product with zinc oxide or titanium dioxide reflects light, while one with organic actives such as avobenzone or oxybenzone absorbs it."
+  ],
+  "cite": "slide 22; audio 00:21:10-00:22:09",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 19,
+  "kind": "content",
+  "title": "Examples of organic sunscreens",
+  "lines": [
+   "Organic sunscreen ingredients differ in whether they protect against UVA, UVB or both.",
+   "Avobenzone and oxybenzone are organic absorbers, and combining ingredients gives coverage of both bands.",
+   "Zinc oxide and titanium dioxide are not organic sunscreens; they are sunblocks that reflect light."
+  ],
+  "cite": "slide 23",
+  "notes": "The slide only names APhA Table 7 behind a link and asks students to note UVA, UVB or both; the table is not in the sources, so no per-ingredient band is stated. Lines use walk_sun.js (Sun 22, 24). No audio range for this slide in the site text. Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 20,
+  "kind": "content",
+  "title": "Sunscreen families",
+  "lines": [
+   "Benzophenones such as oxybenzone have poor substantivity and can sensitize the skin.",
+   "Anthranilates are used only in combinations, for broad coverage, and dibenzoylmethanes such as avobenzone start to lose activity after 15 minutes of use.",
+   "Aminobenzoates are the most effective UVB absorbers and may stain clothing.",
+   "Cinnamates depend on their vehicle for substantivity, and salicylates stick poorly and are easily removed by water or sweat."
+  ],
+  "cite": "slide 24; audio 00:22:09-00:22:51",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 21,
+  "kind": "content",
+  "title": "Sunscreen safety",
+  "lines": [
+   "Sun products can cause irritant, allergic, phototoxic and photoallergic reactions; a rash, vesicles, hives or an exaggerated sunburn means the patient should be referred.",
+   "Physical ingredients, zinc oxide and titanium dioxide, are less likely to irritate the skin.",
+   "Most chemical ingredients have been linked to skin reactions, with the highest risk from PABA, avobenzone and oxybenzone.",
+   "Studies have found plasma levels above the FDA threshold of 0.5 ng/mL, and the implications are not yet known."
+  ],
+  "said": "Dr. Smith said what this systemic absorption means is not yet known and is being watched (audio 00:22:51-00:24:36).",
+  "cite": "slide 25; audio 00:22:51-00:24:36",
+  "notes": "Slip resolved to the slide: spoken 'measured 0.5' read as levels above the threshold (walk_sun.js). Checked: no change."
+ },
+ {
+  "deck": "sun",
+  "page": 22,
+  "kind": "skip",
+  "title": "Closing slide",
+  "lines": [],
+  "cite": "slide 26",
+  "notes": "Closing slide (Sun 26): 'Questions?' only. Checked: no change; slide NN+4 numbering confirmed (slide_map.py OVERRIDES)."
+ }
+]

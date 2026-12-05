@@ -1,0 +1,508 @@
+[
+ {
+  "deck": "ey",
+  "page": 1,
+  "kind": "content",
+  "title": "The four topics of the deck",
+  "lines": [
+   "Dr. Smith's eye deck covers four topics in order: eye anatomy review, glaucoma, allergic conjunctivitis and dry eye.",
+   "The anatomy taught is limited to the structures these diseases need: glaucoma depends on where aqueous humor is made and where it leaves, and dry eye on how tears are made."
+  ],
+  "cite": "slide 1; slide 3",
+  "notes": "Checked: line 2 said each of the three diseases depends on an eye structure; the site text ties structures to glaucoma and tears to dry eye only, so allergic conjunctivitis was dropped from that claim."
+ },
+ {
+  "deck": "ey",
+  "page": 2,
+  "kind": "skip",
+  "title": "Section divider: Eye anatomy review",
+  "lines": [],
+  "cite": "slide 2",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 3,
+  "kind": "content",
+  "title": "Anatomy outline and objectives",
+  "lines": [
+   "The first objective asks the student to describe the major structures of the eye, limited to the ones glaucoma, allergic conjunctivitis and dry eye need.",
+   "The structure objective is tied to glaucoma, because its pathophysiology depends on where aqueous humor is made and where it drains.",
+   "The tear objective is tied to dry eye: how tears are made and what they contain.",
+   "The third objective asks what adrenergic and cholinergic stimulation does to the pupil and ciliary body; the eye drugs, the glaucoma drugs among them, are sorted as adrenergic or cholinergic agonists and antagonists."
+  ],
+  "said": "Dr. Smith said students do need to be able to describe these eye structures (T@4338 11/13) and to understand how tears are made (T@4568 11/13).",
+  "cite": "slide 3; T@4338 11/13; T@4568 11/13",
+  "notes": "Checked: line 4 'the basis for how the glaucoma drugs act' was an inference; rewritten to what the slides and guide state."
+ },
+ {
+  "deck": "ey",
+  "page": 4,
+  "kind": "content",
+  "title": "Anatomy of the eye",
+  "lines": [
+   "The lens focuses light on the retina, where rods and cones sense it; their nerve fibers bundle into the optic nerve, which carries the image to the brain.",
+   "The choroid is full of blood vessels and supplies the retina with blood.",
+   "The sclera is the firm white coat of the eye, and the cornea is its clear continuation at the front.",
+   "The ciliary body is a ring behind the iris that holds the lens through the suspensory ligaments; it is smooth muscle covered by epithelial tissue.",
+   "The back of the eye holds gelatinous vitreous, while the front chambers hold the thinner aqueous humor, the fluid that matters in glaucoma."
+  ],
+  "said": "Dr. Smith called the cornea an extension of the sclera that is just not opaque (T@8336 11/13).",
+  "cite": "slide 4; T@7285 11/13; T@8336 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 5,
+  "kind": "content",
+  "title": "The lacrimal system and drainage",
+  "lines": [
+   "Tears are made all the time by the lacrimal gland, released under the upper eyelid and spread across the eye by blinking.",
+   "Tears drain through the puncta and canaliculi into the lacrimal sac and the nasolacrimal duct, which empties into the back of the nose; this is why the nose runs when a person cries.",
+   "An eye drop follows the same path, and the nasal mucous membranes have a rich blood supply, so part of the drug is absorbed into the bloodstream.",
+   "Gentle pressure at the inner corner of the eye, against the nose, after the drop blocks this drainage and lowers systemic absorption.",
+   "The pressure matters most for glaucoma drugs with cardiovascular effects, because many glaucoma patients are older and may already have heart conditions."
+  ],
+  "said": "Dr. Smith said students do not need to know all the kinds of glands (T@9483 11/13) and called pressing at the inner corner a really good counseling point for patients given eye drops (T@16254 11/13).",
+  "cite": "slide 5; T@9483 11/13; T@16254 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 6,
+  "kind": "content",
+  "title": "The three layers of tears",
+  "lines": [
+   "The anterior lipid layer is made by the meibomian glands at the eyelid margin.",
+   "The middle aqueous layer is made by the main and accessory lacrimal glands and makes up about 98% of the tear film, so it is the largest part of tears.",
+   "The posterior mucin layer is made by goblet cells in the conjunctiva.",
+   "Tears coat the conjunctiva and cornea to keep the eye moist, and their nutrients, enzymes and immunoglobulins keep those tissues healthy and help fight infection.",
+   "Tear replacement products for dry eye are built to mimic these components."
+  ],
+  "said": "Dr. Smith said the largest component of tears is the aqueous part (T@13153 11/13).",
+  "cite": "slide 6; T@13153 11/13; T@13479 11/13",
+  "notes": "Last bullet is cut off in the picture after 'enzymes, and'; 'immunoglobulins' taken from the guide text. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 7,
+  "kind": "content",
+  "title": "Adrenergic and cholinergic effects in the eye",
+  "lines": [
+   "Alpha-1 stimulation of the dilator muscle dilates the pupil, and muscarinic stimulation of the pupillary sphincter constricts it.",
+   "Muscarinic stimulation contracts the ciliary body and increases accommodation.",
+   "Adrenergic stimulation relaxes the ciliary muscle for far vision and produces aqueous humor, which is why adrenergic receptors on the ciliary body are targets of glaucoma drugs that lower production.",
+   "Eye doctors use these actions to dilate the pupil, and the dilating drops can also be absorbed systemically."
+  ],
+  "said": "Dr. Smith presented this table as a reminder and said medications given topically to the eye are partly absorbed systemically (T@15237 11/13).",
+  "cite": "slide 7; T@15237 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 8,
+  "kind": "content",
+  "title": "Drug class chart for the eye",
+  "lines": [
+   "Eye drugs are sorted first as cholinergic or adrenergic, then as agonists or antagonists.",
+   "Cholinergic agonists are direct (acetylcholine, carbachol, pilocarpine) or indirect (echothiophate iodide, an acetylcholinesterase inhibitor); the antagonists are atropine, homatropine, cyclopentolate and tropicamide.",
+   "Adrenergic agonists are split by receptor: phenylephrine (alpha-1), brimonidine and apraclonidine (alpha-2), and epinephrine and dipivefrin (alpha and beta).",
+   "The adrenergic antagonists are beta blockers, nonselective (timolol, levobunolol, metipranolol, carteolol) or selective (betaxolol).",
+   "Only the glaucoma drugs on the chart are taught later; atropine, homatropine, cyclopentolate, tropicamide, epinephrine and dipivefrin are not."
+  ],
+  "said": "Dr. Smith said the lecture would cover some of these drugs, not all of them (T@14869 11/13), and her Exam 3 email said there is no need to memorize slides 8 or 9.",
+  "cite": "slide 8; T@14869 11/13",
+  "notes": "Checked: added her Exam 3 email point (guide.js and STYLE.md: 'No need to memorize slides 8 or 9')."
+ },
+ {
+  "deck": "ey",
+  "page": 9,
+  "kind": "skip",
+  "title": "Section divider: Glaucoma",
+  "lines": [],
+  "cite": "slide 9",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 10,
+  "kind": "content",
+  "title": "Glaucoma outline",
+  "lines": [
+   "The glaucoma section starts with pathophysiology and then covers the drug classes: beta receptor antagonists, alpha-2 agonists, M3 agonists and cholinesterase inhibitors, carbonic anhydrase inhibitors, prostaglandin agonists, the Rho kinase inhibitor and combination products.",
+   "The disease comes first because the reason for each drug can only be understood from the cause of the condition."
+  ],
+  "said": "Dr. Smith said students really have to understand the pathology of the condition (T@18997 11/13).",
+  "cite": "slide 10; T@18997 11/13",
+  "notes": "The slide's order (M3 agonists before carbonic anhydrase inhibitors) differs from the order the deck then teaches; both are stated in the guide. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 11,
+  "kind": "content",
+  "title": "Glaucoma learning objectives",
+  "lines": [
+   "The objectives ask for the pathophysiology of glaucoma, the mechanism of action of each glaucoma drug and the side effects of those drugs.",
+   "The last objective asks that each drug be classified as a production inhibitor, which decreases inflow (aqueous humor production), or an outflow enhancer, which increases drainage of aqueous humor.",
+   "Dr. Smith asked that every glaucoma drug be sorted into one of these two groups, inflow or outflow."
+  ],
+  "said": "Dr. Smith said to focus on pathophysiology and then on mechanisms (T@61120 11/13), and that she likes serious side effects such as black box warnings (T@61190 11/13); no glaucoma drug in the deck carries one.",
+  "cite": "slide 11; T@61120 11/13; T@61190 11/13",
+  "notes": "Checked: line 3 'so the classification follows from its mechanism' was an inference; rewritten to what the guide states she asked."
+ },
+ {
+  "deck": "ey",
+  "page": 12,
+  "kind": "skip",
+  "title": "Section divider: Pathophysiology of glaucoma",
+  "lines": [],
+  "cite": "slide 12",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 13,
+  "kind": "content",
+  "title": "What glaucoma is",
+  "lines": [
+   "Glaucoma is a progressive eye disease in which raised pressure inside the eye damages the optic nerve over time, which can lead to vision loss.",
+   "In primary open-angle glaucoma (POAG) the angle is open but the drainage system does not work effectively; onset is gradual and causes no symptoms until visual field loss occurs, so the pressure check at an eye exam finds it.",
+   "Primary angle-closure glaucoma (PACG) is connected with the shape of the eye and how it sits in the socket; the exit is blocked, pressure rises very quickly and causes significant pain, so it is a medical emergency.",
+   "For both types the goal of treatment is to decrease the intraocular pressure (IOP), which delays or prevents disease progression."
+  ],
+  "said": "Dr. Smith said a patient usually feels nothing with open-angle glaucoma (T@21116 11/13) and that angle closure is a medical emergency in which people often feel pain (T@23470 11/13).",
+  "cite": "slide 13; T@21116 11/13; T@23470 11/13; T@20737 11/13",
+  "notes": "In lecture she also gave a blow to the eye or a chemical exposure as an example of how closure occurs (T@23787 11/13); the slide gives the shape of the eye as the cause. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 14,
+  "kind": "content",
+  "title": "Normal drainage, open angle and closed angle",
+  "lines": [
+   "The ciliary body makes aqueous humor continuously; the fluid passes the lens, goes through the pupil into the anterior chamber and leaves at the angle through the trabecular meshwork or the uveoscleral route.",
+   "Because production never stops, the fluid must drain, or pressure in the front of the eye rises and is transferred back toward the vitreous chamber and the optic nerve.",
+   "In open-angle glaucoma (panel B) the angle stays open but the trabecular meshwork does not drain well.",
+   "In closed-angle glaucoma (panel C) the iris bows forward and blocks the meshwork, so pressure rises fast."
+  ],
+  "said": "Dr. Smith said the ciliary body does not stop making aqueous humor (T@26726 11/13) and that the pressure is transferred to the optic nerve, eventually damaging it (T@27603 11/13).",
+  "cite": "slide 14; T@26726 11/13; T@27603 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 15,
+  "kind": "content",
+  "title": "Aqueous humor flow",
+  "lines": [
+   "Aqueous humor is secreted by the ciliary epithelium into the posterior chamber and flows past the iris into the anterior chamber.",
+   "The main outflow route runs through the spongy trabecular meshwork into Schlemm's canal and ends in blood vessels.",
+   "The minor uveoscleral route lets fluid seep between the uvea (the ciliary body, its ligaments and the iris) and the sclera, where it disperses through those tissues.",
+   "The two routes do not drain into the same place, and glaucoma drugs that raise outflow act on one or both."
+  ],
+  "said": "Dr. Smith said the most important outflow route is through the trabecular meshwork and Schlemm's canal (T@32688 11/13).",
+  "cite": "slide 15; T@32688 11/13; T@32352 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 16,
+  "kind": "content",
+  "title": "Receptors and enzymes that control aqueous humor",
+  "lines": [
+   "The ciliary body epithelium, which makes aqueous humor, carries beta and alpha-2 receptors and carbonic anhydrase; blocking beta receptors, activating alpha-2 receptors or inhibiting carbonic anhydrase lowers production.",
+   "The ciliary blood vessels carry alpha-1 receptors.",
+   "The trabecular meshwork area carries M3 receptors, and possibly beta-2; drugs acting there make the stiff meshwork less stiff so more aqueous humor flows out.",
+   "How the receptors drive aqueous humor production is not well known, while the role of carbonic anhydrase is fairly well understood; all of them are drug targets."
+  ],
+  "said": "Dr. Smith said these receptors and the carbonic anhydrase enzyme are the targets of the glaucoma drugs (T@36962 11/13).",
+  "cite": "slide 16; T@36962 11/13; T@39537 11/13",
+  "notes": "The figure places its added beta-2 label beside the beta-1 receptor on the ciliary epithelium; the guide (lecture) puts possible beta-2 receptors in the trabecular meshwork area. Checked: no change to lines; this note added."
+ },
+ {
+  "deck": "ey",
+  "page": 17,
+  "kind": "skip",
+  "title": "Section divider: Beta receptor antagonists",
+  "lines": [],
+  "cite": "slide 17",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 18,
+  "kind": "content",
+  "title": "Beta receptor antagonists: mechanism",
+  "lines": [
+   "Beta receptor antagonists block the beta-adrenergic receptor on the ciliary body.",
+   "Stimulating these receptors raises aqueous humor production, so blocking them reduces production by the ciliary body.",
+   "They have not much effect on outflow, so they are production (inflow) drugs.",
+   "Their mechanism is not fully understood."
+  ],
+  "said": "Dr. Smith said these glaucoma medications are given topically (T@43602 11/13) and stated more firmly than the slide that they do not affect outflow (T@44430 11/13).",
+  "cite": "slide 18; T@43602 11/13; T@44430 11/13",
+  "notes": "Slide: 'not much effect on outflow'; lecture: 'do not affect outflow'. Both point to inflow only. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 19,
+  "kind": "content",
+  "title": "Beta receptor antagonist examples",
+  "lines": [
+   "Timolol and levobunolol are nonspecific beta blockers; levobunolol also has some alpha-adrenergic effects, which may make it more effective after cataract surgery.",
+   "Betaxolol is relatively beta-1 selective, and carteolol is a nonspecific blocker with intrinsic sympathomimetic activity.",
+   "The drugs in this group do not differ in how well they lower pressure, so the choice may rest on side effects or insurance coverage.",
+   "Timolol gel is given once a day, which is easier for patients than drops needed several times a day."
+  ],
+  "said": "Dr. Smith said there is no real difference in effectiveness across this group (T@45418 11/13).",
+  "cite": "slide 19; T@45418 11/13; T@45835 11/13; T@46338 11/13",
+  "notes": "Metipranolol is on the slide 8 chart but not on this slide; the guide records it as no longer used. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 20,
+  "kind": "content",
+  "title": "Beta receptor antagonist side effects",
+  "lines": [
+   "Ocular effects include stinging and burning, decreased corneal sensitivity, diplopia, blurred or cloudy vision, decreased night vision and ptosis; stinging and burning is the most common.",
+   "The drop is absorbed into the body, so a nonspecific blocker acts on beta receptors elsewhere: bradycardia and hypotension from the heart, and bronchospasm in asthmatics from beta-2 blockade.",
+   "For a patient at cardiac risk the options are a more selective drug or pressing at the inner corner of the eye to cut absorption.",
+   "Other listed effects are headache, insomnia, taste perversion, depression and impotence."
+  ],
+  "said": "Dr. Smith said stinging and burning is probably the most common effect (T@46823 11/13) and called the inner-corner pressure a really important counseling point (T@48433 11/13).",
+  "cite": "slide 20; T@46823 11/13; T@48433 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 21,
+  "kind": "skip",
+  "title": "Section divider: Alpha-2 agonists",
+  "lines": [],
+  "cite": "slide 21",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 22,
+  "kind": "content",
+  "title": "Alpha-2 agonists: mechanism",
+  "lines": [
+   "Alpha-2 agonists bind alpha-2 receptors on the ciliary body and decrease the rate of aqueous humor production, so their main action is on inflow.",
+   "Why alpha-2 stimulation lowers production is not known.",
+   "Brimonidine also gives some increase in uveoscleral outflow, which makes it one of few drugs that help that route; it does not act on the trabecular meshwork pathway.",
+   "Brimonidine is also neuroprotective: it seems to protect the optic nerve, seen in animal studies and assumed to occur in humans."
+  ],
+  "said": "Dr. Smith said they do not really know why these drugs work, but they work (T@48962 11/13).",
+  "cite": "slide 22; T@48962 11/13; T@49748 11/13",
+  "notes": "The slide says 'binds to the uveosclera'; in lecture she offered relaxed smooth muscle or compressed vessels as possible reasons for the uveoscleral effect and said they do not know. No reason given in the sources for the uveoscleral effect. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 23,
+  "kind": "content",
+  "title": "Alpha-2 agonist examples",
+  "lines": [
+   "Apraclonidine is used after eye surgery such as cataract surgery, to keep intraocular pressure low then.",
+   "Apraclonidine is not used long term because it can cause an allergic-type response.",
+   "Brimonidine is the better choice for chronic use, because it lacks that allergy profile and has the two added effects of increased uveoscleral outflow and neuroprotection.",
+   "Both drugs still lower pressure mainly by decreasing inflow."
+  ],
+  "said": "Dr. Smith repeated the apraclonidine and brimonidine split twice and said brimonidine would be the better choice (T@51660 11/13).",
+  "cite": "slide 23; T@52199 11/13; T@51660 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 24,
+  "kind": "content",
+  "title": "Alpha-2 agonist side effects",
+  "lines": [
+   "Apraclonidine causes burning and stinging, blurred vision, foreign body sensation and ocular pruritus in the eye, and hypotension, oral dryness and allergic reaction systemically.",
+   "Brimonidine causes foreign body sensation and ocular pruritus in the eye, and oral dryness, dizziness, fatigue, somnolence and reduced blood pressure and pulse systemically.",
+   "The systemic effects of the two drugs are similar because both are alpha-2 agonists.",
+   "The allergic reaction is the significant problem with apraclonidine, and foreign body sensation with itching is the hallmark of brimonidine."
+  ],
+  "said": "Dr. Smith said the allergic reaction is a significant problem (T@53129 11/13) and called foreign body sensation and itching a hallmark of brimonidine (T@53332 11/13).",
+  "cite": "slide 24; T@53129 11/13; T@53332 11/13",
+  "notes": "Slide lists 'allergic reaction' under apraclonidine's systemic effects; in lecture she described an allergic response in the eye (T@51344 11/13). Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 25,
+  "kind": "skip",
+  "title": "Section divider: Carbonic anhydrase inhibitors",
+  "lines": [],
+  "cite": "slide 25",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 26,
+  "kind": "content",
+  "title": "Carbonic anhydrase inhibitors: mechanism",
+  "lines": [
+   "In the ciliary body cells, carbonic anhydrase (CA) converts carbon dioxide and water to carbonic acid.",
+   "Bicarbonate then leaves the cells with sodium into the chamber, and water follows those solutes; that water flow is aqueous humor production.",
+   "Inhibiting CA stops the first step, so less sodium and bicarbonate are available for secretion, less water follows, and ciliary body aqueous humor secretion decreases.",
+   "These drugs are therefore production (inflow) drugs, and they are also diuretics."
+  ],
+  "said": "Dr. Smith said water follows those solutes (T@55242 11/13) and that these drugs return as diuretics in the renal module (T@54222 11/13).",
+  "cite": "slide 26; T@54892 11/13; T@55242 11/13; T@54222 11/13",
+  "notes": "Slide 26 and her 11/13 wording name sodium and bicarbonate (T@55733 11/13, which she called very simplistic); slide 27 and her 11/17 wording give carbonic acid's products as hydrogen ion and bicarbonate (T@5420 11/17). Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 27,
+  "kind": "content",
+  "title": "Proximal tubule: why acidosis occurs",
+  "lines": [
+   "In the proximal tubule cell, carbonic anhydrase II inside the cell and carbonic anhydrase IV on the lumen side are both blocked by acetazolamide.",
+   "Normally bicarbonate made in the cell crosses to the blood side and buffers blood pH; with the enzyme blocked no carbonic acid forms, no bicarbonate reaches the blood and blood pH falls, which is metabolic acidosis.",
+   "With no hydrogen ion available to exchange for sodium, sodium and water stay in the lumen and urine output increases, which is the diuretic action.",
+   "The acidosis occurs in the kidney, mainly with the oral drugs and to a much lesser extent with topical ones."
+  ],
+  "said": "Dr. Smith said metabolic acidosis is a side effect of these drugs (T@17682 11/17) and that understanding why it occurs is important for pharmacists (T@18704 11/17); she said the transporter names are not needed.",
+  "cite": "slide 27; T@17682 11/17; T@18704 11/17",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 28,
+  "kind": "content",
+  "title": "Carbonic anhydrase inhibitor examples",
+  "lines": [
+   "Acetazolamide and methazolamide are oral; dorzolamide and brinzolamide are ophthalmic.",
+   "Most glaucoma patients receive the ophthalmic product first, because a drug should not be taken orally when topical treatment works.",
+   "An oral inhibitor is added later, when other therapy, including combination products, has not controlled the glaucoma.",
+   "The oral drugs are the exception to the rule that glaucoma drugs are given topically."
+  ],
+  "said": "Dr. Smith said the ophthalmic products are the first option (T@59035 11/13).",
+  "cite": "slide 28; T@59035 11/13; T@59457 11/13",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 29,
+  "kind": "content",
+  "title": "Carbonic anhydrase inhibitor side effects",
+  "lines": [
+   "The ophthalmic drugs cause burning or stinging, hypersensitivity, headache, bitter, sour or unusual taste, dry eye, foreign body sensation and blurred vision.",
+   "The oral drugs cause altered taste and smell, dry mouth, excessive thirst, increased urination, systemic acidosis and depression.",
+   "Increased urination follows from the diuretic action, and dry mouth with thirst can mean the patient is being over-diuresed.",
+   "Systemic acidosis is the dangerous effect, explained by the kidney figure, and it needs careful monitoring; the mechanism of the depression is not known."
+  ],
+  "said": "Dr. Smith said the side effect to remember for sure is the systemic metabolic acidosis (T@22924 11/17).",
+  "cite": "slide 29; T@22924 11/17; T@59763 11/13; T@6785 11/17",
+  "notes": "Slide puts headache and unusual taste under Ocular; in lecture she called them systemic effects of the topical products (T@59763 11/13). Slide lists acidosis under Oral; lecture: mainly oral, to a much lesser extent topical (T@6785 11/17). Altered taste and smell: no reason given in the sources. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 30,
+  "kind": "skip",
+  "title": "Section divider: Parasympathomimetics",
+  "lines": [],
+  "cite": "slide 30",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 31,
+  "kind": "content",
+  "title": "Two kinds of parasympathomimetic",
+  "lines": [
+   "Carbachol and pilocarpine are direct-acting M3 agonists: the drug itself stimulates the M3 receptor.",
+   "Echothiophate is an indirect-acting acetylcholinesterase (AChE) inhibitor: it blocks the enzyme that breaks down acetylcholine, so more acetylcholine stimulates the receptor.",
+   "Carbachol is very potent, lasts longer than pilocarpine and is used more, because pilocarpine carries a potential for an allergic reaction in the eye.",
+   "Echothiophate is more allergenic than pilocarpine, and it is kept for patients who are refractory to other glaucoma drugs."
+  ],
+  "said": "Dr. Smith said echothiophate is often used only when patients are really refractory (T@26915 11/17).",
+  "cite": "slide 31; T@26625 11/17; T@26915 11/17",
+  "notes": "Checked: line 4 made refractory-only use a consequence of allergenicity; the guide gives the two facts side by side, so the causal 'so' was removed."
+ },
+ {
+  "deck": "ey",
+  "page": 32,
+  "kind": "content",
+  "title": "M3 agonists: mechanism",
+  "lines": [
+   "M3 agonists act at M3 receptors on the sphincter muscle and the trabecular meshwork.",
+   "The trabecular meshwork is a mesh of smooth muscle through which aqueous humor leaves the eye; when it contracts, the spaces in the meshwork open and more fluid drains.",
+   "Contraction of the sphincter muscle may add a small effect on movement of newly formed aqueous humor.",
+   "These drugs increase outflow and do not change production, so they are outflow enhancers."
+  ],
+  "said": "Dr. Smith said contracting the meshwork opens up its spaces (T@24556 11/17) and that these drugs increase outflow (T@27973 11/17).",
+  "cite": "slide 32; T@24556 11/17; T@27973 11/17",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 33,
+  "kind": "content",
+  "title": "M3 agonist side effects",
+  "lines": [
+   "Contraction of the ciliary muscle inside the eye causes a painful spasm, and the pain is felt around the eye as a temporal or supraoptic headache.",
+   "Other ocular effects are burning and stinging, blurred vision, myopia, poor vision in dim light, increased visibility of floaters and lacrimation.",
+   "Diarrhea, salivation, sweating and rhinorrhea occur because the drops are absorbed into the body.",
+   "Putting the drops in and holding the eye closed with pressure for a few minutes keeps the drug from draining toward the nose and into the bloodstream."
+  ],
+  "said": "Dr. Smith said contraction of the eye muscles radiates the pain (T@28415 11/17).",
+  "cite": "slide 33; T@28415 11/17; T@30468 11/17",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 34,
+  "kind": "content",
+  "title": "AChE inhibitor: mechanism",
+  "lines": [
+   "Echothiophate irreversibly inhibits acetylcholinesterase, which is expressed in the ciliary body.",
+   "Blocking the enzyme leaves more acetylcholine to stimulate M3 receptors there.",
+   "The extra acetylcholine contracts the sphincter muscle and trabecular meshwork and increases outflow, the same result M3 agonists produce.",
+   "The difference from pilocarpine and carbachol is the target: echothiophate acts on the enzyme, not on the receptor."
+  ],
+  "said": "Dr. Smith said that inhibiting the enzyme gives more acetylcholine (T@29283 11/17).",
+  "cite": "slide 34; T@29229 11/17; T@29283 11/17",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 35,
+  "kind": "content",
+  "title": "AChE inhibitor side effects",
+  "lines": [
+   "Ophthalmic effects are burning and stinging, blurred vision, eye pain, lacrimation, headache, brow-ache, twitching of eyelids and cataracts.",
+   "Glaucoma patients already have a damaged eye, so a drug that can cause cataracts is limited to patients whose pressure cannot be controlled otherwise.",
+   "The burning and stinging can be an allergic-type reaction, more than with pilocarpine.",
+   "Diarrhea, salivation, sweating and rhinorrhea occur because the drops are absorbed, as with the M3 agonists."
+  ],
+  "said": "Dr. Smith said this medication can cause cataracts, another reason its use is limited (T@29681 11/17; T@29729 11/17).",
+  "cite": "slide 35; T@29681 11/17; T@29729 11/17",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 36,
+  "kind": "skip",
+  "title": "Section divider: Prostaglandin agonists",
+  "lines": [],
+  "cite": "slide 36",
+  "notes": "Section title page with no content. Checked: no change."
+ },
+ {
+  "deck": "ey",
+  "page": 37,
+  "kind": "content",
+  "title": "Prostaglandin agonists: mechanism",
+  "lines": [
+   "Prostaglandin agonists act at the PGF2a receptor and relax the ciliary muscle.",
+   "Relaxing the ciliary muscle pulls it away from the sclera, which opens the space between them, and aqueous humor drains through that space.",
+   "They reduce IOP by increasing uveoscleral and, to a lesser extent, trabecular outflow, and do not affect aqueous humor production.",
+   "M3 agonists contract muscle and prostaglandin agonists relax it, yet both raise outflow.",
+   "These drugs may be more effective in hazel or brown eyes than in blue or green eyes; Dr. Smith does not know why."
+  ],
+  "said": "Dr. Smith said relaxing the muscle pulls it away from the sclera (T@31250 11/17) and that the drugs are a bit more effective in darker colored eyes (T@32259 11/17).",
+  "cite": "slide 37; T@31250 11/17; T@32259 11/17",
+  "notes": "She once said 'decrease outflow' (T@30865 11/17), then outflow and not inflow (T@31986 11/17); slide and her explanation give increased outflow, mainly uveoscleral. Eye-color difference: no reason given in the sources. Checked: no change."
+ }
+]

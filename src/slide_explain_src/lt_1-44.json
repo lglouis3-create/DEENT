@@ -1,0 +1,535 @@
+[
+ {
+  "deck": "lt",
+  "page": 1,
+  "kind": "skip",
+  "title": "Otic disorders title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title page: deck name only. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 2,
+  "kind": "content",
+  "title": "Objectives: Collect and Assess",
+  "lines": [
+   "The Collect objectives ask the student to pick out, from a patient case, the risk factors or causes of impacted cerumen or a water-clogged ear, and to describe how each condition presents.",
+   "The Assess objectives ask the student to decide from the subjective and objective findings which of the two conditions the patient has and to tell them apart.",
+   "The last Assess objective asks whether the patient can self-treat or must be triaged to another healthcare professional, which the exclusion lists decide."
+  ],
+  "said": "Dr. Lam said the lecture covers only two conditions: too much earwax, or water in the ear (T@90760 11/20).",
+  "cite": "slide 2; T@90760 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives: Plan, Implement, Follow up",
+  "lines": [
+   "The Plan objectives ask for a treatment plan for impacted cerumen or a water-clogged ear that names the drug, dose, frequency, route and duration, plus the non-drug measures that help each condition.",
+   "The Implement objective asks for a list of counseling points, such as how to instill ear drops.",
+   "The Follow up objective asks for a monitoring plan with time frames, such as contacting the PCP if cerumen symptoms persist after 4 days."
+  ],
+  "cite": "slide 3; slide 16",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 4,
+  "kind": "content",
+  "title": "Anatomy of the ear",
+  "lines": [
+   "The external ear is made of the pinna, the auditory canal and the eardrum (tympanic membrane), and its function is to funnel sound and conduct it to the middle ear.",
+   "Behind the eardrum, the middle ear holds the malleus, incus and stapes, and the inner ear holds the vestibule, the semicircular canals and the cochlea; the Eustachian tube opens to the nasopharynx.",
+   "Both conditions in this deck sit in the external auditory canal (EAC), in front of the eardrum: earwax in the canal, and water retained within the EAC."
+  ],
+  "cite": "slide 4; slide 7; slide 20",
+  "notes": "Figure-labelling slide; no reason given in the sources beyond the printed function of the external ear. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 5,
+  "kind": "skip",
+  "title": "Cerumen section divider",
+  "lines": [],
+  "cite": "slide 5",
+  "notes": "Section divider: 'Excess or impaction of cerumen'. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 6,
+  "kind": "skip",
+  "title": "Collect divider",
+  "lines": [],
+  "cite": "slide 6",
+  "notes": "Section divider (PPCP wheel, Collect: identify risk factors, clinical presentation). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 7,
+  "kind": "content",
+  "title": "Cerumen: role and risk factors",
+  "lines": [
+   "Cerumen protects the ear canal: it lubricates the canal, traps foreign material, forms a waterproof barrier against pathogens, and its acidic pH and antimicrobial substances inhibit bacterial and fungal growth.",
+   "The canal normally cleans itself, because cerumen migrates outward with jaw movements.",
+   "Risk factors for impaction are a narrow or irregularly shaped canal, excessive hair, irritation from hearing aids or ear plugs, cotton swabs, atrophy of the ceruminous glands in older adults, and genetics.",
+   "Cotton swabs are an inappropriate removal method, so a patient who swabs daily and has fullness and itching most likely has impacted cerumen."
+  ],
+  "said": "Dr. Lam explained that a young child's ear canal is flat and slants downward only with growth, so nasal drainage backs up and children often get ear infection or irritation (T@92189 11/20).",
+  "cite": "slide 7; handout p. 2; T@91417 11/20; T@92189 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 8,
+  "kind": "content",
+  "title": "Presentation of impacted cerumen",
+  "lines": [
+   "Impacted cerumen presents with ear fullness or pressure, dull pain, itching and discomfort.",
+   "The slide also lists tinnitus, dizziness, vertigo and cough among the symptoms.",
+   "Hearing loss, or malfunction or feedback of a hearing aid, is a common complaint, and irritation from hearing aids is also a risk factor for impaction.",
+   "Discharge with fever and a swollen canal points instead to infection, and abrupt hearing loss with sharp pain points to a ruptured eardrum; both go to a physician."
+  ],
+  "cite": "slide 8; slide 7; slide 23; slide 24",
+  "notes": "Checked: line 1 'fills the canal, so' causal clause removed (no source); 'hearing-aid users at higher risk' reworded to the slide 7 risk factor (irritation from hearing aids)."
+ },
+ {
+  "deck": "lt",
+  "page": 9,
+  "kind": "skip",
+  "title": "Assess divider",
+  "lines": [],
+  "cite": "slide 9",
+  "notes": "Section divider (PPCP wheel, Assess: exclusion of self-treatment, treatment goals). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 10,
+  "kind": "content",
+  "title": "Exclusions for self-care: cerumen",
+  "lines": [
+   "Signs of infection (ear discharge, irritation or rash, pain with discharge) exclude self-care because no nonprescription product treats an ear infection.",
+   "Bleeding or trauma, a ruptured tympanic membrane (abrupt hearing loss and sharp pain), tympanostomy tubes and ear surgery within 6 weeks are referred; Dr. Lam said a patient with tubes or anything foreign in the ear cannot be treated by the pharmacist.",
+   "Children under 12 years are excluded because the anatomy of a child's ear makes it difficult to treat.",
+   "Worsening after attempted self-treatment and inability to follow proper instructions also send the patient to a provider; fullness and itching alone are the complaint itself and do not exclude self-care."
+  ],
+  "said": "Dr. Lam said that if it looks like an infection it probably is one, and pharmacists have nothing to treat it (T@93008 11/20).",
+  "cite": "slide 10; T@93008 11/20; T@93485 11/20; T@93308 11/20; T@93389 11/20",
+  "notes": "Age conflict: slide prints '<12 years of age' (excluded); the handout says carbamide peroxide for 'twelve years and older'; she said aloud 'we don't treat children 12 years or under' (T@93389 11/20). Lines keep the printed age. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 11,
+  "kind": "content",
+  "title": "Treatment goals: cerumen",
+  "lines": [
+   "The goals for impacted cerumen are to remove the cerumen and to prevent potential adverse events.",
+   "Adverse events here include injury from tools pushed deep into the canal, which can damage the canal skin or the eardrum.",
+   "Earwax is protective, so the aim is to remove the excess, not every trace."
+  ],
+  "cite": "slide 11; handout p. 3; T@93740 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 12,
+  "kind": "skip",
+  "title": "Plan divider",
+  "lines": [],
+  "cite": "slide 12",
+  "notes": "Section divider (PPCP wheel, Plan: non-pharmacologic therapy, evidence-based patient-centered plan). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 13,
+  "kind": "content",
+  "title": "Non-drug measures: cerumen",
+  "lines": [
+   "A wet, wrung-out washcloth draped over a finger cleans the outermost part of the canal daily, which prevents impaction; the cloth wipes the outer ear, not the inside.",
+   "An ear-cleaning tool (curette) removes wax by hand, so its danger is trauma to the canal skin or the tympanic membrane if it is pushed too far.",
+   "Irrigation with warm sterile water and a bulb syringe is not well studied; Dr. Lam kept it in her guidance because patients report that it works, with the caveat that it may not work for everyone."
+  ],
+  "said": "On irrigation, Dr. Lam said it is not very well studied and there is a chance it may not work (T@94327 11/20).",
+  "cite": "slide 13; handout p. 3; T@94016 11/20; T@94176 11/20; T@94327 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 14,
+  "kind": "content",
+  "title": "Carbamide peroxide 6.5% (Debrox)",
+  "lines": [
+   "Carbamide peroxide 6.5% in anhydrous glycerin is the FDA-approved nonprescription cerumenolytic for impacted cerumen, used with or without warm-water irrigation, in patients 12 years and older.",
+   "The patient instills 5-10 drops into the affected ear, and the drops remain in the canal for several minutes because the product works by softening the wax; a cotton ball can hold the liquid in place.",
+   "The schedule is twice daily for up to four days.",
+   "Softening does not remove the wax, so the remaining cerumen is removed with gentle, warm-water irrigation using a rubber otic bulb syringe."
+  ],
+  "said": "Dr. Lam said Debrox is the only nonprescription product to recommend for earwax (T@94684 11/20).",
+  "cite": "slide 14; T@94684 11/20; T@95175 11/20; T@95344 11/20",
+  "notes": "Age: slide prints 'Children >= 12 years of age'; she said aloud 'we don't treat children 12 years or under' (T@93389 11/20), which would exclude a 12-year-old. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 15,
+  "kind": "content",
+  "title": "Not recommended for earwax",
+  "lines": [
+   "Other cerumenolytics are not recommended because they are no more effective than water: the water-based choline salicylate, docusate sodium and phenazole, and the oil-based almond oil and benzocaine.",
+   "Ear candles are not recommended because they carry potential dangers and injuries (hot wax) and there is no scientific evidence that they work.",
+   "Carbamide peroxide 6.5% therefore stays the one product to recommend, with irrigation as an optional next step."
+  ],
+  "cite": "slide 15; handout p. 4; T@95566 11/20; T@95719 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 16,
+  "kind": "content",
+  "title": "Follow up: cerumen",
+  "lines": [
+   "A patient whose symptoms persist after four days of carbamide peroxide contacts the PCP.",
+   "Four days is the length of the carbamide peroxide course, and persisting symptoms may mean the problem is an ear infection rather than earwax.",
+   "More drops, a different product or an ear candle each delay the correct diagnosis."
+  ],
+  "said": "Dr. Lam said: if the symptoms persist after 4 days, call your doctor (T@96243 11/20).",
+  "cite": "slide 16; handout p. 4; T@96243 11/20",
+  "notes": "The 'may not be earwax' reason is paraphrased from the site's teach text for LOT items on slide 16 (her example of mistaking an ear infection for earwax); the anecdote itself is left out. Checked: kept the 'may be an infection' sentence, supported by the LOT-015 option why in q42_lam_otic.js ('the problem may be an infection'); 'would only delay' changed to the teach text's 'each delay'."
+ },
+ {
+  "deck": "lt",
+  "page": 17,
+  "kind": "skip",
+  "title": "Cerumen algorithm (no figure)",
+  "lines": [],
+  "cite": "slide 17",
+  "notes": "Title only: 'Algorithm for the self-care of excessive/impacted cerumen'; the algorithm figure is not in the picture (the rest of the page is black). Nothing to explain from the slide. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 18,
+  "kind": "skip",
+  "title": "Water-clogged ears divider",
+  "lines": [],
+  "cite": "slide 18",
+  "notes": "Section divider: 'Water-clogged ears' with a cartoon. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 19,
+  "kind": "skip",
+  "title": "Collect divider",
+  "lines": [],
+  "cite": "slide 19",
+  "notes": "Section divider (PPCP wheel, Collect: identify risk factors, clinical presentation). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 20,
+  "kind": "content",
+  "title": "Water-clogged ears: causes",
+  "lines": [
+   "A water-clogged ear is retention of water within the external auditory canal.",
+   "Water is retained when the canal holds it: excessive hair growth, canal narrowing, or wax or debris buildup.",
+   "Water also builds up from excessive moisture: sweating, high humidity and swimming, which gives constant water exposure.",
+   "Excessive hair and canal narrowing appear on both risk lists, while ceruminous gland atrophy and genetics belong only to impacted cerumen."
+  ],
+  "said": "Dr. Lam said hair inside the ear gets fluffy when wet, as scalp hair does, and that water-clogged ears are frequent in people who sweat a lot, live in high humidity or swim (T@96644 11/20; T@96896 11/20).",
+  "cite": "slide 20; slide 7; T@96644 11/20; T@96896 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 21,
+  "kind": "content",
+  "title": "Water-clogged ears: presentation",
+  "lines": [
+   "Trapped water in the canal causes hearing impairment, discomfort and a sense of fullness or wetness.",
+   "There is generally no pain and no itching, which separates a water-clogged ear from impacted cerumen, where itching is common."
+  ],
+  "said": "Dr. Lam said a water-clogged ear has no pain and no itchiness but does have hearing loss and fullness or wetness, while earwax brings itchiness (T@97351 11/20).",
+  "cite": "slide 21; slide 23; T@97351 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 22,
+  "kind": "skip",
+  "title": "Assess divider",
+  "lines": [],
+  "cite": "slide 22",
+  "notes": "Section divider (PPCP wheel, Assess: differentiate common otic disorders, exclusion to self-care, treatment goal). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 23,
+  "kind": "content",
+  "title": "Three-way differentiation",
+  "lines": [
+   "A water-clogged ear and cerumen impaction share frequent hearing loss, no discharge and a sense of fullness, so itching separates them: none with water, often with wax.",
+   "Cerumen impaction has rare, dull pain if any, and a sense of fullness or pressure in the ear.",
+   "External otitis (swimmer's ear) is an infection: acute pain (mild to severe), itching, clear discharge, occasional hearing loss, a swollen canal, stuffiness, fever and swollen lymph nodes.",
+   "Swimmer's ear is referred, because infection excludes self-care, while water and wax have nonprescription options when no exclusion applies."
+  ],
+  "said": "Dr. Lam called this table the main slide among the ear disorders she listed (T@97767 11/20); she said swimmer's ear is an infection with itchiness and discharge (T@97615 11/20).",
+  "cite": "slide 23; T@97351 11/20; T@97615 11/20; T@97767 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 24,
+  "kind": "content",
+  "title": "Ruptured eardrum and otitis media",
+  "lines": [
+   "A ruptured tympanic membrane gives brief, severe pain, abrupt hearing loss and no itching, with discharge only if otitis media is also present.",
+   "Otitis media gives sharp, steady, unilateral pain, no itching, sometimes decreased hearing, possible discharge, a bulging eardrum, and sometimes swollen lymph nodes and dizziness.",
+   "Neither is self-treated: a ruptured tympanic membrane is on both exclusion lists, and discharge or signs of infection also exclude self-care."
+  ],
+  "said": "Dr. Lam listed these other ear disorders but said the main thing is the three-way table on slide 23 (T@97767 11/20).",
+  "cite": "slide 24; slide 10; slide 26; T@97767 11/20",
+  "notes": "Slide prints 'unliteral' (typo for unilateral). Lower priority per her statement; the site sets slide 24-25 rows lowYield. Checked: last line reworded; otitis media is not itself on the exclusion lists, so the line now names the listed items (ruptured TM; discharge or signs of infection)."
+ },
+ {
+  "deck": "lt",
+  "page": 25,
+  "kind": "content",
+  "title": "Foreign object and ear trauma",
+  "lines": [
+   "A foreign object gives dull to severe pain with a sense of fullness, itching and hearing loss, with discharge if infection develops; if the obstruction is not removed, infection and tinnitus may occur.",
+   "Trauma to the ear gives pain ranging from sharp to steady to brief and severe, rare itching, varying hearing loss and rare discharge; untreated hematomas may cause swelling.",
+   "Both are referred: bleeding or signs of trauma is an exclusion, and Dr. Lam said a patient with anything foreign in the ear cannot be treated by the pharmacist."
+  ],
+  "said": "Dr. Lam said the main slide among these disorders is slide 23, not this one (T@97767 11/20).",
+  "cite": "slide 25; slide 10; slide 26; T@93485 11/20; T@97767 11/20",
+  "notes": "Lower priority per her statement; the site sets slide 24-25 rows lowYield. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 26,
+  "kind": "content",
+  "title": "Exclusions for self-care: water-clogged ear",
+  "lines": [
+   "The exclusions for a water-clogged ear match those for cerumen: signs of infection or discharge, pain with discharge, bleeding or trauma, a ruptured tympanic membrane, tympanostomy tubes, ear surgery within 6 weeks, age under 12, worsening after self-treatment and inability to follow instructions.",
+   "Dizziness is the one item added on this list, so a patient with trapped water who is dizzy is referred even if age and history fit the products.",
+   "Dizziness is also printed as a symptom of impacted cerumen (slide 8) but is not on the cerumen exclusion list (slide 10)."
+  ],
+  "said": "Dr. Lam called the two exclusion lists similar (T@97876 11/20).",
+  "cite": "slide 26; slide 10; slide 8; T@97876 11/20; T@93389 11/20",
+  "notes": "Age: slide prints 'Less than 12 years of age'; she said aloud '12 years or under' (T@93389 11/20). Dizziness is on slide 26 only; no reason given in the sources for the difference. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 27,
+  "kind": "content",
+  "title": "Treatment goals: water-clogged ear",
+  "lines": [
+   "The goals for a water-clogged ear are to prevent recurrence or occurrence and to use a safe and effective agent to dry the canal.",
+   "Prevention targets recurrence in people prone to retaining moisture, such as swimmers, who are exposed to water constantly."
+  ],
+  "said": "Dr. Lam said the non-drug measures for a water-clogged ear aim to prevent recurrence (T@98078 11/20).",
+  "cite": "slide 27; handout p. 6; T@98078 11/20",
+  "notes": "Checked: 'Prevention comes first because' removed (no source orders the goals); line now states the goal as LOT-020's teach text does, with swimmers' constant water exposure from LOT-031."
+ },
+ {
+  "deck": "lt",
+  "page": 28,
+  "kind": "skip",
+  "title": "Plan divider",
+  "lines": [],
+  "cite": "slide 28",
+  "notes": "Section divider (PPCP wheel, Plan: non-pharmacologic therapy, evidence-based patient-centered plan). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 29,
+  "kind": "content",
+  "title": "Non-drug measures: water-clogged ear",
+  "lines": [
+   "These measures prevent exposure and accumulation of water within the EAC: wiping well with a towel after bathing or showering, and earplugs or a bathing cap when swimming, which keep water out.",
+   "Cotton balls coated with petroleum jelly keep water out for short exposures (under 15 minutes, per the handout).",
+   "A water-absorbing earplug is rolled into a tight cylinder, inserted, left in for 5-10 minutes to absorb trapped water, then pulled out and discarded after one use; it is for children older than 11 years.",
+   "A water-absorbing earplug absorbs water already in the canal and does not prevent water from entering during bathing or swimming."
+  ],
+  "cite": "slide 29; handout p. 6; T@98536 11/20; T@98686 11/20",
+  "notes": "Age conflict: slide prints 'Children > 11 years old'; she said '11 years and older' (T@98536 11/20). Slide title prints 'bathing/showing' (typo for showering). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 30,
+  "kind": "content",
+  "title": "Drying the EAC",
+  "lines": [
+   "Water already in the canal is removed with a water-absorbing earplug or by dispelling the excess moisture.",
+   "Tugging the earlobe and tilting the head lets the trapped water drip out.",
+   "A blow dryer on the lowest heat setting dries the canal; Dr. Lam said not to use the highest setting."
+  ],
+  "said": "Dr. Lam: use the lowest setting, not the highest, to dry the ears (T@98913 11/20).",
+  "cite": "slide 30; T@98812 11/20; T@98913 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 31,
+  "kind": "content",
+  "title": "Isopropyl alcohol drying drops",
+  "lines": [
+   "Isopropyl alcohol 95% in anhydrous glycerin 5% is the one nonprescription product for a water-clogged ear, and it works as a drying agent on the trapped water.",
+   "The patient instills 4-5 drops in the affected ear; the slide prints no minimum age.",
+   "Carbamide peroxide softens wax and belongs to impaction, so the two drop products are matched to their two conditions."
+  ],
+  "said": "Dr. Lam said there is only one product for a water-clogged ear, isopropyl alcohol, a drying agent (T@99198 11/20).",
+  "cite": "slide 31; T@99198 11/20; T@99302 11/20",
+  "notes": "Conflicts: strength printed as 95% in 5% anhydrous glycerin (slide, handout) vs 'it has to be 70% concentration' said aloud (T@99302 11/20); 'No minimum age' on this slide vs 'less than 12 years of age' on the exclusion list (slide 26). No scored site item keys the concentration. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 32,
+  "kind": "skip",
+  "title": "Implement divider",
+  "lines": [],
+  "cite": "slide 32",
+  "notes": "Section divider (PPCP wheel, Implement: counseling points, when to refer). The slide prints 'Eye drops counseling points' in this otic deck; the content that follows (slide 33) is ear drops. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 33,
+  "kind": "content",
+  "title": "Administering ear drops",
+  "lines": [
+   "For an adult, the patient lays the head on a folded towel with the affected ear up, gently pulls the earlobe out and up to straighten the auditory canal, instills the recommended number of drops and gently pushes on the ear flap to move the liquid in.",
+   "The patient then stays in position for at least 2 minutes so the drops stay in the canal instead of running out.",
+   "For a child under 3, the ear is pulled back and down instead of out and up.",
+   "A child who moves around loses the solution, so the child is kept still for a few minutes; a clean piece of cotton large enough to remove easily may hold the drops in, for no longer than 1 hour."
+  ],
+  "said": "Dr. Lam said children can be held still, for example watching TV, because if they run around the solution drips out (T@99685 11/20).",
+  "cite": "slide 33; handout p. 7; T@99534 11/20; T@99628 11/20; T@99685 11/20; T@99841 11/20",
+  "notes": "Slide picture says at least 2 minutes; she said 'a few minutes' (T@99534 11/20). Not a conflict in substance. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 34,
+  "kind": "content",
+  "title": "Monitor and evaluate",
+  "lines": [
+   "Ear drops are indicated for several days of use, and a patient with no benefit after that time sees a PCP.",
+   "A patient who develops pain, burning or irritation of the ear with the medication stops and is referred.",
+   "Ear drainage or discharge, dizziness or recent ear surgery are signs that self-care no longer applies, so the patient sees a doctor."
+  ],
+  "said": "Dr. Lam said: if after 7 days of use there is no benefit, have them see a PCP (T@100232 11/20).",
+  "cite": "slide 34; handout p. 7; T@100232 11/20; T@100297 11/20",
+  "notes": "Conflict: slide and handout print 'after several days of use'; she said 7 days aloud (T@100232 11/20). The site places this follow-up under the water-clogged ear; cerumen uses 4 days (slide 16). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 35,
+  "kind": "skip",
+  "title": "Water-clogged algorithm (no figure)",
+  "lines": [],
+  "cite": "slide 35",
+  "notes": "Title only: 'Algorithm for the self-care of water-clogged ears'; no algorithm figure is in the picture. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 36,
+  "kind": "content",
+  "title": "Case 1: 12-year-old after swimming",
+  "lines": [
+   "The daughter has wetness, fullness and ear discharge after swimming lessons and had tympanostomy tubes at age four.",
+   "Wetness and fullness alone would suggest a water-clogged ear, but ear discharge suggests infection, and tympanostomy tubes are on both exclusion lists.",
+   "She is therefore not a candidate for self-care, and the mother contacts the pediatrician."
+  ],
+  "said": "Dr. Lam left the otic cases for practice and did not work them in class (T@100668 11/20).",
+  "cite": "slide 36; slide 10; slide 26; handout p. 8; T@100668 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 37,
+  "kind": "content",
+  "title": "Case 1: choose the intervention",
+  "lines": [
+   "The correct choice is D, the mother contacts the pediatrician, because discharge and tympanostomy tubes exclude self-care.",
+   "Isopropyl alcohol drops and water-absorbing earplugs treat trapped water, and carbamide peroxide treats wax; none is appropriate once an exclusion applies."
+  ],
+  "cite": "slide 37; handout p. 8; T@100668 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 38,
+  "kind": "skip",
+  "title": "Case 1 poll results",
+  "lines": [],
+  "cite": "slide 38",
+  "notes": "Poll results screen for the question on slide 37 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 39,
+  "kind": "content",
+  "title": "Case 2: which ear disorder",
+  "lines": [
+   "A 72-year-old has fullness in the left ear, itching and dull pain for a week, tried a cotton swab, and denies signs of infection or trauma.",
+   "Fullness with itching and no discharge fits cerumen impaction, and older age (gland atrophy) and swab use are its risk factors, so the answer is C.",
+   "A water-clogged ear would not itch, and external otitis would bring acute pain and clear discharge."
+  ],
+  "cite": "slide 39; slide 7; slide 23; handout p. 8; T@100668 11/20",
+  "notes": "The handout version of this case describes slow hearing loss in place of dull pain; the answer is the same (site teach text). Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 40,
+  "kind": "skip",
+  "title": "Case 2 poll results",
+  "lines": [],
+  "cite": "slide 40",
+  "notes": "Poll results screen for the question on slide 39 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 41,
+  "kind": "content",
+  "title": "Case 2: candidate for self-care",
+  "lines": [
+   "The patient is a candidate for self-care because no exclusion applies: no signs of infection or discharge, no trauma, no ruptured eardrum, no tubes or recent surgery, and the patient is over 12.",
+   "Older age is a risk factor for impaction, not an exclusion."
+  ],
+  "cite": "slide 41; slide 10; handout p. 9; T@100668 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 42,
+  "kind": "content",
+  "title": "Case 2: best recommendation",
+  "lines": [
+   "The best recommendation is A, carbamide peroxide 6.5%, because impaction with no exclusion is treated with the cerumenolytic.",
+   "Isopropyl alcohol is for trapped water, ear candles are not recommended, and the PCP is the step when symptoms persist after 4 days of the drops."
+  ],
+  "cite": "slide 42; slide 15; slide 16; handout p. 9; T@94684 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 43,
+  "kind": "skip",
+  "title": "Case 2 poll results",
+  "lines": [],
+  "cite": "slide 43",
+  "notes": "Poll results screen for the question on slide 42 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lt",
+  "page": 44,
+  "kind": "content",
+  "title": "Counseling on carbamide peroxide",
+  "lines": [
+   "The counseling points are the dose (5-10 drops in the affected ear), the time in the canal (several minutes, a cotton ball may help) and the schedule (twice daily for up to 4 days).",
+   "Remaining wax is removed by gentle warm-water irrigation with a rubber otic bulb syringe.",
+   "The patient contacts the PCP if symptoms persist after 4 days."
+  ],
+  "cite": "slide 44; slide 14; slide 16; handout p. 9; T@95175 11/20; T@95344 11/20; T@96243 11/20",
+  "notes": "Checked: no change."
+ }
+]

@@ -1,0 +1,598 @@
+[
+ {
+  "deck": "lg",
+  "page": 48,
+  "kind": "content",
+  "title": "Poll: OTC brimonidine",
+  "lines": [
+   "Ms. Lopez uses brimonidine 0.1% 1 drop OU BID for glaucoma and asks whether the over-the-counter brimonidine can replace it.",
+   "The keyed answer is C: the OTC product, Lumify (brimonidine 0.025%), is formulated and indicated for ocular redness, not for glaucoma.",
+   "Dr. Lam said the OTC product is not a therapeutic substitution, because its indication, formulation and concentration differ, and it is not efficacious for glaucoma.",
+   "Option B fails because the OTC bottle adds no glaucoma benefit, and option D is wrong because the reason for no is that the OTC product is not efficacious for glaucoma, not that it is contraindicated."
+  ],
+  "cite": "slide 48; slide 42; slide 47; T@69244 11/19; T@69314 11/19; T@74606 11/19",
+  "notes": "Keyed answer from the guide's case section (gobj-lg-3, Dr. Lam's cases); option B and D reasons from item LMB-002 in q34_lam_b.js. Checked: removed the slide-location reference in line 1; rewrote the option B/D reasons to the ones q34_lam_b.js gives (lack of efficacy, not a contraindication)."
+ },
+ {
+  "deck": "lg",
+  "page": 49,
+  "kind": "skip",
+  "title": "Poll results: OTC brimonidine",
+  "lines": [],
+  "cite": "slide 49",
+  "notes": "Poll results screen for the same question as page 48 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 50,
+  "kind": "skip",
+  "title": "Poll results: OTC brimonidine",
+  "lines": [],
+  "cite": "slide 50",
+  "notes": "Repeat of the poll results screen on page 49; no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 51,
+  "kind": "content",
+  "title": "Topical carbonic anhydrase inhibitors",
+  "lines": [
+   "Topical carbonic anhydrase inhibitors (the -zolamide drugs) lower IOP by 15-26%, less than the classes before them, and they are dosed three times a day.",
+   "Dr. Lam gave those two facts as the reason the class sits fourth: the pressure reduction is not as great and the frequency has risen to TID.",
+   "Dorzolamide 2% (Trusopt) and brinzolamide 1% suspension (Azopt) are each 1 drop in the affected eye(s) TID; dorzolamide + timolol (Cosopt, Cosopt PF) is BID.",
+   "The slide prints Simbrinza as dorzolamide + brimonidine; slide 69 and Dr. Lam's 11/20 email give brinzolamide + brimonidine and call the dorzolamide a typo, and Simbrinza is dosed TID.",
+   "The title calls the class last line, while slide 63 numbers it fourth of six, and in class Dr. Lam called the Rho kinase inhibitor the last-line agent."
+  ],
+  "said": "Dr. Lam explained the fourth place by the smaller IOP drop and the three-times-daily dosing (T@75437 11/19).",
+  "cite": "slide 51; slide 63; slide 69; T@75437 11/19; T@83813 11/19",
+  "notes": "Conflict: slide 51 prints Simbrinza as dorzolamide + brimonidine; slide 69 and her 11/20 email (guide) say brinzolamide. Conflict: 'Last line' title vs slide 63 order and her spoken 'last line' for ROCK inhibitor. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 52,
+  "kind": "content",
+  "title": "Topical CAIs: side effects",
+  "lines": [
+   "The side effects of topical carbonic anhydrase inhibitors are local: stinging or burning, ocular discomfort, blurred vision and tearing; systemic effects are minimal.",
+   "Dr. Lam said the stinging or burning is common but resolves within 1-2 minutes; if it lasts longer, the patient sees the eye doctor.",
+   "The blurred vision is a brief cloudiness while the drop settles, after which vision clears; because the drug is dosed three times a day, the patient is told that the blur passes."
+  ],
+  "cite": "slide 52; T@76523 11/19; T@76727 11/19; T@77064 11/19",
+  "notes": "No reason given in the sources for why systemic effects are minimal. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 53,
+  "kind": "content",
+  "title": "Oral CAIs: why last",
+  "lines": [
+   "Acetazolamide and methazolamide are oral carbonic anhydrase inhibitors that lower IOP by 25-40%, more than the topical drugs.",
+   "They are kept last because they cause systemic acidosis, seen as malaise, fatigue, anorexia, nausea, weight loss and altered taste.",
+   "Dr. Lam said they are rarely used although the pressure reduction is large, because most patients cannot tolerate the systemic side effects.",
+   "They are for short-term use, dispensed when eye pressure must fall quickly, for surgery or when vision is being lost."
+  ],
+  "said": "Dr. Lam said to know that oral CAIs cause systemic acidosis and are last line; of Dr. Smith's detail on the acidosis she said she would not test it, though she could not guarantee it (T@77815 11/19).",
+  "cite": "slide 53; T@78438 11/19; T@78133 11/19; T@77616 11/19; T@77929 11/19; T@77815 11/19",
+  "notes": "Short-term use is from the Lam Glaucoma handout as cited in the guide. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 54,
+  "kind": "content",
+  "title": "CAIs: precautions",
+  "lines": [
+   "Carbonic anhydrase inhibitors carry precautions in sickle cell disease, pulmonary disorders and electrolyte imbalance, for the oral as well as the topical drugs.",
+   "The drugs contain sulfonamide moieties, so a sulfa allergy is a precaution.",
+   "The cross-sensitivity between a sulfa allergy and these drugs is very low."
+  ],
+  "said": "Dr. Lam called the sulfonamide cross-sensitivity more of an FYI (T@78505 11/19).",
+  "cite": "slide 54; T@78505 11/19",
+  "notes": "No reason given in the sources for the sickle cell, pulmonary and electrolyte precautions. Checked: removed the sentence fragment that only said where the precaution is written (the guide)."
+ },
+ {
+  "deck": "lg",
+  "page": 55,
+  "kind": "content",
+  "title": "CAIs: intolerance",
+  "lines": [
+   "When a patient cannot tolerate a topical carbonic anhydrase inhibitor, the options printed are a switch to the oral drug or a switch to an agent in a different class.",
+   "When the reaction is to the preservative, the patient moves to a preservative-free product, with Trusopt printed as the example.",
+   "Multi-dose bottles contain a preservative, most commonly benzalkonium chloride (BAK), and the single-use product is the option for a patient who reacts to it, at a higher cost."
+  ],
+  "said": "Dr. Lam said she does not expect students to know which brands are preservative-free; an exam stem will say that a product is preservative-free (T@55407 11/19).",
+  "cite": "slide 55; T@54480 11/19; T@54891 11/19",
+  "notes": "No reason given in the sources for switching an intolerant patient from topical to oral, given that oral CAIs are poorly tolerated (slide 53). Slide 51 lists Cosopt PF as the preservative-free product; slide 55 prints Trusopt. Checked: reworded line 2 so it states the fact rather than where it is printed."
+ },
+ {
+  "deck": "lg",
+  "page": 56,
+  "kind": "content",
+  "title": "CAIs: inadequate response",
+  "lines": [
+   "An inadequate response to a topical carbonic anhydrase inhibitor is handled by first checking compliance.",
+   "If the patient is taking the drug correctly, an agent in the same class is substituted or another therapy is added; the topical drug can also be changed to the oral one.",
+   "Dr. Lam said a patient with a partial response who tolerates the drug keeps getting drugs added, while a patient who cannot tolerate it may be switched to another class."
+  ],
+  "cite": "slide 56; T@85514 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 57,
+  "kind": "content",
+  "title": "Cholinergic agonists (miotics)",
+  "lines": [
+   "The cholinergic agonists are class 5: pilocarpine 1%, 2%, 4% (Isopto Carpine), 1 drop in the affected eye(s) QID, carbachol (Miostat) and echothiophate.",
+   "Pilocarpine has the highest dosing frequency of the six classes, four times a day.",
+   "Dr. Lam said the class is rarely used because of its IOP reduction and its four-times-a-day dosing.",
+   "Carbachol is often used for surgery, and echothiophate has serious ocular and systemic toxic effects."
+  ],
+  "cite": "slide 57; slide 63; T@81113 11/19",
+  "notes": "IOP reduction for this class is not printed (guide). Carbachol and echothiophate notes come from the guide's class table (handout). Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 58,
+  "kind": "content",
+  "title": "Cholinergics: side effects",
+  "lines": [
+   "The common local effects of the miotics are poor night vision, frontal headache or brow ache, and stinging.",
+   "Poor night vision follows from pupil constriction, and brow ache from spasm of the ciliary muscle.",
+   "Headache is the most common systemic effect and also comes from the muscle spasm; the other systemic effects are excessive sweating, nausea, vomiting, diarrhea, cramping, bronchospasm and heart block."
+  ],
+  "cite": "slide 58; T@81450 11/19; T@81583 11/19; T@81887 11/19",
+  "notes": "Poor night vision from pupil constriction is from the handout as cited in the guide. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 59,
+  "kind": "content",
+  "title": "Cholinergics: precautions",
+  "lines": [
+   "Cholinergic agents carry precautions in asthma and in retinal detachment or corneal abrasion.",
+   "In asthma, especially uncontrolled asthma, absorbed drug can cause bronchospasm.",
+   "For retinal detachment or corneal abrasion, Dr. Lam pointed to the drug's contraction of the ciliary muscle and the pupil."
+  ],
+  "cite": "slide 59; T@82235 11/19; T@82368 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 60,
+  "kind": "content",
+  "title": "Cholinergics: intolerance",
+  "lines": [
+   "When a patient cannot tolerate a cholinergic agent, the concentration is reduced where a lower strength exists, or the patient is switched to an agent in a different class.",
+   "Pilocarpine comes in 1%, 2% and 4%, so a lower strength is available for it."
+  ],
+  "cite": "slide 60; slide 57",
+  "notes": "No reason given in the sources beyond the printed steps. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 61,
+  "kind": "content",
+  "title": "Cholinergics: inadequate response",
+  "lines": [
+   "An inadequate response to a cholinergic agent is handled by checking compliance first, then raising the concentration where a higher strength exists, then adding another agent.",
+   "An intolerance is handled by lowering the strength or changing class, while an inadequate effect is handled by raising the strength or adding a drug.",
+   "Dr. Lam said a patient with a partial response who tolerates the drug keeps getting drugs added."
+  ],
+  "cite": "slide 61; slide 60; T@85514 11/19",
+  "notes": "Checked: line 2 no longer refers to slide 60 by number."
+ },
+ {
+  "deck": "lg",
+  "page": 62,
+  "kind": "content",
+  "title": "Rho kinase (ROCK) inhibitor",
+  "lines": [
+   "Netarsudil 0.02% (Rhopressa) is the Rho kinase inhibitor, 1 drop in the affected eye(s) QHS, with an IOP reduction of 20-30%; Rocklatan combines it with latanoprost, also QHS.",
+   "Its local side effects are burning or eye pain, corneal disease, and conjunctival hemorrhage or hyperemia.",
+   "Conjunctival hemorrhage was reported in 51% in the trial, and Dr. Lam said the side effect outweighs the efficacy, so she called it salvage therapy and a last-line agent.",
+   "The drug is new on the market, so cost may also be an issue."
+  ],
+  "cite": "slide 62; T@83004, T@83211 11/19; T@83552 11/19; T@83922 11/19",
+  "notes": "Possible conflict: the guide records that she said of the three combination products on slide 69 'never once a day' (T@86115 11/19), while slide 62 and the handout give Rocklatan QHS; Rocklatan is not on slide 69. Checked: cite T@83004 rewritten as the site text writes it ('T@83004, T@83211 11/19')."
+ },
+ {
+  "deck": "lg",
+  "page": 63,
+  "kind": "content",
+  "title": "Order of the six classes",
+  "lines": [
+   "For a partial response, the classes are added in this order: prostaglandin analog, beta blocker, alpha-2 agonist, topical carbonic anhydrase inhibitor, cholinergic, Rho kinase inhibitor.",
+   "Dr. Lam ordered them from the most commonly prescribed drug to the least commonly prescribed.",
+   "The dosing frequency rises from class 1 to class 5: once daily, BID (timolol gel once daily), BID, TID, QID; the Rho kinase inhibitor is once daily in the evening.",
+   "The prostaglandin analog comes first because it is once daily, lowers IOP by about 33%, is an inexpensive generic and is well tolerated."
+  ],
+  "said": "Dr. Lam said at least one exam question asks students to recognize the sequence of drugs (T@84448 11/19).",
+  "cite": "slide 63; T@47757 11/19; T@51004 11/19; T@84448 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 64,
+  "kind": "content",
+  "title": "Case: next drug to add",
+  "lines": [
+   "Ms. Lopez takes bimatoprost 0.01% OU in the evening, timolol 0.5% OU twice daily and brimonidine 0.1% OU BID, and her IOP is not at goal despite adherence.",
+   "Bimatoprost is a prostaglandin analog (class 1), timolol a beta blocker (class 2) and brimonidine an alpha-2 agonist (class 3).",
+   "Because adherence is confirmed, the problem is a partial response, and the next step is to add the next class in the sequence."
+  ],
+  "cite": "slide 64; slide 63; T@84968 11/19; T@85158 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 65,
+  "kind": "content",
+  "title": "Poll: next drug to add",
+  "lines": [
+   "The keyed answer is brinzolamide, a topical carbonic anhydrase inhibitor, which is class 4, the next class after the three she already uses.",
+   "Dr. Lam's method is to name the class of each drug in the regimen and then take the next class.",
+   "Latanoprost repeats class 1 and betaxolol repeats class 2, and pilocarpine is class 5, which skips class 4."
+  ],
+  "cite": "slide 65; slide 63; T@84968 11/19; T@85158 11/19",
+  "notes": "The option-by-option placements are derived from the options; she named only the brinzolamide answer (guide). Checked: no change; the option-by-option placements are stated in the guide's case answer (derived from the options; she named only brinzolamide), so they are kept."
+ },
+ {
+  "deck": "lg",
+  "page": 66,
+  "kind": "skip",
+  "title": "Poll results: next drug to add",
+  "lines": [],
+  "cite": "slide 66",
+  "notes": "Poll results screen for the same question as page 65 (0% shown); no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 67,
+  "kind": "skip",
+  "title": "Poll results: next drug to add",
+  "lines": [],
+  "cite": "slide 67",
+  "notes": "Repeat of the poll results screen on page 66; no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 68,
+  "kind": "content",
+  "title": "Compliance and intolerance",
+  "lines": [
+   "Side effects are a cause of non-compliance, and the printed responses to intolerance are a lower concentration, a lower frequency, a switch to a different class, or a change for a preservative reaction.",
+   "Dr. Lam said an increase in frequency means a decrease in compliance, and that the more drugs a patient uses, the higher the incidence of non-adherence.",
+   "Lowering the frequency applies to apraclonidine only among the classes; a preservative reaction is handled with a single-use, preservative-free product.",
+   "She said only about 33% of patients are adherent to their eye drops, especially in glaucoma."
+  ],
+  "cite": "slide 68; T@75564 11/19; T@47145 11/19; T@46952 11/19; T@54891 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 69,
+  "kind": "content",
+  "title": "Combination eye products",
+  "lines": [
+   "Combigan is brimonidine tartrate/timolol maleate (alpha-2 agonist and beta blocker), 1 drop in the affected eye(s) BID.",
+   "Cosopt and Cosopt PF are dorzolamide/timolol maleate (carbonic anhydrase inhibitor and beta blocker), 1 drop BID.",
+   "Simbrinza is brinzolamide/brimonidine tartrate (carbonic anhydrase inhibitor and alpha-2 agonist), 1 drop TID, the only three-times-daily product here.",
+   "Combigan and Cosopt share timolol, and Combigan and Simbrinza share brimonidine; the later classes tend to come in combination products because a third drug raises the frequency and lowers compliance."
+  ],
+  "said": "Dr. Lam said to recognize the drug class of each ingredient in each product and its dosing regimen (T@85991 11/19).",
+  "cite": "slide 69; T@68806 11/19; T@85991 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 70,
+  "kind": "content",
+  "title": "Implement: counseling",
+  "lines": [
+   "The Implement step of the patient care process asks the student to provide a list of counseling points.",
+   "For glaucoma the counseling covers keeping the bottle clean, eyelid closure for 1-2 minutes, a 5-minute wait between drops and 10 minutes before an ointment or gel, the order solution then suspension then ointment, contact lenses and storage."
+  ],
+  "cite": "slide 70; slide 3",
+  "notes": "Second sentence is the guide's key point for slides 71-85. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 71,
+  "kind": "content",
+  "title": "Prevent contamination",
+  "lines": [
+   "The dropper bottle tip is not touched to the eyes, hands or any surface.",
+   "Skin and eyes carry bacteria; a touched tip carries them into the bottle, and later doses carry them into the eye.",
+   "Hands are washed first for the same reason."
+  ],
+  "cite": "slide 71; T@86335 11/19; T@86951 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 72,
+  "kind": "content",
+  "title": "Eyelid closure",
+  "lines": [
+   "The drawing shows the tear drainage path: from the upper and lower puncta through the canaliculi into the lacrimal sac, then down the nasolacrimal duct into the nasal cavity.",
+   "Closing the eyelids after a drop decreases drainage along this path, which decreases systemic absorption and the severity of systemic side effects.",
+   "Without eyelid closure the drug leaves the eye too quickly, which Dr. Lam named as a cause of an inadequate response.",
+   "Dr. Lam said to keep the lids closed, pressing gently and not hard enough to cause pain, for 1 or 2 minutes; the handout prints 2 minutes, lids not squeezed or rubbed."
+  ],
+  "cite": "slide 72; T@87190 11/19; T@87322 11/19; T@55958 11/19",
+  "notes": "Slight difference: 1-2 minutes said aloud vs 2 minutes on the handout (guide). Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 73,
+  "kind": "content",
+  "title": "Steps for eyelid closure",
+  "lines": [
+   "The patient washes the hands and removes contact lenses, tilts the head back and pulls the lower outer eyelid out to make a pouch.",
+   "The dropper is positioned over the eye while the patient looks at it, and the eyelid is released slowly as soon as the drop is in.",
+   "The patient then gently closes the eyes, presses lightly on the inside corners, and blots excess solution around the eye."
+  ],
+  "cite": "slide 73; slide 72",
+  "notes": "Checked: deleted the writer's own reading that the inside-corner pressure sits over the puncta; no source states it."
+ },
+ {
+  "deck": "lg",
+  "page": 74,
+  "kind": "content",
+  "title": "Waits between eye products",
+  "lines": [
+   "Two solutions are separated by 5 minutes, either one first; a solution and a suspension by 5 minutes, solution first; a solution and an ointment or gel-forming product by 10 minutes, drops first.",
+   "Dr. Lam said the wait prevents the products from washing each other out: the eye holds only a limited volume, so a second drop given too soon flushes away or dilutes the first.",
+   "The solution goes in before the ointment or gel because it has to get into the eye before the ointment covers it; the handout says the 10 minutes ensure the efficacy of the drops."
+  ],
+  "cite": "slide 74; T@87847 11/19; T@87940 11/19; T@88303 11/19; T@88429 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 75,
+  "kind": "content",
+  "title": "Order of application",
+  "lines": [
+   "Eye products are applied in the order solution, then suspension, then ointment or gel-forming solution.",
+   "A suspension goes after a solution because it stays in the tear film longer, and a suspension is shaken well before use.",
+   "Timolol gel counts as a gel-forming product because of its thickness and composition, so it goes last."
+  ],
+  "said": "Dr. Lam gave the example of latanoprost solution first, then timolol gel after 10 minutes (T@89113 11/19).",
+  "cite": "slide 75; T@88154 11/19; T@88682 11/19",
+  "notes": "Suspension staying in the tear film longer is from the handout as cited in the guide. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 76,
+  "kind": "content",
+  "title": "Case: too many drops",
+  "lines": [
+   "Ms. Lopez now uses four bottles: bimatoprost 0.01% OU in the evening, timolol 0.5% OU twice daily, brimonidine 0.1% OU BID and dorzolamide 2% TID.",
+   "Each drop needs a 5-minute wait before the next one, and with four bottles she struggles to wait between them.",
+   "Dr. Lam said the more drugs a patient uses, the higher the incidence of non-adherence."
+  ],
+  "cite": "slide 76; slide 74; T@47145 11/19",
+  "notes": "Checked: line 2: removed the unsupported clause that several drops 'take a long time'; restated the slide's point."
+ },
+ {
+  "deck": "lg",
+  "page": 77,
+  "kind": "content",
+  "title": "Case: the medication-related problem",
+  "lines": [
+   "The medication-related problem for Ms. Lopez is adherence: she has too many drops to wait between.",
+   "Dr. Lam said there is no single answer to the fix; the key is a combination product or switching timolol to the once-daily gel.",
+   "Dorzolamide/timolol (Cosopt) is one BID product in place of two bottles, and brimonidine/timolol (Combigan) does the same for her timolol and brimonidine."
+  ],
+  "cite": "slide 77; slide 69; T@89389 11/19; T@90121 11/19",
+  "notes": "Combigan example: item in q35_lam_c.js (cite T@90121 11/19) says Combigan replaces timolol plus brimonidine and Cosopt replaces timolol plus dorzolamide. Checked: the Combigan statement is supported by that item; no change to lines."
+ },
+ {
+  "deck": "lg",
+  "page": 78,
+  "kind": "content",
+  "title": "MRPs: indication and effectiveness",
+  "lines": [
+   "Each medication is checked for indication, effectiveness, safety and adherence; this page holds the first two categories.",
+   "Indication problems are unnecessary drug therapy (duplicate therapy, no current indication, non-drug therapy appropriate, treating an avoidable reaction) and need for additional therapy.",
+   "Effectiveness problems are a suboptimal or ineffective drug and a dose too low, which includes an inappropriate frequency, incorrect administration, an interaction and an inappropriate duration.",
+   "Dr. Lam said an effectiveness problem is either an overdose or an underdose, so the dosing has to be known; bimatoprost twice daily is too frequent and decreases its efficacy."
+  ],
+  "said": "Dr. Lam said she will test whether each drug is appropriate and effective for the patient (T@46542 11/19).",
+  "cite": "slide 78; T@48131 11/19; T@58193 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 79,
+  "kind": "content",
+  "title": "MRPs: safety and adherence",
+  "lines": [
+   "Safety problems are an adverse drug reaction, actual or potential, and a dose too high, which includes an inappropriate frequency or duration and an interaction.",
+   "Dr. Lam said to identify whether the patient has a side effect or whether the dose is too high and causes it.",
+   "Adherence problems include not understanding the instructions, preferring not to take, forgetting, product not available and inability to administer; cost problems are a more cost-effective drug available and inability to afford it.",
+   "An inappropriate frequency, an inappropriate duration, incorrect administration and a medication interaction each count both as an effectiveness problem and as a safety problem."
+  ],
+  "said": "Dr. Lam said adherence is hard to assess on an exam but very important in practice (T@46793 11/19).",
+  "cite": "slide 79; slide 78; T@48496 11/19; T@48810 11/19",
+  "notes": "Checked: line 4 restated as the fact rather than where it is printed."
+ },
+ {
+  "deck": "lg",
+  "page": 80,
+  "kind": "skip",
+  "title": "Poll: medication-related problem",
+  "lines": [],
+  "cite": "slide 80",
+  "notes": "Poll screen for the question on page 77 with no responses shown; no new content. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 81,
+  "kind": "content",
+  "title": "Case: improve adherence",
+  "lines": [
+   "The task is to modify Ms. Lopez's four-bottle regimen to improve adherence and to write the complete dosing regimen.",
+   "Dr. Lam said there is no single answer; a combination product or switching timolol solution to the once-daily gel reduces the number of drops.",
+   "The regimen that appears on slide 84 is bimatoprost 0.01% OU in the evening, dorzolamide 2% OU TID and brimonidine 0.2%/timolol 0.5% OU BID, with Combigan replacing two bottles."
+  ],
+  "cite": "slide 81; slide 84; T@89389 11/19; T@90121 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 82,
+  "kind": "content",
+  "title": "Case: administration counseling",
+  "lines": [
+   "Ms. Lopez is counseled to wash her hands and not touch the tip to the eye or any surface.",
+   "Solutions are separated by 5 minutes, a solution goes before a suspension, and an ointment or gel goes last with 10 minutes between.",
+   "She holds the eyelid gently closed for 1 or 2 minutes after each drop.",
+   "Giving the drops back to back is wrong, because the second drop washes out the first."
+  ],
+  "cite": "slide 82; T@87898 11/19; T@87190 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 83,
+  "kind": "content",
+  "title": "Contact lenses",
+  "lines": [
+   "The concern with contact lenses is that they can trap the drugs and the preservatives against the surface of the eye.",
+   "The patient removes the lenses before the drops and waits 15 minutes before reinserting them.",
+   "The wait matters most for products with benzalkonium chloride (BAK), which the handout calls damaging to the eyes when used with contacts.",
+   "Dr. Lam said wearing contact lenses does not exclude a patient from using any product."
+  ],
+  "cite": "slide 83; T@91230 11/19; T@91057 11/19; T@91467 11/19; T@91692 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 84,
+  "kind": "content",
+  "title": "Case: contact lens counseling",
+  "lines": [
+   "Ms. Lopez wears contact lenses and uses bimatoprost 0.01% OU in the evening, dorzolamide 2% OU TID and brimonidine 0.2%/timolol 0.5% OU BID.",
+   "She removes the lenses, puts in the drops, and waits at least 15 minutes before reinserting them.",
+   "Dr. Lam's answer: after the last morning drop she waits 15 minutes, then inserts the lenses; at night the lenses are already out, so the drops go in then.",
+   "Telling her to stop a product is wrong, because lenses do not exclude a product."
+  ],
+  "cite": "slide 84; T@92094 11/19; T@91731 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 85,
+  "kind": "content",
+  "title": "Storage",
+  "lines": [
+   "Latanoprost, latanoprostene bunod and tafluprost are kept in the refrigerator before opening and at room temperature once opened.",
+   "Netarsudil is also refrigerated before opening, and once opened it is kept at room temperature for 6 weeks or less.",
+   "Dr. Lam said the storage times follow how long the preservative is good for."
+  ],
+  "cite": "slide 85; T@92709 11/19; T@92742 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 86,
+  "kind": "content",
+  "title": "Follow up",
+  "lines": [
+   "Follow-up monitors efficacy, which is the IOP reduction, and safety, which is the side effects of each drug in the regimen.",
+   "Dr. Lam said pharmacists do not measure IOP; the patient follows up with the eye doctor for it.",
+   "The first follow-up is 2-4 weeks after therapy initiation, and then every 3-4 months once the target IOP is achieved.",
+   "The pharmacist's main role is to explain the side effects the patient may experience."
+  ],
+  "cite": "slide 86; T@92885 11/19; T@92980 11/19; T@93052 11/19; T@93206 11/19; T@93275 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 87,
+  "kind": "content",
+  "title": "Case: monitoring plan",
+  "lines": [
+   "Ms. Lopez was started on brimonidine/timolol; efficacy is her IOP, checked by her eye doctor 2-4 weeks after the start, then every 3-4 months once the target IOP is achieved.",
+   "Safety is the side effects of each class in her regimen: for timolol, local stinging, dry eyes and blurred vision with systemic bradycardia, hypotension and bronchospasm; for brimonidine, dizziness, fatigue, somnolence and dry mouth.",
+   "She contacts her eye doctor if a side effect is not the typical short-lived kind.",
+   "Following up at 3-4 months from the start is wrong, because that interval applies only once the target IOP is achieved."
+  ],
+  "said": "Dr. Lam said to prepare for the exam by answering this case: monitoring for efficacy, monitoring for safety, and when she should see her eye doctor again (T@93610 11/19).",
+  "cite": "slide 87; slide 86; slide 33; slide 43; T@93393 11/19; T@93610 11/19",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 88,
+  "kind": "skip",
+  "title": "Section divider: PACG",
+  "lines": [],
+  "cite": "slide 88",
+  "notes": "Section title page for primary closed-angle or angle-closure glaucoma. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 89,
+  "kind": "content",
+  "title": "Risk factors for PACG",
+  "lines": [
+   "The risk factors printed for primary angle-closure glaucoma are female sex, older age, Asian ethnicity (Southeast Asian) and being a first-degree relative of a patient with PACG.",
+   "Dr. Lam gave as her reason for not testing PACG risk factors that no drugs are used to treat it in a chronic state."
+  ],
+  "said": "Dr. Lam said she will not test PACG (T@94631 11/19).",
+  "cite": "slide 89; T@94022 11/19; T@94631 11/19",
+  "notes": "No reason given in the sources for why each risk factor raises risk. Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 90,
+  "kind": "content",
+  "title": "Drugs that worsen PACG",
+  "lines": [
+   "Drugs that worsen or precipitate angle-closure glaucoma are topical and systemic anticholinergics, antidepressants, alpha-1 adrenergic agonists and beta-2 adrenergic agonists.",
+   "Anticholinergics produce mydriasis and can induce or worsen glaucoma.",
+   "Dr. Lam said the one thing to keep from PACG is which drugs can increase the risk, and that this is a common question."
+  ],
+  "said": "Dr. Lam said PACG itself is not tested, but the drugs that raise its risk are a common question (T@94573 11/19; T@94631 11/19).",
+  "cite": "slide 90; T@94573 11/19; T@94508 11/19",
+  "notes": "Mydriasis line is the handout's mechanism for anticholinergics on the POAG drug slide (guide). No reason given in the sources for antidepressants, alpha-1 or beta-2 agonists. Checked: line 2 restated without the reference to where the handout prints the line (wording from q33_lam_a.js)."
+ },
+ {
+  "deck": "lg",
+  "page": 91,
+  "kind": "content",
+  "title": "PACG clinical presentation",
+  "lines": [
+   "Prodromal symptoms of angle-closure glaucoma are blurred or hazy vision, halos around lights, eye pain and headache.",
+   "Acute symptoms are intense or severe eye pain, headache with nausea or vomiting, blurred or cloudy vision, colored halos around lights and sudden vision loss.",
+   "Dr. Lam said PACG tends to be acute, unlike open-angle glaucoma, which is asymptomatic until substantial visual field loss.",
+   "In the dry eye lecture she said intense eye pain points to closed-angle glaucoma, which is treated with surgery, not medication."
+  ],
+  "cite": "slide 91; slide 12; T@94738 11/19; T@46345 11/19; T@6344 11/20",
+  "notes": "Checked: no change."
+ },
+ {
+  "deck": "lg",
+  "page": 92,
+  "kind": "content",
+  "title": "PACG: refer",
+  "lines": [
+   "The plan for suspected angle-closure glaucoma is referral to an ophthalmologist or optometrist.",
+   "Dr. Lam said it is an emergent issue, and it is treated with surgery rather than with medication, so it is not a condition for self-treatment."
+  ],
+  "cite": "slide 92; T@94951 11/19; T@6344 11/20",
+  "notes": "Checked: line 2: 'the pharmacist does not self-treat it' reworded to 'not a condition for self-treatment' (guide's exclusion for self-treatment, T@6344 11/20)."
+ },
+ {
+  "deck": "lg",
+  "page": 93,
+  "kind": "skip",
+  "title": "Closing title page",
+  "lines": [],
+  "cite": "slide 93",
+  "notes": "Repeat of the deck's title page (Glaucoma, Dr. Lam, PHAR 4346). Checked: no change."
+ }
+]

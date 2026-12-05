@@ -74,6 +74,10 @@
 .gobj .g2-self>summary::-webkit-details-marker{display:none}
 .gobj .g2-self>summary .g2-tap{margin-left:auto;flex:none;font-size:12.5px;font-weight:600;color:var(--accent,#2F5FA8);border:1px solid var(--accent,#2F5FA8);border-radius:14px;padding:2px 10px}
 .gobj .g2-self[open]>summary .g2-tap{display:none}
+.g2-path .g2-arrow{margin:0 0 0 28px;border-style:dashed;background:transparent}
+.g2-path .g2-arrow>summary{font-weight:600;color:var(--text,#1c2430)}
+.g2-path .g2-arrow[open]{border-style:solid;background:var(--paper,#fff)}
+.g2-path .g2-arrow>p{margin:0;padding:0 12px 10px}
 .gobj .g2-self[open]>summary{border-bottom:1px solid var(--line,#D3DAE3)}
 .gobj .g2-self>p{margin:0;padding:9px 12px 10px;max-width:none}
 

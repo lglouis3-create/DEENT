@@ -1,0 +1,503 @@
+[
+ {
+  "deck": "mc",
+  "page": 1,
+  "kind": "skip",
+  "title": "Title page",
+  "lines": [],
+  "cite": "slide 1",
+  "notes": "Title slide of the deck (Dermatitis, Psoriasis, Acne, Wrinkle; Derm. Med. Chem.). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 2,
+  "kind": "content",
+  "title": "Readings and skin functions",
+  "lines": [
+   "The readings for this deck are the lecture slides and Foye, 9th edition: chapter 24 for the glucocorticoids and chapter 7 for retinol.",
+   "One reading is marked as assigned, the vitamin D3 biosynthesis chapter (NCBI Bookshelf NBK278935), which carries the vitamin D pathway taught with the vitamin D analogs.",
+   "The skin acts as a physical barrier, regulates body temperature, synthesizes and stores nutrients, works as a sensory organ and serves as an elimination organ.",
+   "Dr. Sikazwe called the skin the largest organ, and many chemicals are applied to it."
+  ],
+  "said": "Dr. Sikazwe set the vitamin D pathway from the assigned reading as a take-home for a 2-point question (11/04 T@4065–4160). Slide 2 itself is not on his assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 2; 11/03 T 606–613",
+  "notes": "Skin functions and 'largest organ' from S3-001 teach (11/03 T 606–613). Vitamin D reading cue from q5_L04.js header and STYLE.md. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 3,
+  "kind": "content",
+  "title": "Objectives within the PPCP",
+  "lines": [
+   "Under Assess, the student identifies the therapeutic targets of dermatology drugs and classifies the drugs both pharmacologically and chemically.",
+   "Under Plan, the student describes each drug's chemical and pharmacological basis of drug action (CBDA), its indication and contraindication, and its ADMET and how patient factors change it.",
+   "The student also evaluates physicochemical properties and functional groups, explains the structure activity relationships (SARs) of a chemical class, and explains drug interactions that affect the plan.",
+   "Chemical class matters in the plan because a patient allergic to one chemical class should not receive another drug of that class (11/03 T 622–624)."
+  ],
+  "said": "Dr. Sikazwe asked the class to know what a steroid looks like (11/03 T 628–630). Slide 3 is not on his assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 3; 11/03 T 613–632",
+  "notes": "From gobj-mc-0 and S3-002 teach. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 4,
+  "kind": "content",
+  "title": "Eczema: druggable components",
+  "lines": [
+   "Eczema comes in several forms: atopic, contact, dyshidrotic, nummular, seborrheic, stasis and neuro, each with its own presentation such as dry itchy patches (atopic) or coin-shaped lesions (nummular).",
+   "Atopic eczema is the form this lecture treats (11/03 T 636–637).",
+   "The two major druggable components are the immune response and inflammation.",
+   "The treatment goals follow from them: suppress the immune response and suppress inflammation, which is why anti-inflammatory agents and immunosuppressants are used (11/03 T 640–646)."
+  ],
+  "said": "Slide 4 is not on Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06); its items are in the site's optional topic.",
+  "cite": "slide 4; 11/03 T 636–646",
+  "notes": "From S3-004 teach (lowYield, sk-beyond). Checked: 'neurodermatitis' changed to 'neuro' as the slide prints it."
+ },
+ {
+  "deck": "mc",
+  "page": 5,
+  "kind": "content",
+  "title": "Eczema risk and protective factors",
+  "lines": [
+   "Eczema has an intrinsic core: mutations that affect skin barrier integrity, involving filaggrin, tight junctions and lipids.",
+   "Protective factors around that core include breastfeeding, prebiotics, probiotics, moisturizer, a healthy diet and a rural environment.",
+   "Risk factors include an urban environment, low microbial diversity, low bacterial exposure, stress, pollutants, aeroallergens, antibiotic exposure, climate, weather and UV, tobacco smoke exposure and a Western diet."
+  ],
+  "said": "Dr. Sikazwe said this figure will not be on the exam and is FYI (11/03 T 655–656). It is also outside his assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 5; 11/03 T 655–656",
+  "notes": "Lines describe the printed figure only; no reason for any factor is given in the sources. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 6,
+  "kind": "content",
+  "title": "Eczema drug list",
+  "lines": [
+   "The drugs for eczema are low to medium potency steroids, crisaborole, pimecrolimus, tacrolimus, dupilumab, ruxolitinib and upadacitinib.",
+   "Crisaborole, ruxolitinib and upadacitinib are printed in bold, and Dr. Sikazwe emphasized crisaborole and the '-tinib' drugs for eczema (11/03 T 660–662).",
+   "Super-potent and potent steroids are left off the eczema list, which takes only the low to medium potency classes.",
+   "Some of the other drugs on the list return under psoriasis (11/03 T 662–664)."
+  ],
+  "said": "Slide 6 is not on Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 6; 11/03 T 658–664",
+  "notes": "From S3-006 and S3-007 teach. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 7,
+  "kind": "content",
+  "title": "Crisaborole: a soft drug",
+  "lines": [
+   "Crisaborole is a benzoxaborole, a boron-containing ring fused to a benzene ring, and a soft drug: one designed to undergo predictable metabolism to inactive, harmless products.",
+   "Its boron coordinates the Zn2+ and Mg2+ ions in the active site of PDE4, which is the chemical basis of its action; inhibiting PDE4 raises cAMP and lowers inflammatory cytokines.",
+   "With log P 3 it is lipophilic, yet it accumulates in the skin rather than crossing it, and its half-life is 12 h.",
+   "In the skin, water removes the boron without an enzyme (hydrolytic deboronation); the benzyl alcohol product cannot bind PDE4, so systemic exposure stays low.",
+   "Alcohol dehydrogenase and then aldehyde dehydrogenase oxidize the benzyl alcohol to benzoic acid, with no CYP enzymes involved."
+  ],
+  "said": "Dr. Sikazwe said he would not ask about mechanisms of action for this molecule and would emphasize its ADME and chemical basis of drug action (11/03 T 680–682). He asked how many enzymes give the carboxylic acid: two (11/03 T 706–709).",
+  "cite": "slide 7; 11/03 T 680–682, 690–696, 699–711, 712–719",
+  "notes": "The slide's '?' arrow is deboronation and '??' the two dehydrogenases (S3-015). Checked: cite range 11/03 T 664–719 is not in the site text; replaced by ranges the site cites (T 680–682, 690–696, 699–711, 712–719)."
+ },
+ {
+  "deck": "mc",
+  "page": 8,
+  "kind": "content",
+  "title": "Ruxolitinib and upadacitinib",
+  "lines": [
+   "Ruxolitinib (a pyrrolopyrimidine) and upadacitinib (an imidazopyrrolopyridine) are both Janus kinase (JAK) inhibitors, so one pharmacological class holds two structurally different molecules.",
+   "Both have a log P of about 2, which would let them cross the skin, but their products are formulated to stay in the skin (11/03 T 736–742).",
+   "Ruxolitinib has a half-life of 3 h and upadacitinib 8-16h, so ruxolitinib needs more applications.",
+   "Ruxolitinib is a 3A4/2C9 substrate with some active metabolites, and upadacitinib a 3A4/2D6 substrate with none; because both depend on CYP3A4, a 3A4 inhibitor can raise and a 3A4 inducer can lower their exposure."
+  ],
+  "said": "Dr. Sikazwe said the chemical class names need not be memorized; the point is that the two structures differ (11/03 T 730–732). He stressed the shared 3A4 (11/03 T 745–749).",
+  "cite": "slide 8; 11/03 T 729–757",
+  "notes": "Half-life written as on the slide (8-16h). Active-metabolite contrast from S3-028. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 9,
+  "kind": "content",
+  "title": "Polleve-1: crisaborole conjugation",
+  "lines": [
+   "In crisaborole's metabolic scheme, step 1 is hydrolytic deboronation and step 2 is oxidation to the carboxylic acid by the two dehydrogenases.",
+   "Step 3 is sulfation by sulfotransferases (SULT) and step 4 is glucuronidation by UGT; the arrow marked 3,4 gives a product carrying both a sulfate and a glucuronide.",
+   "Steps 3 and 4 are the poll's answer: step 4 adds the glucuronide (UGT), and the arrow marked 3,4 gives the product carrying both conjugates."
+  ],
+  "said": "Dr. Sikazwe answered '3 and 4' (11/03 T 776–777) and told the class to keep the SULT and UGT steps in mind (11/03 T 774).",
+  "cite": "slide 9; 11/03 T 758–777",
+  "notes": "From S3-021 to S3-023 and STYLE.md Polleve-1. Checked: line 3 said steps 3 and 4 both lead to glucuronide-bearing products; step 3 is sulfation, so rewritten to step 4 adds the glucuronide and the 3,4 arrow gives both conjugates (S3-021)."
+ },
+ {
+  "deck": "mc",
+  "page": 10,
+  "kind": "content",
+  "title": "Eczema study aid",
+  "lines": [
+   "The eczema drugs reduce to three themes: the PDE4 inhibitor (crisaborole), the JAK inhibitors (ruxolitinib and upadacitinib) and their pharmacokinetics.",
+   "For crisaborole the points are its ADME and its chemical basis of action, the boron binding the metals of PDE4.",
+   "For the JAK inhibitors the points are that formulation keeps them in the skin, their half-lives differ, both are CYP3A4 substrates, and only ruxolitinib has active metabolites."
+  ],
+  "said": "Slide 10 is not on Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06); the drugs it names are covered on slides 7-9, which are assigned.",
+  "cite": "slide 10; 11/03 T 755–757",
+  "notes": "Summary built from the guide bar of gobj-sk-1 and S3-028 (his summary, 11/03 T 755–757). No site text cites slide 10 itself. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 11,
+  "kind": "skip",
+  "title": "Psoriasis section divider",
+  "lines": [],
+  "cite": "slide 11",
+  "notes": "Section divider: title 'Psoriasis' and a body figure with shaded patches; no source text describes the figure. Not on the assigned pages. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 12,
+  "kind": "content",
+  "title": "UV radiation and key terms",
+  "lines": [
+   "UVC runs from 100 to 280 nm, UVB from 280 to 315 nm and UVA from 315 to 400 nm, where visible light begins.",
+   "The ozone layer blocks 100% of UVC and 90% of UVB, so about 10% of UVB still reaches the skin.",
+   "UVA penetrates deepest, into the dermis, while UVB stops in the epidermis; UVB is linked to skin cancer, cataracts and sunburn, and UVA to premature aging, wrinkling and a role in skin cancer.",
+   "PUVA is psoralen plus UVA light and never uses UVB or UVC; an antimetabolite is an enzyme-substrate mimic that inhibits cellular metabolism, such as methotrexate; keratinocytes are epidermal skin cells."
+  ],
+  "said": "Dr. Sikazwe asked the class to know the limits of each UV band (11/03 T 810–814). He said the UVB/UVA boundary is 315 or 320 nm depending on the source (11/03 T 817–818).",
+  "cite": "slide 12; 11/03 T 810–839",
+  "notes": "Ozone: slide 100% of UVC; spoken 'most of that' (11/03 T 821), per S3-034. Dr. Smith's band limits differ (walk_mc). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 13,
+  "kind": "content",
+  "title": "Psoriasis components and goals",
+  "lines": [
+   "Psoriasis has three major components: keratinocyte hyperproliferation, which builds up skin, inflammation, and an autoimmune response, in which the immune system attacks the body's own tissue.",
+   "Each component sets a treatment goal: normalize cell proliferation, suppress inflammation and suppress the immune response.",
+   "The proliferation component is what eczema lacks, which is why the psoriasis list adds antiproliferative agents such as tars, anthralin and psoralens."
+  ],
+  "said": "Slide 13 is not on Dr. Sikazwe's assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 13; 11/03 T 840–850",
+  "notes": "From S3-005, S3-039, S3-040 teach (lowYield). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 14,
+  "kind": "content",
+  "title": "Psoriasis drug list",
+  "lines": [
+   "Topical agents for psoriasis are emollients, tars, anthralin, psoralen (topical or oral), corticosteroids, vitamin D3 analogs, retinoids (topical or oral) and immunosuppressants.",
+   "Systemic non-biological agents are methotrexate, cyclosporine, mycophenolate, Otezla (apremilast) and tofacitinib.",
+   "Mycophenolate is marked as off-label use, which Dr. Sikazwe confirmed (11/03 T 855–856).",
+   "The biologicals are the monoclonal antibodies (MAbs)."
+  ],
+  "said": "Dr. Sikazwe said he does not talk much about biologicals but asked the class to pay attention to them (11/03 T 859–860). Slide 14 is not on his assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 14; 11/03 T 850–862",
+  "notes": "From S3-041, S3-042 teach and STYLE.md. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 15,
+  "kind": "content",
+  "title": "Emollients",
+  "lines": [
+   "Emollients are mostly water emulsions that prevent water loss from the skin; in psoriasis they fill the gaps between scales and soften them, easing dryness, scaling and itching.",
+   "Dr. Sikazwe called this palliative care: relief of symptoms, not treatment of the disease (11/03 T 862–870, 889–890).",
+   "Petrolatum is the most effective emollient, a mixture of hydrocarbons, preferably linear chains of more than 25 carbons; lanolin is sheep wool grease made of fatty acid esters, and its odor puts people off.",
+   "Silicone emollients are hypoallergenic and non-comedogenic: dimethicone is a linear chain of alternating silicon and oxygen atoms carrying methyl groups, and cyclomethicone closes the same units into a ring (drawn as a pentamer)."
+  ],
+  "cite": "slide 15; 11/03 T 862–890",
+  "notes": "From walk_mc (mc-15), S3-043 to S3-047, S3H-006. Checked: cite 11/03 T 862–889 not in the site text; replaced by T 862–890 (S3-043, walk_mc)."
+ },
+ {
+  "deck": "mc",
+  "page": 16,
+  "kind": "content",
+  "title": "Coal, shale and wood tars",
+  "lines": [
+   "The mechanism of action of tars is unknown, but they may have antiproliferative activity.",
+   "Coal tar, crude or refined, is a mixture of phenols, polycyclic aromatic hydrocarbons (PAHs) and heterocyclic compounds.",
+   "Coal tar is photosensitizing, so a patient applies it and is then exposed to UVB (280 - 320 nm) as phototherapy.",
+   "Shale tar (ichthammol), from sedimentary rock, and wood tars, from pine, birch or juniper, are not photosensitizing, which is their advantage; Dr. Smith also taught that shale tar is not."
+  ],
+  "cite": "slide 16; 11/03 T 890–912",
+  "notes": "UVB range written as this slide prints it (280-320 nm); slide 12 draws the UVB/UVA boundary at 315, and Dr. Sikazwe said 315 or 320 depending on the source (11/03 T 817–818). Conflict between the two slides' numbers, explained by his remark. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 17,
+  "kind": "content",
+  "title": "Anthralin: autoxidation to radicals",
+  "lines": [
+   "Anthralin (dithranol) is a hydroxyanthrone: three fused six-membered rings with a ketone on the middle ring and a hydroxyl on each outer ring next to it.",
+   "Once applied, it oxidizes itself without an enzyme (autoxidation) to two cytotoxic radicals, the anthranyl radical and the superoxide anion.",
+   "These radicals disrupt the mitochondria of keratinocytes, so the cells die, which normalizes the keratinocyte overgrowth of psoriasis.",
+   "The radicals also polymerize, to anthralin brown and then carbon black, which stain skin and fabrics permanently.",
+   "Its log P of 4 means that too much applied can reach the circulation, and newer dendrimer formulations aim to improve its pharmacokinetic properties and duration of action; Lassar's paste is the older mix of anthralin, zinc oxide, paraffin and salicylic acid."
+  ],
+  "cite": "slide 17; 11/03 T 918–953",
+  "notes": "From walk_mc (mc-17), S3-053 to S3-060. Lassar's paste item S3-060 is lowYield. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 18,
+  "kind": "content",
+  "title": "Psoralens and DNA crosslinking",
+  "lines": [
+   "Methoxsalen (8-methoxypsoralen, 8-MOP) is a furanocoumarin: a furan ring fused to a coumarin (benzene plus pyrone), with a methoxy group at position 8; its log P is 2.",
+   "It is used as PUVA, psoralen plus UVA light (315-400nm).",
+   "The drug first inserts between DNA base pairs; UVA then activates its double bonds so they bond covalently to pyrimidine bases on both strands, crosslinking the DNA.",
+   "The distorted DNA cannot support new cell production, so DNA synthesis and cell proliferation fall.",
+   "Several CYPs metabolize it, and it partially inhibits CYP3A4, so it can raise exposure to drugs that depend on 3A4."
+  ],
+  "said": "Dr. Sikazwe called the partial 3A4 inhibition a take-home point (11/03 T 962–963) and said methoxsalen is the only molecule he presents whose chemical basis of action involves this DNA binding (11/03 T 966–967).",
+  "cite": "slide 18; 11/03 T 954–976",
+  "notes": "Log P 2 read from the slide's structure box. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 19,
+  "kind": "content",
+  "title": "Polleve-2: which drug autoxidizes",
+  "lines": [
+   "The statement that both anthralin and 8-methoxypsoralen act by autoxidation is false.",
+   "Only anthralin autoxidizes, forming the anthranyl radical and superoxide anion without an enzyme.",
+   "8-Methoxypsoralen does not autoxidize; it needs UVA light to crosslink DNA after inserting between base pairs."
+  ],
+  "cite": "slide 19; 11/03 T 977–980",
+  "notes": "From S3-067 and STYLE.md Polleve-2. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 20,
+  "kind": "content",
+  "title": "Glucocorticoid skeleton and SAR",
+  "lines": [
+   "Glucocorticoids are steroids made by the adrenal cortex, which also makes mineralocorticoids; they are the focus because they are anti-inflammatory.",
+   "The skeleton has four fused rings, A, B and C six-membered and D five-membered, numbered C1 to C17 through the rings, C18 and C19 for the methyls on C13 and C10, and C20 onward for the side chain on C17.",
+   "A substituent behind the ring plane is alpha (hashed bond) and one in front is beta (solid wedge), so each feature is named by position and orientation together.",
+   "Anti-inflammatory activity rises with a C1-C2 double bond, a 6α-halogen, a 9α-halogen and an 11β-OH."
+  ],
+  "said": "Dr. Sikazwe limited the SAR to these four features (11/03 T 1020–1021) and said other positions such as 16 are free (11/03 T 1075).",
+  "cite": "slide 20; 11/03 T 984–1001, 1019–1075",
+  "notes": "From walk_mc (mc-20), S3-068 to S3-080. Checked: cite 11/03 T 984–1075 not in the site text; replaced by T 984–1001 (walk_mc) and T 1019–1075 (S3-077)."
+ },
+ {
+  "deck": "mc",
+  "page": 21,
+  "kind": "content",
+  "title": "Steroid carbon numbering",
+  "lines": [
+   "The bare steroid skeleton is the drawing on which carbon numbering is practised.",
+   "Carbons 1 to 4 lie in ring A, C5 and C10 are the A/B junction, C6 and C7 lie in ring B, C8 and C9 are the B/C junction, C11 and C12 lie in ring C, C13 and C14 are the C/D junction, and C15 to C17 complete ring D.",
+   "C18 is the methyl on C13, C19 the methyl on C10, and the side chain begins with C20 on C17.",
+   "Numbering is what lets the SAR features (C1-C2 double bond, 6α-X, 9α-X, 11β-OH) be placed on a structure."
+  ],
+  "said": "Dr. Sikazwe said that once C1 is located, C11 and C17 follow (11/03 T 1098–1099), and that this numbering is the one used for his material (11/03 T 1128–1129).",
+  "cite": "slide 21; 11/03 T 1002–1017, 1084–1099",
+  "notes": "Slide prints 'umbering' (typo for numbering). The site's numbering exercise with chlorine on ring D (C-15 vs C-16) is held as a conflict and not stated. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 22,
+  "kind": "content",
+  "title": "Glucocorticoid receptor hydrogen bonds",
+  "lines": [
+   "Glucocorticoids bind their receptor only through hydrogen bonds, six of them, which is their chemical basis of drug action.",
+   "The C3 carbonyl forms two (with Arg611 and Gln570), the 11β-OH and the C21-OH each bond Asn564, the C20 carbonyl bonds Thr739 and the 17α-OH bonds Gln642.",
+   "The 11β-OH bond ties this picture to the SAR requirement for an 11β-OH, and it explains why cortisone, which has a ketone at C11, is inactive."
+  ],
+  "said": "Dr. Sikazwe said a question might simply count the hydrogen bonds (11/03 T 1137–1138).",
+  "cite": "slide 23 (printed 22); 11/03 T 1131–1139",
+  "notes": "Clean page 22 = printed slide 22 = the site's 'slide 23' (Louis's file repeats slide 21). Residue pairing from S3-083; link to cortisone from S3-101. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 23,
+  "kind": "content",
+  "title": "Hydrocortisone and its derivatives",
+  "lines": [
+   "Hydrocortisone is the parent molecule: the natural glucocorticoid, with both glucocorticoid and mineralocorticoid activity, and the reference against which derivatives are compared.",
+   "Betamethasone dipropionate, desonide, clobetasol propionate, fluticasone propionate and triamcinolone acetonide are derivatives made by structural changes that alter lipophilicity or receptor bonding, and so potency.",
+   "Several derivatives carry the SAR features: a C1-C2 double bond and a 9α-fluorine appear in betamethasone dipropionate, clobetasol propionate and triamcinolone acetonide."
+  ],
+  "said": "Dr. Sikazwe said the derivative structures are not for memorizing; the point is the parent-derivative relation (11/03 T 1152–1154). The page is not on his assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 24 (printed 23); 11/03 T 1139–1145, 1145–1160",
+  "notes": "From S3-079, S3-085, S3-087, S3-088. Brand names on the slide (Diprolene/Diprosone, DesOwen, Clobex, Cutivate, Aristocort) not stated. Checked: cite 11/03 T 1139–1160 not in the site text; replaced by T 1139–1145 (S3-085) and T 1145–1160 (S3-088)."
+ },
+ {
+  "deck": "mc",
+  "page": 24,
+  "kind": "content",
+  "title": "Topical steroid potency",
+  "lines": [
+   "Potency rankings of topical glucocorticoids rest on structure, delivery vehicle and concentration (% in formulation).",
+   "Clobetasol propionate 0.05% is super-potent while betamethasone dipropionate 0.05% is potent, so at the same percentage the structure decides the class; betamethasone valerate 0.1% cream is medium and hydrocortisone acetate 0.5% & 1% is low.",
+   "A propylene glycol vehicle raises potency by helping the drug penetrate the skin to its receptor.",
+   "Hydrocortisone becomes super-potent clobetasol propionate through structural changes, among them a C1-C2 double bond and a 9α-fluorine, not through metabolism; a high-potency agent is often applied fewer times, a low-potency one more often."
+  ],
+  "said": "Dr. Sikazwe told the class to keep potency in mind (11/03 T 1170).",
+  "cite": "slide 25 (printed 24); 11/03 T 1154–1179",
+  "notes": "Slide spells 'Clobesterol Proprionate'; the site reads it as clobetasol propionate. The rule 'smaller percentage means more potent' is held out as a conflict by the site and not stated. Checked: last clause reworded to the site's wording (S3-093: fewer applications are often directed for high potency, more for low)."
+ },
+ {
+  "deck": "mc",
+  "page": 25,
+  "kind": "content",
+  "title": "Hydrocortisone ADME",
+  "lines": [
+   "Hydrocortisone has a log P of about 1.5, so less than 15% is bioavailable through normal skin against 95% by mouth.",
+   "Its half-life is short, 1 - 2h, because of metabolism, while its duration of action is long, 8 - 12 h, because high protein binding keeps it in the skin.",
+   "11β-hydroxysteroid dehydrogenase (11β-HSD), an oxidoreductase, converts the 11β-OH of hydrocortisone to the C11 ketone of cortisone, which is inactive because it has lost the 11β-OH.",
+   "5β-Reductase gives inactive 5β-dihydrocortisol, which 3α-HSD turns into inactive urocortisol; cortisone and urocortisol are excreted in urine."
+  ],
+  "said": "Dr. Sikazwe asked the class to write in 'metabolism' as the reason for the short half-life (11/03 T 1187–1188) and, above all, to attend to hydrocortisone going back and forth with cortisone (11/03 T 1190–1191).",
+  "cite": "slide 26 (printed 25); 11/03 T 1179–1196",
+  "notes": "The slide draws the 11β-HSD and 3α-HSD arrows in both directions; the site holds the direction of 11β-HSD and does not state reversibility. Types 1 and 2 of 11β-HSD not covered (11/03 T 1194–1195). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 26,
+  "kind": "content",
+  "title": "Vitamin D analogs: secosteroids",
+  "lines": [
+   "Vitamin D analogs have two properties, bone health and an antiproliferative action; the antiproliferative action is why calcitriol (Rocaltrol) and calcipotriene (Dovonex) treat psoriasis.",
+   "Vitamin D increases calcium absorption from the gut, so both drugs are avoided in hypercalcemia; calcipotriene was made from calcitriol to lose the calcium effect, but the attempt failed.",
+   "Both are secosteroids, steroids with ring B opened; calcipotriene's side chain ends in a hydroxyl-bearing carbon and a cyclopropyl ring.",
+   "In the pathway, light opens ring B of 7-dehydrocholesterol in the skin to give cholecalciferol (vitamin D3); the liver adds the 25-OH (inactive circulating form), and 1-α-hydroxylase in the kidney adds the 1-OH to give calcitriol, the active vitamin D3."
+  ],
+  "said": "Dr. Sikazwe set the pathway as a take-home: know the reaction, the organs and the enzymes (11/04 T@3530–3660), for a simple 2-point question (11/04 T@4065–4160). In class he said only that light is involved (11/04 T@4371); the assigned reading names UVB.",
+  "cite": "slide 27 (printed 26); 11/04 T@1505–2830, T@2373–2758, T@2989–3200, T@3530–3660, T@4065–4160, T@4371",
+  "notes": "Organs and enzymes (CYP2R1, CYP27B1) come from the assigned reading (Bikle, Endotext) as used by S4-006 to S4-011. Slide labels calcipotriene 'Calciprotriene' in the drawing. Checked: cite 11/04 T@1505–4410 not in the site text; replaced by the ranges S4-001, S4-004, S4-005 and STYLE.md cite."
+ },
+ {
+  "deck": "mc",
+  "page": 27,
+  "kind": "content",
+  "title": "Pimecrolimus and tacrolimus",
+  "lines": [
+   "Pimecrolimus and tacrolimus are macrolide (lactone) immunosuppressants that inhibit calcineurin and so lower the release of inflammatory cytokines.",
+   "Their structures match except at two places: pimecrolimus has a chlorine where tacrolimus has a hydroxyl on the six-carbon ring, and an ethyl group where tacrolimus has an allyl group.",
+   "Both are very lipophilic (cLogP 6.0 and 5.8), yet they differ in skin permeation.",
+   "Pimecrolimus binds skin proteins strongly and non-specifically, so it stays in the skin and causes few systemic adverse effects, while tacrolimus binds skin proteins weakly and can enter the circulation."
+  ],
+  "said": "Dr. Sikazwe said he was not so worried about the mechanism of action of this pair (11/04 T@5702); the point he stressed was skin permeation, and he noted advice to use tacrolimus less (11/04 T@5531–5700).",
+  "cite": "slide 28 (printed 27); 11/04 T@4425–6344",
+  "notes": "From walk_mc (mc-28), S4-015 to S4-019. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 28,
+  "kind": "content",
+  "title": "Retinoids: tazarotene, acitretin, isotretinoin",
+  "lines": [
+   "Retinoids derive from vitamin A and act through nuclear receptors (RAR and RXR) to normalize keratinization and cell proliferation.",
+   "Tazarotene (Tazorac) is the topical retinoid for psoriasis; its carbon-carbon triple bond makes it an acetylenic (alkyne) retinoid.",
+   "Tazarotene carries an ethyl ester, so it is a prodrug: carboxylesterases hydrolyze the ester to tazarotenic acid, the active metabolite with the free carboxylic acid.",
+   "Acitretin (Soriatane) and isotretinoin (Accutane) are the oral retinoids for psoriasis, and both already carry the carboxylic acid."
+  ],
+  "cite": "slide 29 (printed 28); 11/04 T@6344–7946",
+  "notes": "From walk_mc (mc-29), S4-022 to S4-027. The slide refers to 'slides 46-49' (printed numbers) for the retinoids in acne. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 29,
+  "kind": "content",
+  "title": "Methotrexate: DHFR inhibitor",
+  "lines": [
+   "Methotrexate (MTX, Folex, Mexate) is a pteridine and an antimetabolite: it mimics folic acid, the substrate of dihydrofolate reductase (DHFR).",
+   "DHFR reduces folic acid to tetrahydrofolic acid, an essential cofactor for DNA synthesis.",
+   "Methotrexate binds the same DHFR site more tightly than folic acid, so it inhibits the enzyme competitively; without tetrahydrofolic acid, DNA and RNA are not made and skin cells cannot multiply.",
+   "It also has immunosuppressant and anti-inflammatory activities, so it acts on several targets."
+  ],
+  "said": "Dr. Sikazwe asked which has the higher affinity for DHFR: methotrexate, over folic acid (11/04 T@9220).",
+  "cite": "slide 30 (printed 29); 11/04 T@7946–10096",
+  "notes": "From walk_mc (mc-30), S4-029 to S4-031, S4-037. Checked: cite T@7946–9500 not in the site text; walk_mc cites T@7946–10096 for this slide, used instead."
+ },
+ {
+  "deck": "mc",
+  "page": 30,
+  "kind": "content",
+  "title": "Methotrexate SAR",
+  "lines": [
+   "Methotrexate has three parts: a pteridine ring, a p-aminobenzoic acid unit and glutamic acid, and all three are needed for activity.",
+   "Folic acid has the same three parts, but with OH where methotrexate has an NH2 on the pteridine, and N-H where methotrexate has N-CH3.",
+   "The pteridine ring must remain aromatic, adding alkyl groups to its aromatic amines lowers activity, and the N-CH3 is essential for activity."
+  ],
+  "said": "Dr. Sikazwe said that with this SAR there is a blueprint for making molecules that behave like methotrexate (11/04 T@10900–11050).",
+  "cite": "slide 31 (printed 30); 11/04 T@10096–11050",
+  "notes": "From walk_mc (mc-31), S4-032 to S4-036, S4H-010. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 31,
+  "kind": "content",
+  "title": "Polleve-3: lactone or lactam",
+  "lines": [
+   "The circled group in the limus drug is an ester inside the large ring, a cyclic ester, which is classed as a lactone.",
+   "A cyclic amide is instead a lactam, as in the cyclic peptide cyclosporine on the next slide.",
+   "The molecule is not a steroid (no four fused rings) and not a pteridine (the methotrexate ring system)."
+  ],
+  "said": "Dr. Sikazwe said a question could be as simple as classifying a molecule from a circled functional group (11/04 T@11280–11420, T@11767–11870).",
+  "cite": "slide 32 (printed 31); 11/04 T@11280–11870",
+  "notes": "Answer B, Lactone (STYLE.md Polleve-3). Drawn structure is pimecrolimus (chlorine). The reasons for rejecting steroid and pteridine are from the site's definitions (slides 20, 30). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 32,
+  "kind": "content",
+  "title": "Cyclosporine: cyclic peptide",
+  "lines": [
+   "Cyclosporine is an immunosuppressant made of 11 amino acids closed into a ring by amide (peptide) bonds, so it is a cyclic peptide and, as a cyclic amide, a lactam.",
+   "It is called a prodrug because it is activated by binding, not by metabolism: its complex with cyclophilin inhibits calcineurin phosphatase and T-cell signaling.",
+   "Its oral bioavailability is 30% because of first-pass metabolism by CYP3A4; logP = 4 and T1/2 = 19 h.",
+   "Grapefruit juice blocks that first-pass metabolism, so it raises cyclosporine blood levels."
+  ],
+  "said": "Dr. Sikazwe said the doctor may direct a patient to take cyclosporine with grapefruit juice to use this effect (11/04 T@13550–13690).",
+  "cite": "slide 33 (printed 32); 11/04 T@11880–13698",
+  "notes": "From walk_mc (mc-33), S4-038 to S4-043. Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 33,
+  "kind": "content",
+  "title": "Apremilast: CYP3A4 reliance",
+  "lines": [
+   "Apremilast (Otezla) is an isoindoline that treats psoriatic arthritis and moderate to severe plaque psoriasis by inhibiting PDE4, which raises cAMP.",
+   "It is extensively metabolized, mainly by CYP3A4 (1A2 and 2A6 minor), which removes the methyl of its methoxy group (O-demethylation) to leave an -OH metabolite.",
+   "UGT enzymes then attach a glucuronide to that hydroxyl (O-glucuronidation), a phase 2 step.",
+   "Because 3A4 is the major route, a 3A4 inhibitor can raise and a 3A4 inducer can lower apremilast exposure, so both are avoided."
+  ],
+  "said": "Dr. Sikazwe said the point to take from this drug is its reliance on CYP3A4 (11/04 T@13908–13990).",
+  "cite": "slide 34 (printed 33); 11/04 T@13698–14385",
+  "notes": "The slide's blanks 'O-...... and O-......' are filled as O-demethylation and O-glucuronidation per the Atlas text. Apremilast also has an ethoxy group; Exam 1 asked about removing the ethyl (O-deethylation), and S4-046 gives both (CLAUDE.md 2026-11-14). Checked: no change."
+ },
+ {
+  "deck": "mc",
+  "page": 34,
+  "kind": "content",
+  "title": "Tofacitinib: oral JAK inhibitor",
+  "lines": [
+   "Tofacitinib (Xeljanz) is a pyrrolopyrimidine, the same ring system as ruxolitinib, and inhibits Janus kinase (JAK) like the eczema '-tinib' drugs.",
+   "It may be used adjunctively with methotrexate.",
+   "About 70% of it is metabolized by CYP3A4, the major pathway, and 13 metabolites are known, so 3A4 inhibitors and inducers change its exposure."
+  ],
+  "said": "Dr. Sikazwe said its pharmacokinetics are not well profiled but that it depends on 3A4, and cautioned against 3A4 inhibitors and inducers (11/04 T@14700–15130). Tofacitinib is not on his assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 35 (printed 34); 11/04 T@14505–14700, T@14700–15130",
+  "notes": "From S4-047 to S4-049 (lowYield, sk-beyond) and the Atlas entry (assigned: false). Checked: cite T@14505–15130 not in the site text; replaced by T@14505–14700 (S4-048) and T@14700–15130 (S4-049)."
+ },
+ {
+  "deck": "mc",
+  "page": 35,
+  "kind": "content",
+  "title": "Icotrokinra: oral IL-23 peptide",
+  "lines": [
+   "Icotrokinra (Icotyde) is a peptide used by mouth that antagonizes the interleukin-23 (IL-23) receptor in moderate to severe psoriasis.",
+   "Its half-life is 12 h, and its oral bioavailability is poor.",
+   "Peptidases break the peptide down into small peptides.",
+   "Dr. Sikazwe said a molecule that stays in the GI tract and does not reach the systemic circulation is eliminated fecally (11/04 T@17413–17630)."
+  ],
+  "said": "Dr. Sikazwe presented icotrokinra as FYI and said he would probably examine students on it next year (11/04 T@17124–17278). Icotrokinra is not on his assigned pages for Exam 1 (his list of 11/06).",
+  "cite": "slide 36 (printed 35); 11/04 T@17124–17278, T@17413–17630",
+  "notes": "The slide asks why bioavailability is poor; no reason given in the sources (the Peptidases -> Small peptides arrow is stated as a fact only, not as the reason). 'It's a peptide' also 11/03 T 856–859 (Atlas excluded list). Checked: deleted the reason read from the arrow ('the drawn answer to why its oral bioavailability is poor'); kept the arrow as a plain fact; removed 'the site writes no question on it' from said; added that the slide is outside his assigned pages; cite T@17124–17630 not in the site text, replaced by T@17124–17278 and T@17413–17630."
+ }
+]
