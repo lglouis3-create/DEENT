@@ -1078,7 +1078,7 @@ const DRUGLIST_UI = (() => {
     ${lm ? '<p class="sub">Every drug on the course charts and in Dr. Lam\'s lectures: eye, ear, mouth and skin. Search, pick the exam and area, tap a row.</p>' : ''}
     <div class="dlmodes" role="radiogroup" aria-label="How to study the list">
       ${MODES.filter(m => m[0] !== 'browse').map(([k, l]) => `<button type="button" role="radio" data-dl="mode" data-k="${k}" aria-checked="${(st.mode === 'browse' ? 'list' : st.mode) === k}" tabindex="${st.mode === k ? 0 : -1}">${esc(l)}</button>`).join('')}</div>
-    ${lm ? `${ucontrols()}<div id="dllist"></div>` : `
+    ${lm ? `${ucontrols()}${usummary()}<div id="dllist"></div>` : `
     ${EYE || FCCA ? `<div class="dlmodes dllists" role="radiogroup" aria-label="Which drug list">${[[DERM, 'Dermatology'], [EYE, 'Eye (Exam 3)'], [FCCA, 'Cough, cold, allergy, fever (Exam 4)']].filter(([L]) => L).map(([L, t]) =>
       `<button type="button" role="radio" data-dl="list" data-k="${L.key}" aria-checked="${LIST === L}" tabindex="${LIST === L ? 0 : -1}">${t}</button>`).join('')}</div>` : ''}
     <p class="sub">${LIST === FCCA ? `Every drug on the fever, cough, cold and allergy drug chart, pp. 1–4 (${DL.D.length} drug lines), with each line's source. Dr. Smith's Exam 4 tip: "Memorize the drugs in the drug table."` : isAlt() ? `Every drug on the ophthalmic drug chart, pp. 1–4 (${DL.D.length} drugs), with each line's source.` : `Every drug on the dermatology drug chart, pp. 1–6 (${DL.D.length} drugs), with each line's source.`}</p>
@@ -1211,11 +1211,20 @@ const DRUGLIST_UI = (() => {
     const all = chartFacts(), ex = all.filter(x => x.exam), pr = ex.filter(x => x.s.n), wk = ex.filter(x => x.weak);
     const opt = all.length - ex.length, drugs = uniq(ex.map(x => x.d.id)).length;
     const byF = {}; for (const x of wk) (byF[x.f] = byF[x.f] || []).push(...x.qids);
-    return `<section class="dlsum" aria-labelledby="dlsumh"><p id="dlsumh"><b>Your answers (${esc(profileName() || 'no profile')}):</b> ${pr.length} of ${ex.length} ${esc(examName())} facts practiced (on ${drugs} drugs) · ${wk.length} need review (forgot, unsure or due)` +
+    return `<section class="dlsum" data-l="${LIST.key}" aria-labelledby="dlsumh-${LIST.key}"><p id="dlsumh-${LIST.key}"><b>Your answers (${esc(profileName() || 'no profile')}):</b> ${pr.length} of ${ex.length} ${esc(examName())} facts practiced (on ${drugs} drugs) · ${wk.length} need review (forgot, unsure or due)` +
       `${opt ? ` · ${opt} optional fact${opt === 1 ? '' : 's'} not counted` : ''}${isAlt() ? '' : ' · chart p. 7 excluded (not on Exam 1)'}.</p>
       <p class="dlnotgt">A fact is one field of one drug that has practice questions; counted from your saved answers. Not practiced is never counted as weak.</p>
-      ${wk.length ? `<div class="dlchips"><button type="button" class="btn sm" data-dl="pall">Practice my weak facts (${uniq(wk.flatMap(x => x.qids)).length} questions)</button>
-        ${Object.entries(byF).map(([f, q]) => `<button type="button" class="btn sm ghost" data-dl="pfield" data-f="${esc(f)}">${esc(DF.FIELDS[f])} (${uniq(q).length})</button>`).join('')}</div>` : ''}</section>`;
+      ${wk.length ? `<div class="dlchips"><button type="button" class="btn sm" data-dl="pall" data-l="${LIST.key}">Practice my weak facts (${uniq(wk.flatMap(x => x.qids)).length} questions)</button>
+        ${Object.entries(byF).map(([f, q]) => `<button type="button" class="btn sm ghost" data-dl="pfield" data-l="${LIST.key}" data-f="${esc(f)}">${esc(DF.FIELDS[f])} (${uniq(q).length})</button>`).join('')}</div>` : ''}</section>`;
+  }
+  /* List view (all charts in one list): the summary of the list(s) the Exam chip shows, each counted with its own map */
+  function usummary(){
+    const keys = st.uexam === '4' ? ['fcca'] : st.uexam === '3' ? ['eye'] : st.uexam === '12' ? ['derm'] : ['fcca', 'eye', 'derm'];
+    return keys.map(byKey).filter((L, i, a) => keys.includes(L.key) && a.indexOf(L) === i).map(L => {
+      if (LCACHE[L.key]) LCACHE[L.key].FCACHE = {};   // counted from the answers as they are now
+      if (L === LIST) FCACHE = {};
+      return withList(L, chartSummary);
+    }).join('');
   }
   function startBank(qids, label){
     const pool = uniq(qids).map(qById).filter(Boolean);
@@ -1354,6 +1363,11 @@ const DRUGLIST_UI = (() => {
   }
   function onClick(e){
     const b = e.target.closest('[data-dl]'); if (!b || b.tagName === 'INPUT' || b.disabled) return;
+    // practice buttons of another list's card or summary (List view shows all charts): run them with that list's data
+    if (['pq', 'pweak', 'pclass', 'pall', 'pfield'].includes(b.dataset.dl)) {
+      const row = b.closest('.dlu[data-src]'), k = b.dataset.l || (row && row.dataset.src);
+      if (k && byKey(k).key === k && byKey(k) !== LIST) { withList(byKey(k), () => onClick(e)); return; }
+    }
     const a = b.dataset.dl, id = b.dataset.id, d = id && DL.D.find(x => x.id === id);
     if (a === 'gall') { const o = b.dataset.o === '1'; CATS.forEach(c => { st.gopen[c.id] = o; }); pane.querySelectorAll('details.dlgrp').forEach(x => { x.open = o; }); return; }
     if (a === 'list') { if (!LIST || LIST.key !== b.dataset.k) { setList(b.dataset.k); rerender(`[data-dl="list"][data-k="${LIST.key}"]`); window.scrollTo(0, 0); } return; }
