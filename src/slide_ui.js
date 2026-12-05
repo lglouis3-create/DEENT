@@ -558,10 +558,19 @@ const SLIDE_UI = (() => {
     });
     return made;
   }
+  /* Guides, Tell apart and Reference (2026-12-05, tabspeed): what is not on screen is linked when it is shown. An
+     exam folder the switch hides and the body of a closed professor row are passed over; opening one (a tap, the
+     switch, a jump, find-in-page) fires its toggle event, and the next pass links it. Printing opens them all. */
+  const LAZY = {'v-guide': 1, 'v-tell': 1, 'v-ref': 1};
+  const shut = el => (el.tagName === 'DETAILS' && el.classList.contains('rfold') && el.hasAttribute('hidden') && !el.open) ||
+    (el.parentElement && el.tagName !== 'SUMMARY' && el.parentElement.tagName === 'DETAILS' && el.parentElement.classList.contains('prow') && !el.parentElement.open);
   function linkView(view){
     let made = 0;
+    const lazy = LAZY[view.id];
     places(view).forEach(([root, ctxOf]) => {
-      const units = new Set(), w = document.createTreeWalker(root, 4);
+      const units = new Set(), w = lazy
+        ? document.createTreeWalker(root, 5, {acceptNode: x => x.nodeType === 1 ? (shut(x) ? 2 : 3) : 1})   // 2 reject (the subtree), 3 skip (its children are read)
+        : document.createTreeWalker(root, 4);
       let n;
       while ((n = w.nextNode())) {
         if (seen.get(n) === n.data) continue;
@@ -1136,6 +1145,8 @@ dialog.slv.slv-win[data-dock=right],dialog.slv.slv-win[data-dock=bottom]{border-
     }
   }
   const soon = () => { if (!timer) timer = setTimeout(run, 80); };
+  // a folder or row of the reading tabs opened: its text is linked now (linkView passes over closed ones)
+  try { document.addEventListener('toggle', e => { const d = e.target; if (d && d.open && d.classList && (d.classList.contains('rfold') || d.classList.contains('prow'))) soon(); }, true); } catch (e) { /* every pass links what is open */ }
   try {
     main = document.querySelector('main');
     // under a structure of an explanation the core draws every span of the caption as a block of small dim text
@@ -1178,5 +1189,6 @@ dialog.slv.slv-win[data-dock=right],dialog.slv.slv-win[data-dock=bottom]{border-
     mo.observe(main, OBS);
     soon();
   } catch (e) { console.error('Slide links could not be added; the citations stay as text.', e); }
-  return {parser: P, open, close, stats, relink: run};
+  // clean_ui.js asks before it rewrites a deck code in the reading tabs: a code is read here first, then shown as the deck's name
+  return {parser: P, open, close, stats, relink: run, seen: n => !!n && seen.get(n) === n.data};
 })();

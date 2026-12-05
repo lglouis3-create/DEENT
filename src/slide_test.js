@@ -57,6 +57,13 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
       const {ctx, page, errors} = await L.openPage(browser, PREVIEW, {viewport: {width, height: width < 500 ? 844 : 900}});
       page.on('console', m => { if (m.type() === 'error' && !/Failed to load resource/.test(m.text())) errors.push('console: ' + m.text()); });
       const settle = ms => page.waitForTimeout(ms || 350);
+      // Guides, Tell apart and Reference show one exam at a time (the exam switch, 2026-12-05) and draw the slide buttons of a
+      // professor card's row when the row is opened: here every exam and row is laid out (as for printing), so the whole tab is linked
+      const full = async v => { if (!['ref', 'tell', 'guide'].includes(v)) return;
+        // every exam folder and professor row open, as for printing (examfold_ui.js beforeprint): opening the folders one by one
+        // would have the exam switch show one exam at a time
+        await page.evaluate(v => { window.dispatchEvent(new Event('beforeprint')); document.querySelectorAll(`#v-${v} > .rfold`).forEach(f => { f.removeAttribute('hidden'); f.open = true; }); document.querySelectorAll(`#v-${v} details.prow`).forEach(d => { d.open = true; }); }, v);
+        await settle(1500); };
       const sideways = () => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       await settle(500);
       if (!check(await page.evaluate(() => typeof SLIDE_UI === 'object' && !!SLIDE_UI && typeof SLIDE_UI.open === 'function' && BUILD.preview === true), 'slide_ui.js is running in the preview build')) { await ctx.close(); continue; }
@@ -207,7 +214,7 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
         ['Reference table', 'ref', '#v-ref table.reftab td .slk'], ['Tell apart table', 'tell', '#v-tell table.reftab td .slk'], ['guide section', 'guide', '#v-guide section.gobj .gpt .slk, #v-guide section.gobj li .slk'],
         ['Drug list card', 'drugs', '#v-drugs .dlcard .dlsrc .slk'], ['Atlas tile', 'atlas', '#v-atlas .attile .slk'], ['figure caption', 'diagrams', '#v-diagrams figcaption .slk']];
       for (const [label, v, sel] of tabs) {
-        await page.evaluate(v => show(v), v); await settle(900);
+        await page.evaluate(v => show(v), v); await settle(900); await full(v);
         // the Drug list opens a row to draw its card (druglist_ui.js, 2026-11-23): open the first 60 rows so their source lines exist
         if (v === 'drugs') { await page.evaluate(() => document.querySelectorAll('#v-drugs details.dlrowd').forEach((d, i) => { if (i < 60) d.open = true; })); await settle(600); }
         await page.evaluate(() => document.querySelectorAll('details').forEach(d => { if (d.querySelector('.slk')) d.open = true; }));
@@ -225,6 +232,7 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
         const out = {};
         for (const v of ['ref', 'tell', 'guide', 'atlas', 'drugs', 'diagrams']) {
           show(v); await new Promise(r => setTimeout(r, 700));
+          if (['ref', 'tell', 'guide'].includes(v)) { document.querySelectorAll(`#v-${v} > .rfold`).forEach(f => { f.removeAttribute('hidden'); f.open = true; }); document.querySelectorAll(`#v-${v} details.prow`).forEach(d => { d.open = true; }); await new Promise(r => setTimeout(r, 1500)); }   // every exam and row laid out (see full())
           if (v === 'drugs') { document.querySelectorAll('#v-drugs details.dlrowd').forEach((d, i) => { if (i < 60) d.open = true; }); await new Promise(r => setTimeout(r, 500)); }
           const el = document.getElementById('v-' + v), h1 = el.getBoundingClientRect().height, n = el.querySelectorAll('.slk').length;
           el.querySelectorAll('.slk').forEach(b => { const p = b.parentNode; p.replaceChild(document.createTextNode(b.textContent), b); p.normalize(); });
@@ -237,6 +245,8 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
       // clean_ui.js shows deck file names as friendly names after the links are made, so a link whose deck came from such a name in a table heading or a figure note
       // (about 3% of the Reference and Diagrams links) cannot be made again from the shown text; the pass over a fresh draw links them (the checks above)
       check(Object.values(tall).every(x => x.n > 0 && x.back >= 0.95 * x.n && x.d < 0.5), 'with the links taken out, every reading tab is exactly as tall (no line re-wraps), and at least 95% of them come back', tall);
+      // the links were taken out and made again from the shown text above: the next visit of each tab draws it afresh (tabspeed_ui.js keeps a drawing otherwise)
+      await page.evaluate(() => { if (typeof TABSPEED !== 'undefined' && TABSPEED.forget) TABSPEED.forget(); });
 
       /* ---- Diseases: a card, a practice patient, a drug panel (a dialog over a dialog) ---- */
       await page.evaluate(() => { show('dz'); const c = DZ.cards.find(x => x.id === 'acne'); DZ_UI.state.view = 'cards'; DZ_UI.state.card = c.id; c.steps.forEach((s, i) => { DZ_UI.state.open[c.id + ':' + i] = true; }); DZ_UI.render(); });
@@ -269,7 +279,7 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
                      (b.firstElementChild ? ' has markup inside' : '')};
       }), sel);
       let all = [];
-      for (const v of ['ref', 'tell', 'guide', 'atlas', 'drugs', 'diagrams']) { await page.evaluate(v => show(v), v); await settle(800); if (v === 'drugs') { await page.evaluate(() => document.querySelectorAll('#v-drugs details.dlrowd').forEach((d, i) => { if (i < 60) d.open = true; })); await settle(600); } await page.waitForFunction(v => document.querySelectorAll('#v-' + v + ' .slk').length > 0, v, {timeout: 8000}).catch(() => {}); await settle(300); const r = await sweep('#v-' + v + ' .slk'); r.forEach(x => { x.v = v; }); all = all.concat(r); }
+      for (const v of ['ref', 'tell', 'guide', 'atlas', 'drugs', 'diagrams']) { await page.evaluate(v => show(v), v); await settle(800); await full(v); if (v === 'drugs') { await page.evaluate(() => document.querySelectorAll('#v-drugs details.dlrowd').forEach((d, i) => { if (i < 60) d.open = true; })); await settle(600); } await page.waitForFunction(v => document.querySelectorAll('#v-' + v + ' .slk').length > 0, v, {timeout: 8000}).catch(() => {}); await settle(300); const r = await sweep('#v-' + v + ' .slk'); r.forEach(x => { x.v = v; }); all = all.concat(r); }
       const per = v => all.filter(x => x.v === v).length;
       await page.evaluate(() => show('dz'));
       const dz = await page.evaluate(() => ({cards: DZ.cards.map(c => [c.id, (c.patients || []).length]), drugs: Object.keys(DZ.drugs), terms: Object.keys(DZ.terms)}));
@@ -299,7 +309,7 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
       check(!other.topics && !other.settings, 'Topics and Settings have no slide buttons', other);
 
       /* ---- a picture that does not load ---- */
-      await page.evaluate(() => show('ref')); await settle(500);
+      await page.evaluate(() => show('ref')); await settle(500); await full('ref');
       await page.route('**/deck/**', r => r.abort());
       const bad = await page.evaluate(new Function(`return (${mark})(document.querySelector('#v-ref td .slk'));`));
       await page.evaluate(() => document.querySelector('[data-slt]').click());
@@ -466,17 +476,18 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
         check(!!chart && chart.text && !chart.links.some(t => /^p\.?\s?5$/.test(t)), 'S3-061: "p.5" of the drug chart in the note stays text', chart);
 
         /* the guides' objective bars */
-        await page.evaluate(() => show('guide')); await settle(1300);
+        await page.evaluate(() => { window.dispatchEvent(new Event('beforeprint')); show('guide'); document.querySelectorAll('#v-guide > .rfold').forEach(f => { f.removeAttribute('hidden'); f.open = true; }); document.querySelectorAll('#v-guide details.prow').forEach(d => { d.open = true; }); }); await settle(1500);   // the bars in closed rows are linked when shown
         const bars = await page.evaluate(() => [...document.querySelectorAll('#v-guide .gbar')].map(g => { const sec = g.closest('section.gobj'), i = g.querySelector('i');
           // a section can hold several bars: each is keyed "<section id>#<n>", n counting from 1 as slide_check.js does
           const same = sec ? [...sec.querySelectorAll('.gbar')] : [g];
           return {id: (sec ? sec.id : '') + '#' + (same.indexOf(g) + 1), list: i ? i.textContent : '', inList: i ? [...i.querySelectorAll('.slk')].map(__sig) : [], got: [...g.querySelectorAll('.slk')].map(__sig)}; }));
         check(bars.length >= 234 && Object.keys(model.gbar).length === bars.length && bars.every(x => same(x.got, model.gbar[x.id])), `guide objective bars (${bars.length}): each holds the links the model expects (${sum(model.gbar)} in all)`, diff(bars, model.gbar));
-        // the slide list on the right of a bar, read here on its own: "PCol 8–76; Sun 3; PP 17, 28, 37" (a part that is not a deck's list has no link)
-        const ABB = {Eye: 'ey', OOO: 'oo', PP: 'pp', PCol: 'pc', Sun: 'sun', DPAW: 'mc', DT: 'p5', AT: 'p6', SD: 'p7', OE: 'p8o', SE: 'p8s', WC: 'p8w', WCC: 'p8c', 'Patel Dermatitis': 'p5', 'Patel Acne': 'p6', 'Patel Scaly': 'p7', 'Patel Outdoor': 'p8o', 'Patel Sun Exposure': 'p8s', 'Patel Wound': 'p8w', 'Patel Warts': 'p8c', 'Lam Glaucoma': 'lg', 'Lam Ophthalmic': 'lo', 'Lam Oral': 'lr', 'Lam Otic': 'lt', 'Smith Cough Cold Allergy': 'cs', 'Sikazwe ACC': 'ck', 'Lam slide deck,': 'lcf'};
+        // the slide list on the right of a bar, read here on its own: "PCol 8–76; Sun 3; PP 17, 28, 37" (a part that is not a deck's list has no link);
+        // since 2026-12-05 clean_ui.js shows the codes PP, PCol, Sun and DPAW as the decks' names ("Skin Pathophysiology slides 4–6")
+        const ABB = {'Skin Pathophysiology': 'pp', 'Skin Pharmacology': 'pc', 'Sun Exposure': 'sun', 'Dermatology Medicinal Chemistry': 'mc', Eye: 'ey', OOO: 'oo', PP: 'pp', PCol: 'pc', Sun: 'sun', DPAW: 'mc', DT: 'p5', AT: 'p6', SD: 'p7', OE: 'p8o', SE: 'p8s', WC: 'p8w', WCC: 'p8c', 'Patel Dermatitis': 'p5', 'Patel Acne': 'p6', 'Patel Scaly': 'p7', 'Patel Outdoor': 'p8o', 'Patel Sun Exposure': 'p8s', 'Patel Wound': 'p8w', 'Patel Warts': 'p8c', 'Lam Glaucoma': 'lg', 'Lam Ophthalmic': 'lo', 'Lam Oral': 'lr', 'Lam Otic': 'lt', 'Smith Cough Cold Allergy': 'cs', 'Sikazwe ACC': 'ck', 'Lam slide deck,': 'lcf'};
         // Dr. Lam's Exam 4 handouts are not slide decks here: a bar whose list names only a handout (or a lecture date) has no link
         const HANDOUT_LIST = /^(?:Lam Allergic Rhinitis|Lam Allergic Reactions|Lam Cough Cold Fever|lecture \d)/;
-        const listOf = t => t.split(';').reduce((out, part) => { const m = /^(Eye|OOO|PP|PCol|Sun|DPAW|DT|AT|SD|OE|SE|WCC|WC|Patel Dermatitis|Patel Acne|Patel Scaly|Patel Outdoor|Patel Sun Exposure|Patel Wound|Patel Warts|Lam Glaucoma|Lam Ophthalmic|Lam Oral|Lam Otic|Smith Cough Cold Allergy|Sikazwe ACC|Lam slide deck,)(?: slides?)? (\d[\d, –-]*)$/.exec(part.trim());
+        const listOf = t => t.split(';').reduce((out, part) => { const m = /^(Skin Pathophysiology|Skin Pharmacology|Sun Exposure|Dermatology Medicinal Chemistry|Eye|OOO|PP|PCol|Sun|DPAW|DT|AT|SD|OE|SE|WCC|WC|Patel Dermatitis|Patel Acne|Patel Scaly|Patel Outdoor|Patel Sun Exposure|Patel Wound|Patel Warts|Lam Glaucoma|Lam Ophthalmic|Lam Oral|Lam Otic|Smith Cough Cold Allergy|Sikazwe ACC|Lam slide deck,)(?: slides?)? (\d[\d, –-]*)$/.exec(part.trim());
           return m ? out.concat(m[2].split(',').map(x => { const r = /^(\d+)(?:[–-](\d+))?$/.exec(x.trim()); return ABB[m[1]] + ' ' + r[1] + (r[2] ? '-' + r[2] : ''); })) : out; }, []);
         const barBad = bars.filter(x => (!x.inList.length && !HANDOUT_LIST.test(x.list.trim())) || !same(x.inList, listOf(x.list)));
         check(!barBad.length, 'every one of the objective bars has its whole slide list linked, each number to the deck its abbreviation names', barBad.slice(0, 4).map(x => `${x.id}: "${x.list}" has [${x.inList.join(', ')}]`).join(' | '));
@@ -515,9 +526,11 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
       }
 
       /* ---- headings read as they are written ---- */
-      await page.evaluate(() => show('ref')); await settle(1000);
+      // the Reference and Tell apart headings sit in the professor rows' headers since 2026-12-05 (examfold_ui.js), where no link
+      // is made (a control); their slides are linked on the row's first line. The Guides section headings keep their links.
+      await page.evaluate(() => { window.dispatchEvent(new Event('beforeprint')); show('guide'); document.querySelectorAll('#v-guide > .rfold').forEach(f => { f.removeAttribute('hidden'); f.open = true; }); document.querySelectorAll('#v-guide details.prow').forEach(d => { d.open = true; }); }); await settle(1500);
       const heads = await page.evaluate(() => [...document.querySelectorAll('#v-ref h3, #v-tell h3, #v-guide h3, #v-guide h5')].filter(h => h.querySelector('.slk')).length);
-      const h3 = page.locator('#v-ref h3:has(.slk):visible').first();          // a heading of the open exam folder
+      const h3 = page.locator('#v-guide h3:has(.slk):visible').first();          // a heading of an open exam folder
       const snap = await h3.ariaSnapshot(), h3text = (await h3.evaluate(h => { const c = h.cloneNode(true); c.querySelectorAll('button:not(.slk)').forEach(b => b.remove()); return c.textContent; })).replace(/\s+/g, ' ').trim();   // a star button before the title has its own name
       check(heads > 20 && snap.indexOf(h3text) >= 0 && !/open dr\./i.test(snap) && /- button "(?:[Ss]lides? )?\d+(?:[–-]\d+)?"/.test(snap), `a heading that holds slide links is named by its own text (${heads} such headings in the reading tabs); each link in it is a button named by its text`, snap.slice(0, 400));
 
@@ -554,8 +567,8 @@ const onDisk = (deck, n, printed) => { const r = P.resolve(deck, n, printed); re
         out.cleared = count(); out.marksLeft = document.querySelectorAll('#v-ref mark.jmark').length;
         return out;
       });
-      check(hl.marks > 0 && !!hl.after && hl.after.tag === 'slk' && /^(slide )?\d+$/.test(hl.after.text) && hl.after.deck === 'p8c' && /^\d+$/.test(hl.after.n) && hl.during === hl.plain && hl.cleared === hl.plain && !hl.marksLeft,
-        `after "Explain more" from P8C-008, the highlighted "warts" row keeps its slide link (Dr. Patel's Warts deck); Reference has ${hl.plain} links with the highlight on and after it is cleared`, hl);
+      check(hl.marks > 0 && !!hl.after && hl.after.tag === 'slk' && /^(slide )?\d+$/.test(hl.after.text) && hl.after.deck === 'p8c' && /^\d+$/.test(hl.after.n) && hl.during > 0 && hl.cleared === hl.during && !hl.marksLeft,   // since 2026-12-05 a closed professor row is linked when opened (the jump opens one), so the count before the jump is not compared
+        `after "Explain more" from P8C-008, the highlighted "warts" row keeps its slide link (Dr. Patel's Warts deck); Reference has ${hl.during} links with the highlight on and the same after it is cleared`, hl);
 
       /* ---- Weak spots: the missed list's source line and the review plan take the question's own deck ---- */
       const gaps = await page.evaluate(async () => {

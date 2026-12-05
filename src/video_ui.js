@@ -131,7 +131,9 @@
   function placeGuide() {
     Object.keys(D.guides).forEach(hid => {
       const g = D.guides[hid], h = document.getElementById(hid);
-      if (h && !document.getElementById(g.id)) h.insertAdjacentHTML('afterend', guideBox(g));
+      // a deck heading inside a row's header (examfold_ui.js professor cards): the box goes under the header, in the row
+      const at = h && h.parentElement && h.parentElement.matches('summary') ? h.parentElement : h;
+      if (h && !document.getElementById(g.id)) at.insertAdjacentHTML('afterend', guideBox(g));
     });
     primeAll();
   }

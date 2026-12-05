@@ -183,7 +183,9 @@ mark.jmark{background-color:var(--jmp-mark);color:inherit;border-radius:2px;padd
     if (!t) return [];
     if (HEAD.test(t.tagName)) {
       const rank = +t.tagName[1], out = [t];
-      for (let n = t.nextElementSibling; n; n = n.nextElementSibling) {
+      // a heading in the header of a row (examfold_ui.js professor cards): the section is the rest of the row
+      const sum = t.parentElement && t.parentElement.matches('summary.prsum') ? t.parentElement : null;
+      for (let n = sum ? sum.nextElementSibling : t.nextElementSibling; n; n = n.nextElementSibling) {
         if (HEAD.test(n.tagName) && +n.tagName[1] <= rank) break;
         if (n.matches && n.matches('details.refnav-wrap, script, style')) continue;
         out.push(n);
