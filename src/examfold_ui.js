@@ -537,7 +537,7 @@ const EXAMFOLD_UI = (function examFoldUi(){
     }
     // the slides a heading cites, again as the first line inside the row: in the row's header (a control) they cannot be
     // slide links (slide_ui.js passes over controls), on this line they are
-    if (view !== 'guide') try { const cs = slidesOf(h.textContent); if (cs && !row.querySelector(':scope > .prslides')) { const p = document.createElement('p'); p.className = 'prslides'; p.textContent = /^slides?\b/i.test(cs) ? cs.charAt(0).toUpperCase() + cs.slice(1) : 'Slides: ' + cs; sum.after(p); } } catch (e) { /* the heading keeps its citation */ }
+    if (view !== 'guide') try { const cs = (slidesOf(h.textContent) || '').trim(); if (cs && !row.querySelector(':scope > .prslides')) { const p = document.createElement('p'); p.className = 'prslides'; p.textContent = /^slides?\b/i.test(cs) ? cs.charAt(0).toUpperCase() + cs.slice(1) : 'Slides: ' + cs; sum.after(p); } } catch (e) { /* the heading keeps its citation */ }
     sum.classList.add('prsum');
     row.classList.add('prow'); row.dataset.view = view; row.dataset.head = h.id || '';
     sum.addEventListener('click', ev => {
