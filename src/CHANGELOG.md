@@ -8,6 +8,10 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-05 (Exam 3 models, Sikazwe notes items)
+- 29 harder Exam 3 questions (Smith, Sikazwe, Lam) built on the real Exam 3 items, for the old half of Exam 4.
+- Dr. Sikazwe Exam 4: 11 harder questions on decongestants, flu prodrug enzymes, APAP, loratadine and the NSAID acids.
+
 ## 2026-12-04 (night: slide explanations, exam fixes)
 - Decongestant items say "intranasal" (his correction on 12/01); phenylephrine is no longer called oral.
 - Drug list: more eye and Exam 4 cards show your answers per fact, and List view shows your facts-practiced count.
