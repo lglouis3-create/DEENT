@@ -459,7 +459,7 @@ const COURSE = {
           'ftu_ui.js',
           // Slide links (Louis, 2026-11-13): a slide citation opens that slide from the clean decks in deck/
           // (slide_data.js: the page map and tables, written by slide_map.py; slide_check.js, slide_test.js)
-          'slide_data.js', 'slide_alias.js', 'slide_ui.js', 'slide_explain.js', 'slide_guide_idx.js', 'slide_explain_ui.js',
+          'slide_data.js', 'slide_alias.js', 'slide_ui.js', 'slide_explain.js', 'slide_guide_idx.js', 'slide_explain_ui.js', 'slide_peek_ui.js',
           // "Likely on the exam" stars (course-level, Louis 2026-11-08): data, then presentation
           'likely_data.js', 'likely_ui.js',
           // Narration player (course-level, Louis 2026-11-08, path B of reviews/NARRATION_PLAN.md
