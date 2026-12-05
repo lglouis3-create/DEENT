@@ -627,19 +627,35 @@ console.log('=== Fact maps of the eye and Exam 4 lists (drugfacts_alt.js) ===');
     'the tab picks the map by list (skin, eye, Exam 4) and keeps the "not mapped" line for a list with no map');
   const qb = {}; QUESTIONS.forEach(q => { qb[q.id] = q; });
   const corr = q => (q.options || []).filter(o => o.correct).map(o => o.t).join(' ');
-  for (const [name, M, L] of [['eye', sb.X.DRUGFACTS_EYE, sb.X.DRUGLIST_EYE], ['Exam 4', sb.X.DRUGFACTS_FCCA, sb.X.DRUGLIST_FCCA]]) {
+  // a question belongs to the exam of a deck its cite names (course.js lectures); a list maps only its own exam's questions
+  const DECKS = {};
+  for (const l of C.lectures || []) if (l.deck) (DECKS[l.exam] = DECKS[l.exam] || []).push(l.deck);
+  const examsOf = q => Object.keys(DECKS).filter(x => DECKS[x].some(dk => String(q.cite || '').includes(dk))).map(Number);
+  for (const [name, M, L, EX] of [['eye', sb.X.DRUGFACTS_EYE, sb.X.DRUGLIST_EYE, 3], ['Exam 4', sb.X.DRUGFACTS_FCCA, sb.X.DRUGLIST_FCCA, 4]]) {
     check(!!M && !!L && typeof M.status === 'function' && typeof M.dayOf === 'function', `the ${name} map is defined, with the status words of drugfacts.js`);
     if (!M || !L) continue;
-    const badM = [], links = Object.entries(M.MAP).flatMap(([qid, fs]) => fs.map(f => [qid, ...f.split(':')]));
+    const W = M.WIDE || {};
+    const badM = [], badW = [], badX = [], links = Object.entries(M.MAP).flatMap(([qid, fs]) => fs.map(f => [qid, ...f.split(':')]));
     for (const [qid, id, f] of links) {
       const q = qb[qid], d = L.D.find(x => x.id === id);
       if (!q) { badM.push(qid + ' not in bank'); continue; }
       if (!d) { badM.push(qid + ' ' + id + ' no card'); continue; }
       if (!M.FIELDS[f]) badM.push(qid + ' ' + f + ' no field');
       if (q.lowYield) badM.push(qid + ' lowYield');
-      if (!new RegExp(d.q, 'i').test(q.stem + ' • ' + corr(q))) badM.push(`${qid} does not name ${id}`);
+      if (!examsOf(q).includes(EX)) badX.push(`${qid} (cite names no Exam ${EX} deck)`);
+      const named = new RegExp(d.q, 'i').test(q.stem + ' • ' + corr(q));
+      if (W[qid + ':' + id]) {
+        // a listed mapping beyond the stem and keyed answer: the drug is not named there, but the question's own text names it
+        const rest = (q.options || []).map(o => o.t + ' ' + (o.why || '')).join(' ') + ' ' + (q.why || '') + ' ' + (q.teach || '');
+        if (named) badW.push(`${qid}:${id} is named in the stem or keyed answer, so it is not a listed exception`);
+        else if (!new RegExp(d.q + '|' + d.name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i').test(rest)) badW.push(`${qid}:${id} names the drug nowhere in its options, whys or teach`);
+      } else if (!named) badM.push(`${qid} does not name ${id}`);
     }
-    check(!badM.length, `${name}: every mapping (${links.length} on ${Object.keys(M.MAP).length} questions) names a bank question that is in scored practice and names its drug in the stem or keyed answer`, badM.slice(0, 8).join('; '));
+    check(!badM.length, `${name}: every mapping (${links.length} on ${Object.keys(M.MAP).length} questions) names a bank question that is in scored practice and names its drug in the stem or keyed answer, or is a listed exception (WIDE)`, badM.slice(0, 8).join('; '));
+    check(!badX.length, `${name}: every mapped question cites a deck of Exam ${EX} (a list maps only its own exam's questions)`, badX.slice(0, 8).join('; '));
+    const wl = Object.keys(W), wOrphan = wl.filter(k => { const [qid, id] = k.split(':'); return !(M.MAP[qid] || []).some(f => f.split(':')[0] === id); });
+    check(!badW.length && !wOrphan.length && wl.every(k => typeof W[k] === 'string' && W[k].length > 20),
+      `${name}: each of the ${wl.length} listed exceptions (WIDE) is mapped, has its reason, names its drug in the question's options, whys or teach and not in the stem or keyed answer`, badW.concat(wOrphan.map(k => k + ' not in MAP')).slice(0, 8).join('; '));
     const dup = links.map(l => l.join(':')).filter((x, i, a) => a.indexOf(x) !== i);
     check(!dup.length, `${name}: no mapping is listed twice`, dup.join(', '));
     const by = links.reduce((n, [qid, id, f]) => n + ((M.BY[id] || {})[f] || []).filter(x => x === qid).length, 0);

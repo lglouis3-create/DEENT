@@ -524,8 +524,8 @@ mk('KA1-062','ka-decon','route','pk','metabolism','ka-f-phe-mao',
 mk('KA1-063','ka-decon','route','class','class','ka-f-oral-decon',
  'Which decongestant is now used both orally and intranasally?', [
  ['Pseudoephedrine','12/01 T@8237: the list was drawn down to one molecule used orally and intranasally, pseudoephedrine; slide 34 lists it with the oral (systemic) agents.'],
- ['Levmetamfetamine','Levmetamfetamine is an inhaled nasal agent, the L isomer ordered for nasal use; pseudoephedrine is the one used both orally and intranasally (slide 34; 12/01 T@4714).'],
- ['Propylhexedrine','Propylhexedrine is an inhaled nasal agent only; pseudoephedrine is now used orally and intranasally (slide 34; 12/01 T@8237).'],
+ ['Levmetamfetamine','Levmetamfetamine is an intranasal agent, the L isomer ordered for nasal use; pseudoephedrine is the one used both orally and intranasally (slide 34; 12/01 T@4714).'],
+ ['Propylhexedrine','Propylhexedrine is an intranasal agent only; pseudoephedrine is now used orally and intranasally (slide 34; 12/01 T@8237).'],
  ['Benzonatate','A non-opioid antitussive (slide 28), not a decongestant.']],
  'Pseudoephedrine is the one decongestant used orally as well as intranasally: it resists MAO metabolism, so its oral bioavailability is good (slide 35; 12/01 T@8237).', 'slides 28, 34, 35; T@8237 12/01'),
 

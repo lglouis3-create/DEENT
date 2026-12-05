@@ -325,12 +325,12 @@ mk('KA2-038','ka-decon','scope','class',['hard','two-facts'],'ka-h-cf-groups',
  'Slide 25: cough/sore throat: antitussives, mucolytics, expectorants, demulcents, local anesthetics. Colds/flu: decongestants and antivirals.', 'slides 25, 33'),
 
 mk('KA2-039','ka-decon','route','class',['hard','two-facts'],'ka-h-nasal-nonaromatic',
- 'Which decongestant is given by inhalation and has a saturated six-membered ring?', [
- ['Propylhexedrine','Slide 34: an inhaled (nasal) agent with a cyclohexane ring.'],
- ['Levmetamfetamine','Levmetamfetamine is inhaled, but it has a benzene ring; propylhexedrine is the inhaled agent with a saturated cyclohexane ring (slide 34).'],
- ['Phenylephrine','Phenylephrine has a benzene ring carrying an OH, and is oral; propylhexedrine has the saturated six-membered ring (slide 34).'],
+ 'Which decongestant is given intranasally and has a saturated six-membered ring?', [
+ ['Propylhexedrine','Slide 34: an intranasal agent with a cyclohexane ring.'],
+ ['Levmetamfetamine','Levmetamfetamine is also intranasal, but it has a benzene ring; propylhexedrine is the intranasal agent with a saturated cyclohexane ring (slide 34).'],
+ ['Phenylephrine','Phenylephrine has a benzene ring carrying an OH; propylhexedrine has the saturated six-membered ring (slide 34).'],
  ['Pseudoephedrine','Pseudoephedrine has a benzene ring; propylhexedrine is the one with a saturated cyclohexane ring (slide 34).']],
- 'Slide 34: propylhexedrine is the cyclohexane analog among the decongestants and is an inhaled agent.', 'slide 34'),
+ 'Slide 34: propylhexedrine is the cyclohexane analog among the decongestants and is given intranasally; "to be correct, it should be intranasal" (T@2192 12/01).', 'slide 34'),
 
 mk('KA2-040','ka-decon','route','chem',['hard','reasoning'],'ka-h-pse-vs-phe',
  'Which structural difference separates pseudoephedrine from phenylephrine?', [

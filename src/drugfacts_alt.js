@@ -42,14 +42,42 @@
    artificial saliva) and FKC-020, whose keyed option is not the right
    answer in the bank (reported, not changed here).
 
-   Counts: eye 534 mappings on 423 questions, 211 facts on 40 of 42 cards
-   (no question names ey-cmc or ey-hpc in an Exam 3 deck); Exam 4 450
-   mappings on 396 questions, 186 facts on 44 of 50 cards (none for
-   fc-flu-furo, fc-mometasone, fc-beclomethasone, fc-xylometazoline,
-   fc-tetrahydrozoline, fc-cod-prom). A question can map to several facts.
-   druglist_check.js checks, for both maps as for the skin map, that every
-   mapped question is in the bank, is not lowYield, names its drug in the
-   stem or keyed answer, and uses a field and a card the list has.
+   Completed 2026-12-05 (Louis: "finish and complete the drug mapping"),
+   for the cards that had no mapped fact and three questions the patterns
+   missed:
+     - card patterns: codeine + guaifenesin also matches "guaifenesin with
+       codeine" (LCX-008 -> caution) and codeine and promethazine also
+       matches "codeine with promethazine" (SH-025 -> mech);
+     - a second kind of mapping, listed with its reason in each map's WIDE:
+       the card's drug is not named in the stem or keyed answer, but
+       answering needs a fact of that drug, because the keyed answer is the
+       drug's class and the question's own text names the drug as a member
+       (EG-012: "lubricating drops", whose keyed why names
+       carboxymethylcellulose and hydroxypropyl cellulose; SB2-001: "a
+       topical alpha-2 agonist, used for no more than 3 days", whose teach
+       names oxymetazoline, xylometazoline and tetrahydrozoline), or the
+       stem names the drug by what it is given for (SH-029: the drug given
+       above the acetaminophen nomogram line, acetylcysteine). A drug that
+       is only a wrong option, or named only in a why or the teach, still
+       does not count.
+   Every added question was read in full (stem, options, whys, teach, cite).
+
+   Counts: eye 536 mappings on 423 questions, 213 facts on 42 of 42 cards;
+   Exam 4 456 mappings on 400 questions, 190 facts on 47 of 50 cards. No
+   Exam 4 question in scored practice tests a fact of three cards:
+   fc-flu-furo (named only as a wrong option, LAN-015, or in a teach,
+   LA1-020; its other questions are lowYield), fc-mometasone (Exam 4: only
+   a wrong option, LA1-020, LA1-021, LA1-031, LA1-032; its P5-* questions
+   are Dr. Patel's topical skin use, Exam 2) and fc-beclomethasone (only a
+   wrong option, LA1-020, LA1-021, or in a teach, LA2-016). Codeine named
+   alone (LC1-063..065, LC2-030, KA1-047, KA2-027, KA2-029, SKR-009 and
+   others) is not mapped to either codeine combination card. A question
+   can map to several facts. druglist_check.js checks, for both maps as for
+   the skin map, that every mapped question is in the bank, is not
+   lowYield, cites a deck of that list's exam, names its drug in the stem
+   or keyed answer (or is a WIDE entry, whose drug is named in its options,
+   whys or teach), uses a field and a card the list has, is listed once,
+   and that BY holds exactly the mappings of MAP.
 
    Fields: FIELDS below (the eye and Exam 4 cards show class, indication,
    target and mechanism, chemical class, Rx/OTC and brands; the other fields
@@ -57,13 +85,13 @@
    target the `target` field is shown as "How it acts", as on the skin list.
    ========================================================================== */
 /* drugId -> field -> [qid], with the skin map's status words */
-function DRUGFACTS_ALT_MAKE(FIELDS, MAP){
+function DRUGFACTS_ALT_MAKE(FIELDS, MAP, WIDE){
   const BY = {};
   for (const [qid, fs] of Object.entries(MAP)) for (const f of fs) {
     const [id, field] = f.split(':');
     ((BY[id] = BY[id] || {})[field] = BY[id][field] || []).push(qid);
   }
-  return {FIELDS, MAP, BY, status: DRUGFACTS.status, dayOf: DRUGFACTS.dayOf};
+  return {FIELDS, MAP, BY, WIDE: WIDE || {}, status: DRUGFACTS.status, dayOf: DRUGFACTS.dayOf};
 }
 const DRUGFACTS_EYE = (() => {
   const FIELDS = {class: 'Class', use: 'Indication', target: 'Target', mech: 'Mechanism', ae: 'Adverse effects', caution: 'Who should avoid it',
@@ -127,7 +155,7 @@ const DRUGFACTS_EYE = (() => {
     'EG-001': ['ey-carteolol:target'], 'EG-002': ['ey-bimatoprost:class', 'ey-lbunod:class', 'ey-tafluprost:class'],
     'EG-003': ['ey-alcaftadine:use', 'ey-azelastine:use', 'ey-bepotastine:use'],
     'EG-004': ['ey-oxymetazoline:class', 'ey-phenylephrine:class', 'ey-tetrahydrozoline:class'],
-    'EG-005': ['ey-acetazolamide:class', 'ey-methazolamide:class'], 'EG-011': ['ey-varenicline:ae'], 'EG-012': ['ey-tears:use'],
+    'EG-005': ['ey-acetazolamide:class', 'ey-methazolamide:class'], 'EG-011': ['ey-varenicline:ae'], 'EG-012': ['ey-tears:use', 'ey-cmc:use', 'ey-hpc:use'],
     // EP
     'EP-002': ['ey-timolol:mech'], 'EP-003': ['ey-brimonidine:target'], 'EP-004': ['ey-timolol:use'], 'EP-005': ['ey-netarsudil:use'],
     // FE
@@ -241,7 +269,12 @@ const DRUGFACTS_EYE = (() => {
     'LOD-060': ['ey-timolol:counsel', 'ey-ketotifen:counsel'], 'LOD-061': ['ey-ketotifen:counsel'], 'LOD-065': ['ey-tears:counsel'],
     'LOD-068': ['ey-olopatadine:use'], 'LOD-069': ['ey-timolol:counsel', 'ey-olopatadine:counsel'], 'LOD-073': ['ey-tears:use']
   };
-  return DRUGFACTS_ALT_MAKE(FIELDS, MAP);
+  /* mappings where the card's drug is not named in the stem or keyed answer (see the header): question:card -> why */
+  const WIDE = {
+    'EG-012:ey-cmc': 'keyed "over-the-counter lubricating drops, such as artificial tears"; the keyed why names carboxymethylcellulose, hydroxypropyl cellulose and artificial tears as the chart\'s lubricants',
+    'EG-012:ey-hpc': 'keyed "over-the-counter lubricating drops, such as artificial tears"; the keyed why names carboxymethylcellulose, hydroxypropyl cellulose and artificial tears as the chart\'s lubricants'
+  };
+  return DRUGFACTS_ALT_MAKE(FIELDS, MAP, WIDE);
 })();
 const DRUGFACTS_FCCA = (() => {
   const FIELDS = {class: 'Class', use: 'Indication', target: 'Target', mech: 'Mechanism', ae: 'Adverse effects', caution: 'Who should avoid it',
@@ -275,6 +308,7 @@ const DRUGFACTS_FCCA = (() => {
     'SB1-060': ['fc-apap:pk'], 'SB1-061': ['fc-apap:pk'], 'SB1-062': ['fc-apap:dose'], 'SB1-063': ['fc-apap:caution'], 'SB1-064': ['fc-apap:ae'],
     'SB1-065': ['fc-apap:ae'], 'SB1-066': ['fc-apap:ae'], 'SB1-067': ['fc-apap:ae'], 'SB1-068': ['fc-apap:ae'], 'SB1-069': ['fc-nac:use'],
     // SB2
+    'SB2-001': ['fc-oxymetazoline:counsel', 'fc-xylometazoline:counsel', 'fc-tetrahydrozoline:counsel'],
     'SB2-007': ['fc-oxymetazoline:target'], 'SB2-008': ['fc-oxymetazoline:counsel'], 'SB2-011': ['fc-dxm:target'], 'SB2-012': ['fc-dxm:ae'],
     'SB2-013': ['fc-benzonatate:counsel'], 'SB2-014': ['fc-benzonatate:target'], 'SB2-015': ['fc-camph-menth:counsel'],
     'SB2-016': ['fc-camph-menth:ae'], 'SB2-017': ['fc-camph-menth:target'], 'SB2-018': ['fc-guaifenesin:mech'],
@@ -385,7 +419,7 @@ const DRUGFACTS_FCCA = (() => {
     'LCT-017': ['fc-chlorpheniramine:ae'],
     // LCX
     'LCX-002': ['fc-benzocaine:ae'], 'LCX-003': ['fc-benzocaine:use'], 'LCX-004': ['fc-camph-menth:use'],
-    'LCX-006': ['fc-dxm:use', 'fc-benzonatate:use', 'fc-menthol:use', 'fc-guaifenesin:use'], 'LCX-007': ['fc-dxm:ae'],
+    'LCX-006': ['fc-dxm:use', 'fc-benzonatate:use', 'fc-menthol:use', 'fc-guaifenesin:use'], 'LCX-007': ['fc-dxm:ae'], 'LCX-008': ['fc-cod-guai:caution'],
     'LCX-009': ['fc-guaifenesin:counsel'], 'LCX-010': ['fc-apap:counsel'], 'LCX-012': ['fc-ibuprofen:counsel'],
     'LCX-013': ['fc-apap:counsel', 'fc-ibuprofen:counsel'], 'LCX-014': ['fc-ibuprofen:ae'], 'LCX-015': ['fc-apap:counsel'],
     'LCX-016': ['fc-apap:dose'], 'LCX-017': ['fc-apap:dose'], 'LCX-018': ['fc-ibuprofen:dose'], 'LCX-019': ['fc-ibuprofen:dose'],
@@ -398,7 +432,7 @@ const DRUGFACTS_FCCA = (() => {
     'SH-016': ['fc-cyproheptadine:target'], 'SH-017': ['fc-cyclizine:target'], 'SH-018': ['fc-promethazine:target'],
     'SH-019': ['fc-hydroxyzine-hcl:target', 'fc-hydroxyzine-pam:target'], 'SH-020': ['fc-scopolamine:target', 'fc-dimenhydrinate:target'],
     'SH-021': ['fc-doxylamine:use'], 'SH-023': ['fc-pseudoephedrine:target', 'fc-oxymetazoline:target'], 'SH-024': ['fc-pseudoephedrine:ae'],
-    'SH-026': ['fc-cod-guai:target'], 'SH-027': ['fc-dxm:target'], 'SH-028': ['fc-pectin:mech'], 'SH-031': ['fc-apap:target'],
+    'SH-025': ['fc-cod-prom:mech'], 'SH-026': ['fc-cod-guai:target'], 'SH-027': ['fc-dxm:target'], 'SH-028': ['fc-pectin:mech'], 'SH-029': ['fc-nac:use'], 'SH-031': ['fc-apap:target'],
     // SHB
     'SHB-005': ['fc-guaifenesin:mech'], 'SHB-007': ['fc-ibuprofen:target'], 'SHB-008': ['fc-ibuprofen:target'],
     'SHB-009': ['fc-benzocaine:target', 'fc-camph-menth:target'], 'SHB-010': ['fc-cyproheptadine:target'],
@@ -407,5 +441,12 @@ const DRUGFACTS_FCCA = (() => {
     'SKR-006': ['fc-cetirizine:chem', 'fc-hydroxyzine-hcl:chem', 'fc-hydroxyzine-pam:chem'], 'SKR-007': ['fc-cetirizine:pk', 'fc-levocetirizine:pk'],
     'SKR-008': ['fc-cetirizine:pk'], 'SKR-010': ['fc-benzonatate:target'], 'SKR-011': ['fc-benzonatate:ae']
   };
-  return DRUGFACTS_ALT_MAKE(FIELDS, MAP);
+  /* mappings where the card's drug is not named in the stem or keyed answer (see the header): question:card -> why */
+  const WIDE = {
+    'SB2-001:fc-oxymetazoline': 'keyed "a topical alpha-2 agonist, used for no more than 3 days"; the teach and slide 37 name oxymetazoline, xylometazoline and tetrahydrozoline as the topical alpha-2 agonists',
+    'SB2-001:fc-xylometazoline': 'keyed "a topical alpha-2 agonist, used for no more than 3 days"; the teach and slide 37 name oxymetazoline, xylometazoline and tetrahydrozoline as the topical alpha-2 agonists',
+    'SB2-001:fc-tetrahydrozoline': 'keyed "a topical alpha-2 agonist, used for no more than 3 days"; the teach and slide 37 name oxymetazoline, xylometazoline and tetrahydrozoline as the topical alpha-2 agonists',
+    'SH-029:fc-nac': 'the stem names the drug by its use ("the drug given" for an acetaminophen level above the nomogram line, slide 57); the keyed option is acetylcysteine\'s other use (mucolytic, slide 48)'
+  };
+  return DRUGFACTS_ALT_MAKE(FIELDS, MAP, WIDE);
 })();

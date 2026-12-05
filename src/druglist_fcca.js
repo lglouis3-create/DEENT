@@ -248,10 +248,10 @@ const DRUGLIST_FCCA = (() => {
   add({id: 'dxm', name: 'Dextromethorphan', alt: ['DXM'], brands: ['Delsym'], cls: 'delta', rx: 'OTC', tgt: 'fc-dxm', line: 'Dextromethorphan (Delsym)', q: 'dextromethorphan|delsym|\\bDM\\b',
     cov: {s: '41, 43', ccf: '7, 13, 14, 16', ccfs: '44, 46, 47, 51, 55, 68'}}, OP);
   add({id: 'cod-guai', name: 'Codeine + guaifenesin', brands: ['Robitussin AC', 'Cheratussin AC'], cls: 'muexp', rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-guai',
-    line: 'Codeine + guaifenesin (Robitussin AC, Cheratussin AC)', q: 'codeine ?(\\+|and|with) ?guaifenesin|guaifenesin AC|robitussin AC|cheratussin',
+    line: 'Codeine + guaifenesin (Robitussin AC, Cheratussin AC)', q: 'codeine ?(\\+|and|with) ?guaifenesin|guaifenesin ?(\\+|and|with) ?codeine|guaifenesin AC|robitussin AC|cheratussin',
     cov: {s: '41, 43, 47', ccf: '13, 14, 16'}}, OP);
   add({id: 'cod-prom', name: 'Codeine and promethazine', brands: ['Phenergan with codeine'], cls: 'muah', rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-h1cough',
-    line: 'Codeine and promethazine (Phenergan with codeine)', q: 'codeine ?(\\+|and) ?promethazine|phenergan with codeine', cov: {s: '41, 43', k: '14'}}, OP);
+    line: 'Codeine and promethazine (Phenergan with codeine)', q: 'codeine ?(\\+|and|with) ?promethazine|promethazine ?(\\+|and|with) ?codeine|phenergan with codeine', cov: {s: '41, 43', k: '14'}}, OP);
   add({id: 'hyd-cpm', name: 'Hydrocodone + Chlorpheniramine', brands: ['Tussionex'], cls: 'muah', chartClass: 'Mu agonist + + First Generation Antihistamines (or H1 inverse agonists',
     rx: 'Rx', tgt: 'fc-mu', tgt2: 'fc-h1cough', line: 'Hydrocodone + Chlorpheniramine (Tussionex)', q: 'hydrocodone|tussionex',
     notes: [NOTE('The chart prints the class as "Mu agonist + + First Generation Antihistamines (or H1 inverse agonists" (a doubled "+" and no closing bracket).')],
