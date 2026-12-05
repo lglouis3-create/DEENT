@@ -23,7 +23,7 @@
     return `<div class="vid-now" data-vid-now="${esc(id)}" data-slide="${n}">
       <div class="vn-h">This year&rsquo;s slide <b>${n}</b> <small>2026 slides</small></div>
       ${c.pairNote ? `<p class="vn-sub">${esc(c.pairNote)}</p>` : ''}
-      <div class="vn-fig"><div class="vn-img"><img alt="This year's slide ${n}" src="${esc(deckImg(n))}"><span class="vn-box" hidden></span></div>
+      <div class="vn-fig"><div class="vn-img"><img loading="lazy" alt="This year's slide ${n}" src="${esc(deckImg(n))}"><span class="vn-box" hidden></span></div>
         <div class="vn-band"><span class="vn-lab" hidden></span></div>
         <svg class="vn-svg" aria-hidden="true"><defs><marker id="vnah-${esc(id)}-${n}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d66000"/></marker></defs><line hidden stroke="#d66000" stroke-width="2.5" marker-end="url(#vnah-${esc(id)}-${n})"/></svg></div>
       ${ns.length ? '<div class="vn-lh">What he says and draws on this slide</div>' : ''}${list}</div>`;

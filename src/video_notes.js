@@ -783,8 +783,8 @@ if (typeof window !== 'undefined') window.VIDEO_NOTES = {
   {
    "t": 184,
    "slide": 27,
-   "label": "2D6 is polymorphic",
-   "text": "He circles \"2D6\" and writes two short abbreviations beside it (they may read PM and UM; the ink is not clear) as he says phase one metabolism is by 2D6 and 2D6 is polymorphic; the captions read \"One metabolizer, rapid metabolizer phenotypes\".",
+   "label": "2D6 polymorphic: PM, UM",
+   "text": "He circles \"2D6\" and writes \"PM\" and \"UM\" (poor and ultra-rapid metabolizer) beside it as he says 2D6 is polymorphic, with poor and rapid metabolizer phenotypes; the captions read \"One metabolizer, rapid metabolizer phenotypes\".",
    "said": "D62D6 is polymorphic, right? This is where we find those guys",
    "box": [
     0.659,
