@@ -9,6 +9,7 @@ characters.
 Every update adds its bullets here in the same commit that makes the change.
 
 ## 2026-12-05 (Exam 3 models, Sikazwe notes items)
+- Naproxen: his "hydroxylation" is the drawn O-demethylation; no answer choice uses it as a wrong step now.
 - Fill-ins: netarsudil accepts "Rho kinase RhoA"; the PGF2α drug blank accepts the class name (prostaglandin analog).
 - Crisaborole (Guides): log P 3 does not carry it through the skin; the benzyl alcohol also goes to phase 2 (slide 9).
 - After an answer, a picture of the slide it cites sits under the explanation; tap it to open the slide.
