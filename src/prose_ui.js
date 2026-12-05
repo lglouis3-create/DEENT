@@ -29,6 +29,17 @@
     'html.prose-pts li>.psn{display:block;list-style:none;margin-left:0}' +
     'b.psl{font-weight:inherit}html.prose-pts b.psl{font-weight:700}' +
     'html.prose-pts .psn.pcue::marker{color:#c2410c}html.prose-pts .psn.pcue>.psl{color:#c2410c}' +
+    // the thread: the points of one paragraph on one line, a dot per point; a continuation gets an arrow, a contrast a
+    // two-way arrow, an example "e.g."; an exam cue keeps its orange
+    'html.prose-pts .pthread{position:relative;padding-left:0}' +
+    'html.prose-pts .pthread>.psn{display:block;list-style:none;position:relative;margin:0;padding:0 0 .5em 26px}' +
+    'html.prose-pts .pthread>.psn:last-child{padding-bottom:0}' +
+    'html.prose-pts .pthread>.psn::before{content:"";position:absolute;left:5px;top:.5em;width:9px;height:9px;border-radius:50%;background:var(--accent,#2b5fb3)}' +
+    'html.prose-pts .pthread>.psn:not(:last-child)::after{content:"";position:absolute;left:9px;top:1.15em;bottom:-.15em;width:2px;background:var(--line,#c9d3e3)}' +
+    'html.prose-pts .pthread>.psn.pso::before{content:"\\2192";background:none;width:auto;height:auto;left:2px;top:0;font-weight:700;color:var(--accent,#2b5fb3)}' +
+    'html.prose-pts .pthread>.psn.pbut::before{content:"\\2194";background:none;width:auto;height:auto;left:1px;top:0;font-weight:700;color:#7c3aed}' +
+    'html.prose-pts .pthread>.psn.peg::before{content:"e.g.";background:none;width:auto;height:auto;left:0;top:.15em;font-size:11px;font-weight:700;color:var(--text-dim,#5b6475)}' +
+    'html.prose-pts .pthread>.psn.pcue::before{background:#c2410c}' +
     '.prose-tog{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:4px 0 10px;font-size:13px;color:var(--text-dim,#5b6475)}' +
     '.prose-tog button{border:1px solid var(--line,#d9deea);border-radius:999px;padding:4px 12px;background:transparent;color:inherit;font:inherit;cursor:pointer;min-height:32px}' +
     '.prose-tog button[aria-pressed="true"]{background:var(--ink,#1c2230);color:var(--bg,#fff);border-color:var(--ink,#1c2230)}';
@@ -71,7 +82,19 @@
       cur.appendChild(document.createTextNode(t.slice(from)));
       c.remove();
     });
-    groups.forEach(g => { lead(g); el.appendChild(g); });
+    groups.forEach(g => { lead(g); link(g); el.appendChild(g); });
+    if (groups.length > 1) el.classList.add('pthread');
+  }
+
+  /* 2026-12-05 (Louis: the points should "feel more connected"): a point that continues the one before it ("So ...",
+     "This means ...") is marked with an arrow, one that sets against it ("But ...", "Unlike ...") with a contrast mark,
+     and an example with "e.g."; the points of one paragraph hang on one line (.pthread). The words stay the same. */
+  const SO = /^(?:So|Therefore|Thus|Hence|As a result|This means|That is why|Because of this|Then)\b/;
+  const BUT = /^(?:But|However|Unlike|In contrast|Although|Whereas|Yet|Instead)\b/;
+  const EG = /^(?:For example|For instance|E\.g\.)/;
+  function link(g) {
+    const t = (g.textContent || '').trim();
+    if (SO.test(t)) g.classList.add('pso'); else if (BUT.test(t)) g.classList.add('pbut'); else if (EG.test(t)) g.classList.add('peg');
   }
 
   /* a point that opens with a short label ("Exam cue: ...", "Salicylic acid (SA): ...") gets the label in bold, and an
