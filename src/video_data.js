@@ -1,6 +1,7 @@
 /* video_data.js: Dr. Sikazwe's recorded portions of his Exam 3 slides and, with the e1 prefix, of his Exam 1 slides (Louis, 2026-11-30). Four recordings (screen of the slides with his voice),
    files in video/ at the repository root. ch = [slide, start second, slide title]: the start of each slide was found by matching frames of the
    recording to the rendered slide images (deck/oo), then each start was moved 2 s earlier. Slides not in a recording have no button: 39 (the poll slide) and 32 (alpha 2 SAR, shown for about 10 seconds at the start of the glaucoma recording). topics = topic id -> list of [clip, first slide, last slide] shown in the topic hub; Exam 1 slides are the printed numbers (clean deck/mc page N; the topic cites count the file pages, one more from printed 22 on), printed slide 23 (cited 24, not assigned) is in no recording. */
+/* Exam 4 (Louis, 2026-12-05): clips e4ah, e4cs (silent recording of an earlier term with captions; e4ah shows the 2024 deck, printed numbers one lower, titles mapped to deck/ck), e4dc, e4flu, e4pg (12/01 audio); starts found by matching frames to deck/ck, minus 2 s. */
 (function () {
   const data = {
  "clips": {
@@ -443,6 +444,231 @@
      "Sunscreens-5"
     ]
    ]
+  },
+  "e4ah": {
+   "file": "video/sik-ex4-antihistamines-slides-11-19.mp4",
+   "title": "Antihistamines: first and second generation",
+   "slides": "11–19",
+   "sec": 1405,
+   "ch": [
+    [
+     11,
+     0,
+     "Antihistamines-5"
+    ],
+    [
+     12,
+     90,
+     "Antihistamines-6"
+    ],
+    [
+     13,
+     183,
+     "Antihistamines-7"
+    ],
+    [
+     14,
+     297,
+     "Antihistamines-8"
+    ],
+    [
+     15,
+     381,
+     "Antihistamines-9"
+    ],
+    [
+     16,
+     613,
+     "Antihistamines-10"
+    ],
+    [
+     17,
+     648,
+     "Antihistamines-11"
+    ],
+    [
+     18,
+     865,
+     "Antihistamines-12"
+    ],
+    [
+     19,
+     1163,
+     "Antihistamines-13"
+    ]
+   ]
+  },
+  "e4cs": {
+   "file": "video/sik-ex4-cough-throat-slides-26-30.mp4",
+   "title": "Cough and sore throat",
+   "slides": "26–30",
+   "sec": 628,
+   "ch": [
+    [
+     26,
+     0,
+     "Cough/Sore Throat-1"
+    ],
+    [
+     27,
+     68,
+     "Cough/Sore Throat-2"
+    ],
+    [
+     28,
+     230,
+     "Cough/Sore Throat-3"
+    ],
+    [
+     29,
+     381,
+     "Cough/Sore Throat-4"
+    ],
+    [
+     30,
+     460,
+     "Cough/Sore Throat-5"
+    ]
+   ]
+  },
+  "e4dc": {
+   "file": "video/sik-ex4-decongestants-slides-34-35.mp4",
+   "title": "Decongestants",
+   "slides": "34–35",
+   "sec": 940,
+   "ch": [
+    [
+     34,
+     0,
+     "Cold & Flu-2"
+    ],
+    [
+     35,
+     724,
+     "Cold & Flu-3"
+    ]
+   ]
+  },
+  "e4flu": {
+   "file": "video/sik-ex4-flu-antivirals-slides-38-42.mp4",
+   "title": "Influenza antivirals",
+   "slides": "38–42",
+   "sec": 639,
+   "ch": [
+    [
+     38,
+     0,
+     "Cold & Flu-6"
+    ],
+    [
+     39,
+     236,
+     "Cold & Flu-7"
+    ],
+    [
+     40,
+     339,
+     "Cold & Flu-8"
+    ],
+    [
+     41,
+     375,
+     "Cold & Flu-9"
+    ],
+    [
+     42,
+     508,
+     "Cold & Flu-10"
+    ]
+   ]
+  },
+  "e4pg": {
+   "file": "video/sik-ex4-pg-apap-nsaids-slides-46-61.mp4",
+   "title": "Prostaglandins, acetaminophen and NSAIDs",
+   "slides": "46–61",
+   "sec": 2484,
+   "ch": [
+    [
+     46,
+     0,
+     "Background: ARA & Prostaglandin Biosynthesis"
+    ],
+    [
+     47,
+     272,
+     "Q: PG nomenclature"
+    ],
+    [
+     48,
+     395,
+     "Background: Prostaglandins"
+    ],
+    [
+     49,
+     550,
+     "Q: Role of ARA"
+    ],
+    [
+     50,
+     593,
+     "APAP-1"
+    ],
+    [
+     51,
+     810,
+     "APAP-2"
+    ],
+    [
+     52,
+     1173,
+     "NSAIDs-1"
+    ],
+    [
+     53,
+     1284,
+     "NSAIDs-2"
+    ],
+    [
+     54,
+     1358,
+     "NSAIDs-3"
+    ],
+    [
+     55,
+     1603,
+     "NSAIDs-4"
+    ],
+    [
+     56,
+     1685,
+     "NSAIDs-5"
+    ],
+    [
+     57,
+     1867,
+     "NSAIDs-6"
+    ],
+    [
+     58,
+     1911,
+     "NSAIDs-7"
+    ],
+    [
+     59,
+     1942,
+     "NSAIDs-8"
+    ],
+    [
+     60,
+     2136,
+     "NSAIDs-9"
+    ],
+    [
+     61,
+     2354,
+     "NSAIDs-10"
+    ]
+   ]
   }
  },
  "topics": {
@@ -632,6 +858,104 @@
     57,
     66
    ]
+  ],
+  "ka-h1": [
+   [
+    "e4ah",
+    15,
+    16
+   ]
+  ],
+  "ka-g1": [
+   [
+    "e4ah",
+    11,
+    14
+   ]
+  ],
+  "ka-g2": [
+   [
+    "e4ah",
+    17,
+    19
+   ]
+  ],
+  "ka-cough": [
+   [
+    "e4cs",
+    26,
+    29
+   ]
+  ],
+  "ka-la": [
+   [
+    "e4cs",
+    30,
+    30
+   ]
+  ],
+  "ka-decon": [
+   [
+    "e4dc",
+    34,
+    35
+   ]
+  ],
+  "kb-ada": [
+   [
+    "e4flu",
+    38,
+    38
+   ]
+  ],
+  "kb-nai": [
+   [
+    "e4flu",
+    39,
+    41
+   ]
+  ],
+  "kb-xof": [
+   [
+    "e4flu",
+    42,
+    42
+   ]
+  ],
+  "kb-pg": [
+   [
+    "e4pg",
+    46,
+    49
+   ]
+  ],
+  "kb-apap": [
+   [
+    "e4pg",
+    50,
+    51
+   ]
+  ],
+  "kb-nsaid": [
+   [
+    "e4pg",
+    52,
+    53
+   ]
+  ],
+  "kb-sal": [
+   [
+    "e4pg",
+    54,
+    57
+   ]
+  ],
+  "kb-aaa": [
+   [
+    "e4pg",
+    58,
+    61
+   ]
   ]
  },
  "guides": {
@@ -657,6 +981,25 @@
     "e1topsys",
     "e1acne",
     "e1sun"
+   ]
+  },
+  "gdeck-ska": {
+   "id": "vidbox-sk4a",
+   "title": "Watch Dr. Sikazwe on the assigned slides",
+   "sub": "His recorded explanation of the Exam 4 slides he asked us to focus on: antihistamines (11–19), cough and sore throat (26–30) and decongestants (34, 35). The first two recordings are from an earlier term and have no sound; they show his words as captions and an earlier version of the slides, whose printed numbers are one lower on the antihistamine slides. The slide buttons use this year's numbers.",
+   "clips": [
+    "e4ah",
+    "e4cs",
+    "e4dc"
+   ]
+  },
+  "gdeck-skb": {
+   "id": "vidbox-sk4b",
+   "title": "Watch Dr. Sikazwe on the assigned slides",
+   "sub": "His recorded explanation of the Exam 4 slides he asked us to focus on: influenza antivirals (38–42) and prostaglandins, acetaminophen and NSAIDs (46–61), from the 12/01 lecture. Each recording has buttons that jump to a slide.",
+   "clips": [
+    "e4flu",
+    "e4pg"
    ]
   }
  }

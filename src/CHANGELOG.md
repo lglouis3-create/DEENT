@@ -8,6 +8,9 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-05 (Exam 4 recordings)
+- Dr. Sikazwe's Exam 4 slides as recordings: on his Exam 4 topic pages and in Guides, with buttons to jump to a slide.
+
 ## 2026-12-05 (Exam 3 models, Sikazwe notes items)
 - Naproxen: his "hydroxylation" is the drawn O-demethylation; no answer choice uses it as a wrong step now.
 - Fill-ins: netarsudil accepts "Rho kinase RhoA"; the PGF2α drug blank accepts the class name (prostaglandin analog).
