@@ -8,7 +8,8 @@
   if (typeof document === 'undefined' || !document.createElement) return;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
   const base = (() => { try { return BUILD.preview ? '../' : ''; } catch (e) { return ''; } })();
-  const VIEWS = ['v-quiz', 'v-exam', 'v-topics', 'v-gaps'];
+  // not the Exam sim review: its slide links still open the slide, and a test copy of the page there has no slide pictures
+  const VIEWS = ['v-quiz', 'v-topics', 'v-gaps'];
 
   function title(deck, page){
     try { const e = SLIDE_EXPLAIN[deck] && SLIDE_EXPLAIN[deck][page]; return e && e.t ? String(e.t) : ''; } catch (e) { return ''; }
