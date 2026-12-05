@@ -498,7 +498,7 @@ const COURSE = {
           // one sanitizer for every view: no transcript codes, file names or working notes on screen (2026-11-23)
           // a long paragraph in Guides, Reference and Tell apart shown one sentence to a line (Louis's layout rule, 2026-11-26)
           'guide_ex4_lna.js', 'guide_ex4_lnb.js', 'guide_ex4_lnc.js', 'guide_ex4_sca.js', 'guide_ex4_scb.js', 'guide_ex4_ska.js', 'guide_ex4_skb.js', 'ref_ex4.js', 'tell_ex4.js', 'dd_ui.js',
-          'prose_ui.js', 'mol_ui.js',
+          'prose_ui.js', 'qcheck_ui.js', 'mol_ui.js',
           'clean_ui.js',
           // Quiz: "One at a time | All on one page" (course-level, Louis 2026-11-08, after his
           // Intro to Pharmacology drill's layout toggle; temporary until the kit has it)
