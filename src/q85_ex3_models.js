@@ -188,9 +188,9 @@ q('X3M-006','Smith','ey-in','cai','adverse','x3-cai-acidosis-risk','both',
 // Q49 (fill-in: drug acting at the PGF2 alpha receptor). Accept list = the prostaglandin agonists printed on slide 38. Offsets from EB-010, EO-016.
 {id:'X3M-007', type:'blank', skill:'mech', prof:'Smith', tier:'new', topic:'ey-out', sub:'pg', concept:'b-x3-pgf2a-drug',
  tags:['blank','mechanism'], source:'both', dupOf:'EO-016',
- stem:'Type the generic name of one drug that is an agonist at the PGF2α receptor and relaxes the ciliary muscle to increase uveoscleral outflow. ___',
- accept:['latanoprost','bimatoprost','travoprost','travaprost','tafluprost','latanoprostene bunod'],
- why:'Slide 37: agonists at the PGF2α receptor relax the ciliary muscle and increase uveoscleral and, to a lesser extent, trabecular outflow (T@31127 11/17). Slide 38 prints the drugs: bimatoprost, latanoprost, latanoprostene bunod, travoprost (printed "Travaprost") and tafluprost.',
+ stem:'Type one drug, or the drug class, that is an agonist at the PGF2α receptor and relaxes the ciliary muscle to increase uveoscleral outflow. ___',
+ accept:['latanoprost','bimatoprost','travoprost','travaprost','tafluprost','latanoprostene bunod','prostaglandin analog','prostaglandin analogs','prostaglandin analogue','prostaglandin analogues','prostaglandin','prostaglandins','prostaglandin F2 alpha analog','prostaglandin bimatoprost, latanoprost, latanoprostene bunod, travaprost, tafluprost'],
+ why:'Slide 37: agonists at the PGF2α receptor relax the ciliary muscle and increase uveoscleral and, to a lesser extent, trabecular outflow (T@31127 11/17). Slide 38 prints the drugs: bimatoprost, latanoprost, latanoprostene bunod, travoprost (printed "Travaprost") and tafluprost. The class name (prostaglandin analog) is accepted too.',
  cite: M + 'slides 37, 38; T@31127 11/17'},
 
 // Q50 (netarsudil target). Offsets from EO-002, EO-006, EO-028.
