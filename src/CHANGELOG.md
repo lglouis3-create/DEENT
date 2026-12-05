@@ -9,6 +9,7 @@ characters.
 Every update adds its bullets here in the same commit that makes the change.
 
 ## 2026-12-05 (Exam 3 models, Sikazwe notes items)
+- Crisaborole (Guides): log P 3 does not carry it through the skin; the benzyl alcohol also goes to phase 2 (slide 9).
 - After an answer, a picture of the slide it cites sits under the explanation; tap it to open the slide.
 - 29 harder Exam 3 questions (Smith, Sikazwe, Lam) built on the real Exam 3 items, for the old half of Exam 4.
 - Dr. Sikazwe Exam 4: 10 harder questions on decongestants, flu prodrug enzymes, APAP, loratadine and the NSAID acids.
