@@ -25,12 +25,12 @@ QUESTIONS.push(
 // ---- decongestants (slides 34-36) ----
 mk('KN-001','ka-decon','logp','reason',['hard','reasoning'],'kn-decon-hydrophilic-nonmao',
  'Among the four decongestants, which one is both hydrophilic (log P under 1) and not a substrate for monoamine oxidase?', 1, [
- ['Pseudoephedrine','Its log P is below 1, so it is hydrophilic, and it carries the alpha-methyl group, so it resists MAO (slide 34; T@5140-5675).'],
- ['Phenylephrine','Phenylephrine is also hydrophilic (log P below 1), but it lacks the alpha-methyl group and is vulnerable to MAO and to phase 2 metabolism (slide 34; T@9900-9960).'],
- ['Levmetamfetamine','Levmetamfetamine resists MAO, but its log P is about 2, so it is one of the two lipophilic agents, not hydrophilic (slide 34; T@5645-5675).'],
- ['Propylhexedrine','Propylhexedrine resists MAO, but its log P is about 2 to 3, so it is lipophilic, not hydrophilic (slide 34; T@5645-5675).']],
- 'Of the four, two are lipophilic (levmetamfetamine log P 2, propylhexedrine log P 2 to 3) and two are hydrophilic (phenylephrine and pseudoephedrine, log P below 1). The hydrophilic pair splits on MAO: phenylephrine is MAO-vulnerable, while pseudoephedrine keeps the alpha-methyl group and resists MAO (slide 34; T@5140-5675).',
- 'slide 34; T@5140 12/01'),
+ ['Pseudoephedrine','Its log P is below 1, so it is hydrophilic, and it carries the alpha-methyl group, so it resists MAO (slide 34; T@5534-6250).'],
+ ['Phenylephrine','Phenylephrine is also hydrophilic (log P below 1), but it lacks the alpha-methyl group and is vulnerable to MAO and to phase 2 metabolism (slide 34; T@9300-10010).'],
+ ['Levmetamfetamine','Levmetamfetamine resists MAO, but its log P is about 2, so it is one of the two lipophilic agents, not hydrophilic (slide 34; T@5671-6250).'],
+ ['Propylhexedrine','Propylhexedrine resists MAO, but its log P is about 2 to 3, so it is lipophilic, not hydrophilic (slide 34; T@5671-6250).']],
+ 'Of the four, two are lipophilic (levmetamfetamine log P 2, propylhexedrine log P 2 to 3) and two are hydrophilic (phenylephrine and pseudoephedrine, log P below 1). The hydrophilic pair splits on MAO: phenylephrine is MAO-vulnerable, while pseudoephedrine keeps the alpha-methyl group and resists MAO (slide 34; T@5534-6250).',
+ 'slide 34; T@5534 12/01'),
 
 mk('KN-002','ka-decon','route','chem',['hard','chem'],'kn-decon-not-phenethylamine',
  'Which of the four decongestants is not a true phenethylamine?', 2, [
@@ -44,7 +44,7 @@ mk('KN-002','ka-decon','route','chem',['hard','chem'],'kn-decon-not-phenethylami
 // ---- anti-influenza prodrugs (slides 40, 42) ----
 mk('KN-003','kb-nai','adme','reason',['hard','reasoning'],'kn-nai-ce-contrast',
  'Oseltamivir and baloxavir marboxil are both prodrugs activated by hydrolysis. Which statement contrasts the enzymes that activate them?', 0, [
- ['Carboxylesterases activate oseltamivir; AADAC, not a carboxylesterase, activates baloxavir marboxil','Oseltamivir is an ester hydrolyzed by carboxylesterases to its acid; baloxavir marboxil is a carbonate cleaved by intestinal AADAC, which is not a carboxylesterase (slides 40, 42; T@16107, T@18188).'],
+ ['Carboxylesterases activate oseltamivir; AADAC activates baloxavir marboxil','Oseltamivir is an ester hydrolyzed by carboxylesterases to its acid; baloxavir marboxil is a carbonate cleaved by intestinal AADAC, which is not a carboxylesterase (slides 40, 42; T@16107, T@18188).'],
  ['Carboxylesterases activate both drugs to their active forms','Baloxavir marboxil is cleaved by intestinal AADAC, a deacetylase, not by a carboxylesterase (slide 42; T@18188).'],
  ['AADAC activates oseltamivir; carboxylesterases activate baloxavir marboxil','The two enzymes are reversed: carboxylesterases activate oseltamivir, and AADAC activates baloxavir marboxil (slides 40, 42; T@16107, T@18188).'],
  ['Intestinal AADAC, not a carboxylesterase, activates both drugs','Oseltamivir is activated by carboxylesterases; only baloxavir marboxil uses AADAC (slides 40, 42; T@16107, T@18188).']],
@@ -55,8 +55,8 @@ mk('KN-003','kb-nai','adme','reason',['hard','reasoning'],'kn-nai-ce-contrast',
 mk('KN-005','kb-apap','met','reason',['hard','reasoning'],'kn-apap-alcohol-2e1',
  'A patient who drinks alcohol regularly takes an overdose of acetaminophen and is at greater risk of liver injury than a non-drinker. Which change explains the higher risk?', 1, [
  ['Alcohol induces CYP2E1, which converts more acetaminophen to NAPQI','Alcohol raises CYP2E1 activity, so more of the overdose is oxidized to the reactive electrophile NAPQI (slide 51; T@31900-32247).'],
- ['Alcohol inhibits CYP2E1, so acetaminophen lingers and is cleared slowly','Alcohol raises, not lowers, CYP2E1 activity, and the problem is more NAPQI, not slower clearance of the parent drug (slide 51; T@32158-32247).'],
- ['Alcohol raises glutathione stores, which trap NAPQI','Alcohol does not raise glutathione; more glutathione would lower the risk, and the toxicity comes from NAPQI outrunning the glutathione supply (slide 51; T@32317-32700).'],
+ ['Alcohol inhibits CYP2E1, so acetaminophen lingers and is cleared slowly','Regular alcohol use raises, not lowers, CYP2E1 activity, and the problem is more NAPQI, not slower clearance of the parent drug (slide 51; T@32158-32247).'],
+ ['Alcohol raises glutathione stores, which trap NAPQI','Alcohol does not raise glutathione; more glutathione would lower the risk, and the toxicity comes from NAPQI outrunning the glutathione supply (slide 51; T@32317-32800).'],
  ['Alcohol blocks glucuronidation, forcing acetaminophen through sulfation','The shift in an overdose is toward CYP2E1 and NAPQI, not from glucuronidation to sulfation (slide 51; T@31900-32247).']],
  'At a normal dose acetaminophen leaves as glucuronides and sulfates. In an overdose, and with alcohol inducing CYP2E1, more is oxidized to NAPQI; once glutathione is used up, NAPQI binds hepatic proteins and liver injury follows (slide 51; T@31900-32700).',
  'slide 51; T@32247 12/01'),
@@ -74,39 +74,39 @@ mk('KN-006','ka-g2','tri','chem',['hard','chem'],'kn-loratadine-decarboethoxylat
 // ---- acetic versus propionic arylalkanoic acids, by structure (slide 59) ----
 mk('KN-007','kb-aaa','count','chem',['hard','chem'],'kn-aaa-oxaprozin-propionic',
  'In the structure shown, locate the carboxylic acid, close off the ring system, and count the carbons in the side chain that bears the COOH. How is this NSAID classified?', 0, [
- ['A propionic acid: the side chain holding the COOH has three carbons','The side chain is CH2-CH2-COOH, three carbons, which marks a propionic acid (slide 59; T@44612-45300).'],
- ['An acetic acid: the side chain holding the COOH has two carbons','An acetic acid side chain is two carbons (CH2-COOH); this one has three, so it is a propionic acid (slide 59; T@44500).'],
+ ['A propionic acid: the side chain holding the COOH has three carbons','The side chain is CH2-CH2-COOH, three carbons, which marks a propionic acid (slide 59; T@44555-45500).'],
+ ['An acetic acid: the side chain holding the COOH has two carbons','An acetic acid side chain is two carbons (CH2-COOH); this one has three, so it is a propionic acid (slide 59; T@44224).'],
  ['A salicylate: a COOH ortho to a phenol on the ring','There is no phenol ortho to the COOH here; the classification turns on counting the three side-chain carbons, a propionic acid (slide 57 versus 59).'],
  ['A fenamate: an anthranilic acid with an NH between two rings','There is no anthranilic-acid NH linker; this is an arylalkanoic acid, and the three-carbon side chain makes it propionic (slide 59).']],
- 'The arylalkanoic acids split into acetic acids (two carbons in the side chain that holds the COOH) and propionic acids (three carbons). Here the side chain is three carbons, so it is a propionic acid (slide 59; T@44500-45300).',
- 'slide 59; T@44612 12/01', {fg:'oxaprozin'}),
+ 'The arylalkanoic acids split into acetic acids (two carbons in the side chain that holds the COOH) and propionic acids (three carbons). Here the side chain is three carbons, so it is a propionic acid (slide 59; T@43100-45500).',
+ 'slide 59; T@44555 12/01', {fg:'oxaprozin'}),
 
 mk('KN-008','kb-aaa','count','chem',['hard','chem'],'kn-aaa-indomethacin-acetic',
  'In the structure shown, locate the carboxylic acid, close off the ring system, and count the carbons in the side chain that bears the COOH. How is this NSAID classified?', 2, [
- ['An acetic acid: the side chain holding the COOH has two carbons','The side chain is CH2-COOH, two carbons, which marks an acetic acid (slide 59; T@44500-45300).'],
- ['A propionic acid: the side chain holding the COOH has three carbons','A propionic acid side chain is three carbons; this one is two (CH2-COOH), so it is an acetic acid (slide 59; T@44612).'],
+ ['An acetic acid: the side chain holding the COOH has two carbons','The side chain is CH2-COOH, two carbons, which marks an acetic acid (slide 59; T@43100-44330).'],
+ ['A propionic acid: the side chain holding the COOH has three carbons','A propionic acid side chain is three carbons; this one is two (CH2-COOH), so it is an acetic acid (slide 59; T@44555).'],
  ['A salicylate: a COOH on a ring that also carries an ortho phenol','The COOH sits on a short side chain, not directly on a ring with an ortho phenol; counting the two side-chain carbons gives an acetic acid (slide 57 versus 59).'],
  ['An enolic acid (oxicam): an acidic enol rather than a carboxylic acid','The acidic group here is a carboxylic acid on a two-carbon side chain, which is an acetic acid, not an enol (slide 59).']],
- 'Closing off the ring system leaves a CH2-COOH side chain, two carbons, so this arylalkanoic acid is an acetic acid (slide 59; T@44500-45300).',
- 'slide 59; T@44612 12/01', {fg:'indomethacin'}),
+ 'Closing off the ring system leaves a CH2-COOH side chain, two carbons, so this arylalkanoic acid is an acetic acid (slide 59; T@43100-44330).',
+ 'slide 59; T@44224 12/01', {fg:'indomethacin'}),
 
 mk('KN-009','kb-aaa','count','chem',['hard','chem'],'kn-aaa-ketoprofen-propionic',
  'In the structure shown, locate the carboxylic acid, close off the ring system, and count the carbons in the side chain that bears the COOH. How is this NSAID classified?', 1, [
- ['A propionic acid: the side chain holding the COOH has three carbons','The side chain is CH(CH3)-COOH, three carbons counting the methyl, which marks a propionic acid (slide 59; T@44500-45300).'],
- ['An acetic acid: the side chain holding the COOH has two carbons','An acetic acid side chain is two carbons; this one is three (the methyl branch plus the acid carbon), so it is a propionic acid (slide 59; T@44612).'],
+ ['A propionic acid: the side chain holding the COOH has three carbons','The side chain is CH(CH3)-COOH, three carbons counting the methyl, which marks a propionic acid (slide 59; T@43100-45560).'],
+ ['An acetic acid: the side chain holding the COOH has two carbons','An acetic acid side chain is two carbons; this one is three (the methyl branch plus the acid carbon), so it is a propionic acid (slide 59; T@45435).'],
  ['A salicylate: a COOH directly on a ring bearing an ortho phenol','The COOH sits on a branched side chain, not on a ring with an ortho phenol; three side-chain carbons make it propionic (slide 57 versus 59).'],
  ['A fenamate: an anthranilic acid joined through an NH','There is no anthranilic-acid NH; the three-carbon side chain marks a propionic acid (slide 59).']],
- 'The side chain here is CH(CH3)-COOH; counting the methyl branch and the acid carbon gives three carbons, so this arylalkanoic acid is a propionic acid (slide 59; T@44500-45300).',
- 'slide 59; T@44612 12/01', {fg:'ketoprofen'}),
+ 'The side chain here is CH(CH3)-COOH; counting the methyl branch and the acid carbon gives three carbons, so this arylalkanoic acid is a propionic acid (slide 59; T@43100-45560).',
+ 'slide 59; T@44555 12/01', {fg:'ketoprofen'}),
 
 mk('KN-010','kb-aaa','count','chem',['hard','chem'],'kn-aaa-diclofenac-acetic',
  'In the structure shown, locate the carboxylic acid, close off the ring system, and count the carbons in the side chain that bears the COOH. How is this NSAID classified?', 3, [
- ['An acetic acid: the side chain holding the COOH has two carbons','The side chain is CH2-COOH, two carbons, which marks an acetic acid (slide 59; T@44500-45300).'],
- ['A propionic acid: the side chain holding the COOH has three carbons','A propionic acid side chain is three carbons; this one is two (CH2-COOH), so it is an acetic acid (slide 59; T@44612).'],
+ ['An acetic acid: the side chain holding the COOH has two carbons','The side chain is CH2-COOH, two carbons, which marks an acetic acid (slide 59; T@43100-44330).'],
+ ['A propionic acid: the side chain holding the COOH has three carbons','A propionic acid side chain is three carbons; this one is two (CH2-COOH), so it is an acetic acid (slide 59; T@44555).'],
  ['A salicylate: a COOH ortho to a phenol on one ring','There is no ortho phenol beside the acid; the two-carbon side chain makes it an acetic acid (slide 57 versus 59).'],
- ['An anthranilic-acid fenamate with a bridging NH','The NH here joins the two rings, but the class is set by counting the side chain that holds the COOH, two carbons, so it is an acetic acid (slide 59).']],
- 'Closing off the ring system leaves a CH2-COOH side chain, two carbons, so this arylalkanoic acid is an acetic acid, whatever the ring system looks like (slide 59; T@44500-45300).',
- 'slide 59; T@44612 12/01', {fg:'diclofenac'}),
+ ['A para-aminophenol, like acetaminophen: an NH on an aromatic ring','The NH here is a diarylamine joining two rings, not the acetamide on a para-phenol of acetaminophen; the two-carbon side chain holding the COOH makes it an acetic acid (slides 50, 59; T@44224).']],
+ 'Closing off the ring system leaves a CH2-COOH side chain, two carbons, so this arylalkanoic acid is an acetic acid, whatever the ring system looks like (slide 59; T@43100-44330).',
+ 'slide 59; T@44224 12/01', {fg:'diclofenac'}),
 
 // ---- aspirin glycine conjugation (slide 56) ----
 mk('KN-011','kb-sal','met','mech',['hard','reasoning'],'kn-aspirin-acylcoa-synthetase',
