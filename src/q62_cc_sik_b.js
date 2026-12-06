@@ -14,7 +14,8 @@
    (4) Slide 72 (Q8, number of enzymes in ibuprofen to carboxyibuprofen): not printed, not keyed. Slide 71 (Q7) structures of cromolyn and diphenhydramine belong to part 1; amantadine, aspirin and APAP are used in q63.
    (5) Brand names and the 2014 Rapivab date (slides 37, 39, 60, 61): not asked. COX-3 (slide 45) is listed but nothing else is said about it.
    (6) Slides 43, 44, 63, 64 (study aids and titles): headings only. Slide 33 (antiviral vaccines not covered) is in part 1's range.
-   (7) The 2C9/1A2 labels on slide 61 and the reaction types of the metabolites drawn on slides 60 and 61 are used only in q63. */
+   (7) The 2C9/1A2 labels on slide 61 and the reaction types of the metabolites drawn on slides 60 and 61 are used only in q63.    2026-12-06 (Louis: his exam questions show the structures; ours described them): KB1-001, 003, 004, 005, 007, 008, 010, 012, 014-018, 043, 049, 052, 055, 060-065, 069, 073, 074 show unlabelled Atlas panels (img sk4b-*, jobs in sik_panels/kb.json); stems and options no longer state the structural facts. Map at the end of this file.
+*/
 (() => {
 const D = 'Allergy/Cough/Cold & Flu/Fever/Pain/Inflammation (f26DEENTACCFlu-FPImc.pdf)';
 // opts: [text, why]; the keyed option is first; k = 0..3 is the place it takes among the options.
@@ -120,14 +121,14 @@ mk('KB1-013','kb-nai','adme','pk','metabolism','kb-nai-unchanged',
   ['They are converted to carboxyibuprofen','Carboxyibuprofen is an ibuprofen metabolite; zanamivir and peramivir are primarily unchanged (slides 40 and 60).']],
  'Slide 40: oseltamivir is activated by ester hydrolysis; zanamivir and peramivir are primarily unchanged.','slide 40'),
 mk('KB1-014','kb-nai','sar','chem','structure','kb-nai-co2h',
- 'In the slide 41 SAR of the sialic acid mimics, what is the role of the circled group of this drug?', 1,
+ 'In the SAR of the sialic acid mimics, what is the role of the circled group of this drug?', 1,
  [['Drug activity','The circled group is the carboxylic acid; slide 41: -CO2H is for drug activity.'],
   ['Increased binding to NA','Increased binding to NA is the role of the X group (OH, NH2 or guanidine), here the guanidine; the circled carboxylic acid is for drug activity (slide 41).'],
   ['Prodrug activation','This drug, zanamivir, carries the acid free and is primarily unchanged; the prodrug is oseltamivir, whose ethyl ester is hydrolyzed (slides 40-41).'],
   ['Lipophilicity for CNS entry','A lipophilic cage is the adamantane feature (slide 38); the circled carboxylic acid is for drug activity (slide 41).']],
  'Slide 41: -CO2H is for drug activity, while X (OH, NH2 or guanidine) increases binding to NA. The drawing is zanamivir.','slide 41'),
 mk('KB1-015','kb-nai','sar','chem','structure','kb-nai-x',
- 'In the slide 41 SAR, what does the circled group of this neuraminidase inhibitor do?', 3,
+ 'In the neuraminidase inhibitor SAR, what does the circled group of this drug do?', 3,
  [['Increases binding to NA','The circled group is a guanidine, one of the X groups (OH, NH2, guanidine); slide 41: X increases binding to NA.'],
   ['Provides the drug activity','Drug activity comes from the -CO2H on the other side of the ring; the circled guanidine increases binding to NA (slide 41).'],
   ['Decreases binding to NA','The guanidine is an X group, and X increases, not decreases, binding to NA (slide 41).'],

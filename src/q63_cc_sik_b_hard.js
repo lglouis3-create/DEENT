@@ -8,7 +8,8 @@
    Left out on purpose: (1) slide 71 Q7 (amantadine, aspirin, cromolyn, APAP, diphenhydramine drawn): cromolyn and diphenhydramine belong to part 1; the other three are asked as class pairs (KB2-013 to 015) without a drawing, because no figure is attached.
    (2) slide 72 Q8 (number of enzymes ibuprofen to carboxyibuprofen): no answer printed. (3) slide 47 poll PGY9: no answer printed. (4) the slide 41 ring wording (see q62 header).
    12/01 check (see q62 header and STYLE.md): KB2-042 teach adds his wording; KB2-046 now rests on his side-chain carbon count; KB2-045 is lowYield (slide 62 SAR excluded). KB2-027 and 028 are confirmed by him (T@29688-30287). Not changed: KB2-001 to 044, 047 to 052 agree with the lecture.
-   (5) any comparison of potency between acetic acids (X = H) and larger X groups: slide 62 says larger X groups decrease activity without naming the comparison compound, so KB2-045 asks only for the most potent. */
+   (5) any comparison of potency between acetic acids (X = H) and larger X groups: slide 62 says larger X groups decrease activity without naming the comparison compound, so KB2-045 asks only for the most potent.    2026-12-06 (Louis: his exam questions show the structures; ours described them): KB2-001, 006, 011, 013-015 (now drawn, as on his slide 71), 026, 027, 030, 032, 033, 036, 042-044, 046, 048, 052 show unlabelled Atlas panels (img sk4b-*, jobs in sik_panels/kb.json); stems and options no longer state the structural facts. Map at the end of this file.
+*/
 (() => {
 const D = 'Allergy/Cough/Cold & Flu/Fever/Pain/Inflammation (f26DEENTACCFlu-FPImc.pdf)';
 // opts: [text, why]; the keyed option is first; k = 0..3 is the place it takes among the options.
