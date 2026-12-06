@@ -9,6 +9,8 @@ characters.
 Every update adds its bullets here in the same commit that makes the change.
 
 ## 2026-12-06 (Dr. Lam's pages)
+- Dr. Lam's topic pages open with her handout pages, each section outlined by objective step and linked to its slides.
+- In the slide viewer, her slides show "Handout p. N" to jump back to the matching section of her handout.
 - Dr. Lam's topic pages drop the "how she writes the exam" blocks and open on the topic itself.
 - Dr. Lam's allergy pathophysiology links to Dr. Smith's histamine page, where that part is tested.
 - Dr. Smith's Exam 4 and Dr. Sikazwe's Exam 3 guides drop their "what was said about the exam" blocks.
