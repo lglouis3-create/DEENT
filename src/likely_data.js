@@ -138,6 +138,8 @@ const LIKELY = {
                       detail:'Her words on 12/01, 12/02 and 12/03 (DEENT_Lecture_12.01/12.02/12.03_transcript.txt; character offsets T@n): she tests the learning objectives of her handout (brand and generic names, class, dosing regimen, frequency, duration of use, adverse effects; 12/01 T@78318); exclusion criteria "what I really test" (12/03 T@49953); the treatment algorithm "the most important part" (12/02 T@409); fever dose plus volume from the weight, keyed as a range, whole mL, calculator needed (12/03 T@42704, T@56887, T@67546, T@68543); memorize 160 mg/5 mL (12/03 T@59794); allergic reactions and motion sickness 1 or 2 questions (12/03 T@70782, T@79573). Points she said are not tested are lowYield and carry no star'},
     'lam-q4':        {by:'lam',     label:"Dr. Lam's own cases (Exam 4)",
                       detail:'Her practice patients and cases on her slides (Lam_AllergicRhinitis_slides.pdf slides 12-19, 38-47; Lam_CoughColdFever_slides.pdf slides 64-68, 79, 88, 95-101), worked aloud on 12/01, 12/02 and 12/03, and her case assignment quiz reviewed on 12/03 (T@4487)'},
+    'lam-pq-ex4':    {by:'lam',     label:"Dr. Lam's Exam 4 practice questions",
+                      detail:'Her document "Practice Questions Exam 4" on Canvas, which combines the practice questions of her three Exam 4 lectures (T@69945 12/03); she said her practice questions are how she writes her exam questions (T@79238 12/01). Items that keep her wording and key.'},
   },
   items: [
     /* ---- Dr. Smith, Pathophysiology deck (10/29) ---- */
@@ -925,5 +927,14 @@ const LIKELY = {
     {id: "LCX-018", source: "lam-ex4", ref: "T@56887, T@57985 12/03 (slide 89)", reason: "She said the exam asks for a dose plus the volume from the weight, with the concentration given."},
     {id: "LCX-019", source: "lam-ex4", ref: "T@56887 12/03 (slide 89)", reason: "She described both concentrations of this drug and said the exam asks for the volume to give."},
     {id: "LCX-020", source: "lam-ex4", ref: "T@57985, T@70362 12/03 (slide 90)", reason: "She went through the daily maximum together with the weight-based dose."},
+    {id: "LPQ-001", source: "lam-pq-ex4", ref: "T@10144, T@12340 12/02 (slides 11-13)", reason: "Her Canvas practice question for Exam 4; she worked this version in class on 12/02."},
+    {id: "LA2-029", source: "lam-pq-ex4", ref: "T@14771 12/02 (slide 15)", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
+    {id: "LC2-001", source: "lam-pq-ex4", ref: "T@32118 12/02 (slides 4-5)", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
+    {id: "LC2-013", source: "lam-pq-ex4", ref: "slides 9-11", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
+    {id: "LCS-007", source: "lam-pq-ex4", ref: "T@39563 12/03 (slides 51, 66)", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
+    {id: "LCS-010", source: "lam-pq-ex4", ref: "T@67546, T@68543 12/03 (slides 90, 100-101)", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
+    {id: "LA1-056", source: "lam-pq-ex4", ref: "T@79378 12/03 (slide 4)", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
+    {id: "LAS-009", source: "lam-pq-ex4", ref: "slides 38-40", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
+    {id: "LAS-008", source: "lam-pq-ex4", ref: "slides 37, 46-49", reason: "Her own Canvas practice question for Exam 4, kept in her wording."},
   ],
 };
