@@ -500,15 +500,15 @@ QUESTIONS.push(
  cite:XQ_S3+' slides 16–19; T 963–980'},
 
 {id:'KX-007', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s3-gc', sub:'sar', concept:'x-gc-c11-ketone-loss',
- tags:['exam-style','reasoning'], source:'both', dupOf:'S3-078',
- stem:'Which change to hydrocortisone would lower its anti-inflammatory activity?',
+ tags:['exam-style','reasoning','structure'], source:'both', dupOf:'S3-078', img:'sk1b-gc4',
+ stem:'The parent glucocorticoid is drawn first. Which of structures A, B and C would have lower anti-inflammatory activity than the parent?',
  options:[
-  {t:'Oxidizing the 11β-OH to a ketone', correct:true, why:'The C11 hydroxyl must be β for activity (slide 20; T 1071–1072); 11β-HSD turns hydrocortisone into cortisone, with a C11 ketone, and "it goes inactive" (slide 26; T 1191–1196).'},
-  {t:'Adding a double bond between C1 and C2', correct:false, why:'A C1–C2 double bond matters, but it is one of the four features that increase activity (slide 20; T 1023–1024).'},
-  {t:'Adding an α-halogen at C9', correct:false, why:'C9 matters, but a 9α-halogen increases activity (slide 20; T 1069–1070).'},
-  {t:'Formulating it in propylene glycol', correct:false, why:'The vehicle changes potency, but propylene glycol raises it by helping the drug reach the receptor (slide 25; T 1160–1163).'}],
- teach:'The glucocorticoid SAR he limited to four features (slide 20): a C1–C2 double bond, an α-halogen at C6 and C9, and an 11β-hydroxyl. Oxidizing the 11β-OH to the ketone gives cortisone, which is inactive (slide 26).',
- cite:XQ_S3+' slides 20, 25–26; T 1023–1024, 1069–1072, 1160–1163, 1191–1196'},
+  {t:'Structure B', correct:true, why:'B has the parent\'s skeleton with a ketone at C11 in place of the 11β-OH. The C11 hydroxyl must be β for activity (slide 20; T 1071–1072); 11β-HSD turns hydrocortisone into this 11-ketone, cortisone, and "it goes inactive" (slide 26; T 1191–1196).'},
+  {t:'Structure A', correct:false, why:'A (fluticasone propionate, slide 24) keeps the 11β-OH and adds the C1–C2 alkene, 6α-F and 9α-F: all four features that increase activity (slide 20; T 1023–1072).'},
+  {t:'Structure C', correct:false, why:'C (clobetasol propionate, slide 24) keeps the 11β-OH and adds the C1–C2 alkene and 9α-F, features that increase activity (slide 20; T 1023–1024, 1069–1070).'},
+  {t:'Structures A and C', correct:false, why:'Both keep the 11β-OH and add SAR features to the parent; clobetasol propionate is ranked super-potent (slides 20, 24–25; T 1175–1179).'}],
+ teach:'The parent is hydrocortisone (slide 24). The glucocorticoid SAR he limited to four features (slide 20): a C1–C2 alkene, an α-halogen at C6 and C9, and an 11β-hydroxyl. Oxidizing the 11β-OH to the ketone gives cortisone, which is inactive (slide 26).',
+ cite:XQ_S3+' slides 20, 24–26; T 1023–1024, 1069–1072, 1175–1179, 1191–1196'},
 
 /* ---- Vitamin D, cyclosporine, methotrexate, apremilast (pp. 27–34) ------- */
 {id:'KX-008', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s4-vitd', sub:'path', concept:'x-vitd-activating-step',
@@ -545,13 +545,13 @@ QUESTIONS.push(
  cite:XQ_S4+' slides 33, 53; T@12289–13550, T@32000–32640'},
 
 {id:'KX-011', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s4-mtx', sub:'sar', concept:'x-mtx-sar-lowers',
- tags:['exam-style'], source:'both', dupOf:'S4-035',
- stem:'By the methotrexate SAR, which change lowers activity?',
+ tags:['exam-style','structure'], source:'both', dupOf:'S4-035', img:'sk1b-mtx',
+ stem:'By the SAR of the drug drawn below, which change lowers its activity?',
  options:[
-  {t:'Alkylating its aromatic amines', correct:true, why:'Slide 31: "Aromatic N-alkylation ↓ activity"; "If you alkylate any one of those, you also drop the activity" (T@10400–10750).'},
-  {t:'Methylating the N where folic acid has N–H', correct:false, why:'A real structural change from folic acid, but "this methylation here is also essential for activity" (slide 31, "N-CH3 - essential"; T@10750–10850).'},
-  {t:'Keeping the pteridine ring aromatic', correct:false, why:'The pteridine ring is what the SAR is about, but it "should remain aromatic"; changing its double bonds is what lowers activity (slide 31; T@10380–10500).'},
-  {t:'Retaining the glutamic acid portion', correct:false, why:'A real part of the molecule, but glutamic acid is one of the three required parts (slide 31; T@10000–10230).'}],
+  {t:'Alkylating its aromatic amines', correct:true, why:'The drawing is methotrexate; its aromatic amines are the two NH2 groups on the pteridine. Slide 31: "Aromatic N-alkylation ↓ activity"; "If you alkylate any one of those, you also drop the activity" (T@10400–10750).'},
+  {t:'Keeping its N-methyl group', correct:false, why:'The N-CH3 is drawn on the nitrogen next to the benzene ring, where folic acid has N–H; "this methylation here is also essential for activity" (slide 31, "N-CH3 - essential"; T@10750–10850).'},
+  {t:'Keeping the pteridine ring aromatic', correct:false, why:'The pteridine is the drawn pair of fused rings with four nitrogens, and it "should remain aromatic"; making it non-aromatic is what lowers activity (slide 31; T@10380–10500).'},
+  {t:'Retaining the glutamic acid portion', correct:false, why:'The glutamic acid portion is drawn with its two COOH groups; it is one of the three required parts (slide 31; T@10000–10230).'}],
  teach:'Methotrexate SAR (slide 31): three parts are required (pteridine ring, p-aminobenzoic acid portion, glutamic acid); the pteridine stays aromatic; the N-methyl is essential; alkylating the aromatic amines lowers activity.',
  cite:XQ_S4+' slide 31; T@10000–10850'},
 

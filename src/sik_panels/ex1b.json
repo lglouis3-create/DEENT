@@ -1,0 +1,206 @@
+{
+ "sk1b-gcsar": {
+  "names": [
+   "Glucocorticoid SAR: the four features"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   620,
+   440
+  ],
+  "flip_all": "x"
+ },
+ "sk1b-gc9x": {
+  "names": [
+   "Glucocorticoid SAR: the four features"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   620,
+   440
+  ],
+  "circle": [
+   [
+    0,
+    "[F][CX4H0;R]"
+   ]
+  ],
+  "flip_all": "x"
+ },
+ "sk1b-gc12": {
+  "names": [
+   "Glucocorticoid SAR: the four features"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   620,
+   440
+  ],
+  "circle": [
+   [
+    0,
+    "[CH;R]=[CH;R]"
+   ]
+  ],
+  "flip_all": "x"
+ },
+ "sk1b-clob": {
+  "names": [
+   "Clobetasol propionate"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   620,
+   440
+  ],
+  "flip_all": "x"
+ },
+ "sk1b-gc4": {
+  "names": [
+   "Hydrocortisone (cortisol)",
+   "Glucocorticoid SAR: the four features",
+   "Cortisone",
+   "Clobetasol propionate"
+  ],
+  "labels": [
+   "Parent",
+   "A",
+   "B",
+   "C"
+  ],
+  "cols": 2,
+  "cell": [
+   520,
+   380
+  ],
+  "flip": {
+   "1": "x",
+   "3": "x"
+  }
+ },
+ "sk1b-anth": {
+  "names": [
+   "Anthralin (dithranol)"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   320
+  ]
+ },
+ "sk1b-mop": {
+  "names": [
+   "8-Methoxypsoralen"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   320
+  ]
+ },
+ "sk1b-mtx": {
+  "names": [
+   "Methotrexate (MTX)"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   720,
+   360
+  ]
+ },
+ "sk1b-ret3g": {
+  "names": [
+   "Trifarotene",
+   "Adapalene",
+   "Tazarotene (Tazorac)",
+   "Tretinoin"
+  ],
+  "cols": 2,
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1b-pde4": {
+  "names": [
+   "Crisaborole",
+   "Apremilast"
+  ],
+  "labels": [
+   "A",
+   "B"
+  ],
+  "cols": 2,
+  "cell": [
+   480,
+   340
+  ]
+ },
+ "sk1b-bpo": {
+  "names": [
+   "Benzoyl radical",
+   "Salicylic acid",
+   "Glycolic acid",
+   "Benzoic acid"
+  ],
+  "cols": 4,
+  "cell": [
+   300,
+   260
+  ]
+ },
+ "sk1b-ery": {
+  "names": [
+   "Macrolide (erythromycin)"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   720,
+   520
+  ]
+ },
+ "sk1b-ee": {
+  "names": [
+   "Steroid nucleus: rings A-B-C-D stacked"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   360
+  ],
+  "flip_all": "x"
+ },
+ "sk1b-cris12": {
+  "names": [
+   "Benzyl alcohol (crisaborole step 1 product)",
+   "Benzoic acid (crisaborole step 2 product)"
+  ],
+  "labels": [
+   "A",
+   "B"
+  ],
+  "cols": 2,
+  "cell": [
+   480,
+   320
+  ]
+ }
+}

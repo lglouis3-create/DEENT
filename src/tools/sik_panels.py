@@ -7,8 +7,10 @@ from memory. Jobs live in src/sik_panels/*.json, one file per writer:
   { "<image key>": { "names": ["Pseudoephedrine", "Phenylephrine"],   # Atlas names (exact, or a unique prefix)
                      "labels": ["X", "Y"],                            # optional; default 1, 2, 3 ...
                      "cols": 2,                                       # optional; default min(n, 3)
-                     "circle": [[0, "[OX2H][c]"]] } }                 # optional: [panel index, SMARTS] drawn as a
+                     "circle": [[0, "[OX2H][c]"]],                    # optional: [panel index, SMARTS] drawn as a
                                                                       # highlighted group (his "I circle a group")
+                     "flip": {"0": "x"} }                             # optional: mirror panel 0's layout ("x", "y" or "xy");
+                                                                      # "flip_all": "x" mirrors every panel
 
 Run from src/:  python3 tools/sik_panels.py          (writes the keys into images.json)
                 python3 tools/sik_panels.py --check [--only <job file name>] [--preview <dir>]  (fails on a bad name, a non-core structure or a SMARTS miss)
@@ -16,6 +18,7 @@ A key already in images.json that no job names is left as it is."""
 import json, os, io, base64, sys, glob
 from rdkit import Chem
 from rdkit.Chem.Draw import rdMolDraw2D
+from rdkit.Chem import rdDepictor
 from PIL import Image
 
 SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -49,6 +52,15 @@ def draw(job):
         m = Chem.MolFromSmiles(item(nm)['smiles'])
         if m is None:
             raise ValueError(f'{nm!r}: SMILES does not parse')
+        flip = (job.get('flip') or {}).get(str(len(mols)), job.get('flip_all', ''))
+        if flip:
+            # mirror the 2D layout (e.g. a steroid drawn with ring A on the right); wedges are
+            # recomputed from the new coordinates, so the stereochemistry stays correct
+            rdDepictor.Compute2DCoords(m)
+            conf = m.GetConformer()
+            for i in range(m.GetNumAtoms()):
+                p3 = conf.GetAtomPosition(i)
+                conf.SetAtomPosition(i, (-p3.x if 'x' in flip else p3.x, -p3.y if 'y' in flip else p3.y, 0))
         mols.append(m)
     hl_atoms = [[] for _ in mols]
     hl_bonds = [[] for _ in mols]
