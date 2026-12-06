@@ -960,7 +960,7 @@ QUESTIONS.push(
   {t:'C4–C5 alkene', correct:false, why:'Drawn in ring A, but it is not one of the four features on slide 20; hydrocortisone, the parent, already has it (slide 24).'},
   {t:'16α-methyl', correct:false, why:'Drawn on ring D, but position 16 is not one of his four features: it is "free play" (T 1075).'}],
  teach:'"I\'m limiting you to 4 things" (T 1020–1021): C1–C2 alkene, 6α-halogen, 9α-halogen and 11β-OH (slide 20). The molecule drawn is fluticasone propionate (slide 24), which carries all four. He called them the minimal stereochemistry for anti-inflammatory properties (T 1072–1073); other positions such as 16 are "free play" (T 1075).',
- cite:S3+' slides 20, 24; T 1019–1075'},
+ cite:S3+' slide 20; T 1019–1075'},
 
 {id:'S3-078', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s3-gc', sub:'sar', concept:'sar-11-beta', dupOf:'S3-077',
  tags:['sar'], source:'both',

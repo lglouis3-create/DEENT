@@ -508,7 +508,7 @@ QUESTIONS.push(
   {t:'Structure C', correct:false, why:'C (clobetasol propionate, slide 24) keeps the 11β-OH and adds the C1–C2 alkene and 9α-F, features that increase activity (slide 20; T 1023–1024, 1069–1070).'},
   {t:'Structures A and C', correct:false, why:'Both keep the 11β-OH and add SAR features to the parent; clobetasol propionate is ranked super-potent (slides 20, 24–25; T 1175–1179).'}],
  teach:'The parent is hydrocortisone (slide 24). The glucocorticoid SAR he limited to four features (slide 20): a C1–C2 alkene, an α-halogen at C6 and C9, and an 11β-hydroxyl. Oxidizing the 11β-OH to the ketone gives cortisone, which is inactive (slide 26).',
- cite:XQ_S3+' slides 20, 24–26; T 1023–1024, 1069–1072, 1175–1179, 1191–1196'},
+ cite:XQ_S3+' slides 20, 25–26; T 1023–1024, 1069–1072, 1175–1179, 1191–1196'},
 
 /* ---- Vitamin D, cyclosporine, methotrexate, apremilast (pp. 27–34) ------- */
 {id:'KX-008', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s4-vitd', sub:'path', concept:'x-vitd-activating-step',

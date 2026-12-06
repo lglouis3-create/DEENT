@@ -1,12 +1,12 @@
 {
  "meta": {
-  "date": "2026-12-02",
+  "date": "2026-12-06",
   "sources": {
    "pubchem": "https://pubchem.ncbi.nlm.nih.gov/rest/pug",
    "chembl": "https://www.ebi.ac.uk/chembl/api/data",
-   "rdkit": "2026.09.1"
+   "rdkit": "2026.09.3"
   },
-  "items": 224
+  "items": 225
  },
  "results": [
   {
@@ -46,7 +46,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 44591583 = ChEMBL CHEMBL484785 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "crisaborole benzyl alcohol metabolite",
@@ -78,7 +78,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 135391074.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "crisaborole benzoic acid metabolite",
@@ -110,7 +110,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 133080796.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "ruxolitinib",
@@ -149,7 +149,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 25126798 = ChEMBL CHEMBL1789941 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "upadacitinib",
@@ -188,7 +188,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 58557659 = ChEMBL CHEMBL3622821 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "cyclomethicone",
@@ -227,7 +227,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 10913 = ChEMBL CHEMBL1885178 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "anthralin",
@@ -266,7 +266,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2202 = ChEMBL CHEMBL46469 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "methoxsalen",
@@ -305,7 +305,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4114 = ChEMBL CHEMBL416 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "steroid numbering skeleton",
@@ -337,7 +337,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 10202.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "glucocorticoid sar",
@@ -376,7 +376,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 444036.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "hydrocortisone",
@@ -415,7 +415,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5754 = ChEMBL CHEMBL389621 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 25,
     "formula": "C21H32O5",
@@ -461,7 +461,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 222786 = ChEMBL CHEMBL1499 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "5beta-dihydrocortisol",
@@ -502,7 +502,7 @@
    "chembl_by_key": [],
    "status": "exact-pubchem",
    "detail": "Atlas = PubChem CID 164838 (full InChIKey). ChEMBL CHEMBL1079111 is another stereoisomer (atom index 7 of the Atlas SMILES: R here, S in ChEMBL), not this molecule; ChEMBL records with this InChIKey: none. No ChEMBL id is given.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "urocortisol",
@@ -541,7 +541,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5864 = ChEMBL CHEMBL1908047 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "betamethasone dipropionate",
@@ -580,7 +580,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 21800 = ChEMBL CHEMBL1200384 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "clobetasol propionate",
@@ -619,7 +619,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 32798 = ChEMBL CHEMBL1159650 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 25,
     "formula": "C25H33FO6",
@@ -665,7 +665,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5311066 = ChEMBL CHEMBL1201109 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "fluticasone propionate",
@@ -704,7 +704,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 444036 = ChEMBL CHEMBL1473 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "triamcinolone acetonide",
@@ -743,7 +743,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6436 = ChEMBL CHEMBL1504 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "7-dehydrocholesterol",
@@ -782,7 +782,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 439423 = ChEMBL CHEMBL1797131 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "cholecalciferol",
@@ -821,7 +821,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5280795 = ChEMBL CHEMBL1042 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "25-hydroxycholecalciferol",
@@ -860,7 +860,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5283731 = ChEMBL CHEMBL1040 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "calcitriol",
@@ -899,7 +899,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5280453 = ChEMBL CHEMBL846 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "calcipotriene",
@@ -938,7 +938,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5288783 = ChEMBL CHEMBL1200666 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "pimecrolimus",
@@ -977,7 +977,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6509979 = ChEMBL CHEMBL1200686 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 28,
     "formula": "C43H68ClNO11",
@@ -1023,7 +1023,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 445643 = ChEMBL CHEMBL269732 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "methotrexate",
@@ -1062,7 +1062,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL34259 defines 1 stereo element(s); the Atlas, like the slide and PubChem CID 4112, defines 0.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "folic acid",
@@ -1104,7 +1104,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL1622 defines 1 stereo element(s); the Atlas, like the slide and PubChem CID 3405, defines 0. The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tetrahydrofolic acid",
@@ -1145,7 +1145,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL2021342 defines 1 stereo element(s); the Atlas, like the slide and PubChem CID 1129, defines 0. The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "cyclosporine",
@@ -1184,7 +1184,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5284373 = ChEMBL CHEMBL160 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "apremilast",
@@ -1223,7 +1223,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 11561674 = ChEMBL CHEMBL514800 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tofacitinib",
@@ -1262,7 +1262,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 9926791 = ChEMBL CHEMBL221959 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "lactone",
@@ -1301,7 +1301,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6509979 = ChEMBL CHEMBL1200686 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "lactam",
@@ -1340,7 +1340,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5284373 = ChEMBL CHEMBL160 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "glycolic acid",
@@ -1381,7 +1381,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 757 = ChEMBL CHEMBL252557 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "oxalic acid",
@@ -1424,7 +1424,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 971 = ChEMBL CHEMBL146755 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "salicylic acid",
@@ -1465,7 +1465,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 338 = ChEMBL CHEMBL424 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tartaric acid",
@@ -1506,7 +1506,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL1236315 defines 2 stereo element(s); the Atlas, like the slide and PubChem CID 875, defines 0.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "isobutyric acid",
@@ -1545,7 +1545,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6590 = ChEMBL CHEMBL108778 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "polleve-4 cyclopropyl hydroxy diacid",
@@ -1577,7 +1577,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 85106660.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "2-hydroxycyclohexanecarboxylic acid",
@@ -1609,7 +1609,7 @@
    "how_found": "exact InChIKey",
    "status": "exact-pubchem",
    "detail": "Atlas = PubChem CID 271816 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzoyl peroxide",
@@ -1648,7 +1648,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 7187 = ChEMBL CHEMBL1200370 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzoic acid",
@@ -1689,7 +1689,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 243 = ChEMBL CHEMBL541 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzoyl radical",
@@ -1721,7 +1721,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 5359438.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "retinol",
@@ -1760,7 +1760,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 445354 = ChEMBL CHEMBL986 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tretinoin",
@@ -1799,7 +1799,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 444795 = ChEMBL CHEMBL38 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "isotretinoin",
@@ -1838,7 +1838,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5282379 = ChEMBL CHEMBL547 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "etretinate",
@@ -1877,7 +1877,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5282375 = ChEMBL CHEMBL464 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "acitretin",
@@ -1916,7 +1916,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5284513 = ChEMBL CHEMBL1131 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "adapalene",
@@ -1955,7 +1955,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 60164 = ChEMBL CHEMBL1265 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "trifarotene",
@@ -1994,7 +1994,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 11518241 = ChEMBL CHEMBL3707313 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tazarotene",
@@ -2033,7 +2033,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5381 = ChEMBL CHEMBL1657 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tazarotenic acid",
@@ -2072,7 +2072,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 147525 = ChEMBL CHEMBL1201375 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "ethinyl estradiol",
@@ -2111,7 +2111,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5991 = ChEMBL CHEMBL691 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "norgestimate",
@@ -2150,7 +2150,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6540478 = ChEMBL CHEMBL1200934 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "drospirenone",
@@ -2189,7 +2189,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 68873 = ChEMBL CHEMBL1509 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "spironolactone",
@@ -2228,7 +2228,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5833 = ChEMBL CHEMBL1393 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "ketoconazole",
@@ -2267,7 +2267,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3823 = ChEMBL CHEMBL157101 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "flutamide",
@@ -2306,7 +2306,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3397 = ChEMBL CHEMBL806 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "azelaic acid",
@@ -2347,7 +2347,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2266 = ChEMBL CHEMBL1238 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "clindamycin",
@@ -2386,7 +2386,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 446598 = ChEMBL CHEMBL1753 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "erythromycin",
@@ -2425,7 +2425,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 12560 = ChEMBL CHEMBL532 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 54,
     "formula": "C38H69NO12",
@@ -2477,7 +2477,7 @@
    "how_found": "same connectivity",
    "status": "tautomer",
    "detail": "PubChem CID 54675776 stores another tautomer of the same molecule (equal after tautomer canonicalization); ChEMBL CHEMBL1440 = Atlas, full InChIKey.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "doxycycline",
@@ -2522,7 +2522,7 @@
    "how_found": "same connectivity",
    "status": "tautomer",
    "detail": "PubChem CID 54671203 stores another tautomer of the same molecule (equal after tautomer canonicalization); ChEMBL CHEMBL1433 = Atlas, full InChIKey.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "minocycline",
@@ -2567,7 +2567,7 @@
    "how_found": "same connectivity",
    "status": "tautomer",
    "detail": "PubChem CID 54675783 stores another tautomer of the same molecule (equal after tautomer canonicalization); ChEMBL CHEMBL1434 = Atlas, full InChIKey.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "zinc oxide",
@@ -2599,7 +2599,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 3007857.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "titanium dioxide",
@@ -2631,7 +2631,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 162651. PubChem CID 162651 holds these ions but is titled \"Titanium oxide (Ti3O)\"; the titanium dioxide record is CID 26042 (O=[Ti]=O). No CID is shown on the tile.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "avobenzone",
@@ -2670,7 +2670,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 51040 = ChEMBL CHEMBL1200522 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "meradimate",
@@ -2709,7 +2709,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 8633 = ChEMBL CHEMBL1597075 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "octinoxate",
@@ -2748,7 +2748,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL3183184 differs from the Atlas and PubChem CID 5355130 in the stereo layer only.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "paba",
@@ -2789,7 +2789,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 978 = ChEMBL CHEMBL542 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "padimate o",
@@ -2828,7 +2828,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 30541 = ChEMBL CHEMBL1323699 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 63,
     "formula": "C15H23NO2",
@@ -2874,7 +2874,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 8362 = ChEMBL CHEMBL1377575 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "octisalate",
@@ -2913,7 +2913,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 8364 = ChEMBL CHEMBL1329203 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 64,
     "formula": "C14H20O3",
@@ -2961,7 +2961,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 33919 = ChEMBL CHEMBL1987518 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "oxybenzone",
@@ -3000,7 +3000,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4632 = ChEMBL CHEMBL1625 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "octocrylene",
@@ -3039,7 +3039,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 22571 = ChEMBL CHEMBL1201147 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "bemotrizinol",
@@ -3078,7 +3078,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 135487856 = ChEMBL CHEMBL2104956 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "hydroquinone",
@@ -3119,7 +3119,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 785 = ChEMBL CHEMBL537 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzoquinone",
@@ -3158,7 +3158,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4650 = ChEMBL CHEMBL8320 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "lactic acid",
@@ -3199,7 +3199,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 612 = ChEMBL CHEMBL1200559 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "malic acid",
@@ -3240,7 +3240,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 525 = ChEMBL CHEMBL1455497 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "hyaluronic acid",
@@ -3272,7 +3272,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 5288907.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "alpha-hydroxy acid",
@@ -3313,7 +3313,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 612.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "beta-hydroxy acid",
@@ -3354,7 +3354,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 338.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tetracycline four linear rings",
@@ -3399,7 +3399,7 @@
    "how_found": "same connectivity",
    "status": "tautomer",
    "detail": "PubChem CID 54675776 stores another tautomer of the same molecule (equal after tautomer canonicalization); ChEMBL CHEMBL1440 = Atlas, full InChIKey.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "steroid nucleus",
@@ -3438,7 +3438,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5991 = ChEMBL CHEMBL691 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "ester prodrug",
@@ -3477,7 +3477,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5282375 = ChEMBL CHEMBL464 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "retinoid carboxylic acid",
@@ -3516,7 +3516,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 60164 = ChEMBL CHEMBL1265 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "peroxide",
@@ -3555,7 +3555,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 7187 = ChEMBL CHEMBL1200370 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "macrolide",
@@ -3594,7 +3594,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 12560 = ChEMBL CHEMBL532 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "docusate sodium",
@@ -3635,7 +3635,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 11338 = ChEMBL CHEMBL1905872 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "carbamide peroxide",
@@ -3667,7 +3667,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 31294.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "urea",
@@ -3706,7 +3706,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 1176 = ChEMBL CHEMBL985 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "hydrogen peroxide",
@@ -3747,7 +3747,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 784 = ChEMBL CHEMBL71595 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzocaine",
@@ -3786,7 +3786,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2337 = ChEMBL CHEMBL278172 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzocaine hydroxylamine",
@@ -3818,7 +3818,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 11622443.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "chlorhexidine gluconate",
@@ -3861,7 +3861,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 29089 = ChEMBL CHEMBL4297088 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "cetylpyridinium chloride",
@@ -3902,7 +3902,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 31239 = ChEMBL CHEMBL34833 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "imidazoline",
@@ -3934,7 +3934,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 68156.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "sulfone",
@@ -3966,7 +3966,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 6213.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "sulfonamide fragment",
@@ -3998,7 +3998,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 97632.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "aryloxypropanolamine",
@@ -4030,7 +4030,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 2725073.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "carbamate",
@@ -4062,7 +4062,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 11722.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "ester",
@@ -4094,7 +4094,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 6584.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "prostane",
@@ -4126,7 +4126,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 21961125.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "androstane",
@@ -4158,7 +4158,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 123412.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "phosphoryl",
@@ -4190,7 +4190,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 12958.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "amide fragment",
@@ -4222,7 +4222,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 6582.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "clonidine",
@@ -4261,7 +4261,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2803 = ChEMBL CHEMBL134 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "apraclonidine",
@@ -4300,7 +4300,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2216 = ChEMBL CHEMBL647 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "brimonidine",
@@ -4339,7 +4339,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2435 = ChEMBL CHEMBL844 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "aryl imidazoline NH core",
@@ -4371,7 +4371,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 137235.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tolazoline",
@@ -4410,7 +4410,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5504 = ChEMBL CHEMBL770 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "timolol",
@@ -4449,7 +4449,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 33624 = ChEMBL CHEMBL499 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "betaxolol",
@@ -4488,7 +4488,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2369 = ChEMBL CHEMBL423 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "levobunolol",
@@ -4527,7 +4527,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 39468 = ChEMBL CHEMBL1201237 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "carteolol",
@@ -4566,7 +4566,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2583 = ChEMBL CHEMBL839 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "arylethanolamine",
@@ -4598,7 +4598,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 913.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "labetalol",
@@ -4637,7 +4637,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3869 = ChEMBL CHEMBL429 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "acetazolamide",
@@ -4676,7 +4676,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 1986 = ChEMBL CHEMBL20 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "methazolamide",
@@ -4708,7 +4708,7 @@
    "how_found": "exact InChIKey",
    "status": "exact-pubchem",
    "detail": "Atlas = PubChem CID 4100 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "dorzolamide",
@@ -4747,7 +4747,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5284549 = ChEMBL CHEMBL218490 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "brinzolamide",
@@ -4786,7 +4786,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 68844 = ChEMBL CHEMBL220491 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "n-desethyl dorzolamide",
@@ -4818,7 +4818,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 3074858.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "n-desethyl brinzolamide",
@@ -4850,7 +4850,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 124670435.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "acetylcholine",
@@ -4889,7 +4889,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 187 = ChEMBL CHEMBL667 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "carbachol",
@@ -4928,7 +4928,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2551 = ChEMBL CHEMBL965 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "pilocarpine",
@@ -4967,7 +4967,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5910 = ChEMBL CHEMBL550 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "acetic acid",
@@ -5009,7 +5009,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 176 = ChEMBL CHEMBL539 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "choline",
@@ -5048,7 +5048,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 305 = ChEMBL CHEMBL920 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "echothiophate",
@@ -5087,7 +5087,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 10548 = ChEMBL CHEMBL1201341 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "pgf2a",
@@ -5126,7 +5126,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5280363 = ChEMBL CHEMBL815 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "latanoprost",
@@ -5165,7 +5165,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5311221 = ChEMBL CHEMBL1051 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "latanoprost acid",
@@ -5204,7 +5204,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6441636 = ChEMBL CHEMBL1050 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "bimatoprost",
@@ -5243,7 +5243,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5311027 = ChEMBL CHEMBL1200963 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "travoprost",
@@ -5282,7 +5282,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5282226 = ChEMBL CHEMBL1200799 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tafluprost",
@@ -5321,7 +5321,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 9868491 = ChEMBL CHEMBL1963683 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "latanoprostene bunod",
@@ -5360,7 +5360,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 11156438 = ChEMBL CHEMBL2364612 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "omidenepag isopropyl",
@@ -5399,7 +5399,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 44230999 = ChEMBL CHEMBL4297666 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "omidenepag",
@@ -5438,7 +5438,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 44230575 = ChEMBL CHEMBL3707245 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "netarsudil",
@@ -5477,7 +5477,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 66599893 = ChEMBL CHEMBL4594250 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "netarsudil-m1",
@@ -5516,7 +5516,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 134128281 = ChEMBL CHEMBL4753043 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "l-histidine",
@@ -5557,7 +5557,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6274 = ChEMBL CHEMBL17962 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "histamine",
@@ -5596,7 +5596,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 774 = ChEMBL CHEMBL90 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "diphenhydramine",
@@ -5635,7 +5635,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3100 = ChEMBL CHEMBL657 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "tripelennamine",
@@ -5674,7 +5674,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5587 = ChEMBL CHEMBL1241 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 11,
     "formula": "C17H22N2",
@@ -5720,7 +5720,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6726 = ChEMBL CHEMBL648 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "pheniramine",
@@ -5759,7 +5759,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4761 = ChEMBL CHEMBL1193 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "azatadine",
@@ -5798,7 +5798,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 19861 = ChEMBL CHEMBL946 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "promethazine",
@@ -5837,7 +5837,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4927 = ChEMBL CHEMBL643 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "terfenadine",
@@ -5876,7 +5876,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5405 = ChEMBL CHEMBL17157 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "fexofenadine",
@@ -5917,7 +5917,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3348 = ChEMBL CHEMBL914 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "loratadine",
@@ -5956,7 +5956,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3957 = ChEMBL CHEMBL998 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "desloratadine",
@@ -5995,7 +5995,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 124087 = ChEMBL CHEMBL1172 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "3-hydroxydesloratadine",
@@ -6027,7 +6027,7 @@
    "how_found": "exact InChIKey",
    "status": "exact-pubchem",
    "detail": "Atlas = PubChem CID 10359050 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "hydroxyzine",
@@ -6066,7 +6066,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3658 = ChEMBL CHEMBL896 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "cetirizine",
@@ -6107,7 +6107,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2678 = ChEMBL CHEMBL1000 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "levocetirizine",
@@ -6148,7 +6148,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 1549000 = ChEMBL CHEMBL1201191 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "acrivastine",
@@ -6189,7 +6189,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5284514 = ChEMBL CHEMBL1224 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "levocabastine",
@@ -6232,7 +6232,7 @@
    "chembl_by_key": [],
    "status": "exact-pubchem",
    "detail": "Atlas = PubChem CID 54385 (full InChIKey). ChEMBL CHEMBL1201312 is another stereoisomer (atom index 1 of the Atlas SMILES: S here, R in ChEMBL; atom index 6 of the Atlas SMILES: R here, S in ChEMBL), not this molecule; ChEMBL records with this InChIKey: none. No ChEMBL id is given.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "emedastine",
@@ -6271,7 +6271,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3219 = ChEMBL CHEMBL594 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "cromolyn sodium",
@@ -6312,7 +6312,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 27503 = ChEMBL CHEMBL74 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "nedocromil sodium",
@@ -6351,7 +6351,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 50295 = ChEMBL CHEMBL915 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 22,
     "formula": "C17H10Na2O8",
@@ -6397,7 +6397,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2267 = ChEMBL CHEMBL639 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "ketotifen",
@@ -6436,7 +6436,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3827 = ChEMBL CHEMBL534 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "epinastine",
@@ -6475,7 +6475,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3241 = ChEMBL CHEMBL1106 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "olopatadine",
@@ -6516,7 +6516,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5281071 = ChEMBL CHEMBL1189432 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "bepotastine",
@@ -6557,7 +6557,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 164522 = ChEMBL CHEMBL1201758 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "alcaftadine",
@@ -6596,7 +6596,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 19371515 = ChEMBL CHEMBL1201747 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "morphine",
@@ -6635,7 +6635,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5288826 = ChEMBL CHEMBL70 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "codeine",
@@ -6674,7 +6674,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5284371 = ChEMBL CHEMBL485 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "hydrocodone",
@@ -6713,7 +6713,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5284569 = ChEMBL CHEMBL1457 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "dextromethorphan",
@@ -6752,7 +6752,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5360696 = ChEMBL CHEMBL52440 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzonatate",
@@ -6791,7 +6791,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 7699 = ChEMBL CHEMBL1374379 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "chlophedianol",
@@ -6830,7 +6830,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2795 = ChEMBL CHEMBL1201313 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "benzocaine (throat)",
@@ -6869,7 +6869,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2337 = ChEMBL CHEMBL278172 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "n-hydroxybenzocaine",
@@ -6901,7 +6901,7 @@
    "how_found": "exact InChIKey",
    "status": "exact-pubchem",
    "detail": "Atlas = PubChem CID 11622443 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "lidocaine",
@@ -6940,7 +6940,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3676 = ChEMBL CHEMBL79 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "dyclonine",
@@ -6979,7 +6979,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3180 = ChEMBL CHEMBL1201217 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "phenol",
@@ -7020,7 +7020,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 996 = ChEMBL CHEMBL14060 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "levmetamfetamine",
@@ -7059,7 +7059,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 36604 = ChEMBL CHEMBL1927030 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "propylhexedrine",
@@ -7098,7 +7098,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 7558 = ChEMBL CHEMBL2105275 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "phenylephrine",
@@ -7137,7 +7137,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 6041 = ChEMBL CHEMBL1215 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "pseudoephedrine",
@@ -7176,7 +7176,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 7028 = ChEMBL CHEMBL1590 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "phenethylamine sar template",
@@ -7215,7 +7215,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4786 = ChEMBL CHEMBL61006 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "amantadine",
@@ -7254,7 +7254,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2130 = ChEMBL CHEMBL660 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "rimantadine",
@@ -7293,7 +7293,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5071 = ChEMBL CHEMBL959 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "sialic acid oxocarbenium",
@@ -7325,7 +7325,7 @@
    "how_found": "exact InChIKey",
    "status": "teaching-structure",
    "detail": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 102438585.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "oseltamivir",
@@ -7364,7 +7364,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 65028 = ChEMBL CHEMBL1229 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "oseltamivir carboxylate",
@@ -7405,7 +7405,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 449381 = ChEMBL CHEMBL674 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "zanamivir",
@@ -7446,7 +7446,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 60855 = ChEMBL CHEMBL222813 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "peramivir",
@@ -7487,7 +7487,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 154234 = ChEMBL CHEMBL139367 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "baloxavir marboxil",
@@ -7526,7 +7526,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 124081896 = ChEMBL CHEMBL4297503 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "baloxavir acid",
@@ -7565,7 +7565,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 124081876 = ChEMBL CHEMBL4297215 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "arachidonic acid",
@@ -7604,7 +7604,39 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 444899 = ChEMBL CHEMBL15594 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
+  },
+  {
+   "key": "general prostaglandin structure",
+   "name": "General prostaglandin structure (C20, cyclopentane head)",
+   "slide": 46,
+   "priority": "core",
+   "atlas": {
+    "smiles": "CCCCC[C@@H](/C=C/[C@H]1CCC[C@@H]1CCCCCCC(=O)O)O",
+    "formula": "C20H36O3",
+    "inchikey": "XWIXJUDKSVADDF-WSECZEOJSA-N",
+    "stereocentres_defined": 3,
+    "stereocentres": 3,
+    "stereo_double_bonds": 0
+   },
+   "pubchem": {
+    "cid": 59924396,
+    "title": "7-[(1S,2S)-2-[(E,3S)-3-hydroxyoct-1-enyl]cyclopentyl]heptanoic acid",
+    "formula": "C20H36O3",
+    "mw": "324.5",
+    "smiles": "CCCCC[C@@H](/C=C/[C@H]1CCC[C@@H]1CCCCCCC(=O)O)O",
+    "inchikey": "XWIXJUDKSVADDF-WSECZEOJSA-N",
+    "stereocentres_defined": 3,
+    "stereocentres": 3,
+    "stereo_double_bonds": 0,
+    "other_cids_same_query": []
+   },
+   "chembl": null,
+   "pubchem_checked": true,
+   "how_found": "exact InChIKey",
+   "status": "exact-pubchem",
+   "detail": "Atlas = PubChem CID 59924396 (full InChIKey).",
+   "date": "2026-12-06"
   },
   {
    "key": "acetaminophen",
@@ -7643,7 +7675,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 1983 = ChEMBL CHEMBL112 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "napqi",
@@ -7682,7 +7714,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 39763 = ChEMBL CHEMBL33232 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "acetylcysteine",
@@ -7721,7 +7753,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 12035 = ChEMBL CHEMBL600 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "salicylic acid (nsaid core)",
@@ -7762,7 +7794,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 338 = ChEMBL CHEMBL424 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "aspirin",
@@ -7801,7 +7833,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 2244 = ChEMBL CHEMBL25 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "sodium salicylate",
@@ -7843,7 +7875,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5900 = ChEMBL CHEMBL447868 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "magnesium salicylate",
@@ -7886,7 +7918,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 64738 = ChEMBL CHEMBL2106755 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "choline salicylate",
@@ -7927,7 +7959,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 16213 = ChEMBL CHEMBL2104095 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "sodium thiosalicylate",
@@ -7962,7 +7994,7 @@
    "how_found": "exact InChIKey",
    "status": "exact-pubchem",
    "detail": "Atlas = PubChem CID 8636 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "salicylamide",
@@ -8001,7 +8033,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5147 = ChEMBL CHEMBL27577 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "diflunisal",
@@ -8040,7 +8072,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3059 = ChEMBL CHEMBL898 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "salsalate",
@@ -8079,7 +8111,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 5161 = ChEMBL CHEMBL154111 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "sulfasalazine",
@@ -8118,7 +8150,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL421 differs from the Atlas and PubChem CID 5339 in the stereo layer only.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "olsalazine",
@@ -8157,7 +8189,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL425 differs from the Atlas and PubChem CID 22419 in the stereo layer only.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "mesalamine",
@@ -8198,7 +8230,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4075 = ChEMBL CHEMBL704 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "salicyluric acid",
@@ -8237,7 +8269,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 10253 = ChEMBL CHEMBL586 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "indomethacin",
@@ -8276,7 +8308,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3715 = ChEMBL CHEMBL6 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 59,
     "formula": "C18H16ClNO3",
@@ -8322,7 +8354,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3033 = ChEMBL CHEMBL139 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "etodolac",
@@ -8361,7 +8393,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3308 = ChEMBL CHEMBL622 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "sulindac",
@@ -8400,7 +8432,7 @@
    "how_found": "exact InChIKey",
    "status": "stereo-unspecified",
    "detail": "Same molecule; ChEMBL CHEMBL15770 differs from the Atlas and PubChem CID 5352 in the stereo layer only.",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "ibuprofen",
@@ -8439,7 +8471,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3672 = ChEMBL CHEMBL521 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "carboxyibuprofen",
@@ -8478,7 +8510,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 10444113 = ChEMBL CHEMBL3544650 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "2-hydroxyibuprofen",
@@ -8517,7 +8549,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 10443535 = ChEMBL CHEMBL3544495 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "fenoprofen",
@@ -8556,7 +8588,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3342 = ChEMBL CHEMBL1297 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 59,
     "formula": "C15H14O3",
@@ -8602,7 +8634,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 3825 = ChEMBL CHEMBL571 (full InChIKey).",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lecture_drawing": {
     "slide": 59,
     "formula": "C16H14O3",
@@ -8648,7 +8680,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 156391 = ChEMBL CHEMBL154 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "o-desmethylnaproxen",
@@ -8687,7 +8719,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 13393711 = ChEMBL CHEMBL1864916 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   },
   {
    "key": "oxaprozin",
@@ -8728,7 +8760,7 @@
    "how_found": "exact InChIKey",
    "status": "exact",
    "detail": "Atlas = PubChem CID 4614 = ChEMBL CHEMBL1071 (full InChIKey).",
-   "date": "2026-12-02"
+   "date": "2026-12-06"
   }
  ]
 }

@@ -5,10 +5,11 @@
    Reasoning from slide rules, flagged for the owner: KB2-027 and KB2-028 answer the "Why??" printed on slide 50 (no answer printed) from slide 52 (agents without -COOH lack anti-inflammatory effects;
    NSAIDs are organic acids that can irritate the GI). KB2-044 and KB2-043 read the metabolites drawn on slides 60 and 61 (O-Gluc on the acid oxygen; methoxy to phenol with 2C9/1A2); the slide names the enzymes and the products, not the reaction type.
    KB2-046 derives acetic (X = H) and propionic (X = CH3) from the slide 62 template and the propionic acids named on slides 60 and 61.
-   Left out on purpose: (1) slide 71 Q7 (amantadine, aspirin, cromolyn, APAP, diphenhydramine drawn): cromolyn and diphenhydramine belong to part 1; the other three are asked as class pairs (KB2-013 to 015) without a drawing, because no figure is attached.
+   Left out on purpose: (1) slide 71 Q7 (amantadine, aspirin, cromolyn, APAP, diphenhydramine drawn): cromolyn and diphenhydramine belong to part 1; the other three are asked as class pairs (KB2-013 to 015), now drawn as on his slide 71 (see the 2026-12-06 note below).
    (2) slide 72 Q8 (number of enzymes ibuprofen to carboxyibuprofen): no answer printed. (3) slide 47 poll PGY9: no answer printed. (4) the slide 41 ring wording (see q62 header).
    12/01 check (see q62 header and STYLE.md): KB2-042 teach adds his wording; KB2-046 now rests on his side-chain carbon count; KB2-045 is lowYield (slide 62 SAR excluded). KB2-027 and 028 are confirmed by him (T@29688-30287). Not changed: KB2-001 to 044, 047 to 052 agree with the lecture.
    (5) any comparison of potency between acetic acids (X = H) and larger X groups: slide 62 says larger X groups decrease activity without naming the comparison compound, so KB2-045 asks only for the most potent.    2026-12-06 (Louis: his exam questions show the structures; ours described them): KB2-001, 006, 011, 013-015 (now drawn, as on his slide 71), 026, 027, 030, 032, 033, 036, 042-044, 046, 048, 052 show unlabelled Atlas panels (img sk4b-*, jobs in sik_panels/kb.json); stems and options no longer state the structural facts. Map at the end of this file.
+   2026-12-06 (later): KB2-021 and 022 show the general prostaglandin structure of slide 46 (img sk4c-pg, Atlas k-apap, sik_panels/kc.json); alkenes are named, not bonds.
 */
 (() => {
 const D = 'Allergy/Cough/Cold & Flu/Fever/Pain/Inflammation (f26DEENTACCFlu-FPImc.pdf)';
@@ -168,19 +169,19 @@ mk('KB2-020','kb-pg','roles','patho',['hard','two-facts'],'kb2-coag-shift',
   ['Lower TXA2 with lower PGE and PGI2','TXA2 rises, not falls, when coagulation is favored, while PGE and PGI2 fall (slide 48).']],
  'Slide 48: blood coagulation goes with increased TXA2 and decreased PGE and PGI2.','slide 48'),
 mk('KB2-021','kb-pg','struct','chem',['hard','numbers'],'kb2-pga2-db',
- 'Which A-series prostaglandin has double bonds at C5/C6 and C13/C14?', 0,
- [['PGA2','Slide 46 note: PGA2 = 2 double bonds (C5/C6 and C13/C14).'],
-  ['PGA1','PGA1 has a single double bond, at C13/C14 (slide 46 note).'],
-  ['PGA3','PGA3 has three double bonds, adding C17/C18 to C5/C6 and C13/C14 (slide 46 note).'],
-  ['PGA4','The note on slide 46 lists PGA1, PGA2 and PGA3.']],
- 'Slide 46 notes: the subscript counts double bonds in the parent ARA numbering: PGA1 one, PGA2 two, PGA3 three.','slide 46'),
+ 'An A-series prostaglandin has the alkenes of this structure plus one more, between C5 and C6. Which prostaglandin is it?', 0,
+ [['PGA2','The drawing has one alkene, at C13/C14; adding C5/C6 makes two, and slide 46 notes PGA2 = 2 (C5/C6 and C13/C14).'],
+  ['PGA1','PGA1 has only the C13/C14 alkene, the one already drawn; with C5/C6 added the count is two, PGA2 (slide 46 note).'],
+  ['PGA3','PGA3 has three alkenes, adding C17/C18 to C5/C6 and C13/C14; this one has two (slide 46 note).'],
+  ['PGE2','The letter names the head ring, so an A-series head ring gives PGA, not PGE; E is a head ring with a ketone and an OH (slide 46).']],
+ 'Slide 46 notes: the subscript counts the alkenes of the parent ARA chain: PGA1 one (C13/C14), PGA2 two (C5/C6 and C13/C14), PGA3 three (adds C17/C18). The drawing is the general prostaglandin structure, with the C13/C14 alkene only.','slide 46'),
 mk('KB2-022','kb-pg','struct','chem',['hard','numbers'],'kb2-pga3',
- 'How many double bonds does PGA3 have, and where is the one that PGA2 lacks?', 2,
- [['Three; at C17/C18','Slide 46 note: PGA3 = 3 db (C5/C6; C13/C14; C17/C18); PGA2 has C5/C6 and C13/C14.'],
-  ['Three; at C9/C10','PGA3 has three double bonds, but the extra one is at C17/C18; C9 to C11 belong to the ring (slide 46).'],
-  ['Two; at C17/C18','PGA3 has three double bonds, not two; the extra one beyond PGA2 is at C17/C18 (slide 46 note).'],
-  ['One; at C13/C14','One double bond at C13/C14 describes PGA1; PGA3 has three (slide 46 note).']],
- 'Slide 46 notes: PGA1 C13/C14; PGA2 C5/C6 and C13/C14; PGA3 C5/C6, C13/C14 and C17/C18.','slide 46'),
+ 'How many alkenes does PGA3 have, and in which part of this structure is the one that PGA2 lacks?', 2,
+ [['Three; in the β-chain','Slide 46 note: PGA3 has three (C5/C6, C13/C14, C17/C18); PGA2 lacks C17/C18, which lies in the β-chain (C13 to C20), the chain that carries the OH.'],
+  ['Three; in the α-chain','The α-chain (C1 to C7, ending in the acid) holds the C5/C6 alkene that PGA2 already has; the extra PGA3 alkene, C17/C18, is in the β-chain (slide 46 note).'],
+  ['Two; in the β-chain','PGA3 has three alkenes, not two; two is PGA2 (slide 46 note).'],
+  ['Four; in the β-chain','Four is not given; slide 46 notes PGA3 with three (C5/C6, C13/C14, C17/C18).']],
+ 'Slide 46 notes: PGA1 C13/C14; PGA2 C5/C6 and C13/C14; PGA3 C5/C6, C13/C14 and C17/C18. The drawing is the general prostaglandin structure: α-chain C1 to C7 with the acid, β-chain C13 to C20 with the OH on C15.','slide 46'),
 mk('KB2-023','kb-apap','met','adverse',['hard','case'],'kb2-od-sequence',
  'A patient takes an overdose of APAP and develops liver injury. Which sequence explains the hepatocyte damage?', 1,
  [['NAPQI forms, GSH is depleted, NAPQI binds hepatic proteins','Slide 51: OD gives NAPQI; GSH depletion; NAPQI-protein adducts and ROS cause the toxicity.'],
@@ -401,6 +402,6 @@ QUESTIONS.filter(q => q.id === 'KB2-017').forEach(q => {
   q.lowYield = true; q.note = 'Not tested: in the 12/01 lecture he said he would not stress LOX and the leukotrienes. Kept for optional practice.';
 });
 // 2026-12-06 (Louis): structures shown, not described; panels from sik_panels/kb.json (Atlas SMILES).
-(() => { const IMG = {'KB2-001':'sk4b-osel2', 'KB2-006':'sk4b-prodrug2', 'KB2-011':'sk4b-ada-cls', 'KB2-013':'sk4b-q7-ama', 'KB2-014':'sk4b-q7-asa', 'KB2-015':'sk4b-apap', 'KB2-026':'sk4b-fever4', 'KB2-027':'sk4b-apap', 'KB2-030':'sk4b-sa-amide', 'KB2-032':'sk4b-mes-sa', 'KB2-033':'sk4b-mes-pick', 'KB2-036':'sk4b-difl', 'KB2-042':'sk4b-nap-met', 'KB2-043':'sk4b-ibu-ox', 'KB2-044':'sk4b-ibu', 'KB2-046':'sk4b-acid-type', 'KB2-048':'sk4b-not-aaa', 'KB2-052':'sk4b-joint'};
+(() => { const IMG = {'KB2-001':'sk4b-osel2', 'KB2-006':'sk4b-prodrug2', 'KB2-011':'sk4b-ada-cls', 'KB2-013':'sk4b-q7-ama', 'KB2-014':'sk4b-q7-asa', 'KB2-015':'sk4b-apap', 'KB2-026':'sk4b-fever4', 'KB2-027':'sk4b-apap', 'KB2-030':'sk4b-sa-amide', 'KB2-032':'sk4b-mes-sa', 'KB2-033':'sk4b-mes-pick', 'KB2-036':'sk4b-difl', 'KB2-042':'sk4b-nap-met', 'KB2-043':'sk4b-ibu-ox', 'KB2-044':'sk4b-ibu', 'KB2-046':'sk4b-acid-type', 'KB2-048':'sk4b-not-aaa', 'KB2-052':'sk4b-joint', 'KB2-021':'sk4c-pg', 'KB2-022':'sk4c-pg'};
   QUESTIONS.filter(q => IMG[q.id]).forEach(q => { q.img = IMG[q.id]; }); })();
 })();

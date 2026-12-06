@@ -135,7 +135,7 @@ QUESTIONS.push(
   {t:'The 6α-fluorine and the C1–C2 alkene', correct:false, why:'The C1–C2 alkene counts, but no fluorine is drawn at C6 of this molecule; its ring fluorine is at C9 (slide 24 drawing).'},
   {t:'The 11β-hydroxyl and the C3 ketone', correct:false, why:'The 11β-OH counts (slide 20), but the C3 ketone is not one of the four SAR features; the parent hydrocortisone has it too (slide 24).'}],
  teach:'The molecule drawn is clobetasol propionate (slide 24). Slide 20, the four SAR features ("I\'m limiting you to 4 things", T 1020–1021): a C1–C2 alkene, a 6α-halogen, a 9α-halogen and an 11β-hydroxyl each raise anti-inflammatory activity. Clobetasol propionate carries three of them; it has no 6-halogen.',
- cite:HQ_S3+' slides 20, 24; T 1019–1075'},
+ cite:HQ_S3+' slide 20; T 1019–1075'},
 
 {id:'S3H-011', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s3-gc', sub:'gr', concept:'h-gc-hbond-count',
  tags:['hard','numbers'], source:'both', dupOf:'S3-083',

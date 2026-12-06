@@ -25,7 +25,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 44591583,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -44,7 +44,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 135391074,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -63,7 +63,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 133080796,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -89,7 +89,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 25126798,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -110,7 +110,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 58557659,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -141,7 +141,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 10913,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -166,7 +166,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 2202,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -187,7 +187,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 4114,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -218,7 +218,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 10202,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -239,7 +239,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 444036,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -282,7 +282,7 @@
        },
        "pubchem_checked": true,
        "pubchem_cid": 5754,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "deeper": {
         "text": "Two isozymes of 11β-HSD run this interconversion in opposite directions. 11β-HSD1, mainly a reductase in intact cells, regenerates active cortisol from inert cortisone; it is widely expressed, including in liver and adipose tissue. 11β-HSD2 is a high-affinity dehydrogenase that inactivates cortisol to cortisone; in the distal nephron of the kidney it ensures that only aldosterone acts at the mineralocorticoid receptor. Loss or inhibition of 11β-HSD2 lets cortisol activate renal mineralocorticoid receptors, causing apparent mineralocorticoid excess and hypertension.",
         "sources": [
@@ -312,7 +312,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 222786,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "deeper": {
         "text": "Cortisone is the inert partner of cortisol. 11β-HSD2, a high-affinity dehydrogenase (for example in the distal nephron of the kidney), forms it from cortisol; 11β-HSD1, mainly a reductase in intact cells (for example in liver and adipose tissue), converts it back to active cortisol.",
         "sources": [
@@ -339,7 +339,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 164838,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "chembl_rejected": "CHEMBL1079111",
        "assigned": true,
        "deck": "DPAW"
@@ -360,7 +360,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5864,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -386,7 +386,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 21800,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -424,7 +424,7 @@
        },
        "pubchem_checked": true,
        "pubchem_cid": 32798,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -444,7 +444,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5311066,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       },
@@ -464,7 +464,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 444036,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       },
@@ -484,7 +484,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 6436,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       }
@@ -517,7 +517,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 439423,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -537,7 +537,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5280795,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -557,7 +557,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5283731,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -578,7 +578,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5280453,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -604,7 +604,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5288783,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -654,7 +654,7 @@
        },
        "pubchem_checked": true,
        "pubchem_cid": 6509979,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -675,7 +675,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 445643,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -709,7 +709,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 4112,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -730,7 +730,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 3405,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -750,7 +750,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 1129,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -775,7 +775,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5284373,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -795,7 +795,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 11561674,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -816,7 +816,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 9926791,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       }
@@ -848,7 +848,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 6509979,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -868,7 +868,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5284373,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -901,7 +901,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 757,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -921,7 +921,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 971,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -942,7 +942,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 338,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -968,7 +968,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 875,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -988,7 +988,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 6590,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1008,7 +1008,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 85106660,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1028,7 +1028,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 271816,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1054,7 +1054,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 7187,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1074,7 +1074,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 243,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1093,7 +1093,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5359438,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1124,7 +1124,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 445354,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1149,7 +1149,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 444795,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1169,7 +1169,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5282379,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1195,7 +1195,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5282375,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1215,7 +1215,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5284513,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1240,7 +1240,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 60164,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1260,7 +1260,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 11518241,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1282,7 +1282,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5381,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1302,7 +1302,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 147525,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1333,7 +1333,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5991,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1353,7 +1353,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 6540478,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1372,7 +1372,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 68873,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1391,7 +1391,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5833,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1417,7 +1417,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 3823,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1436,7 +1436,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 3397,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1468,7 +1468,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 2266,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1487,7 +1487,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 446598,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1524,7 +1524,7 @@
        },
        "pubchem_checked": true,
        "pubchem_cid": 12560,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1550,7 +1550,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 54675776,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1570,7 +1570,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 54671203,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1590,7 +1590,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 54675783,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1621,7 +1621,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 3007857,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1639,7 +1639,7 @@
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 162651. PubChem CID 162651 holds these ions but is titled \"Titanium oxide (Ti3O)\"; the titanium dioxide record is CID 26042 (O=[Ti]=O). No CID is shown on the tile.",
        "exam": "Exam 1",
        "pubchem_checked": true,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1664,7 +1664,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 51040,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1685,7 +1685,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 8633,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1710,7 +1710,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5355130,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1729,7 +1729,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 978,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1765,7 +1765,7 @@
        },
        "pubchem_checked": true,
        "pubchem_cid": 30541,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1790,7 +1790,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 8362,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1827,7 +1827,7 @@
        },
        "pubchem_checked": true,
        "pubchem_cid": 8364,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1847,7 +1847,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 33919,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1872,7 +1872,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 4632,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1893,7 +1893,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 22571,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -1914,7 +1914,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 135487856,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -1945,7 +1945,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 785,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       },
@@ -1964,7 +1964,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 4650,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       }
@@ -1990,7 +1990,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 612,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       },
@@ -2010,7 +2010,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 525,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       }
@@ -2035,7 +2035,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5288907,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": false,
        "deck": "DPAW"
       }
@@ -2067,7 +2067,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 612,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -2087,7 +2087,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 338,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -2112,7 +2112,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 54675776,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -2132,7 +2132,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5991,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -2157,7 +2157,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 5282375,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -2177,7 +2177,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 60164,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -2202,7 +2202,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 7187,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       },
@@ -2222,7 +2222,7 @@
        "exam": "Exam 1",
        "pubchem_checked": true,
        "pubchem_cid": 12560,
-       "verification_date": "2026-11-06",
+       "verification_date": "2026-12-06",
        "assigned": true,
        "deck": "DPAW"
       }
@@ -2255,7 +2255,7 @@
        "pubchem_cid": 11338,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 11338 = ChEMBL CHEMBL1905872 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1905872"
       },
       {
@@ -2276,7 +2276,7 @@
        "pubchem_cid": 31294,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 31294.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "urea",
@@ -2294,7 +2294,7 @@
        "pubchem_cid": 1176,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 1176 = ChEMBL CHEMBL985 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL985"
       },
       {
@@ -2313,7 +2313,7 @@
        "pubchem_cid": 784,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 784 = ChEMBL CHEMBL71595 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL71595"
       }
      ]
@@ -2338,7 +2338,7 @@
        "pubchem_cid": 2337,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2337 = ChEMBL CHEMBL278172 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL278172"
       },
       {
@@ -2358,7 +2358,7 @@
        "pubchem_cid": 11622443,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 11622443.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -2382,7 +2382,7 @@
        "pubchem_cid": 29089,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 29089 = ChEMBL CHEMBL4297088 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL4297088"
       },
       {
@@ -2402,7 +2402,7 @@
        "pubchem_cid": 31239,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 31239 = ChEMBL CHEMBL34833 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL34833"
       }
      ]
@@ -2434,7 +2434,7 @@
        "pubchem_cid": 68156,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 68156.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "sulfone",
@@ -2453,7 +2453,7 @@
        "pubchem_cid": 6213,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 6213.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "sulfonamide fragment",
@@ -2472,7 +2472,7 @@
        "pubchem_cid": 97632,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 97632.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "aryloxypropanolamine",
@@ -2491,7 +2491,7 @@
        "pubchem_cid": 2725073,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 2725073.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "carbamate",
@@ -2510,7 +2510,7 @@
        "pubchem_cid": 11722,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 11722.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "ester",
@@ -2529,7 +2529,7 @@
        "pubchem_cid": 6584,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 6584.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "prostane",
@@ -2548,7 +2548,7 @@
        "pubchem_cid": 21961125,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 21961125.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "androstane",
@@ -2566,7 +2566,7 @@
        "pubchem_cid": 123412,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 123412.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -2590,7 +2590,7 @@
        "pubchem_cid": 12958,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 12958.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "amide fragment",
@@ -2609,7 +2609,7 @@
        "pubchem_cid": 6582,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 6582.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -2640,7 +2640,7 @@
        "pubchem_cid": 2803,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2803 = ChEMBL CHEMBL134 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL134"
       },
       {
@@ -2660,7 +2660,7 @@
        "pubchem_cid": 2216,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2216 = ChEMBL CHEMBL647 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL647"
       },
       {
@@ -2680,7 +2680,7 @@
        "pubchem_cid": 2435,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2435 = ChEMBL CHEMBL844 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL844"
       },
       {
@@ -2700,7 +2700,7 @@
        "pubchem_cid": 137235,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 137235.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "tolazoline",
@@ -2719,7 +2719,7 @@
        "pubchem_cid": 5504,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5504 = ChEMBL CHEMBL770 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL770"
       }
      ]
@@ -2751,7 +2751,7 @@
        "pubchem_cid": 33624,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 33624 = ChEMBL CHEMBL499 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL499"
       },
       {
@@ -2771,7 +2771,7 @@
        "pubchem_cid": 2369,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2369 = ChEMBL CHEMBL423 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL423"
       },
       {
@@ -2791,7 +2791,7 @@
        "pubchem_cid": 39468,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 39468 = ChEMBL CHEMBL1201237 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1201237"
       },
       {
@@ -2811,7 +2811,7 @@
        "pubchem_cid": 2583,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2583 = ChEMBL CHEMBL839 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL839"
       }
      ]
@@ -2835,7 +2835,7 @@
        "pubchem_cid": 913,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 913.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "labetalol",
@@ -2853,7 +2853,7 @@
        "pubchem_cid": 3869,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3869 = ChEMBL CHEMBL429 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL429"
       }
      ]
@@ -2885,7 +2885,7 @@
        "pubchem_cid": 1986,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 1986 = ChEMBL CHEMBL20 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL20"
       },
       {
@@ -2905,7 +2905,7 @@
        "pubchem_cid": 4100,
        "verification": "exact-pubchem",
        "verification_note": "Atlas = PubChem CID 4100 (full InChIKey).",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "dorzolamide",
@@ -2924,7 +2924,7 @@
        "pubchem_cid": 5284549,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5284549 = ChEMBL CHEMBL218490 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL218490"
       },
       {
@@ -2945,7 +2945,7 @@
        "pubchem_cid": 68844,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 68844 = ChEMBL CHEMBL220491 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL220491"
       }
      ]
@@ -2970,7 +2970,7 @@
        "pubchem_cid": 3074858,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 3074858.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "n-desethyl brinzolamide",
@@ -2989,7 +2989,7 @@
        "pubchem_cid": 124670435,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 124670435.",
-       "verification_date": "2026-11-21"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -3020,7 +3020,7 @@
        "pubchem_cid": 187,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 187 = ChEMBL CHEMBL667 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL667"
       },
       {
@@ -3040,7 +3040,7 @@
        "pubchem_cid": 2551,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2551 = ChEMBL CHEMBL965 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL965"
       },
       {
@@ -3060,7 +3060,7 @@
        "pubchem_cid": 5910,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5910 = ChEMBL CHEMBL550 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL550"
       }
      ]
@@ -3084,7 +3084,7 @@
        "pubchem_cid": 176,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 176 = ChEMBL CHEMBL539 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL539"
       },
       {
@@ -3103,7 +3103,7 @@
        "pubchem_cid": 305,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 305 = ChEMBL CHEMBL920 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL920"
       },
       {
@@ -3123,7 +3123,7 @@
        "pubchem_cid": 10548,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 10548 = ChEMBL CHEMBL1201341 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1201341"
       }
      ]
@@ -3156,7 +3156,7 @@
        "pubchem_cid": 5280363,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5280363 = ChEMBL CHEMBL815 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL815"
       },
       {
@@ -3177,7 +3177,7 @@
        "pubchem_cid": 5311221,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5311221 = ChEMBL CHEMBL1051 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1051"
       },
       {
@@ -3198,7 +3198,7 @@
        "pubchem_cid": 6441636,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 6441636 = ChEMBL CHEMBL1050 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1050"
       },
       {
@@ -3219,7 +3219,7 @@
        "pubchem_cid": 5311027,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5311027 = ChEMBL CHEMBL1200963 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1200963"
       },
       {
@@ -3240,7 +3240,7 @@
        "pubchem_cid": 5282226,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5282226 = ChEMBL CHEMBL1200799 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1200799"
       },
       {
@@ -3261,7 +3261,7 @@
        "pubchem_cid": 9868491,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 9868491 = ChEMBL CHEMBL1963683 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL1963683"
       },
       {
@@ -3282,7 +3282,7 @@
        "pubchem_cid": 11156438,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 11156438 = ChEMBL CHEMBL2364612 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL2364612"
       }
      ]
@@ -3307,7 +3307,7 @@
        "pubchem_cid": 44230999,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 44230999 = ChEMBL CHEMBL4297666 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL4297666"
       },
       {
@@ -3327,7 +3327,7 @@
        "pubchem_cid": 44230575,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 44230575 = ChEMBL CHEMBL3707245 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL3707245"
       },
       {
@@ -3347,7 +3347,7 @@
        "pubchem_cid": 66599893,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 66599893 = ChEMBL CHEMBL4594250 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL4594250"
       },
       {
@@ -3367,7 +3367,7 @@
        "pubchem_cid": 134128281,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 134128281 = ChEMBL CHEMBL4753043 (full InChIKey).",
-       "verification_date": "2026-11-21",
+       "verification_date": "2026-12-06",
        "chembl_id": "CHEMBL4753043"
       }
      ]
@@ -3400,7 +3400,7 @@
        "pubchem_cid": 6274,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 6274 = ChEMBL CHEMBL17962 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "histamine",
@@ -3420,7 +3420,7 @@
        "pubchem_cid": 774,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 774 = ChEMBL CHEMBL90 (full InChIKey). The Atlas draws another tautomer than PubChem (as the slide does); InChI treats the two as one molecule, so the keys agree.",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3446,7 +3446,7 @@
        "pubchem_cid": 3100,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3100 = ChEMBL CHEMBL657 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3488,7 +3488,7 @@
        "pubchem_cid": 5587,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5587 = ChEMBL CHEMBL1241 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3514,7 +3514,7 @@
        "pubchem_cid": 6726,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 6726 = ChEMBL CHEMBL648 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3540,7 +3540,7 @@
        "pubchem_cid": 4761,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 4761 = ChEMBL CHEMBL1193 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3566,7 +3566,7 @@
        "pubchem_cid": 19861,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 19861 = ChEMBL CHEMBL946 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "promethazine",
@@ -3587,7 +3587,7 @@
        "pubchem_cid": 4927,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 4927 = ChEMBL CHEMBL643 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -3620,7 +3620,7 @@
        "pubchem_cid": 5405,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5405 = ChEMBL CHEMBL17157 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "fexofenadine",
@@ -3641,7 +3641,7 @@
        "pubchem_cid": 3348,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3348 = ChEMBL CHEMBL914 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3667,7 +3667,7 @@
        "pubchem_cid": 3957,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3957 = ChEMBL CHEMBL998 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "desloratadine",
@@ -3688,7 +3688,7 @@
        "pubchem_cid": 124087,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 124087 = ChEMBL CHEMBL1172 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "3-hydroxydesloratadine",
@@ -3708,7 +3708,7 @@
        "pubchem_cid": 10359050,
        "verification": "exact-pubchem",
        "verification_note": "Atlas = PubChem CID 10359050 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3733,7 +3733,7 @@
        "pubchem_cid": 3658,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3658 = ChEMBL CHEMBL896 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "cetirizine",
@@ -3754,7 +3754,7 @@
        "pubchem_cid": 2678,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2678 = ChEMBL CHEMBL1000 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "levocetirizine",
@@ -3774,7 +3774,7 @@
        "pubchem_cid": 1549000,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 1549000 = ChEMBL CHEMBL1201191 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3799,7 +3799,7 @@
        "pubchem_cid": 5284514,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5284514 = ChEMBL CHEMBL1224 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "levocabastine",
@@ -3819,7 +3819,7 @@
        "verification": "exact-pubchem",
        "verification_note": "Atlas = PubChem CID 54385 (full InChIKey). ChEMBL CHEMBL1201312 is another stereoisomer (atom index 1 of the Atlas SMILES: S here, R in ChEMBL; atom index 6 of the Atlas SMILES: R here, S in ChEMBL), not this molecule; ChEMBL records with this InChIKey: none. No ChEMBL id is given.",
        "chembl_rejected": "CHEMBL1201312",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "emedastine",
@@ -3839,7 +3839,7 @@
        "pubchem_cid": 3219,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3219 = ChEMBL CHEMBL594 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -3872,7 +3872,7 @@
        "pubchem_cid": 27503,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 27503 = ChEMBL CHEMBL74 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "nedocromil sodium",
@@ -3909,7 +3909,7 @@
        "pubchem_cid": 50295,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 50295 = ChEMBL CHEMBL915 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -3935,7 +3935,7 @@
        "pubchem_cid": 2267,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2267 = ChEMBL CHEMBL639 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "ketotifen",
@@ -3956,7 +3956,7 @@
        "pubchem_cid": 3827,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3827 = ChEMBL CHEMBL534 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "epinastine",
@@ -3977,7 +3977,7 @@
        "pubchem_cid": 3241,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3241 = ChEMBL CHEMBL1106 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "olopatadine",
@@ -3998,7 +3998,7 @@
        "pubchem_cid": 5281071,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5281071 = ChEMBL CHEMBL1189432 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "bepotastine",
@@ -4019,7 +4019,7 @@
        "pubchem_cid": 164522,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 164522 = ChEMBL CHEMBL1201758 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "alcaftadine",
@@ -4040,7 +4040,7 @@
        "pubchem_cid": 19371515,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 19371515 = ChEMBL CHEMBL1201747 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -4072,7 +4072,7 @@
        "pubchem_cid": 5288826,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5288826 = ChEMBL CHEMBL70 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "codeine",
@@ -4093,7 +4093,7 @@
        "pubchem_cid": 5284371,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5284371 = ChEMBL CHEMBL485 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "hydrocodone",
@@ -4113,7 +4113,7 @@
        "pubchem_cid": 5284569,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5284569 = ChEMBL CHEMBL1457 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "dextromethorphan",
@@ -4133,7 +4133,7 @@
        "pubchem_cid": 5360696,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5360696 = ChEMBL CHEMBL52440 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4159,7 +4159,7 @@
        "pubchem_cid": 7699,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 7699 = ChEMBL CHEMBL1374379 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "chlophedianol",
@@ -4180,7 +4180,7 @@
        "pubchem_cid": 2795,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2795 = ChEMBL CHEMBL1201313 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4206,7 +4206,7 @@
        "pubchem_cid": 2337,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2337 = ChEMBL CHEMBL278172 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "n-hydroxybenzocaine",
@@ -4225,7 +4225,7 @@
        "pubchem_cid": 11622443,
        "verification": "exact-pubchem",
        "verification_note": "Atlas = PubChem CID 11622443 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "lidocaine",
@@ -4246,7 +4246,7 @@
        "pubchem_cid": 3676,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3676 = ChEMBL CHEMBL79 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "dyclonine",
@@ -4267,7 +4267,7 @@
        "pubchem_cid": 3180,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3180 = ChEMBL CHEMBL1201217 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "phenol",
@@ -4288,7 +4288,7 @@
        "pubchem_cid": 996,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 996 = ChEMBL CHEMBL14060 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -4320,7 +4320,7 @@
        "pubchem_cid": 36604,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 36604 = ChEMBL CHEMBL1927030 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "propylhexedrine",
@@ -4340,7 +4340,7 @@
        "pubchem_cid": 7558,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 7558 = ChEMBL CHEMBL2105275 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4365,7 +4365,7 @@
        "pubchem_cid": 6041,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 6041 = ChEMBL CHEMBL1215 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "pseudoephedrine",
@@ -4386,7 +4386,7 @@
        "pubchem_cid": 7028,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 7028 = ChEMBL CHEMBL1590 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4412,7 +4412,7 @@
        "pubchem_cid": 4786,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 4786 = ChEMBL CHEMBL61006 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -4445,7 +4445,7 @@
        "pubchem_cid": 2130,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2130 = ChEMBL CHEMBL660 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "rimantadine",
@@ -4466,7 +4466,7 @@
        "pubchem_cid": 5071,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5071 = ChEMBL CHEMBL959 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4492,7 +4492,7 @@
        "pubchem_cid": 102438585,
        "verification": "teaching-structure",
        "verification_note": "Teaching structure (not forced onto a drug record). PubChem holds this exact structure as CID 102438585.",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "oseltamivir",
@@ -4513,7 +4513,7 @@
        "pubchem_cid": 65028,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 65028 = ChEMBL CHEMBL1229 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "oseltamivir carboxylate",
@@ -4533,7 +4533,7 @@
        "pubchem_cid": 449381,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 449381 = ChEMBL CHEMBL674 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "zanamivir",
@@ -4554,7 +4554,7 @@
        "pubchem_cid": 60855,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 60855 = ChEMBL CHEMBL222813 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "peramivir",
@@ -4575,7 +4575,7 @@
        "pubchem_cid": 154234,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 154234 = ChEMBL CHEMBL139367 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4601,7 +4601,7 @@
        "pubchem_cid": 124081896,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 124081896 = ChEMBL CHEMBL4297503 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "baloxavir acid",
@@ -4621,7 +4621,7 @@
        "pubchem_cid": 124081876,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 124081876 = ChEMBL CHEMBL4297215 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -4654,7 +4654,7 @@
        "pubchem_cid": 444899,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 444899 = ChEMBL CHEMBL15594 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4676,7 +4676,12 @@
        "exam": "Exam 4",
        "deck": "ACCF",
        "assigned": true,
-       "smiles_source": "PubChem CID 59924396 (7-[(1S,2S)-2-[(E,3S)-3-hydroxyoct-1-enyl]cyclopentyl]heptanoic acid), read against the slide 46 drawing: same ring, chains, alkene and OH; stereo as in PGE2 (CID 5280360) with the ring groups removed."
+       "smiles_source": "PubChem CID 59924396 (7-[(1S,2S)-2-[(E,3S)-3-hydroxyoct-1-enyl]cyclopentyl]heptanoic acid), read against the slide 46 drawing: same ring, chains, alkene and OH; stereo as in PGE2 (CID 5280360) with the ring groups removed.",
+       "pubchem_checked": true,
+       "pubchem_cid": 59924396,
+       "verification": "exact-pubchem",
+       "verification_note": "Atlas = PubChem CID 59924396 (full InChIKey).",
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4702,7 +4707,7 @@
        "pubchem_cid": 1983,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 1983 = ChEMBL CHEMBL112 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "napqi",
@@ -4722,7 +4727,7 @@
        "pubchem_cid": 39763,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 39763 = ChEMBL CHEMBL33232 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "acetylcysteine",
@@ -4742,7 +4747,7 @@
        "pubchem_cid": 12035,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 12035 = ChEMBL CHEMBL600 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -4775,7 +4780,7 @@
        "pubchem_cid": 338,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 338 = ChEMBL CHEMBL424 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "aspirin",
@@ -4795,7 +4800,7 @@
        "pubchem_cid": 2244,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 2244 = ChEMBL CHEMBL25 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "sodium salicylate",
@@ -4815,7 +4820,7 @@
        "pubchem_cid": 5900,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5900 = ChEMBL CHEMBL447868 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "magnesium salicylate",
@@ -4835,7 +4840,7 @@
        "pubchem_cid": 64738,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 64738 = ChEMBL CHEMBL2106755 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "choline salicylate",
@@ -4855,7 +4860,7 @@
        "pubchem_cid": 16213,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 16213 = ChEMBL CHEMBL2104095 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "sodium thiosalicylate",
@@ -4874,7 +4879,7 @@
        "pubchem_cid": 8636,
        "verification": "exact-pubchem",
        "verification_note": "Atlas = PubChem CID 8636 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "salicylamide",
@@ -4895,7 +4900,7 @@
        "pubchem_cid": 5147,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5147 = ChEMBL CHEMBL27577 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "diflunisal",
@@ -4915,7 +4920,7 @@
        "pubchem_cid": 3059,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3059 = ChEMBL CHEMBL898 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "salsalate",
@@ -4935,7 +4940,7 @@
        "pubchem_cid": 5161,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 5161 = ChEMBL CHEMBL154111 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -4960,7 +4965,7 @@
        "pubchem_cid": 5339,
        "verification": "stereo-unspecified",
        "verification_note": "Same molecule; ChEMBL CHEMBL421 differs from the Atlas and PubChem CID 5339 in the stereo layer only.",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "olsalazine",
@@ -4980,7 +4985,7 @@
        "pubchem_cid": 22419,
        "verification": "stereo-unspecified",
        "verification_note": "Same molecule; ChEMBL CHEMBL425 differs from the Atlas and PubChem CID 22419 in the stereo layer only.",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "mesalamine",
@@ -5000,7 +5005,7 @@
        "pubchem_cid": 4075,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 4075 = ChEMBL CHEMBL704 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -5026,7 +5031,7 @@
        "pubchem_cid": 10253,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 10253 = ChEMBL CHEMBL586 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
@@ -5074,7 +5079,7 @@
        "pubchem_cid": 3715,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3715 = ChEMBL CHEMBL6 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "diclofenac",
@@ -5095,7 +5100,7 @@
        "pubchem_cid": 3033,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3033 = ChEMBL CHEMBL139 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "etodolac",
@@ -5115,7 +5120,7 @@
        "pubchem_cid": 3308,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3308 = ChEMBL CHEMBL622 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "sulindac",
@@ -5136,7 +5141,7 @@
        "pubchem_cid": 5352,
        "verification": "stereo-unspecified",
        "verification_note": "Same molecule; ChEMBL CHEMBL15770 differs from the Atlas and PubChem CID 5352 in the stereo layer only.",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     },
@@ -5162,7 +5167,7 @@
        "pubchem_cid": 3672,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3672 = ChEMBL CHEMBL521 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "carboxyibuprofen",
@@ -5182,7 +5187,7 @@
        "pubchem_cid": 10444113,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 10444113 = ChEMBL CHEMBL3544650 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "2-hydroxyibuprofen",
@@ -5202,7 +5207,7 @@
        "pubchem_cid": 10443535,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 10443535 = ChEMBL CHEMBL3544495 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "fenoprofen",
@@ -5238,7 +5243,7 @@
        "pubchem_cid": 3342,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3342 = ChEMBL CHEMBL1297 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "ketoprofen",
@@ -5274,7 +5279,7 @@
        "pubchem_cid": 3825,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 3825 = ChEMBL CHEMBL571 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "naproxen",
@@ -5295,7 +5300,7 @@
        "pubchem_cid": 156391,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 156391 = ChEMBL CHEMBL154 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "o-desmethylnaproxen",
@@ -5315,7 +5320,7 @@
        "pubchem_cid": 13393711,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 13393711 = ChEMBL CHEMBL1864916 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       },
       {
        "key": "oxaprozin",
@@ -5335,7 +5340,7 @@
        "pubchem_cid": 4614,
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 4614 = ChEMBL CHEMBL1071 (full InChIKey).",
-       "verification_date": "2026-12-02"
+       "verification_date": "2026-12-06"
       }
      ]
     }
