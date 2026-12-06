@@ -925,6 +925,8 @@ const SLIDE_UI = (() => {
     note.textContent = msg.join(' '); note.hidden = !msg.length;
     // the explanation of the slide on screen (slide_explain_ui.js), under the picture and its buttons
     try { if (typeof SLIDE_EX !== 'undefined') SLIDE_EX.fill(q('.slv-ex'), V.deck, V.page); } catch (e) { console.error('slide_ui: explanation', e); }
+    // the sections of Dr. Lam's handout with this slide's words (handout_ui.js): "Handout p. N" buttons
+    try { if (typeof HANDOUT_UI !== 'undefined') HANDOUT_UI.viewer(d, V.deck, cited); } catch (e) { console.error('slide_ui: handout', e); }
     const img = q('.slv-img');
     d.style.setProperty('--slv-ar', String(k.ar || 1.3333));     // the box takes the slide's shape before the picture has data
     img.alt = k.label + ', ' + low + ' ' + cited + (title ? ': ' + title : '');

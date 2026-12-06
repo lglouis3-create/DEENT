@@ -222,6 +222,7 @@ const HUB_UI = (() => {
     try { if (typeof armFigs === 'function') armFigs(root); } catch (e) {}
     try { if (window.CLEAN && window.CLEAN.run) window.CLEAN.run(root); } catch (e) {}
     try { if (typeof SLIDE_UI !== 'undefined' && SLIDE_UI && SLIDE_UI.relink) SLIDE_UI.relink(); } catch (e) {}
+    try { if (typeof HANDOUT_UI !== 'undefined') HANDOUT_UI.fill(root); } catch (e) { console.error('hub_ui: handout', e); }
     try { slideStrip(root); } catch (e) { console.error('hub_ui: slides strip', e); }
     try { if (typeof WALK_UI !== 'undefined' && WALK_UI) ((HUB_DATA[CUR] || {}).walk || []).forEach(w => { for (let i = 0; i < 3 && document.querySelector(`.wkpanel[data-wkp="${w}"]`); i++) WALK_UI.close(w); }); } catch (e) {}
   }

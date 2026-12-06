@@ -172,7 +172,7 @@ const READ_LINKS = (() => {
     rOg:     ['ref',   'ref-oo-glaucoma', 'Reference: glaucoma drug chemistry (Dr. Sikazwe)'],
     rOd:     ['ref',   'ref-oo-dry-allergy', 'Reference: dry eye and allergy drug chemistry (Dr. Sikazwe)'],
     rOs:     ['ref',   'ref-oo-steroid', 'Reference: glucocorticoid structure (Dr. Sikazwe)'],
-    gL1:     ['guide', 'gobj-lg-1', 'Guide: Collect, drug-induced glaucoma and how Dr. Lam writes the exam'],
+    gL1:     ['guide', 'gobj-lg-1', 'Guide: Collect and drug-induced glaucoma'],
     gL2:     ['guide', 'gobj-lg-2', 'Guide: Assess, the goal of therapy and the four checks (Dr. Lam)'],
     gL3:     ['guide', 'gobj-lg-3', 'Guide: Plan, the six classes, the sequence and solving problems (Dr. Lam)'],
     gL4:     ['guide', 'gobj-lg-4', 'Guide: Implement, administration and counseling (Dr. Lam)'],
