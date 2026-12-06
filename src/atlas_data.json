@@ -4630,7 +4630,7 @@
   {
    "id": "k-apap",
    "title": "Arachidonic acid and acetaminophen (Exam 4)",
-   "intro": "The COX substrate of slide 46 and the para-aminophenol APAP with its toxic metabolite and antidote (slides 50-51).",
+   "intro": "The COX substrate and the general prostaglandin structure of slide 46, and the para-aminophenol APAP with its toxic metabolite and antidote (slides 50-51).",
    "sections": [
     {
      "label": "Arachidonic acid (slide 46)",
@@ -4655,6 +4655,28 @@
        "verification": "exact",
        "verification_note": "Atlas = PubChem CID 444899 = ChEMBL CHEMBL15594 (full InChIKey).",
        "verification_date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "label": "General prostaglandin structure (slide 46)",
+     "items": [
+      {
+       "key": "general prostaglandin structure",
+       "name": "General prostaglandin structure (C20, cyclopentane head)",
+       "smiles": "CCCCC[C@@H](/C=C/[C@H]1CCC[C@@H]1CCCCCCC(=O)O)O",
+       "slide": 46,
+       "tell": "Twenty carbons: the shaded cyclopentane head (C8 to C12), an alpha-chain ending in the C1 carboxylic acid and a beta-chain (C13 to C20) with an alkene at C13/C14 and the OH at C15 (slide 46).",
+       "eg": "The letter of a PG name gives the head ring type (A to I, TXA) and the subscript the number of double bonds: PGA1 one (C13/C14), PGA2 two (C5/C6, C13/C14), PGA3 three (adds C17/C18) (slide 46).",
+       "mark": "C1CCCC1",
+       "note": "Slide 46 draws this structure with numbered carbons, the alpha-chain on a hashed bond and the C15 OH on a hashed bond, and no groups on the ring; the head ring types are drawn beside it as fragments with R1 and R2.",
+       "priority": "core",
+       "priority_reason": "Drawn on slide 46 of his Exam 4 deck (allergy, cough, cold, flu, fever, pain), on his Exam 4 reading list; his objectives ask to classify these drugs chemically and name their functional groups and SAR (slide 3).",
+       "priority_source": "p.46; p.3",
+       "exam": "Exam 4",
+       "deck": "ACCF",
+       "assigned": true,
+       "smiles_source": "PubChem CID 59924396 (7-[(1S,2S)-2-[(E,3S)-3-hydroxyoct-1-enyl]cyclopentyl]heptanoic acid), read against the slide 46 drawing: same ring, chains, alkene and OH; stereo as in PGE2 (CID 5280360) with the ring groups removed."
       }
      ]
     },
