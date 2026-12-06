@@ -11,13 +11,14 @@
 QUESTIONS.push(
 {id:"OB-001", skill:"tell", prof:'Sikazwe', tier:'new', topic:"oo-bb", sub:"class", concept:"oo-b-count-three-carbons", dupOf:"OP-001",
  tags:["hard", "tell"], source:"both",
- stem:"Four candidate beta antagonists are described by the atoms that link the aromatic ring to the amine nitrogen. Which one is an aryloxypropanolamine?",
+ img:"sk3b-bb4",
+ stem:"Only structure ___ has the aryloxypropanolamine core found in the beta antagonists used for glaucoma.",
  options:[
-  {t:"Ring, O, two carbons (the second bearing OH), then the amine N", correct:false, why:"The oxygen is present, but two carbons make an ethanol, not a propanol: with two carbons the name no longer fits (11/19)."},
-  {t:"Ring, O, three carbons (the middle one bearing OH), then N", correct:true, why:"Oxygen next to the ring gives the oxy; three carbons with the alcohol give the propanol; the amine completes the class."},
-  {t:"Ring, three carbons (the first bearing OH), then N", correct:false, why:"Three carbons are present, but no oxygen sits next to the ring, so it is not an oxy compound."},
-  {t:"Ring, two carbons (the first bearing OH), then N", correct:false, why:"No oxygen and two carbons: this is the arylethanolamine pattern of molecule X (slide 34)."}],
- teach:"Aryl ring, then an oxygen (oxy), then a three-carbon chain carrying the alcohol (propanol), then the amine. Count the three carbons: with two carbons it is no longer propanol (slides 33, 34).",
+  {t:"W", correct:false, why:"W has no oxygen between the ring and the chain: ring, CH(OH), CH2, then N, the arylethanolamine pattern (molecule X, slide 34)."},
+  {t:"X", correct:true, why:"X is carteolol (slide 33): ring, O (oxy), three carbons with the OH on the middle one (propanol), then the amine."},
+  {t:"Y", correct:false, why:"Y is the arylethanolamine core of slide 34: no oxygen next to the ring and only two carbons to the N."},
+  {t:"Z", correct:false, why:"Z is an aryl imidazoline with a CH2 linker (slide 32), with no propanolamine chain."}],
+ teach:"Aryl ring, then an oxygen (oxy), then a three-carbon chain carrying the alcohol (propanol), then the amine. Count the three carbons: with two carbons it is no longer propanol, and without the oxygen it is an arylethanolamine, the weaker core (slides 33, 34).",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slides 33, 34; T@3813 11/19"},
 
 {id:"OB-002", skill:"mech", prof:'Sikazwe', tier:'new', topic:"oo-bb", sub:"class", concept:"oo-b-ciliary-first-line",
@@ -77,12 +78,13 @@ QUESTIONS.push(
 
 {id:"OB-007", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-cai", sub:"sulf", concept:"oo-b-second-gen-pair",
  tags:["hard", "tell"], source:"both",
- stem:"Which two carbonic anhydrase inhibitors are the lipophilic, topically instilled second-generation agents?",
+ img:"sk3b-cai4",
+ stem:"Which two of the carbonic anhydrase inhibitors drawn below are the lipophilic, topically instilled second-generation agents?",
  options:[
-  {t:"Acetazolamide and methazolamide", correct:false, why:"ClogP -0.3 and 0.13: the polar first-generation pair, given by mouth."},
-  {t:"Acetazolamide and dorzolamide", correct:false, why:"Acetazolamide is polar and belongs to the first generation."},
-  {t:"Methazolamide and brinzolamide", correct:false, why:"Methazolamide (ClogP 0.13) is polar and belongs to the first generation."},
-  {t:"Brinzolamide and dorzolamide", correct:true, why:"Slide 36 prints ClogP 7 and 2 for these two, the lipophilic pair instilled as drops."}],
+  {t:"B and D", correct:false, why:"B (acetazolamide, ClogP -0.3) and D (methazolamide, ClogP 0.13) are the polar first-generation pair, given by mouth (slide 36)."},
+  {t:"B and C", correct:false, why:"B is acetazolamide, polar and first generation (slide 36)."},
+  {t:"A and D", correct:false, why:"D is methazolamide (ClogP 0.13), polar and first generation (slide 36)."},
+  {t:"A and C", correct:true, why:"A is brinzolamide and C is dorzolamide: slide 36 prints ClogP 7 and 2 for these two, the lipophilic pair instilled as drops."}],
  teach:"Second generation (lipophilic, topical, small doses, fewer systemic side effects): brinzolamide and dorzolamide. First generation (polar, oral, high doses): acetazolamide and methazolamide.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 36; T@10535 11/19"},
 
@@ -209,12 +211,13 @@ QUESTIONS.push(
 
 {id:"OB-019", skill:"tell", prof:'Sikazwe', tier:'new', topic:"oo-pg", sub:"ep2", concept:"oo-b-ep2-vs-fp",
  tags:["hard", "two-facts"], source:"both",
- stem:"Omidenepag isopropyl is chemically classified as a ......",
+ img:"sk3b-omdi",
+ stem:"The glaucoma prodrug drawn below is chemically classified as a ......",
  options:[
-  {t:"Pyridine sulfonamide", correct:true, why:"With the chemical classification changing, it is no longer a prostaglandin; it is a pyridine sulfonamide (slide 47; T@26887)."},
-  {t:"Prostaglandin", correct:false, why:"The prostaglandin analogs are the PGF2 alpha derivatives; omidenepag is no longer a prostaglandin structure."},
-  {t:"Isoquinoline", correct:false, why:"Isoquinoline is the class of netarsudil (slide 48)."},
-  {t:"Imidazoline", correct:false, why:"The imidazolines are the alpha 2 agonists (slide 31)."}],
+  {t:"Pyridine sulfonamide", correct:true, why:"This is omidenepag isopropyl; with the chemical classification changing, it is no longer a prostaglandin; it is a pyridine sulfonamide (slide 47; T@26887)."},
+  {t:"Prostaglandin", correct:false, why:"The prostaglandin analogs are PGF2 alpha derivatives with a cyclopentane core; the drawing has none."},
+  {t:"Isoquinoline", correct:false, why:"Isoquinoline is the class of netarsudil (slide 48); the drawing has pyridine rings."},
+  {t:"Imidazoline", correct:false, why:"The imidazolines are the alpha 2 agonists (slide 31); the drawing has no imidazoline ring."}],
  teach:"Omidenepag isopropyl (approved in 2022) is a selective PGE2 (EP2) receptor agonist, a pyridine sulfonamide rather than a prostaglandin structure, and an ester prodrug activated by esterases to a carboxylic acid (slide 47).",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slides 44, 47; T@26887 11/19"},
 
@@ -319,7 +322,8 @@ QUESTIONS.push(
 
 {id:"OB-029", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-ac", sub:"self", concept:"oo-b-selfassess-imidazoline-class", dupOf:"OA-051",
  tags:["hard", "two-facts"], source:"both",
- stem:"An imidazoline ring is present in which class of eye drugs?",
+ img:"sk3b-brim-c",
+ stem:"The circled ring of the drug drawn below is present in which class of eye drugs?",
  options:[
   {t:"Alpha 2 agonists", correct:true, why:"The imidazoline is present in the alpha 2 agonists (clonidine, apraclonidine, brimonidine) (slides 31, 66; 11/19)."},
   {t:"Beta antagonists", correct:false, why:"The beta antagonists are aryloxypropanolamines (slide 33)."},
@@ -330,7 +334,8 @@ QUESTIONS.push(
 
 {id:"OB-030", skill:"tell", prof:'Sikazwe', tier:'new', topic:"oo-ac", sub:"self", concept:"oo-b-selfassess-pg-core", dupOf:"OA-052",
  tags:["hard", "two-facts"], source:"both",
- stem:"A cyclopentane ring carries two adjacent chains. Which class has this core, and which receptor do its members activate?",
+ img:"sk3b-prostane",
+ stem:"Which class has the drawn core, and which receptor do its members activate?",
  options:[
   {t:"Prostaglandin; the muscarinic receptor", correct:false, why:"The prostaglandin analogs activate the FP receptor; the muscarinic receptor is the target of acetylcholine and its mimics."},
   {t:"Prostaglandin; the FP receptor", correct:true, why:"The prostaglandin core is a cyclopentane with two chains, and the analogs activate the PGF (FP) receptor (slides 44, 67; 11/19)."},

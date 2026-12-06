@@ -326,11 +326,11 @@ QUESTIONS.push(
  teach:"Slide 34: most aryloxypropanolamines have mixed beta 1 and beta 2 activity; the S-OH isomers are preferred; most para-substituted members (betaxolol) are beta 1 antagonists.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 34; T@6555 11/19"},
 
-{id:"FK-030", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fk-fg-ester-words",
- tags:["foundation", "recall", "chem"], source:"both",
- stem:"A group has a carbonyl carbon bonded to one carbon and to an oxygen carrying an alkyl group. What is it?",
+{id:"FK-030", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fk-fg-ester-words", img:"sk1-ester",
+ tags:["foundation", "recall", "chem", "structure"], source:"both",
+ stem:"Which functional group is circled in the molecule below?",
  options:[
-  {t:"Ester", correct:true, why:"Slide 27 (fifth structure); T@37948: he names it as the ester."},
+  {t:"Ester", correct:true, why:"The circled carbonyl carbon is bonded to a carbon and to an oxygen carrying an isopropyl group: an ester (slide 27; T@37948 11/18). The molecule is latanoprost, an isopropyl ester prodrug of latanoprost acid."},
   {t:"Carbamate", correct:false, why:"A carbamate has a nitrogen on the carbonyl carbon as well (slide 27)."},
   {t:"Sulfone", correct:false, why:"A sulfone has a sulfur atom with two oxygens (slide 27)."},
   {t:"Steroid", correct:false, why:"A steroid is a fused four-ring skeleton, not a single group (slide 27)."}],
@@ -370,9 +370,9 @@ QUESTIONS.push(
  teach:"Slide 48: tretinoin, isotretinoin, acitretin, adapalene, tazarotene and trifarotene are derivatives of vitamin A1 (retinol) and agonists of the RAR and RXR receptors.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 48"},
 
-{id:"FK-048", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-ret", sub:"g1", concept:"fk1-tretinoin-gen",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Tretinoin is which type of retinoid?",
+{id:"FK-048", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-ret", sub:"g1", concept:"fk1-tretinoin-gen", img:"sk1-ret-a",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"Which type of retinoid is drawn below?",
  options:[
   {t:"Mono-aromatic", correct:false, why:"The mono-aromatic retinoids are the second generation, such as acitretin (slide 50)."},
   {t:"Poly-aromatic", correct:false, why:"The poly-aromatic retinoids are the third generation, such as adapalene (slide 51)."},
@@ -381,9 +381,9 @@ QUESTIONS.push(
  teach:"Slides 49–51: first generation is non-aromatic (tretinoin, isotretinoin), second is mono-aromatic (acitretin, etretinate), third is poly-aromatic (adapalene, trifarotene, tazarotene).",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slides 49–51"},
 
-{id:"FK-049", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-ret", sub:"g2", concept:"fk1-acitretin-gen",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Acitretin is which type of retinoid?",
+{id:"FK-049", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-ret", sub:"g2", concept:"fk1-acitretin-gen", img:"sk1-ret-b",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"Which type of retinoid is drawn below?",
  options:[
   {t:"Non-aromatic", correct:false, why:"The non-aromatic retinoids are the first generation, tretinoin and isotretinoin (slide 49)."},
   {t:"Mono-aromatic", correct:true, why:"Slide 50: the second-generation retinoids are the mono-aromatics, which include acitretin."},
@@ -392,9 +392,9 @@ QUESTIONS.push(
  teach:"Slide 50: acitretin is a second-generation (mono-aromatic) retinoid; slides 49 and 51 give the first (non-aromatic) and third (poly-aromatic) generations.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slides 49–51"},
 
-{id:"FK-050", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-ret", sub:"g3", concept:"fk1-adapalene-gen",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Adapalene is which type of retinoid?",
+{id:"FK-050", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-ret", sub:"g3", concept:"fk1-adapalene-gen", img:"sk1-ret-c",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"Which type of retinoid is drawn below?",
  options:[
   {t:"Poly-aromatic", correct:true, why:"Slide 51: the third-generation retinoids are the poly-aromatics: adapalene, trifarotene and tazarotene."},
   {t:"Non-aromatic", correct:false, why:"The non-aromatic retinoids are the first generation (slide 49)."},
@@ -414,9 +414,9 @@ QUESTIONS.push(
  teach:"Slide 61: the inorganic sunblocks ZnO and TiO2 are metal oxides that reflect or scatter light, are broad spectrum (UVA/B) and are inert.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 61"},
 
-{id:"FK-052", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-avobenzone-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Avobenzone belongs to which organic sunscreen class?",
+{id:"FK-052", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-avobenzone-class", img:"sk1-sun-a",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"Anthranilate", correct:false, why:"The anthranilates are the other UVA class on slide 62, with a different structure from avobenzone."},
   {t:"Benzophenone", correct:false, why:"The benzophenones are UVB/UVA absorbers such as oxybenzone (slide 65)."},
@@ -425,9 +425,9 @@ QUESTIONS.push(
  teach:"Slide 62: UVA sunscreens are the dibenzoylmethanes (avobenzone, which absorbs the full UVA spectrum and is rapidly degraded by UVA) and the anthranilates.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 62"},
 
-{id:"FK-053", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-octinoxate-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Octinoxate belongs to which organic sunscreen class?",
+{id:"FK-053", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-octinoxate-class", img:"sk1-sun-b",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"Dibenzoylmethane", correct:false, why:"The dibenzoylmethane is avobenzone, a UVA absorber (slide 62)."},
   {t:"Cinnamate", correct:true, why:"Slide 63: octinoxate and cinoxate are the UVB cinnamates."},
@@ -436,9 +436,9 @@ QUESTIONS.push(
  teach:"Slide 63: UVB sunscreens include the cinnamates (octinoxate, cinoxate) and the PABAs (PABA, padimate O).",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 63"},
 
-{id:"FK-054", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-padimate-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Padimate O belongs to which organic sunscreen class?",
+{id:"FK-054", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-padimate-class", img:"sk1-sun-c",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"PABA derivatives", correct:true, why:"Slide 63: the PABAs are PABA and padimate O."},
   {t:"Cinnamates", correct:false, why:"The cinnamates are octinoxate and cinoxate (slide 63)."},
@@ -447,9 +447,9 @@ QUESTIONS.push(
  teach:"Slide 63: the UVB PABAs are PABA, which is rarely used, and padimate O; some people are allergic to PABA.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 63"},
 
-{id:"FK-055", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-homosalate-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Homosalate belongs to which organic sunscreen class?",
+{id:"FK-055", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-homosalate-class", img:"sk1-sun-d",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"Cinnamate", correct:false, why:"The cinnamates are octinoxate and cinoxate (slide 63)."},
   {t:"Benzimidazole", correct:false, why:"The benzimidazole is ensulizole (slide 64)."},
@@ -458,9 +458,9 @@ QUESTIONS.push(
  teach:"Slide 64: the salicylates (homosalate, octisalate) absorb UVB through a salicylate group; the benzimidazole is ensulizole.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 64"},
 
-{id:"FK-056", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-ensulizole-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Ensulizole belongs to which organic sunscreen class?",
+{id:"FK-056", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-ensulizole-class", img:"sk1-sun-e",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"Salicylate", correct:false, why:"The salicylates are homosalate and octisalate (slide 64)."},
   {t:"Cinnamate", correct:false, why:"The cinnamates are octinoxate and cinoxate (slide 63)."},
@@ -469,9 +469,9 @@ QUESTIONS.push(
  teach:"Slide 64: ensulizole, the benzimidazole UVB sunscreen, is water soluble.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 64"},
 
-{id:"FK-057", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-oxybenzone-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Oxybenzone belongs to which organic sunscreen class?",
+{id:"FK-057", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-oxybenzone-class", img:"sk1-sun-f",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"Dibenzoylmethane", correct:false, why:"The dibenzoylmethane is avobenzone (slide 62)."},
   {t:"Benzophenone", correct:true, why:"Slide 65: oxybenzone (benzophenone-3), sulisobenzone and dioxybenzone are the benzophenones."},
@@ -480,9 +480,9 @@ QUESTIONS.push(
  teach:"Slide 65: the benzophenones (oxybenzone = benzophenone-3, sulisobenzone = -4, dioxybenzone = -8) absorb the full UVB and considerable UVA.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 65"},
 
-{id:"FK-058", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-octocrylene-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Octocrylene belongs to which organic sunscreen class?",
+{id:"FK-058", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-octocrylene-class", img:"sk1-sun-g",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"Cinnamate", correct:true, why:"Slide 65 lists octocrylene under the cinnamates."},
   {t:"Benzophenone", correct:false, why:"The benzophenones listed with it are oxybenzone, sulisobenzone and dioxybenzone (slide 65)."},
@@ -491,9 +491,9 @@ QUESTIONS.push(
  teach:"Slide 65: octocrylene is a cinnamate that absorbs the full UVB plus UVA; it is very photostable and used as an additive sunscreen.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 65"},
 
-{id:"FK-059", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-bemotrizinol-class",
- tags:["foundation", "recall", "class"], source:"slide",
- stem:"Bemotrizinol belongs to which organic sunscreen class?",
+{id:"FK-059", skill:"class", prof:'Sikazwe', tier:'new', topic:"s4-sun", sub:"org", concept:"fk1-bemotrizinol-class", img:"sk1-sun-h",
+ tags:["foundation", "recall", "structure", "class"], source:"slide",
+ stem:"The organic sunscreen drawn below belongs to which class?",
  options:[
   {t:"Benzophenone", correct:false, why:"The benzophenones are oxybenzone, sulisobenzone and dioxybenzone (slide 65)."},
   {t:"Salicylate", correct:false, why:"The salicylates are homosalate and octisalate (slide 64)."},
@@ -524,14 +524,14 @@ QUESTIONS.push(
  teach:"Slide 52: Yaz is ethinyl estradiol with drospirenone; Ortho Tri-Cyclen is ethinyl estradiol with norgestimate.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 52"},
 
-{id:"FK-062", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-kera", sub:"bpo", concept:"fk1-bpo-benzoic",
- tags:["foundation", "recall", "metabolism"], source:"slide",
- stem:"Benzoyl peroxide absorbed through the skin is converted to which compound?",
+{id:"FK-062", skill:"chem", prof:'Sikazwe', tier:'new', topic:"s4-kera", sub:"bpo", concept:"fk1-bpo-benzoic", img:"sk1-bpo4",
+ tags:["foundation", "recall", "structure", "metabolism"], source:"slide",
+ stem:"Benzoyl peroxide absorbed through the skin is converted to which numbered compound?",
  options:[
-  {t:"Benzoic acid", correct:true, why:"Slide 47: absorbed benzoyl peroxide forms benzoic acid, which is excreted in urine."},
-  {t:"Salicylic acid", correct:false, why:"Salicylic acid is a separate keratolytic (slide 43), not a benzoyl peroxide product."},
-  {t:"Benzyl alcohol", correct:false, why:"Benzyl alcohol is the crisaborole product that is oxidized to the acid (slide 7), not a benzoyl peroxide product."},
-  {t:"Glycolic acid", correct:false, why:"Glycolic acid is a separate keratolytic (slide 43)."}],
+  {t:"Structure 3", correct:true, why:"Benzoic acid, a benzene ring carrying a carboxylic acid: half of benzoyl peroxide once the peroxide is broken. Slide 47: absorbed benzoyl peroxide forms benzoic acid, which is excreted in urine."},
+  {t:"Structure 1", correct:false, why:"Salicylic acid (an OH beside the COOH on the ring) is a separate keratolytic (slide 43), not a benzoyl peroxide product."},
+  {t:"Structure 4", correct:false, why:"Benzoquinone is the colored, inactive oxidation product of hydroquinone (slide 67), not a benzoyl peroxide product."},
+  {t:"Structure 2", correct:false, why:"Glycolic acid, an alpha-hydroxy acid, is a separate keratolytic (slide 43)."}],
  teach:"Slide 47: benzoyl peroxide (peroxide class) acts by lowering pH and forming free radicals; the absorbed drug forms benzoic acid, excreted in urine.",
  cite:"Lecture 4 (f26-DEENT-DPAW-mc.pdf) slide 47"},
 

@@ -8,6 +8,10 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-06 (Sikazwe structures)
+
+- Dr. Sikazwe's structure questions now show the molecules unlabelled, as his exam questions do.
+
 ## 2026-12-05 (Exam 4 recordings)
 - Guides, Tell apart and Reference: pick an exam, then a professor; each professor has one colour across the site.
 - Tabs open faster: Guides comes back at once after the first visit; Exam sim and Start open in about half the time.

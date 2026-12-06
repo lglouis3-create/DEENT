@@ -1,0 +1,316 @@
+{
+ "sk1-aha4": {
+  "names": [
+   "Salicylic acid",
+   "Isobutyric acid",
+   "Lactic acid",
+   "2-Hydroxycyclohexanecarboxylic acid"
+  ],
+  "cols": 4,
+  "cell": [
+   300,
+   260
+  ]
+ },
+ "sk1-bha4": {
+  "names": [
+   "2-Hydroxycyclohexanecarboxylic acid",
+   "Lactic acid",
+   "Glycolic acid",
+   "Tartaric acid"
+  ],
+  "cols": 4,
+  "cell": [
+   300,
+   260
+  ]
+ },
+ "sk1-gasa": {
+  "names": [
+   "Salicylic acid",
+   "Glycolic acid"
+  ],
+  "labels": [
+   "A",
+   "B"
+  ],
+  "cell": [
+   340,
+   260
+  ]
+ },
+ "sk1-ret4": {
+  "names": [
+   "Isotretinoin",
+   "Adapalene",
+   "Tretinoin",
+   "Acitretin"
+  ],
+  "cols": 2,
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-ret5": {
+  "names": [
+   "Trifarotene",
+   "Acitretin",
+   "Tazarotene (Tazorac)",
+   "Isotretinoin",
+   "Adapalene"
+  ],
+  "cols": 2,
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-retester": {
+  "names": [
+   "Adapalene",
+   "Tazarotene (Tazorac)",
+   "Isotretinoin",
+   "Acitretin"
+  ],
+  "cols": 2,
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-ret-a": {
+  "names": [
+   "Tretinoin"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   560,
+   300
+  ]
+ },
+ "sk1-ret-b": {
+  "names": [
+   "Acitretin"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   560,
+   300
+  ]
+ },
+ "sk1-ret-c": {
+  "names": [
+   "Adapalene"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   560,
+   320
+  ]
+ },
+ "sk1-tazada": {
+  "names": [
+   "Adapalene",
+   "Tazarotene (Tazorac)"
+  ],
+  "labels": [
+   "A",
+   "B"
+  ],
+  "cols": 2,
+  "cell": [
+   480,
+   300
+  ]
+ },
+ "sk1-steroid4": {
+  "names": [
+   "Ketoconazole",
+   "Tetracycline",
+   "Spironolactone",
+   "Flutamide"
+  ],
+  "cols": 2,
+  "cell": [
+   460,
+   320
+  ]
+ },
+ "sk1-vitd4": {
+  "names": [
+   "Calcitriol",
+   "7-Dehydrocholesterol",
+   "25-OH-cholecalciferol",
+   "Calcipotriene"
+  ],
+  "cols": 2,
+  "cell": [
+   460,
+   340
+  ]
+ },
+ "sk1-bpo4": {
+  "names": [
+   "Salicylic acid",
+   "Glycolic acid",
+   "Benzoic acid",
+   "Benzoquinone"
+  ],
+  "cols": 4,
+  "cell": [
+   300,
+   260
+  ]
+ },
+ "sk1-apre": {
+  "names": [
+   "Apremilast"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   360
+  ]
+ },
+ "sk1-pime-lac": {
+  "names": [
+   "Pimecrolimus"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   620,
+   460
+  ],
+  "circle": [
+   [
+    0,
+    "[C;R](=O)[O;R][C;R]"
+   ]
+  ]
+ },
+ "sk1-ester": {
+  "names": [
+   "Latanoprost (Xalatan)"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   640,
+   320
+  ],
+  "circle": [
+   [
+    0,
+    "[CX3](=O)[OX2][CH]([CH3])[CH3]"
+   ]
+  ]
+ },
+ "sk1-sun-a": {
+  "names": [
+   "Avobenzone"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-sun-b": {
+  "names": [
+   "Octinoxate"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-sun-c": {
+  "names": [
+   "Padimate O"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-sun-d": {
+  "names": [
+   "Homosalate"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-sun-e": {
+  "names": [
+   "Ensulizole"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-sun-f": {
+  "names": [
+   "Oxybenzone"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   300
+  ]
+ },
+ "sk1-sun-g": {
+  "names": [
+   "Octocrylene"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   520,
+   320
+  ]
+ },
+ "sk1-sun-h": {
+  "names": [
+   "Bemotrizinol"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   560,
+   400
+  ]
+ }
+}

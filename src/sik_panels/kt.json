@@ -1,0 +1,13 @@
+{
+ "sk4t-decon4": {"names": ["Propylhexedrine", "Phenylephrine (in Sudafed)", "Levmetamfetamine", "Pseudoephedrine (Sudafed)"], "labels": ["W", "X", "Y", "Z"], "cols": 4},
+ "sk4t-pse-amethyl": {"names": ["Pseudoephedrine (Sudafed)"], "labels": [""], "circle": [[0, "[CH3][CX4H1;$(C[NX3])]"]]},
+ "sk4t-nai3": {"names": ["Zanamivir", "Oseltamivir (Tamiflu)", "Peramivir"], "labels": ["1", "2", "3"]},
+ "sk4t-nai4": {"names": ["Oseltamivir (Tamiflu)", "Peramivir", "Zanamivir", "Amantadine"], "labels": ["K", "L", "M", "N"], "cols": 2},
+ "sk4t-bxm": {"names": ["Baloxavir marboxil"], "labels": [""], "circle": [[0, "[CH3]OC(=O)O"]]},
+ "sk4t-sal4": {"names": ["Choline salicylate", "Diflunisal", "Aspirin", "Magnesium salicylate"], "labels": ["1", "2", "3", "4"], "cols": 2},
+ "sk4t-dif": {"names": ["Diflunisal"], "labels": [""], "circle": [[0, "c1ccc(F)cc1F"]]},
+ "sk4t-azo": {"names": ["Sulfasalazine", "Olsalazine"], "labels": ["X", "Y"], "cols": 1, "cell": [620, 300]},
+ "sk4t-salsalate": {"names": ["Salsalate"], "labels": [""]},
+ "sk4t-oxa": {"names": ["Oxaprozin"], "labels": [""]},
+ "sk4t-aaa4": {"names": ["Ketoprofen", "Etodolac", "(R/S)-Ibuprofen", "Naproxen"], "labels": ["A", "B", "C", "D"], "cols": 2}
+}

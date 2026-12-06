@@ -1,0 +1,490 @@
+{
+ "sk4b-ada-cls": {
+  "names": [
+   "Rimantadine",
+   "Amantadine"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4b-cage": {
+  "names": [
+   "Amantadine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "C12CC3CC(CC(C3)C1)C2"
+   ]
+  ]
+ },
+ "sk4b-rim-me": {
+  "names": [
+   "Amantadine",
+   "Rimantadine"
+  ],
+  "labels": [
+   "X",
+   "Y"
+  ],
+  "circle": [
+   [
+    1,
+    "[CH3]"
+   ]
+  ],
+  "cell": [
+   460,
+   380
+  ]
+ },
+ "sk4b-flu4": {
+  "names": [
+   "Amantadine",
+   "Baloxavir marboxil",
+   "Zanamivir",
+   "Rimantadine"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4b-sia": {
+  "names": [
+   "Sialic acid"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4b-nai-pro": {
+  "names": [
+   "Zanamivir",
+   "Peramivir",
+   "Oseltamivir (Tamiflu)",
+   "Oseltamivir carboxylate"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk4b-osel-est": {
+  "names": [
+   "Oseltamivir (Tamiflu)"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[CX3](=O)O[CH2][CH3]"
+   ]
+  ]
+ },
+ "sk4b-zan-acid": {
+  "names": [
+   "Zanamivir"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "C(=O)[OH]"
+   ]
+  ]
+ },
+ "sk4b-per-guan": {
+  "names": [
+   "Peramivir"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[#7]~[#6](~[#7])~[#7]"
+   ]
+  ]
+ },
+ "sk4b-nai3": {
+  "names": [
+   "Peramivir",
+   "Oseltamivir (Tamiflu)",
+   "Zanamivir"
+  ],
+  "labels": [
+   "X",
+   "Y",
+   "Z"
+  ]
+ },
+ "sk4b-bxm-ring": {
+  "names": [
+   "Baloxavir marboxil"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[CH1]1c2ccccc2CSc2ccccc12"
+   ]
+  ]
+ },
+ "sk4b-bxm-carb": {
+  "names": [
+   "Baloxavir marboxil"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[OX2]C(=O)[OX2]"
+   ]
+  ]
+ },
+ "sk4b-apap": {
+  "names": [
+   "Acetaminophen"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4b-apap-od": {
+  "names": [
+   "N-Acetylcysteine",
+   "NAPQI",
+   "Acetaminophen",
+   "Salicylic acid"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk4b-nac": {
+  "names": [
+   "Acetaminophen",
+   "N-Acetylcysteine",
+   "NAPQI",
+   "Salicylamide"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4b-nocooh": {
+  "names": [
+   "Acetaminophen",
+   "Salicylamide"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4b-sal4": {
+  "names": [
+   "Aspirin",
+   "Diflunisal",
+   "Salicylamide",
+   "Sodium salicylate"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4b-salt4": {
+  "names": [
+   "Salsalate",
+   "Salicylamide",
+   "Diflunisal",
+   "Magnesium salicylate"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk4b-mes-pro": {
+  "names": [
+   "Olsalazine",
+   "Sulfasalazine"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ],
+  "cols": 1
+ },
+ "sk4b-sal-met": {
+  "names": [
+   "Mesalamine",
+   "Salicyluric acid",
+   "Salicylamide",
+   "Aspirin"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4b-sa-oh": {
+  "names": [
+   "Salicylic acid"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "c[OH]"
+   ]
+  ]
+ },
+ "sk4b-sa-cooh": {
+  "names": [
+   "Salicylic acid"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "C(=O)[OH]"
+   ]
+  ]
+ },
+ "sk4b-ibu": {
+  "names": [
+   "(R/S)-Ibuprofen"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4b-nap": {
+  "names": [
+   "Naproxen"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4b-ibu-met": {
+  "names": [
+   "O-Desmethylnaproxen",
+   "Salicyluric acid",
+   "NAPQI",
+   "Carboxyibuprofen"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4b-osel2": {
+  "names": [
+   "Oseltamivir carboxylate",
+   "Oseltamivir (Tamiflu)"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4b-prodrug2": {
+  "names": [
+   "Baloxavir marboxil",
+   "Oseltamivir (Tamiflu)"
+  ],
+  "labels": [
+   "X",
+   "Y"
+  ],
+  "circle": [
+   [
+    0,
+    "[OX2]C(=O)[OX2]"
+   ],
+   [
+    1,
+    "[CX3](=O)O[CH2][CH3]"
+   ]
+  ]
+ },
+ "sk4b-q7-ama": {
+  "names": [
+   "Amantadine"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4b-q7-asa": {
+  "names": [
+   "Aspirin"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4b-fever4": {
+  "names": [
+   "Sodium salicylate",
+   "Acetaminophen",
+   "Choline salicylate",
+   "Magnesium salicylate"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4b-sa-amide": {
+  "names": [
+   "Salicylic acid",
+   "Salicylamide"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4b-mes-sa": {
+  "names": [
+   "Salicylic acid",
+   "Mesalamine"
+  ],
+  "labels": [
+   "Y",
+   "X"
+  ]
+ },
+ "sk4b-mes-pick": {
+  "names": [
+   "Salsalate",
+   "Sulfasalazine",
+   "Aspirin",
+   "Olsalazine"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk4b-difl": {
+  "names": [
+   "Diflunisal"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4b-nap-met": {
+  "names": [
+   "Naproxen",
+   "O-Desmethylnaproxen"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4b-ibu-ox": {
+  "names": [
+   "(R/S)-Ibuprofen",
+   "Carboxyibuprofen"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4b-acid-type": {
+  "names": [
+   "(R/S)-Ibuprofen",
+   "Diclofenac"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4b-not-aaa": {
+  "names": [
+   "Ketoprofen",
+   "Diclofenac",
+   "Aspirin",
+   "Naproxen"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4b-joint": {
+  "names": [
+   "Salicylamide",
+   "(R/S)-Ibuprofen",
+   "Acetaminophen"
+  ],
+  "labels": [
+   "X",
+   "Y",
+   "Z"
+  ]
+ }
+}

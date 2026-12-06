@@ -217,13 +217,13 @@ QUESTIONS.push(
  cite:HQ_S4+' slide 28; T@4931–6070'},
 
 {id:'S4H-005', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s4-psret', sub:'taz', concept:'h-tazarotene-profile',
- tags:['hard','tell'], source:'both', dupOf:'S4-023',
- stem:'Which retinoid is an alkyne-containing ester prodrug that is used topically?',
+ tags:['hard','tell','structure'], source:'both', dupOf:'S4-023', img:'sk1-retester',
+ stem:'Which numbered retinoid is an ester prodrug that is used topically?',
  options:[
-  {t:'Tazarotene', correct:true, why:'Slide 29: an acetylenic retinoid (alkyne) and a prodrug, the topical agent; carboxylesterases activate it (T@6800–7125).'},
-  {t:'Adapalene', correct:false, why:'Adapalene is a 3rd-generation retinoid that is directly active through its exposed carboxylic acid; tazarotene is the one that needs ester hydrolysis (slides 29, 51).'},
-  {t:'Isotretinoin', correct:false, why:'13-cis retinoic acid is isotretinoin, an oral agent (slide 49).'},
-  {t:'Etretinate', correct:false, why:'Etretinate is an ester prodrug, but a mono-aromatic 2nd-generation retinoid, the prodrug of acitretin (slide 50).'}],
+  {t:'Structure 2', correct:true, why:'Tazarotene: an ethyl ester at the pyridine end and an alkyne joining the ring systems. Slide 29: an acetylenic retinoid and a prodrug, the topical agent; carboxylesterases activate it (T@6800–7125).'},
+  {t:'Structure 1', correct:false, why:'Adapalene: a 3rd-generation retinoid that is directly active through its exposed carboxylic acid; no ester to hydrolyze (slides 29, 51).'},
+  {t:'Structure 3', correct:false, why:'Isotretinoin, 13-cis retinoic acid: a free carboxylic acid, not an ester, and an oral agent (slides 29, 49).'},
+  {t:'Structure 4', correct:false, why:'Acitretin: a free carboxylic acid on a mono-aromatic 2nd-generation retinoid, the active form of the ester prodrug etretinate; an oral agent (slides 29, 50).'}],
  teach:'Slide 29: retinoids normalize keratinization and proliferation. Topical: tazarotene, an acetylenic retinoid and ester prodrug (activated by carboxylesterases). Oral: acitretin and isotretinoin. Slide 51 places tazarotene in the 3rd (poly-aromatic) generation.',
  cite:HQ_S4+' slides 29, 49–51; T@6640–7550'},
 
@@ -239,13 +239,13 @@ QUESTIONS.push(
  cite:HQ_S4+' slides 49–51; T@27705–30300'},
 
 {id:'S4H-007', skill:'class', prof:'Sikazwe', tier:'new', topic:'s4-ret', sub:'g2', concept:'h-mono-aromatic-retinoid',
- tags:['hard','tell'], source:'both', dupOf:'S4-074',
- stem:'Which retinoid is a 2nd-generation (mono-aromatic) retinoid?',
+ tags:['hard','tell','structure'], source:'both', dupOf:'S4-074', img:'sk1-ret4',
+ stem:'Which numbered retinoid belongs to the 2nd generation?',
  options:[
-  {t:'Acitretin', correct:true, why:'Slide 50: the 2nd-generation mono-aromatics are etretinate and its active form acitretin (T@28898–29700).'},
-  {t:'Isotretinoin', correct:false, why:'1st generation, non-aromatic (slide 49).'},
-  {t:'Adapalene', correct:false, why:'3rd generation, poly-aromatic (slide 51).'},
-  {t:'Tretinoin', correct:false, why:'1st generation, non-aromatic (slide 49).'}],
+  {t:'Structure 4', correct:true, why:'Acitretin: one aromatic ring at the end of the alkene chain. Slide 50: the 2nd-generation mono-aromatics are etretinate and its active form acitretin (T@28898–29700).'},
+  {t:'Structure 1', correct:false, why:'Isotretinoin (13-cis): no aromatic ring; 1st generation, non-aromatic (slide 49).'},
+  {t:'Structure 2', correct:false, why:'Adapalene: several aromatic rings; 3rd generation, poly-aromatic (slide 51).'},
+  {t:'Structure 3', correct:false, why:'Tretinoin (all-trans): no aromatic ring; 1st generation, non-aromatic (slide 49).'}],
  teach:'The generations are set by the number of aromatic rings: none (tretinoin, isotretinoin), one (etretinate, acitretin), several (adapalene, trifarotene, tazarotene); slides 49–51.',
  cite:HQ_S4+' slides 49–51; T@27705–30300'},
 
@@ -340,13 +340,13 @@ QUESTIONS.push(
 
 /* ---- Keratolytics (pp. 43–47) --------------------------------------------- */
 {id:'S4H-016', skill:'tell', prof:'Sikazwe', tier:'new', topic:'s4-kera', sub:'ha', concept:'h-ga-sa-type-lipo',
- tags:['hard','tell'], source:'both', dupOf:'S4-057',
- stem:'How do glycolic acid and salicylic acid compare in hydroxy acid type and lipophilicity?',
+ tags:['hard','tell','structure'], source:'both', dupOf:'S4-057', img:'sk1-gasa',
+ stem:'How do the two keratolytic acids drawn below compare in hydroxy acid type and lipophilicity?',
  options:[
-  {t:'Glycolic: alpha, hydrophilic; salicylic: beta, lipophilic', correct:true, why:'Slide 43: glycolic acid is an α-hydroxy acid and hydrophilic; salicylic acid is more lipophilic than glycolic acid; "this is a beta hydroxy acid" (T@22090–22200).'},
-  {t:'Glycolic: beta, lipophilic; salicylic: alpha, hydrophilic', correct:false, why:'Both labels are reversed (slide 43).'},
-  {t:'Glycolic: alpha, lipophilic; salicylic: beta, hydrophilic', correct:false, why:'Slide 43: glycolic acid is the hydrophilic one.'},
-  {t:'Both alpha-hydroxy; salicylic is the more hydrophilic', correct:false, why:'Salicylic acid\'s OH is on the beta carbon, and it is the more lipophilic (slide 43).'}],
+  {t:'A: beta, lipophilic; B: alpha, hydrophilic', correct:true, why:'A is salicylic acid: OH on the ring carbon two from the COOH, "this is a beta hydroxy acid" (T@22090–22200), and the aromatic ring makes it more lipophilic than glycolic acid (slide 43). B is glycolic acid: OH on the carbon next to the COOH, an α-hydroxy acid, hydrophilic (slide 43).'},
+  {t:'A: alpha, hydrophilic; B: beta, lipophilic', correct:false, why:'Both labels are reversed: A (salicylic acid) is the beta-hydroxy, lipophilic one (slide 43).'},
+  {t:'A: beta, hydrophilic; B: alpha, lipophilic', correct:false, why:'Slide 43: B, glycolic acid, is the hydrophilic one; A, salicylic acid, is more lipophilic.'},
+  {t:'Both alpha-hydroxy; A is the more hydrophilic', correct:false, why:'A\'s OH is on the beta carbon, and A (salicylic acid) is the more lipophilic (slide 43).'}],
  teach:'Slide 43: glycolic acid, an α-hydroxy hydrophilic acid that acts near the surface, with higher concentrations for deeper peels; salicylic acid, a β-hydroxy acid, more lipophilic, raising hydration so lower layers swell, soften and desquamate. Both have a pKa near 3 (T@20564, T@21768–21960).',
  cite:HQ_S4+' slide 43; T@20199–22230'},
 
@@ -362,13 +362,13 @@ QUESTIONS.push(
  cite:HQ_S4+' slides 7, 43; T@20780–22600'},
 
 {id:'S4H-018', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s4-kera', sub:'ha', concept:'h-beta-hydroxy-pick',
- tags:['hard','reasoning'], source:'both', dupOf:'S4-063',
- stem:'Which compound is a beta-hydroxy acid, like salicylic acid, rather than an alpha-hydroxy acid?',
+ tags:['hard','reasoning','structure'], source:'both', dupOf:'S4-063', img:'sk1-bha4',
+ stem:'Salicylic acid is a beta-hydroxy acid. Which numbered structure is also a beta-hydroxy acid rather than an alpha-hydroxy acid?',
  options:[
-  {t:'3-Hydroxybutanoic acid', correct:true, why:'Its OH is on C3, two carbons from the COOH: the beta carbon (T@22090–22200).'},
-  {t:'2-Hydroxypropanoic acid', correct:false, why:'OH on C2, next to the COOH: an alpha-hydroxy acid (slide 44).'},
-  {t:'Hydroxyacetic acid (glycolic acid)', correct:false, why:'Glycolic acid is an α-hydroxy acid (slide 43).'},
-  {t:'2-Hydroxybutanoic acid', correct:false, why:'Its OH on C2 is next to the COOH: an alpha-hydroxy acid (slide 44).'}],
+  {t:'Structure 1', correct:true, why:'2-Hydroxycyclohexanecarboxylic acid (Polleve-4): the OH is on the ring carbon next to the carbon carrying the COOH, so it sits on the beta carbon, as in salicylic acid (T@22090–22200, T@23455–23880).'},
+  {t:'Structure 2', correct:false, why:'Lactic acid: OH on the carbon next to the COOH, an alpha-hydroxy acid (slides 44, 68).'},
+  {t:'Structure 3', correct:false, why:'Glycolic acid: OH on the carbon next to the COOH, an α-hydroxy acid (slide 43).'},
+  {t:'Structure 4', correct:false, why:'Tartaric acid: each OH is on the carbon next to a COOH, an alpha-hydroxy acid (slide 44).'}],
  teach:'Slide 44, hydroxy acid SAR: COOH group(s) and, for most, an OH on the alpha carbon, the carbon next to the COOH; R is mostly alkyl. "This is the alpha carbon. This one is called the beta carbon. So this is a beta hydroxy acid" (T@22090–22200).',
  cite:HQ_S4+' slides 43–44; T@22090–23880'},
 

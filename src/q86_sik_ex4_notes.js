@@ -23,23 +23,23 @@ function mk(id, topic, sub, skill, tags, concept, stem, k, opts, teach, cite, ex
 QUESTIONS.push(
 
 // ---- decongestants (slides 34-36) ----
-mk('KN-001','ka-decon','logp','chem',['hard','reasoning'],'kn-decon-hydrophilic-nonmao',
- 'Among the four decongestants, which one is both hydrophilic (log P under 1) and not a substrate for monoamine oxidase?', 1, [
- ['Pseudoephedrine','Its log P is below 1, so it is hydrophilic, and it carries the alpha-methyl group, so it resists MAO (slide 34; T@5534-6250).'],
- ['Phenylephrine','Phenylephrine is also hydrophilic (log P below 1), but it lacks the alpha-methyl group and is vulnerable to MAO and to phase 2 metabolism (slide 34; T@9300-10010).'],
- ['Levmetamfetamine','Levmetamfetamine resists MAO, but its log P is about 2, so it is one of the two lipophilic agents, not hydrophilic (slide 34; T@5671-6250).'],
- ['Propylhexedrine','Propylhexedrine resists MAO, but its log P is about 2 to 3, so it is lipophilic, not hydrophilic (slide 34; T@5671-6250).']],
+Object.assign(mk('KN-001','ka-decon','logp','chem',['hard','reasoning'],'kn-decon-hydrophilic-nonmao',
+ 'Four decongestants are drawn as 1 to 4. Which one is both hydrophilic (log P under 1) and not a substrate for monoamine oxidase?', 1, [
+ ['Structure 1','Structure 1 is pseudoephedrine: its log P is below 1, so it is hydrophilic, and it carries the alpha-methyl group, so it resists MAO (slide 34; T@5534-6250).'],
+ ['Structure 4','Structure 4 is phenylephrine: also hydrophilic (log P below 1), but it lacks the alpha-methyl group and is vulnerable to MAO and to phase 2 metabolism (slide 34; T@9300-10010).'],
+ ['Structure 3','Structure 3 is levmetamfetamine: it resists MAO, but its log P is about 2, so it is one of the two lipophilic agents, not hydrophilic (slide 34; T@5671-6250).'],
+ ['Structure 2','Structure 2 is propylhexedrine: it resists MAO, but its log P is about 2 to 3, so it is lipophilic, not hydrophilic (slide 34; T@5671-6250).']],
  'Of the four, two are lipophilic (levmetamfetamine log P 2, propylhexedrine log P 2 to 3) and two are hydrophilic (phenylephrine and pseudoephedrine, log P below 1). The hydrophilic pair splits on MAO: phenylephrine is MAO-vulnerable, while pseudoephedrine keeps the alpha-methyl group and resists MAO (slide 34; T@5534-6250).',
- 'slide 34; T@5534 12/01'),
+ 'slide 34; T@5534 12/01'), {img:'sk4a-decon4a'}),
 
-mk('KN-002','ka-decon','route','chem',['hard','chem'],'kn-decon-not-phenethylamine',
- 'Which of the four decongestants is not a true phenethylamine?', 2, [
- ['Propylhexedrine','Its ring is a saturated cyclohexane, not an aromatic ring, so it only mimics the phenethylamine structure (T@7391-7491).'],
- ['Phenylephrine','Phenylephrine has an aromatic ring, a two-carbon spacer and an amine, so it is a true phenethylamine (T@7200-7391).'],
- ['Pseudoephedrine','Pseudoephedrine has an aromatic ring, a two-carbon spacer and an amine, so it is a true phenethylamine (T@7200-7391).'],
- ['Levmetamfetamine','Levmetamfetamine has an aromatic ring, a two-carbon spacer and an amine, so it is a true phenethylamine (T@7200-7391).']],
+Object.assign(mk('KN-002','ka-decon','route','chem',['hard','chem'],'kn-decon-not-phenethylamine',
+ 'Four decongestants are drawn as A to D. Which one is not a true phenethylamine?', 2, [
+ ['Structure C','C is propylhexedrine: its ring is a saturated cyclohexane, not an aromatic ring, so it only mimics the phenethylamine structure (T@7391-7491).'],
+ ['Structure B','B is phenylephrine: an aromatic ring, a two-carbon spacer and an amine, so it is a true phenethylamine (T@7200-7391).'],
+ ['Structure D','D is pseudoephedrine: an aromatic ring, a two-carbon spacer and an amine, so it is a true phenethylamine (T@7200-7391).'],
+ ['Structure A','A is levmetamfetamine: an aromatic ring, a two-carbon spacer and an amine, so it is a true phenethylamine (T@7200-7391).']],
  'A phenethylamine has a phenyl ring joined to an amine by a two-carbon chain. Three of the four fit; propylhexedrine replaces the aromatic ring with a saturated cyclohexane, so it is a mimetic, not a true phenethylamine (T@7200-7491).',
- 'slide 34; T@7391 12/01'),
+ 'slide 34; T@7391 12/01'), {img:'sk4a-decon4b'}),
 
 // ---- anti-influenza prodrugs (slides 40, 42) ----
 mk('KN-003','kb-nai','adme','pk',['hard','reasoning'],'kn-nai-ce-contrast',
@@ -62,14 +62,14 @@ mk('KN-005','kb-apap','met','pk',['hard','reasoning'],'kn-apap-alcohol-2e1',
  'slide 51; T@32247 12/01'),
 
 // ---- loratadine first-pass metabolism (slide 18; 2025 recording) ----
-mk('KN-006','ka-g2','tri','chem',['hard','chem'],'kn-loratadine-decarboethoxylation',
- 'Loratadine undergoes first-pass metabolism to desloratadine, its longer-lived active metabolite. What is this reaction, and which enzymes carry it out?', 2, [
+Object.assign(mk('KN-006','ka-g2','tri','chem',['hard','chem'],'kn-loratadine-decarboethoxylation',
+ 'Loratadine is drawn. First-pass metabolism removes the circled group to give desloratadine, its longer-lived active metabolite. What is this reaction, and which enzymes carry it out?', 2, [
  ['Decarboethoxylation by CYP3A4 and CYP2D6','The carbamate ethyl ester is lost as the molecule is converted to desloratadine by CYP3A4 and CYP2D6 (slide 18; ' + R + ', P03 13:24 to 14:05).'],
  ['N-demethylation by CYP3A4 and CYP2D6','The reaction removes the whole ethyl carbamate group, not an N-methyl, so it is decarboethoxylation, not N-demethylation (slide 18; ' + R + ', P03 13:38 to 13:54).'],
  ['O-glucuronidation by UDP-glucuronosyltransferase','O-glucuronidation is the later phase 2 step on 3-OH-desloratadine; the conversion of loratadine to desloratadine is decarboethoxylation by CYP3A4 and CYP2D6 (slide 18).'],
  ['O-dealkylation by CYP2C9','The enzymes are CYP3A4 and CYP2D6, and the group removed is the ethyl carbamate, which is decarboethoxylation (slide 18; ' + R + ', P03 14:05).']],
  'Loratadine is converted to desloratadine by first-pass metabolism; the reaction, run by CYP3A4 and CYP2D6, is decarboethoxylation, losing the ethyl carbamate group. Desloratadine is a longer-lived active metabolite marketed in its own right (slide 18; ' + R + ', P03 13:00 to 14:05).',
- 'slide 18; ' + R + ', P03 13:24'),
+ 'slide 18; ' + R + ', P03 13:24'), {img:'sk4a-loratadine-carb'}),
 
 // ---- acetic versus propionic arylalkanoic acids, by structure (slide 59) ----
 mk('KN-007','kb-aaa','count','chem',['hard','chem'],'kn-aaa-oxaprozin-propionic',
