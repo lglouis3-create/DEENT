@@ -1,0 +1,7 @@
+{
+ "sk4c-pg": {"names": ["General prostaglandin structure"], "labels": [""]},
+ "sk4c-pg-ring": {"names": ["General prostaglandin structure"], "labels": [""], "circle": [[0, "C1CCCC1"]]},
+ "sk4c-pg-acid": {"names": ["General prostaglandin structure"], "labels": [""], "circle": [[0, "C(=O)[OH]"]]},
+ "sk4c-pg-achain": {"names": ["General prostaglandin structure"], "labels": [""], "circle": [[0, "[CH2][CH2][CH2][CH2][CH2][CH2]C(=O)[OH]"]]},
+ "sk4c-pg-oh": {"names": ["General prostaglandin structure"], "labels": [""], "circle": [[0, "[CX4][OH]"]]}
+}

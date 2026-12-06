@@ -329,3 +329,8 @@ Source: Louis's upload `Exam_3_Wrong_Answers_Under_30_MB.pdf` (15 photos of the 
 - Q35 (Lam): 26-year-old, short sharp pain with hot or cold drinks, lemonade daily and orange juice, already on potassium nitrate 5% toothpaste twice daily: key "reduce consumption of acidic beverages"; wrong: xylitol gum, brush right after lemonade, hydrogen peroxide rinse.
 - Q38 (Lam, two drop-downs, no partial credit): 29-year-old, fullness and itching in the left ear for a week, used a cotton swab, no infection or trauma: Louis chose impacted cerumen + isopropyl alcohol 95% in anhydrous glycerin 5% (marked wrong); the options were water-clogged ears / impacted cerumen / external otitis and carbamide peroxide 6.5% / isopropyl alcohol. Louis, 2026-12-05: the drug was the wrong drop-down; the key is impacted cerumen + carbamide peroxide 6.5% (isopropyl alcohol in glycerin dries a water-clogged ear). X3L-007 and X3L-008 drill it.
 - Q45 (Lam): hydrogen peroxide rinse for a canker sore: key "Prolonged use (more than 7 days) can cause black hairy tongue"; wrong: avoid with benzocaine, only temporary relief, rinse before meals 3-4 times a day.
+
+
+## Dr. Sikazwe: structures are drawn (Louis, 2026-12-06)
+His exam questions show the molecules and ask the student to read them. A Sikazwe item about a structure shows an unlabelled panel (`tools/sik_panels.py`, Atlas core structures only); the stem does not describe the drawing or name a drawn drug the student is asked to identify. Groups are named as functional groups, not bonds.
+Louis, 2026-12-06: attaching figures, and anything else that brings an item closer to his exam difficulty, is allowed; no item is kept in words only to avoid a figure.

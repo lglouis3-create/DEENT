@@ -15,6 +15,7 @@
    (5) Brand names and the 2014 Rapivab date (slides 37, 39, 60, 61): not asked. COX-3 (slide 45) is listed but nothing else is said about it.
    (6) Slides 43, 44, 63, 64 (study aids and titles): headings only. Slide 33 (antiviral vaccines not covered) is in part 1's range.
    (7) The 2C9/1A2 labels on slide 61 and the reaction types of the metabolites drawn on slides 60 and 61 are used only in q63.    2026-12-06 (Louis: his exam questions show the structures; ours described them): KB1-001, 003, 004, 005, 007, 008, 010, 012, 014-018, 043, 049, 052, 055, 060-065, 069, 073, 074 show unlabelled Atlas panels (img sk4b-*, jobs in sik_panels/kb.json); stems and options no longer state the structural facts. Map at the end of this file.
+   2026-12-06 (later): KB1-032 to 035 show the general prostaglandin structure of slide 46 (Atlas k-apap, img sk4c-*, jobs in sik_panels/kc.json), one group circled each. KB1-036 and 037 (what the subscript and the letter of a PG name stand for) stay in words: a drawing does not answer them.
 */
 (() => {
 const D = 'Allergy/Cough/Cold & Flu/Fever/Pain/Inflammation (f26DEENTACCFlu-FPImc.pdf)';
@@ -242,33 +243,33 @@ mk('KB1-030','kb-pg','casc','mech','mechanism','kb-pg-lox',
   ['Salicylates','Salicylates are NSAIDs, not ARA products (slide 52).']],
  'Slide 46: COX-1 and 2 convert ARA to prostaglandins; LOX converts it to leukotrienes.','slide 46'),
 mk('KB1-032','kb-pg','struct','chem','structure','kb-pg-ring',
- 'What ring forms the head of the general prostaglandin structure?', 2,
- [['Cyclopentane','Slide 46 labels the ring (C8 to C12) cyclopentane.'],
-  ['Cyclohexane','Cyclohexane is a six-membered ring; the prostaglandin head is a five-membered cyclopentane ring, carbons 8 to 12 (slide 46).'],
-  ['Benzene ring','A benzene ring is aromatic; the prostaglandin head is a saturated five-membered cyclopentane (slide 46).'],
-  ['Pyran ring','A pyran contains a ring oxygen; the PG head is an all-carbon cyclopentane (slide 46).']],
- 'Slide 46: the general prostaglandin has a cyclopentane head ring with an α-chain and a β-chain.','slide 46'),
+ 'Which ring is circled?', 2,
+ [['Cyclopentane','The circled ring is the five-carbon head (C8 to C12) with single bonds only, which slide 46 labels cyclopentane.'],
+  ['Cyclohexane','Cyclohexane has six carbons; the circled ring has five, the cyclopentane head (slide 46).'],
+  ['Benzene ring','A benzene ring is aromatic, with six carbons; the circled ring is a saturated five-carbon cyclopentane (slide 46).'],
+  ['Pyran ring','A pyran has a ring oxygen; the circled ring holds carbons only, the cyclopentane head (slide 46).']],
+ 'Slide 46: the general prostaglandin structure has a cyclopentane head ring (C8 to C12) with an α-chain and a β-chain. The drawing is the general prostaglandin structure.','slide 46'),
 mk('KB1-033','kb-pg','struct','chem','structure','kb-pg-c1',
- 'Which functional group sits at C1 of the general prostaglandin structure?', 3,
- [['Carboxylic acid','Slide 46 labels the COOH at C1 as the "Acid".'],
-  ['Alcohol (OH)','The OH is on C15 of the β-chain (slide 46).'],
-  ['Ketone (C=O)','A ketone is not at C1 of the general structure, though some head rings carry one; C1 holds the carboxylic acid (slide 46).'],
-  ['Primary amine','No amine is in the general prostaglandin structure; C1 is the carboxylic acid at the end of the alpha-chain (slide 46).']],
- 'Slide 46: C1 carries the COOH (Acid) on the α-chain; C15 carries the OH on the β-chain.','slide 46'),
+ 'Which functional group is circled, and at which carbon of the prostaglandin numbering does it sit?', 3,
+ [['Carboxylic acid; C1','The circled group is the COOH that slide 46 labels "Acid", at C1, the end of the α-chain.'],
+  ['Carboxylic acid; C20','C20 is the methyl end of the β-chain; the circled COOH is at C1 (slide 46).'],
+  ['Alcohol; C15','The alcohol (OH) of the structure is on C15 of the β-chain; the circled group is the C1 carboxylic acid (slide 46).'],
+  ['Ketone; C1','The circled carbon carries a C=O and an OH, which makes a carboxylic acid, not a ketone; slide 46 labels it "Acid" at C1.']],
+ 'Slide 46: C1 carries the COOH (Acid) on the α-chain; C15 carries the OH on the β-chain. The drawing is the general prostaglandin structure.','slide 46'),
 mk('KB1-034','kb-pg','struct','chem','structure','kb-pg-achain',
- 'In the general prostaglandin structure, which chain ends in the carboxylic acid?', 1,
- [['The α-chain','Slide 46: the α-chain (C1 to C7) carries the COOH.'],
-  ['The β-chain','The beta-chain, C13 to C20, carries the C15 hydroxyl; the carboxylic acid ends the alpha-chain at C1 (slide 46).'],
-  ['The cyclopentane ring','The ring is the head group (slide 46).'],
-  ['Neither chain','One chain does end in the acid: the alpha-chain, with the COOH at C1 (slide 46).']],
- 'Slide 46: the α-chain carries the COOH at C1; the β-chain carries the OH at C15.','slide 46'),
+ 'The circled part is which chain, and where does it end?', 1,
+ [['The α-chain, ending in the C1 carboxylic acid','Slide 46: the α-chain runs from C7 to C1 and ends in the COOH; the circled chain carries the acid.'],
+  ['The β-chain, ending in the C1 carboxylic acid','The β-chain (C13 to C20) is the one with the alkene and the C15 OH; the circled chain with the acid is the α-chain (slide 46).'],
+  ['The β-chain, ending at the C20 methyl','The β-chain ends at C20 and carries the C15 OH, and it is not circled; the circled chain ends in the C1 acid (slide 46).'],
+  ['The α-chain, ending at the C20 methyl','C20 ends the β-chain; the circled α-chain ends in the C1 carboxylic acid (slide 46).']],
+ 'Slide 46: the α-chain carries the COOH at C1; the β-chain carries the OH at C15. The drawing is the general prostaglandin structure.','slide 46'),
 mk('KB1-035','kb-pg','struct','chem','structure','kb-pg-c15',
- 'Which carbon of the β-chain bears the OH in the general prostaglandin structure?', 2,
- [['C15','Slide 46 draws the OH on C15.'],
-  ['C13','C13 is where the C13-C14 double bond starts; the beta-chain OH sits on C15 (slide 46).'],
-  ['C17','C17 carries no OH in the general structure; the hydroxyl is on C15 (slide 46).'],
-  ['C20','C20 is the end of the β-chain (slide 46).']],
- 'Slide 46: the β-chain runs from C13 to C20 with an OH on C15.','slide 46'),
+ 'The circled group sits on which carbon of the β-chain?', 2,
+ [['C15','The circled group is the OH; slide 46 draws it on C15, the third β-chain carbon counted from the ring (C13, C14, C15).'],
+  ['C13','C13 is the first β-chain carbon, where the C13/C14 alkene starts; the circled OH is two carbons further, on C15 (slide 46).'],
+  ['C17','C17 carries no group in the general structure; the circled OH is on C15, five carbons from the C20 end (slide 46).'],
+  ['C20','C20 is the methyl end of the β-chain; the circled OH is on C15 (slide 46).']],
+ 'Slide 46: the β-chain runs from C13 to C20, with the alkene at C13/C14 and the OH on C15. The drawing is the general prostaglandin structure.','slide 46'),
 mk('KB1-036','kb-pg','struct','chem','fact','kb-pg-subscript',
  'In PGA2, what does the subscript 2 denote?', 0,
  [['Two double bonds','Slide 46 note: numbers denote double bonds; PGA2 = 2 double bonds (C5/C6 and C13/C14).'],
@@ -598,6 +599,6 @@ QUESTIONS.filter(q => q.id === 'KB1-030').forEach(q => {
   q.lowYield = true; q.note = 'Not tested: in the 12/01 lecture he said he would not stress LOX and the leukotrienes. Kept for optional practice.';
 });
 // 2026-12-06 (Louis): structures shown, not described; panels from sik_panels/kb.json (Atlas SMILES).
-(() => { const IMG = {'KB1-001':'sk4b-ada-cls', 'KB1-003':'sk4b-cage', 'KB1-004':'sk4b-rim-me', 'KB1-005':'sk4b-ada-cls', 'KB1-007':'sk4b-flu4', 'KB1-008':'sk4b-sia', 'KB1-010':'sk4b-nai-pro', 'KB1-012':'sk4b-osel-est', 'KB1-014':'sk4b-zan-acid', 'KB1-015':'sk4b-per-guan', 'KB1-016':'sk4b-nai3', 'KB1-017':'sk4b-bxm-ring', 'KB1-018':'sk4b-bxm-carb', 'KB1-043':'sk4b-apap', 'KB1-049':'sk4b-apap-od', 'KB1-052':'sk4b-nac', 'KB1-055':'sk4b-nocooh', 'KB1-060':'sk4b-sal4', 'KB1-061':'sk4b-salt4', 'KB1-062':'sk4b-mes-pro', 'KB1-063':'sk4b-sal-met', 'KB1-064':'sk4b-sa-oh', 'KB1-065':'sk4b-sa-cooh', 'KB1-069':'sk4b-ibu', 'KB1-073':'sk4b-ibu-met', 'KB1-074':'sk4b-nap'};
+(() => { const IMG = {'KB1-001':'sk4b-ada-cls', 'KB1-003':'sk4b-cage', 'KB1-004':'sk4b-rim-me', 'KB1-005':'sk4b-ada-cls', 'KB1-007':'sk4b-flu4', 'KB1-008':'sk4b-sia', 'KB1-010':'sk4b-nai-pro', 'KB1-012':'sk4b-osel-est', 'KB1-014':'sk4b-zan-acid', 'KB1-015':'sk4b-per-guan', 'KB1-016':'sk4b-nai3', 'KB1-017':'sk4b-bxm-ring', 'KB1-018':'sk4b-bxm-carb', 'KB1-043':'sk4b-apap', 'KB1-049':'sk4b-apap-od', 'KB1-052':'sk4b-nac', 'KB1-055':'sk4b-nocooh', 'KB1-060':'sk4b-sal4', 'KB1-061':'sk4b-salt4', 'KB1-062':'sk4b-mes-pro', 'KB1-063':'sk4b-sal-met', 'KB1-064':'sk4b-sa-oh', 'KB1-065':'sk4b-sa-cooh', 'KB1-069':'sk4b-ibu', 'KB1-073':'sk4b-ibu-met', 'KB1-074':'sk4b-nap', 'KB1-032':'sk4c-pg-ring', 'KB1-033':'sk4c-pg-acid', 'KB1-034':'sk4c-pg-achain', 'KB1-035':'sk4c-pg-oh'};
   QUESTIONS.filter(q => IMG[q.id]).forEach(q => { q.img = IMG[q.id]; }); })();
 })();

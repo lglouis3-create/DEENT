@@ -2,7 +2,8 @@
    Deck: f26DEENTACCFlu-FPImc.pdf slides 1-36 ("slide N" = PDF page); no transcript exists, so every item is source 'slide' with no T@ offsets. Topics ka-* (q58). Ids KA2-*.
    Forms: reverse (drug from its description), two facts combined (class plus generation, route plus structure), close options from the same family, reasoning from a drawn
    structure or a scheme, and the numbers printed on the slides (CLogP, onset, half-life). He asks what chemical class a drug belongs to and names functional groups; structure
-   items are used only where the slide draws the structure and are worded with functional-group names (no figure is attached).
+   items are used only where the slide draws the structure, show that structure as an unlabelled Atlas panel (img sk4a-*, sik_panels/ka.json; his exam questions show
+   the molecule and ask the student to read it, Louis 2026-12-06) and name functional groups, not bonds. A drug the slides only list by name is asked in words.
    Left out on purpose: (1) brand names (not asked); (2) olopatadine's class and generation (listed with the first-generation tricyclics on slide 14 and as a dual acting
    agent on slide 23); (3) any inference about clinical effects the slides do not state (for example dry mouth or drowsiness from a named drug); (4) which decongestant lasts
    longer in practice: slide 36 gives only the CH3 and MAO statement, so items ask that statement and not a duration comparison of two named drugs; (5) the slide 24 hope for
