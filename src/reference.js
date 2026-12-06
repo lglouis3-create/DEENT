@@ -1,6 +1,6 @@
 let REFERENCE_HTML = `
 <h2>Reference</h2>
-<p class="sub">Each table names the slide it was copied from. The course drug chart is a guide only (course introduction deck).</p>
+<p class="sub">Each table names the slide it was copied from.</p>
 
 <h3 id="ref-l1-classes">Skin Pathophysiology (Dr. Smith): drug classes by disease, slides 17, 28, 37</h3>
 <table class="reftab"><thead><tr><th style="width:20%">Disease</th><th>Drug classes on the slide</th><th style="width:16%">Slide</th></tr></thead><tbody>

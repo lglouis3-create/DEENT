@@ -34,8 +34,11 @@ const LIKELY_MARKS_UI = (() => {
   const LEGEND = 'Stars mark what the professor stressed in lecture; tap a star for the reason.';
   const SPACE = {n: 0};
   const only = {guide: false, ref: false, tell: false, dz: false, drugs: false, gloss: false};   // page memory only
-  const examSel = {guide: 0, ref: 0, tell: 0};   // which exam's folders the starred view shows (0 = every exam); page memory only (Louis, 2026-11-21)
-  const EXAMCHIPS = [[0, 'All exams'], [1, 'Exam 1'], [2, 'Exam 2'], [3, 'Exam 3'], [4, 'Exam 4']];
+  // which exam's folder the stars count: the exam switch of examfold_ui.js (Louis, 2026-12-05: the "For" chips are gone,
+  // the counts and "Starred only" follow the switch); 0 = every exam (no switch drawn)
+  const examSel = {};
+  ['guide', 'ref', 'tell'].forEach(t => Object.defineProperty(examSel, t, {enumerable: true,
+    get: () => { try { return (typeof EXAMFOLD_UI !== 'undefined' && EXAMFOLD_UI && EXAMFOLD_UI.selected(t)) || 0; } catch (e) { return 0; } }}));
 
   const CSS = `
 .lkstar{position:relative;z-index:0;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:44px;height:44px;min-width:44px;margin:-9px -1px -9px -9px;padding:0;vertical-align:middle;
@@ -95,13 +98,16 @@ const LIKELY_MARKS_UI = (() => {
     const w = document.createElement(opts.inline ? 'span' : 'p');
     w.className = 'lkwhy'; w.id = id; w.hidden = true; w.setAttribute('role', 'note');
     w.innerHTML = '<b>' + LEVEL[info.lv] + '.</b> ' + esc(info.why);
+    const sum = head.parentElement && head.parentElement.matches && head.parentElement.matches('summary.prsum') ? head.parentElement : null;
     b.addEventListener('click', ev => {
       ev.stopPropagation();
       const on = w.hidden; w.hidden = !on; b.setAttribute('aria-expanded', String(on));
+      if (on && sum && sum.parentElement && !sum.parentElement.open) sum.parentElement.open = true;   // the line is under the row's heading, inside the row
     });
     b.addEventListener('keydown', ev => { ev.stopPropagation(); });
     head.insertBefore(b, head.firstChild);
     if (opts.place) opts.place(w, b);
+    else if (sum) sum.insertAdjacentElement('afterend', w);
     else if (/^H[1-6]$/.test(head.tagName)) head.insertAdjacentElement('afterend', w);
     else b.insertAdjacentElement('afterend', w);
     return b;
@@ -115,15 +121,8 @@ const LIKELY_MARKS_UI = (() => {
     b = document.createElement('div'); b.className = 'lkbar'; b.dataset.lktab = tab;
     b.innerHTML = '<p class="lkleg"><span class="lkpill">★ Likely on the exam</span>' + esc(LEGEND) + '</p>' +
       '<button type="button" class="lkonly" aria-pressed="' + only[tab] + '">Starred only</button>' +
-      (tab in examSel ? '<div class="lkexams" role="group" aria-label="Starred items for which exam"><span class="lklab">For</span>' +
-        EXAMCHIPS.map(([k, l]) => '<button type="button" class="lkonly lkx" data-lkexam="' + k + '" aria-pressed="' + (examSel[tab] === k) + '">' + l + '</button>').join('') + '</div>' : '') +
       '<p class="lkcount" role="status"></p>';
     b.querySelector('.lkonly').addEventListener('click', () => toggle(tab));
-    b.querySelectorAll('[data-lkexam]').forEach(x => x.addEventListener('click', () => {
-      examSel[tab] = +x.dataset.lkexam;
-      b.querySelectorAll('[data-lkexam]').forEach(y => y.setAttribute('aria-pressed', String(+y.dataset.lkexam === examSel[tab])));
-      if (!only[tab]) toggle(tab); else { openFolders(tab, true); refresh(tab); }
-    }));
     if (where) where(b); else host.appendChild(b);
     return b;
   }
@@ -137,12 +136,15 @@ const LIKELY_MARKS_UI = (() => {
     if (p) p.classList.toggle('lk-only', only[tab]);
     if (only[tab]) openFolders(tab, true);
     refresh(tab);
+    if (only[tab] && p) p.querySelectorAll('details.prow:not([open])').forEach(r => { if (!r.hasAttribute('data-lkh') && inScope(tab, r) && r.querySelector('.lkstar')) r.open = true; });
   }
   const tabPane = tab => pane({guide: 'v-guide', ref: 'v-ref', tell: 'v-tell', dz: 'v-dz', drugs: 'v-drugs', gloss: 'v-gloss'}[tab]);
 
   /* ---------- exam folders: those with something starred are opened, the others hidden ---------- */
   function folders(tab){ const p = tabPane(tab); return p ? [...p.querySelectorAll(':scope > .rfold')] : []; }
+  const switched = tab => folders(tab).some(f => f.classList.contains('rxf'));
   function openFolders(tab, force){
+    if (switched(tab)) return;   // the exam switch decides which folder is shown
     folders(tab).forEach(f => {
       if (!force && f.dataset.lkseen) return;
       f.dataset.lkseen = '1';
@@ -151,6 +153,7 @@ const LIKELY_MARKS_UI = (() => {
     });
   }
   function foldVisibility(tab){
+    if (switched(tab)) { cards(tab); return; }
     folders(tab).forEach(f => {
       if (!only[tab]) { hide(f, false); return; }
       const fx = +((/-(\d)$/.exec(f.id || '') || [])[1] || 0);
@@ -165,10 +168,19 @@ const LIKELY_MARKS_UI = (() => {
     });
   }
 
+  // with the switch: a professor card with no row left in the starred view is hidden too
+  function cards(tab){
+    const p = tabPane(tab); if (!p) return;
+    p.querySelectorAll('.pcard').forEach(c => {
+      const left = [...c.querySelectorAll(':scope > .pcrows > .prow, :scope > .pcrows > .rfdz')].some(r => !r.hasAttribute('data-lkh') && (!r.matches('.rfdz') || r.querySelector('li:not([data-lkh])')));
+      hide(c, !!only[tab] && !left);
+    });
+  }
+
   /* ---------- Guides ---------- */
   function guide(){
     const p = pane('v-guide'); if (!p) return;
-    const sub = p.querySelector(':scope > p.sub') || p.querySelector(':scope > h2');
+    const sub = p.querySelector(':scope > .rxsw') || p.querySelector(':scope > p.sub') || p.querySelector(':scope > h2');
     if (sub) bar('guide', p, b => sub.insertAdjacentElement('afterend', b));
     let secs = 0, secStar = 0, blk = 0, blkStar = 0;
     p.querySelectorAll('section.gobj').forEach(sec => {
@@ -214,6 +226,10 @@ const LIKELY_MARKS_UI = (() => {
     (p.querySelectorAll('.rfbody').length ? [...p.querySelectorAll('.rfbody')] : [p]).forEach(body => {
       let group = null; const groups = [];
       [...body.children].forEach(k => { if (k.matches('h2.gdeck')) { group = {h: k, els: []}; groups.push(group); } else if (group) group.els.push(k); });
+      body.querySelectorAll('details.prow').forEach(row => {
+        const left = !!row.querySelector('section.gobj:not([data-lkh])');
+        hide(row, only.guide && !left);
+      });
       groups.forEach(g => {
         const left = g.els.some(k => (k.matches('section.gobj') && !k.hasAttribute('data-lkh')) || (k.matches('details.gdetails') && !!k.querySelector('section.gobj:not([data-lkh])')));   // a deck whose sections all sit in a slide-by-slide group (the eye deck, Exam 3) keeps that group while one of them stays
         hide(g.h, only.guide && !left);
@@ -246,6 +262,7 @@ const LIKELY_MARKS_UI = (() => {
     const bodies = p.querySelectorAll('.rfbody').length ? [...p.querySelectorAll('.rfbody')] : [p];
     bodies.forEach(body => {
       let g = null;
+      body.querySelectorAll('details.prow').forEach(row => { const h = row.querySelector(':scope > summary > h3[id]'); if (h) out.push({h, els: [row]}); });
       [...body.children].forEach(k => {
         if (k.matches('h3[id]')) { g = {h: k, els: [k]}; out.push(g); }
         else if (g && !k.matches('.rfdz')) g.els.push(k);
@@ -255,7 +272,7 @@ const LIKELY_MARKS_UI = (() => {
   }
   function reference(){
     const p = pane('v-ref'); if (!p) return;
-    const sub = p.querySelector(':scope > p.sub') || p.querySelector(':scope > h2');
+    const sub = p.querySelector(':scope > .rxsw') || p.querySelector(':scope > p.sub') || p.querySelector(':scope > h2');
     if (sub) bar('ref', p, b => sub.insertAdjacentElement('afterend', b));
     let n = 0, star = 0;
     groupsOf(p).forEach(g => {
@@ -271,7 +288,7 @@ const LIKELY_MARKS_UI = (() => {
   }
   function tell(){
     const p = pane('v-tell'); if (!p) return;
-    const sub = p.querySelector(':scope > p.sub') || p.querySelector(':scope > h2');
+    const sub = p.querySelector(':scope > .rxsw') || p.querySelector(':scope > p.sub') || p.querySelector(':scope > h2');
     if (sub) bar('tell', p, b => sub.insertAdjacentElement('afterend', b));
     let rows = 0, star = 0, shown = 0;
     groupsOf(p).forEach(g => {
@@ -285,7 +302,7 @@ const LIKELY_MARKS_UI = (() => {
           const cell = tr.firstElementChild;
           cell.classList.add('lkcell');
           addMark(cell, m, {inline: true, place: w => cell.appendChild(w)});
-          tr.dataset.lkstar = '1'; any = true; star++;
+          tr.dataset.lkstar = '1'; any = true; if (inScope('tell', tr)) star++;   // the count follows the exam switch
         } else delete tr.dataset.lkstar;
         hide(tr, only.tell && !m);
         if ((!only.tell || m) && inScope('tell', tr)) shown++;

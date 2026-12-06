@@ -7,7 +7,8 @@
    - a star is a button with an aria-label and aria-expanded; a tap shows its line (the level and the evidence), a second tap hides it;
      Enter and Space do the same from the keyboard;
    - "Starred only" (aria-pressed, 44 px high) hides what is not starred, shows the count, and shows everything again when it is
-     off; with exam folders the folders that hold a star are open and the others are hidden; the Exam 2 Tell apart list keeps the
+     off; in Guides, Reference and Tell apart the count and what is shown follow the exam switch (one exam's folder at a time;
+     a professor card with nothing left is hidden; no exam chips of the stars' own, 2026-12-05); the Exam 2 Tell apart list keeps the
      starred comparisons; Diseases opens a starred card when the open one is not starred;
    - one line at the top of each tab says what the stars are;
    - nothing is stored; no page errors; no sideways scroll in any state. */
@@ -18,7 +19,7 @@ const SRC = JSON.parse(fs.readFileSync(path.join(__dirname, 'likely_map_source.j
 const N = t => Object.keys(SRC.tabs[t]).length;
 let fail = 0, n = 0;
 const check = (ok, label, detail) => { n++; if (!ok) fail++; console.log((ok ? '  ok    ' : '  FAIL  ') + label + (ok || !detail ? '' : '  — ' + String(detail).slice(0, 500))); };
-const ls = p => p.evaluate(() => JSON.stringify(Object.keys(localStorage).filter(k => !/:drugList$/.test(k)).sort().map(k => [k, localStorage.getItem(k).length])));   // :drugList is the Drug list's own remembered list (Dermatology or Eye), written when this test switches lists
+const ls = p => p.evaluate(() => JSON.stringify(Object.keys(localStorage).filter(k => !/:drugList$|:readExam$/.test(k)).sort().map(k => [k, localStorage.getItem(k).length])));   // :drugList is the Drug list's own remembered list (Dermatology or Eye), written when this test switches lists; :readExam is the exam switch of the reading tabs (examfold_ui.js), written when this test picks an exam
 const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1);
 
 (async () => {
@@ -38,6 +39,10 @@ const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= i
       if (e) e.setAttribute('data-tfirst', ''); return !!e; }, sel);
     const click1 = async sel => { await mark(sel); await p.evaluate(() => document.querySelector('[data-tfirst]').scrollIntoView({block: 'center'})); await p.click('[data-tfirst]'); };
     const only = async v => { await p.evaluate(v => document.querySelector('#v-' + v + ' .lkonly').click(), v); await p.waitForTimeout(600); };
+    // the exam switch of the reading tabs (examfold_ui.js, 2026-12-05): one exam's folder is shown at a time
+    const examsOf = v => p.evaluate(v => [...document.querySelectorAll('#v-' + v + ' .rxsw [data-rxn]')].map(b => +b.dataset.rxn), v);
+    const tapExam = async (v, n) => { await p.evaluate(([v, n]) => { const b = document.querySelector('#v-' + v + ' .rxsw [data-rxn="' + n + '"]'); b.scrollIntoView({block: 'center'}); b.click(); }, [v, n]); await p.waitForTimeout(250); };
+    const shownFold = v => p.evaluate(v => [...document.querySelectorAll('#v-' + v + ' > details.rfold')].filter(f => !f.hidden && f.open).map(f => +f.dataset.exam), v);
 
     // ---------- Guides ----------
     await go('guide');
@@ -48,7 +53,9 @@ const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= i
     const blk = await p.evaluate(() => { const out = {}; document.querySelectorAll('#v-guide section.gobj').forEach(s => s.querySelectorAll('.gpt').forEach((g, i) => {
       if (g.querySelector(':scope > h5 > .lkstar, :scope > .lkgrp > .lkstar')) { const h = g.querySelector(':scope > h5'); out[s.id + '#' + (i + 1)] = h ? h.textContent.replace(/★/g, '').replace(/\s+/g, ' ').trim() : ''; } })); return out; });
     /* Guides show "lecture 11/13" where the source heading has a T@ code (tables_ui.js hideCodes, Louis 2026-11-23), so the codes are left out of both sides */
-    const strip = s => String(s || '').replace(/\bT@?\s?\d{2,6}(?:\s*[–-]\s*@?\d+)?/g, '').replace(/lecture(\s*\d{1,2}\/\d{1,2})?/gi, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+    /* and the reading tabs show a deck's name where its short code stood ("PCol 34" -> "Skin Pharmacology slide 34", "(T)" -> "(said in
+       lecture)", clean_ui.js deckCodes, 2026-12-05): codes, names and those words are left out of both sides */
+    const strip = s => String(s || '').replace(/\b(?:Skin Pathophysiology|Skin Pharmacology|Dermatology Medicinal Chemistry|Sun Exposure|PP|PCol|DPAW|Sun|slides?|said in lecture)\b|\(T\)/gi, '').replace(/\bT@?\s?\d{2,6}(?:\s*[–-]\s*@?\d+)?/g, '').replace(/lecture(\s*\d{1,2}\/\d{1,2})?/gi, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
     const wrong = Object.entries(SRC.tabs.guideBlock).filter(([id, e]) => strip(blk[id]) !== strip(e.h5)).map(([id]) => id);
     check(wrong.length === 0, `${tag}: each block star is on the block the analysis starred (h5 title matches)`, wrong.join(', '));
     // the first visible section star: label, expanded state, tap shows the line, a second tap hides it
@@ -77,39 +84,69 @@ const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= i
     const ob = await p.evaluate(() => { const o = document.querySelector('#v-guide .lkonly'); return {p: o.getAttribute('aria-pressed'), h: o.getBoundingClientRect().height}; });
     check(ob.p === 'false' && ob.h >= 43.5, `${tag}: Guides: "Starred only" is a toggle button, off at first, 44 px high`, JSON.stringify(ob));
     const totalSecs = await count('guide', 'section.gobj'), totalBlks = await count('guide', '.gpt');
-    await only('guide');
-    const gs = await vis('guide', 'section.gobj'), gb = await vis('guide', '.gpt[data-lkstar]');
     const secIds = new Set([...Object.keys(SRC.tabs.guide), ...Object.keys(SRC.tabs.guideBlock).map(x => x.split('#')[0])]);
+    const gEx = await examsOf('guide'), gWas = (await shownFold('guide'))[0];
+    await only('guide');
     check((await p.evaluate(() => document.querySelector('#v-guide .lkonly').getAttribute('aria-pressed'))) === 'true', `${tag}: Guides: pressing it sets aria-pressed`);
-    check(gs === secIds.size && gb === N('guideBlock'), `${tag}: Guides, starred only: ${secIds.size} of ${totalSecs} sections (starred, or holding a starred block) and ${N('guideBlock')} starred blocks stay`, `${gs} sections, ${gb} blocks`);
-    const hiddenUnstarred = await p.evaluate(() => [...document.querySelectorAll('#v-guide section.gobj:not([data-lkh])')].filter(s => s.querySelector('.gpt[data-lkstar]')).every(s => [...s.querySelectorAll('.gpt:not([data-lkstar])')].every(g => g.hasAttribute('data-lkh'))));
-    check(hiddenUnstarred, `${tag}: Guides: unstarred blocks of those sections are hidden`);
-    check(new RegExp('^Showing ' + secIds.size + ' of ' + totalSecs + ' sections and ' + N('guideBlock') + ' of ' + totalBlks + ' blocks\\.$').test(await text('#v-guide .lkcount')), `${tag}: Guides: the count says "Showing ${secIds.size} of ${totalSecs} sections and ${N('guideBlock')} of ${totalBlks} blocks."`, await text('#v-guide .lkcount'));
-    const fo = await p.evaluate(() => [...document.querySelectorAll('#v-guide > details.rfold')].map(f => ({hidden: f.hasAttribute('data-lkh'), open: f.open, star: !!f.querySelector('.lkstar')})));
-    check(fo.length >= 2 && fo.every(f => f.star ? (!f.hidden && f.open) : f.hidden), `${tag}: Guides, starred only: the folders that hold a star are open, the others hidden`, JSON.stringify(fo));
+    check(gEx.length >= 4, `${tag}: Guides: the exam switch offers ${gEx.length} exams`, gEx.join());
+    let gAll = 0, gAllB = 0;
+    for (const e of gEx) {
+      await tapExam('guide', e);
+      const r = await p.evaluate(([e, ids]) => {
+        const f = document.getElementById('rfold-guide-' + e), hid = x => !!x.closest('[data-lkh]');
+        const S = [...f.querySelectorAll('section.gobj')], B = [...f.querySelectorAll('.gpt')];
+        const cards = [...f.querySelectorAll('.pcard')];
+        return {secs: S.length, blks: B.length, want: S.filter(x => ids.includes(x.id)).length, shown: S.filter(x => !hid(x)).length,
+          starB: B.filter(x => x.dataset.lkstar).length, shownB: B.filter(x => x.dataset.lkstar && !hid(x)).length,
+          text: (document.querySelector('#v-guide .lkcount') || {}).textContent || '',
+          others: [...document.querySelectorAll('#v-guide > details.rfold')].filter(g => g !== f).every(g => g.hidden && !g.open), open: !f.hidden && f.open,
+          cardsOk: cards.every(c => c.hasAttribute('data-lkh') === ![...c.querySelectorAll('details.prow')].some(r => !r.hasAttribute('data-lkh'))),
+          unstarredHidden: S.filter(x => !hid(x) && x.querySelector('.gpt[data-lkstar]')).every(x => [...x.querySelectorAll('.gpt:not([data-lkstar])')].every(g => g.hasAttribute('data-lkh')))};
+      }, [e, [...secIds]]);
+      gAll += r.shown; gAllB += r.shownB;
+      check(r.open && r.others && r.shown === r.want && r.shownB === r.starB && r.unstarredHidden && r.cardsOk,
+        `${tag}: Guides, starred only, Exam ${e}: only its folder is shown; ${r.want} of ${r.secs} sections (starred, or holding a starred block) and ${r.starB} starred blocks stay; unstarred blocks and professor cards with nothing left are hidden`, JSON.stringify(r));
+      check(r.text === 'Showing ' + r.shown + ' of ' + r.secs + ' sections and ' + r.shownB + ' of ' + r.blks + ' blocks.', `${tag}: Guides, Exam ${e}: the count follows the switch ("${r.text}")`, r.text);
+    }
+    check(gAll === secIds.size && gAllB === N('guideBlock'), `${tag}: Guides, starred only: over all exams ${secIds.size} of ${totalSecs} sections and ${N('guideBlock')} starred blocks stay`, `${gAll} sections, ${gAllB} blocks`);
     check(await noScroll(p), `${tag}: Guides, starred only: no sideways scroll`);
     // a jump link to a hidden section is gone
     const navHidden = await p.evaluate(() => { const a = [...document.querySelectorAll('#v-guide .refnav a[href^="#"]')]; const hid = a.filter(x => { const t = document.getElementById(x.getAttribute('href').slice(1)); return t && t.closest('[data-lkh]'); }); return hid.length > 0 && hid.every(x => x.hasAttribute('data-lkh')); });
     check(navHidden, `${tag}: Guides, starred only: the "Jump to a section" links of hidden sections are hidden`);
     await only('guide');
     check(await vis('guide', 'section.gobj') === totalSecs && await vis('guide', '.gpt') === totalBlks && /starred section/.test(await text('#v-guide .lkcount')), `${tag}: Guides: switching it off shows every section and block again`, `${await vis('guide', 'section.gobj')}/${totalSecs}`);
-    const fo2 = await p.evaluate(() => [...document.querySelectorAll('#v-guide > details.rfold')].every(f => !f.hasAttribute('data-lkh')));
-    check(fo2, `${tag}: Guides: and every folder is back`);
+    const fo2 = await p.evaluate(() => [...document.querySelectorAll('#v-guide > details.rfold, #v-guide .pcard')].every(f => !f.hasAttribute('data-lkh')));
+    check(fo2, `${tag}: Guides: and every folder and professor card is back`);
+    if (gWas) await tapExam('guide', gWas);
 
     // ---------- Reference ----------
     await go('ref');
     check(await count('ref', 'h3[id] > .lkstar') === N('reference'), `${tag}: Reference: ${N('reference')} section stars`, await count('ref', 'h3[id] > .lkstar'));
     check(/Stars mark what the professor stressed/.test(await text('#v-ref .lkleg')), `${tag}: Reference has the legend`);
     const rt = await count('ref', 'h3[id]');
+    const rEx = await examsOf('ref'), rWas = (await shownFold('ref'))[0];
     await only('ref');
-    check(await vis('ref', 'h3[id]') === N('reference') && new RegExp('^Showing ' + N('reference') + ' of ' + rt + ' sections\\.$').test(await text('#v-ref .lkcount')), `${tag}: Reference, starred only: ${N('reference')} of ${rt} sections, with the count`, `${await vis('ref', 'h3[id]')} ${await text('#v-ref .lkcount')}`);
-    const rf = await p.evaluate(() => [...document.querySelectorAll('#v-ref > details.rfold')].map(f => ({hidden: f.hasAttribute('data-lkh'), open: f.open, star: !!f.querySelector('.lkstar')})));
-    check(rf.every(f => f.star ? (!f.hidden && f.open) : f.hidden), `${tag}: Reference, starred only: folders with a star are open, the others hidden`, JSON.stringify(rf));
+    let rAll = 0;
+    for (const e of rEx) {
+      await tapExam('ref', e);
+      const r = await p.evaluate(([e, ids]) => {
+        const f = document.getElementById('rfold-ref-' + e), hid = x => !!x.closest('[data-lkh]');
+        const H = [...f.querySelectorAll('h3[id]')];
+        return {n: H.length, want: H.filter(h => ids.includes(h.id)).length, shown: H.filter(h => !hid(h)).length, text: (document.querySelector('#v-ref .lkcount') || {}).textContent || '',
+          others: [...document.querySelectorAll('#v-ref > details.rfold')].filter(g => g !== f).every(g => g.hidden && !g.open), open: !f.hidden && f.open,
+          cardsOk: [...f.querySelectorAll('.pcard')].every(c => c.hasAttribute('data-lkh') === ![...c.querySelectorAll('details.prow')].some(r => !r.hasAttribute('data-lkh')))};
+      }, [e, Object.keys(SRC.tabs.reference)]);
+      rAll += r.shown;
+      check(r.open && r.others && r.shown === r.want && r.cardsOk && r.text === 'Showing ' + r.want + ' of ' + r.n + ' sections.',
+        `${tag}: Reference, starred only, Exam ${e}: ${r.want} of ${r.n} sections, the count follows the switch, professor cards with nothing left are hidden`, JSON.stringify(r));
+    }
+    check(rAll === N('reference'), `${tag}: Reference, starred only: ${N('reference')} of ${rt} sections over all exams`, rAll);
     const tbl = await p.evaluate(() => [...document.querySelectorAll('#v-ref .tscroll, #v-ref p.prose, #v-ref figure')].filter(e => !e.closest('[data-lkh]')).every(e => { const h = [...document.querySelectorAll('#v-ref h3[id]')].filter(x => x.compareDocumentPosition(e) & 4).pop(); return h && !h.closest('[data-lkh]'); }));
     check(tbl, `${tag}: Reference, starred only: nothing shown belongs to a hidden section`);
     check(await noScroll(p), `${tag}: Reference, starred only: no sideways scroll`);
     await only('ref');
     check(await vis('ref', 'h3[id]') === rt, `${tag}: Reference: off shows every section again`);
+    if (rWas) await tapExam('ref', rWas);
 
     // ---------- Tell apart ----------
     await go('tell');
@@ -121,9 +158,18 @@ const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= i
     const trAll = await p.evaluate(() => [...document.querySelectorAll('#v-tell tbody tr')].filter(t => t.firstElementChild.tagName !== 'TH').length);
     await only('tell');
     check(await p.evaluate(() => [...document.querySelectorAll('#v-tell tbody tr')].filter(t => !t.closest('[data-lkh]') && t.firstElementChild.tagName !== 'TH').length) === N('tell'), `${tag}: Tell apart, starred only: ${N('tell')} of ${trAll} rows stay`);
-    check(new RegExp('^Showing ' + N('tell') + ' of ' + trAll + ' rows\\.$').test(await text('#v-tell .lkcount')), `${tag}: Tell apart: the count says "Showing ${N('tell')} of ${trAll} rows."`, await text('#v-tell .lkcount'));
-    const tf = await p.evaluate(() => [...document.querySelectorAll('#v-tell > details.rfold')].map(f => ({hidden: f.hasAttribute('data-lkh'), open: f.open, star: !!f.querySelector('.lkstar'), list: !!f.querySelector('.rfdz')})));
-    check(tf.some(f => f.star && !f.hidden && f.open), `${tag}: Tell apart, starred only: the folder with starred rows is open`, JSON.stringify(tf));
+    const tEx = await examsOf('tell'), tWas = (await shownFold('tell'))[0];
+    for (const e of tEx) {
+      await tapExam('tell', e);
+      const r = await p.evaluate(e => {
+        const f = document.getElementById('rfold-tell-' + e), trs = [...f.querySelectorAll('tbody tr')].filter(t => t.firstElementChild.tagName !== 'TH');
+        return {rows: trs.length, star: trs.filter(t => t.dataset.lkstar).length, shown: trs.filter(t => !t.closest('[data-lkh]')).length, text: (document.querySelector('#v-tell .lkcount') || {}).textContent || ''};
+      }, e);
+      check(r.shown === r.star && r.text === 'Showing ' + r.star + ' of ' + r.rows + ' rows.', `${tag}: Tell apart, starred only, Exam ${e}: the count follows the switch ("${r.text}")`, JSON.stringify(r));
+    }
+    if (tWas) await tapExam('tell', tWas);
+    const tf = await p.evaluate(() => [...document.querySelectorAll('#v-tell > details.rfold')].map(f => ({shown: !f.hidden && f.open, star: !!f.querySelector('.lkstar')})));
+    check(tf.filter(f => f.shown).length === 1, `${tag}: Tell apart, starred only: one exam's folder is shown, the one the switch chose`, JSON.stringify(tf));
     const dzl = await p.evaluate(() => { const li = [...document.querySelectorAll('#v-tell .rfdz li')]; return {all: li.length, shown: li.filter(x => !x.hasAttribute('data-lkh')).length}; });
     const dzWant = await p.evaluate(keys => DZ.tell.filter(t => (t.exams || [2]).includes(2) && keys.includes(t.id)).length + 1, Object.keys(SRC.tabs.dzTell));
     check(dzl.all === 0 || dzl.shown === dzWant, `${tag}: Tell apart, starred only: the Exam 2 list keeps its ${dzWant - 1} starred comparisons and the pairs button`, JSON.stringify(dzl));
@@ -131,18 +177,20 @@ const noScroll = p => p.evaluate(() => document.documentElement.scrollWidth <= i
     await only('tell');
     check(await p.evaluate(() => [...document.querySelectorAll('#v-tell tbody tr')].filter(t => t.closest('[data-lkh]')).length) === 0, `${tag}: Tell apart: off shows every row again`);
 
-    // ---------- the exam chips of the starred view (Louis, 2026-11-21) ----------
+    // ---------- no exam chips: the starred view follows the exam switch (2026-12-05) ----------
     for (const [t, n] of [['guide', 'Guides'], ['ref', 'Reference'], ['tell', 'Tell apart']]) {
       await go(t);
       const nChips = await p.evaluate(t => document.querySelectorAll('#v-' + t + ' .lkbar [data-lkexam]').length, t);
-      check(nChips === 5, `${tag}: ${n}: the starred view offers All exams and Exams 1 to 4`, nChips);
-      const res = {};
-      for (const e of [1, 2, 3, 4, 0]) {
-        await p.click('#v-' + t + ' .lkbar [data-lkexam="' + e + '"]'); await p.waitForTimeout(150);
-        res[e] = await p.evaluate(t => [...document.querySelectorAll('#v-' + t + ' > details.rfold')].map(f => !f.hasAttribute('data-lkh')), t);
-      }
-      check([1, 2, 3, 4].every(e => res[e].slice(0, 4).every((v, i) => v === (i === e - 1))) && res[0].slice(0, 4).every(Boolean), `${n}: each exam chip shows only that exam's folder, All exams shows the four starred exams`, JSON.stringify(res));
-      await only(t);
+      check(nChips === 0, `${tag}: ${n}: the starred view has no exam chips of its own (the exam switch above it decides)`, nChips);
+      const ex = await examsOf(t), was = (await shownFold(t))[0], seen = {};
+      for (const e of ex) { await tapExam(t, e); seen[e] = await p.evaluate(t => (document.querySelector('#v-' + t + ' .lkcount') || {}).textContent || '', t); }
+      const want = await p.evaluate(([t, ex]) => { const o = {}; ex.forEach(e => { const f = document.getElementById('rfold-' + t + '-' + e);
+        o[e] = t === 'guide' ? [[...f.querySelectorAll('section.gobj')].filter(x => x.dataset.lkself).length, f.querySelectorAll('.gpt[data-lkstar]').length] : t === 'ref' ? [f.querySelectorAll('h3[id] > .lkstar').length] : [f.querySelectorAll('tbody tr[data-lkstar]').length]; }); return o; }, [t, ex]);
+      const pl = (k, w) => k + ' ' + w + (k === 1 ? '' : 's');
+      const ok = ex.every(e => t === 'guide' ? seen[e] === pl(want[e][0], 'starred section') + ' and ' + pl(want[e][1], 'starred block') + ' in this tab.'
+        : seen[e] === pl(want[e][0], t === 'ref' ? 'starred section' : 'starred row') + ' in this tab.');
+      check(ok, `${tag}: ${n}: the star count follows the exam switch`, JSON.stringify({seen, want}));
+      if (was) await tapExam(t, was);
     }
     // ---------- Diseases ----------
     await go('dz');

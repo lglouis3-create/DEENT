@@ -21,7 +21,7 @@
    ========================================================================== */
 let GUIDE_HTML = `
 <h2>Guides by slide deck and learning objective</h2>
-<p class="sub">Each deck's own learning objectives, one section per objective, with what the lecture taught for it and the slide it comes from. PP = Skin-Pathophys-Students-2026.pdf, PCol = Skin-PCol-Students-2026.pdf, Sun = DEENT_Sun_Exposure_2026.pdf, DPAW = f26-DEENT-DPAW-mc.pdf, where "slide N" is the PDF page number (from DPAW PDF page 23 on, the number printed on the slide is one lower); (T) = said in lecture.</p>
+<p class="sub">Each deck's own learning objectives, one section per objective, with what the lecture taught for it and the slide it comes from.</p>
 
 <h2 class="gdeck" id="gdeck-pp">Skin Pathophysiology (Dr. Smith, 10/29)</h2>
 
