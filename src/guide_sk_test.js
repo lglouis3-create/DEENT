@@ -26,7 +26,10 @@ const IDS = Array.from({length: 17}, (_, i) => 'gobj-sk-' + (i + 1));
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
     await p.goto(PAGE); await p.waitForTimeout(1000);
     await p.click('#nav button[data-v="guide"]'); await p.waitForTimeout(400);
-    const openFolder = () => p.evaluate(() => { const s = document.getElementById('gobj-sk-1'); const d = s && s.closest('details.rfold'); if (d) d.open = true; return !!d; });
+    // the folder of the exam, and the row of Dr. Sikazwe's deck in it (examfold_ui.js professor cards, 2026-12-05; slide links are
+    // made in what is shown, slide_ui.js). The pages show the deck's name where the short code DPAW stood (clean_ui.js, 2026-12-05).
+    // the exam switch shows one exam at a time: the folder is shown through examfold_ui.js (as a jump or a search does), which also opens the deck's row
+    const openFolder = () => p.evaluate(() => { const s = document.getElementById('gobj-sk-1'); const d = s && s.closest('details.rfold'); if (d) EXAMFOLD_UI.reveal(s); const r = s && s.closest('details.prow'); if (r) r.open = true; return !!d && d.open && !d.hidden; });
     check(await openFolder(), `${tag}: the sections sit in a folder`);
     await p.waitForTimeout(200);
 
@@ -48,9 +51,9 @@ const IDS = Array.from({length: 17}, (_, i) => 'gobj-sk-' + (i + 1));
     // pages
     const pg = await p.evaluate(ids => {
       const heads = [];
-      ids.forEach(id => document.querySelectorAll('#' + id + ' .gpt > h5:first-child').forEach(h => { const m = /DPAW slide (\d+)/.exec(h.textContent); heads.push(m ? +m[1] : null); }));
+      ids.forEach(id => document.querySelectorAll('#' + id + ' .gpt > h5:first-child').forEach(h => { const m = /(?:DPAW|Dermatology Medicinal Chemistry) slide (\d+)/.exec(h.textContent); heads.push(m ? +m[1] : null); }));
       const texts = [];
-      ids.forEach(id => { const s = document.getElementById(id); const t = s.textContent; const re = /DPAW slide (\d+)/g; let m;
+      ids.forEach(id => { const s = document.getElementById(id); const t = s.textContent; const re = /(?:DPAW|Dermatology Medicinal Chemistry) slide (\d+)/g; let m;
         while ((m = re.exec(t))) texts.push(+m[1]); });
       const links = [];
       ids.forEach(id => document.querySelectorAll('#' + id + ' .slk').forEach(l => links.push([l.dataset.deck, +l.dataset.n, l.dataset.to ? +l.dataset.to : null])));
@@ -87,7 +90,7 @@ const IDS = Array.from({length: 17}, (_, i) => 'gobj-sk-' + (i + 1));
       const by = new Map(QUESTIONS.map(q => [q.id, q]));
       const out = [];
       ids.forEach(id => document.querySelectorAll('#' + id + ' [data-qids]').forEach(btn => {
-        const lab = btn.dataset.qlabel, pgn = +/DPAW slide (\d+)/.exec(lab)[1];
+        const lab = btn.dataset.qlabel, pgn = +/(?:DPAW|Dermatology Medicinal Chemistry) slide (\d+)/.exec(lab)[1];
         const list = btn.dataset.qids.split(/\s+/).filter(Boolean);
         const missing = list.filter(i => !by.has(i));
         const nocite = list.filter(i => { const q = by.get(i); if (!q) return false;

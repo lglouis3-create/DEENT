@@ -317,7 +317,7 @@ const DZ_UI = (() => {
   function rerenderCases(c){ const old = pane.querySelector('.dzcases'); if (!old) return; const d = document.createElement('div'); d.innerHTML = patients(c); old.replaceWith(d.firstChild); }
 
   const CSS = `
-#v-dz{--dz-sm:#7a3db8;--dz-smbg:#f1e8fb;--dz-sk:#b35a00;--dz-skbg:#fdf0e3;--dz-pa:#0f7a6b;--dz-pabg:#e3f5f2;--dz-la:#1f5fa8;--dz-labg:#e6effa;--dz-star:#b8860b;--dz-bad:#b3261e;--dz-badbg:#fdecea}
+#v-dz{--dz-sm:var(--prof-smith,#7a3db8);--dz-smbg:var(--prof-smith-bg,#f1e8fb);--dz-sk:var(--prof-sik,#9c4f00);--dz-skbg:var(--prof-sik-bg,#fdf0e3);--dz-pa:var(--prof-patel,#0f7a6b);--dz-pabg:var(--prof-patel-bg,#e3f5f2);--dz-la:var(--prof-lam,#1f5fa8);--dz-labg:var(--prof-lam-bg,#e6effa);--dz-star:#b8860b;--dz-bad:#b3261e;--dz-badbg:#fdecea}
 /* the page is light on every device (the core has no dark theme), so these colours do not follow the device's dark mode */
 #v-dz{overflow-wrap:anywhere}#v-dz dt,#v-dz dd,#v-dz li,#v-dz h3,#v-dz h4,#v-dz p{min-width:0}#v-dz .dzline,#v-dz .dzfacts,#v-dz .dzfacts>div,#v-dz .dzpick{min-width:0;max-width:100%}
 #v-dz .dztitle{margin:4px 0 2px}#v-dz .dzintro{color:var(--text-dim);margin:0 0 10px;font-size:14.5px}

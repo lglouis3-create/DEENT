@@ -309,6 +309,10 @@ function fakeVoice() {
       for (const [v, name] of [['guide', 'Guides'], ['tell', 'Tell apart'], ['ref', 'Reference']]) {
         await page.evaluate(v => show(v), v);
         await page.waitForTimeout(300);
+        // the exam switch shows one exam at a time and a heading's deck code is cleaned when its exam and row are shown
+        // (clean_ui.js, 2026-12-05): each exam is shown in turn with its rows open, so every heading reads as it is shown
+        await page.evaluate(v => { const was = EXAMFOLD_UI.selected(v); for (const f of document.querySelectorAll(`#v-${v} > .rfold`)) { EXAMFOLD_UI.select(v, +f.dataset.exam, false); f.querySelectorAll('details.prow').forEach(r => { r.open = true; }); CLEAN.now(); }
+          if (was) EXAMFOLD_UI.select(v, was, false); }, v);
         const r = await page.evaluate(v => {
           const pane = document.getElementById('v-' + v), norm = s => String(s || '').replace(/\s+/g, ' ').trim();
           const rows = [...pane.querySelectorAll('.refnav a')].map(a => { const t = pane.querySelector(a.getAttribute('href'));
@@ -449,6 +453,8 @@ function fakeVoice() {
           const sel = how === 'open' ? `#v-guide [data-lrn="open"][data-wid="${id}"]` : `#v-topics [data-lrn="${how}"][data-wid="${id}"]`;
           if (how === 'open') { await page.evaluate(() => show('guide')); await page.waitForTimeout(400); }
           const press = async (s, nth = 0) => { const l = page.locator(s).nth(nth); await l.scrollIntoViewIfNeeded(); const pos = / > summary$/.test(s) ? {position: {x: 10, y: 10}} : undefined; if (size.tap) await l.tap(pos); else await l.click(pos); };  // a topic's summary also holds the hub's "Study this topic" button, so press its left edge
+          // Guides shows one exam at a time (2026-12-05): the reader first picks the walkthrough's exam on the switch, as the index lists that exam's walkthroughs only
+          if (how === 'open') { const n = await page.evaluate(id => { const t = document.getElementById(WALK_UI.BY[id].guide), f = t && t.closest('.rfold'); return f && f.hidden ? +f.dataset.exam : null; }, id); if (n) await press(`#rxsw-guide [data-rxn="${n}"]`); }
           // the folders around the button, outermost first: the Topics exam and deck folders (a header button), a topic card or the list (a summary)
           const folds = await page.evaluate(([sel, k]) => { const b = document.querySelectorAll(sel)[k], out = [];
             for (let e = b && b.parentElement; e; e = e.parentElement) {

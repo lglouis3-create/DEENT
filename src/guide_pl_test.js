@@ -25,6 +25,9 @@ const GROUP = {p5: 'gpl-p5', p6: 'gpl-p6', p7: 'gpl-p7', p8o: 'gpl-p8o', p8s: 'g
     p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
     await p.goto(PAGE); await p.waitForTimeout(1200);
     await p.evaluate(() => show('guide')); await p.waitForTimeout(500);
+    // Dr. Patel's decks are Exam 2: the exam switch shows that exam, and each deck is a row of her professor card,
+    // opened here (examfold_ui.js, 2026-12-05; slide links are made in what is shown, slide_ui.js)
+    await p.evaluate(() => { EXAMFOLD_UI.select('guide', 2, false); document.querySelectorAll('#rfold-guide-2 details.prow').forEach(r => { r.open = true; }); }); await p.waitForTimeout(500);
 
     // structure
     const st = await p.evaluate(() => {
@@ -32,7 +35,9 @@ const GROUP = {p5: 'gpl-p5', p6: 'gpl-p6', p7: 'gpl-p7', p8o: 'gpl-p8o', p8s: 'g
       const groups = [...document.querySelectorAll('#v-guide details.gdetails[id^="gpl-"]')];
       return {ids: secs.map(s => s.id), groups: groups.map(g => ({id: g.id, open: g.open, title: g.querySelector(':scope > summary').textContent.trim(), n: g.querySelectorAll(':scope > section.gobj').length,
         blocks: g.querySelectorAll('.gpt').length, exam: ((g.closest('.rfold') || {}).dataset || {}).exam || '', foldOpen: g.closest('.rfold') ? g.closest('.rfold').open : null,
-        deckHead: (() => { let e = g; while (e && !(e.matches && e.matches('h2.gdeck'))) e = e.previousElementSibling; return e ? e.id : ''; })()}))};
+        deckHead: (() => { let e = g; while (e && !(e.matches && e.matches('h2.gdeck'))) e = e.previousElementSibling;
+          if (!e) { const row = g.closest('details.prow'), h = row && row.querySelector(':scope > summary h2.gdeck'); if (h) e = h; }   // the deck heading is the title of the deck's row
+          return e ? e.id : ''; })()}))};
     });
     check(st.ids.length === 83, `${tag}: 83 sections in the Guides`, st.ids.length);
     const want = [].concat(...Object.values(DECKS).map(([pre, , , c]) => Array.from({length: c}, (_, i) => pre + (i + 1))));
@@ -171,8 +176,8 @@ const GROUP = {p5: 'gpl-p5', p6: 'gpl-p6', p7: 'gpl-p7', p8o: 'gpl-p8o', p8s: 'g
     // layout
     const lay = await p.evaluate(() => {
       const wide = []; document.querySelectorAll('#v-guide details.gdetails section.gobj').forEach(s => { const r = s.getBoundingClientRect(); if (r.right > innerWidth + 1 || r.left < -1) wide.push(s.id); });
-      const sm = [...document.querySelectorAll('#v-guide .gdetails > summary')].map(s => s.getBoundingClientRect().height);
-      return {sw: document.documentElement.scrollWidth, iw: innerWidth, wide, minSum: Math.min(...sm)};
+      const sm = [...document.querySelectorAll('#v-guide .gdetails > summary')].filter(s => s.checkVisibility()).map(s => s.getBoundingClientRect().height);   // the headers of the exam shown (the switch hides the other exams)
+      return {sw: document.documentElement.scrollWidth, iw: innerWidth, wide, minSum: sm.length ? Math.min(...sm) : 0, n: sm.length};
     });
     check(lay.sw <= lay.iw + 1 && !lay.wide.length, `${tag}: no sideways scroll with every group open (${lay.sw} <= ${lay.iw})`, JSON.stringify(lay));
     check(lay.minSum >= 44, `${tag}: group headers are at least 44 px high`, lay.minSum);

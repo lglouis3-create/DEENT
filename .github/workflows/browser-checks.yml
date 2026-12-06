@@ -64,7 +64,7 @@ jobs:
           fail=0
           for c in slide_check.js links_check.js walk_check.js likely_check.js druglist_check.js dz_check.js blank_check.js atlas_check.js \
                    druglist_list_test.js exam_all_test.js hub_test.js start_test.js modes_test.js likely_card_test.js likely_marks_test.js \
-                   atlas_fold_test.js search_test.js dz_test.js walk_test.js wide_test.js slide_test.js; do
+                   atlas_fold_test.js search_test.js dz_test.js walk_test.js wide_test.js slide_test.js examswitch_test.js prof_colors_test.js; do
             out=$(timeout 1500 node "$c" 2>&1); code=$?
             last=$(printf '%s\n' "$out" | grep -E '^(PASS|FAIL|NOT RUN|REPORT)' | tail -1)
             [ -z "$last" ] && last="FAIL: $c stopped (exit $code)"
