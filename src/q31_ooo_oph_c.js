@@ -536,21 +536,23 @@ QUESTIONS.push(
 
 {id:"OA-050", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-ac", sub:"self", concept:"oo-ac-cai-key-fg",
  tags:["hard", "tell"], source:"slide",
- stem:"The carbonic anhydrase inhibitor chemical basis of drug action involves what key functional group?",
+ img:"sk3b-dorz-c",
+ stem:"The circled group of the carbonic anhydrase inhibitor drawn below is the key functional group of its chemical basis of drug action. What is it?",
  options:[
-  {t:"Carbamate", correct:false, why:"Slide 42: a cholinesterase inhibitor group."},
+  {t:"Carbamate", correct:false, why:"A carbamate carbonyl is bonded to O and N (slide 42); the circled group is a sulfur with two oxygens and an NH2."},
   {t:"Sulfonamide", correct:true, why:"Slide 38: the SO2NH2 group forms ionic and H-bond interactions with zinc and Thr199."},
-  {t:"Imidazoline", correct:false, why:"Slide 31: the alpha 2 agonist group."},
-  {t:"Carboxylic acid", correct:false, why:"Slide 46: the free acid form of the prostaglandin analogs."}],
+  {t:"Sulfone", correct:false, why:"The sulfone is the S(=O)2 within the ring, bonded to carbons on both sides (slide 36); the circled sulfur carries NH2."},
+  {t:"Carboxylic acid", correct:false, why:"There is no COOH in the drawing; the free acids are the active prostaglandin analogs (slide 46)."}],
  teach:"Slides 36–38: the zolamides are sulfonamides; the SO2NH2 group interacts with the zinc and Thr199 of carbonic anhydrase. On 11/19 he kept Question 3 and answered it: the sulfonamide.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slides 36–38, 42, 46, 65; T@34223 11/19"},
 
 {id:"OA-051", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-ac", sub:"self", concept:"oo-ac-imidazoline-name",
  tags:["hard", "two-facts"], source:"both",
- stem:"A five-membered ring has two nitrogens, one an imine nitrogen and one an NH, and its other ring carbons are saturated. Name the functionality and the class of eye drugs that contains it.",
+ img:"sk3b-imz",
+ stem:"Name the drawn functionality and the class of eye drugs that contains it.",
  options:[
   {t:"Imidazoline; alpha 2 agonists", correct:true, why:"Slides 31 and 66: the imidazoline ring is in clonidine, apraclonidine and brimonidine, the alpha 2 agonists; on 11/19 he answered Question 4 this way."},
-  {t:"Imidazole; alpha 2 agonists", correct:false, why:"An imidazole ring is aromatic and unsaturated; this ring has saturated carbons."},
+  {t:"Imidazole; alpha 2 agonists", correct:false, why:"An imidazole ring is aromatic; the drawn ring has two saturated carbons, an imidazoline."},
   {t:"Imidazoline; beta antagonists", correct:false, why:"Slide 33: the beta antagonists are aryloxypropanolamines."},
   {t:"Imidazoline; prostaglandin receptor agonists", correct:false, why:"Slide 44: the prostaglandin receptor agonists have a cyclopentane core."}],
  teach:"Slides 31 and 66: the imidazoline ring is present in the alpha 2 agonists (clonidine, apraclonidine, brimonidine). On 11/19 he asked this as Question 4: name the group, then the pharmacological class that contains it (alpha 2 agonists).",
@@ -559,12 +561,13 @@ QUESTIONS.push(
 
 {id:"OA-052", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-ac", sub:"self", concept:"oo-ac-cyclopentane-pg",
  tags:["hard", "reasoning"], source:"slide",
- stem:"A cyclopentane ring carries two adjacent side chains. Name the functionality and the class of eye drugs that contains it.",
+ img:"sk3b-prostane",
+ stem:"Name the drawn core and the class of eye drugs that contains it.",
  options:[
-  {t:"Imidazoline; alpha 2 agonists", correct:false, why:"Slide 31: the imidazoline is a ring with two nitrogens, not a cyclopentane."},
-  {t:"Aryloxypropanolamine; beta antagonists", correct:false, why:"Slide 33: the beta antagonists are aryloxypropanolamines."},
+  {t:"Imidazoline; alpha 2 agonists", correct:false, why:"Slide 31: the imidazoline is a ring with two nitrogens; the drawn ring has none."},
+  {t:"Aryloxypropanolamine; beta antagonists", correct:false, why:"Slide 33: an aryloxypropanolamine has an aromatic ring, an O and a propanolamine chain; the drawing has none of these."},
   {t:"Prostaglandin skeleton; prostaglandin receptor agonists", correct:true, why:"Slides 44–46: the prostaglandin skeleton is a cyclopentane with two chains; on 11/19 he said it is present in the prostaglandin receptor agonists."},
-  {t:"Sulfonamide; carbonic anhydrase inhibitors", correct:false, why:"Slide 36: the carbonic anhydrase inhibitors are sulfonamides, with no cyclopentane core."}],
+  {t:"Sulfonamide; carbonic anhydrase inhibitors", correct:false, why:"Slide 36: the carbonic anhydrase inhibitors are sulfonamides; the drawing has no sulfur."}],
  teach:"Slides 44–46 (slide 67 leaves its answer blank; on 11/19 he answered prostaglandin, present in the prostaglandin receptor agonists): PGF2α, latanoprost, bimatoprost, travoprost and tafluprost share the cyclopentane ring with an α chain and an ω chain.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slides 33, 36, 44–46, 67; T@34892 11/19"},
 

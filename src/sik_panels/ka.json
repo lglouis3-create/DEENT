@@ -1,0 +1,329 @@
+{
+ "sk4a-histidine": {
+  "names": [
+   "L-Histidine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "C(=O)[OX2H1]"
+   ]
+  ]
+ },
+ "sk4a-g1-diphen": {
+  "names": [
+   "Diphenhydramine"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4a-g1-tripel": {
+  "names": [
+   "Tripelennamine"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4a-g1-hydroxyz": {
+  "names": [
+   "Hydroxyzine"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4a-g1-prometh": {
+  "names": [
+   "Promethazine"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4a-pher-n": {
+  "names": [
+   "Pheniramine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[NX3](C)(C)C"
+   ]
+  ]
+ },
+ "sk4a-chromones": {
+  "names": [
+   "Nedocromil sodium",
+   "Cromolyn sodium"
+  ],
+  "labels": [
+   "B",
+   "A"
+  ],
+  "cols": 1,
+  "cell": [
+   900,
+   420
+  ]
+ },
+ "sk4a-cromolyn": {
+  "names": [
+   "Cromolyn sodium"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   900,
+   420
+  ]
+ },
+ "sk4a-codeine-ome": {
+  "names": [
+   "Codeine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[CH3]O[c]"
+   ]
+  ]
+ },
+ "sk4a-opioids4": {
+  "names": [
+   "Dextromethorphan",
+   "Hydrocodone",
+   "Morphine",
+   "Codeine"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk4a-opioids3": {
+  "names": [
+   "Hydrocodone",
+   "Dextromethorphan",
+   "Codeine"
+  ],
+  "labels": [
+   "",
+   "",
+   ""
+  ]
+ },
+ "sk4a-benzonatate": {
+  "names": [
+   "Benzonatate"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   1500,
+   420
+  ]
+ },
+ "sk4a-benzocaine-ester": {
+  "names": [
+   "Benzocaine (in"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[c]C(=O)O[CH2]"
+   ]
+  ]
+ },
+ "sk4a-lidocaine-amide": {
+  "names": [
+   "Lidocaine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "C(=O)N[c]"
+   ]
+  ]
+ },
+ "sk4a-decon4a": {
+  "names": [
+   "Pseudoephedrine",
+   "Propylhexedrine",
+   "Levmetamfetamine",
+   "Phenylephrine"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk4a-decon4b": {
+  "names": [
+   "Levmetamfetamine",
+   "Phenylephrine",
+   "Propylhexedrine",
+   "Pseudoephedrine"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4a-phe-pse": {
+  "names": [
+   "Phenylephrine",
+   "Pseudoephedrine"
+  ],
+  "labels": [
+   "X",
+   "Y"
+  ]
+ },
+ "sk4a-phe-phenol": {
+  "names": [
+   "Phenylephrine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[OX2H][c]"
+   ]
+  ]
+ },
+ "sk4a-pse-ch3": {
+  "names": [
+   "Pseudoephedrine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[CH3][CH1;$(C[NX3])]"
+   ]
+  ]
+ },
+ "sk4a-dual-a": {
+  "names": [
+   "Ketotifen",
+   "Alcaftadine",
+   "Azelastine",
+   "Bepotastine"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk4a-dual-b": {
+  "names": [
+   "Olopatadine",
+   "Epinastine",
+   "Alcaftadine",
+   "Azelastine"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk4a-cyclizine-n": {
+  "names": [
+   "Cyclizine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[NX3][CH3]"
+   ]
+  ]
+ },
+ "sk4a-cetirizine": {
+  "names": [
+   "Cetirizine"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk4a-hydroxyz-cetir": {
+  "names": [
+   "Hydroxyzine",
+   "Cetirizine"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ],
+  "cols": 1,
+  "cell": [
+   560,
+   300
+  ]
+ },
+ "sk4a-chloph-pher": {
+  "names": [
+   "Chlophedianol",
+   "Pheniramine"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk4a-loratadine-carb": {
+  "names": [
+   "Loratadine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "CCOC(=O)N"
+   ]
+  ]
+ }
+}

@@ -52,12 +52,13 @@ QUESTIONS.push(
 
 {id:"FKB-005", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-otic", sub:"docu", concept:"fkb-docu-so3h",
  tags:["foundation", "recall", "chem"], source:"slide",
- stem:"Which group makes docusate sodium an anionic surfactant?",
+ img:"sk3b-docusate-c",
+ stem:"The circled group makes the ear-wax softener drawn below a surfactant of which charge type, and what is the group?",
  options:[
-  {t:"Quaternary ammonium", correct:false, why:"A quaternary ammonium would give a cation; slide 7 shows an anionic -SO3H group."},
-  {t:"Hydroxyl (-OH) group", correct:false, why:"Slide 7 names the -SO3H group as the anionic feature, not a hydroxyl."},
-  {t:"Primary amine (-NH2)", correct:false, why:"An amine would not make it anionic; slide 7 names -SO3H."},
-  {t:"Sulfonate (-SO3H)", correct:true, why:"Slide 7: docusate Na is a -SO3H anionic surfactant."}],
+  {t:"Cationic; quaternary ammonium", correct:false, why:"There is no nitrogen in the drawing; slide 7 names the -SO3H group and an anionic surfactant."},
+  {t:"Anionic; carboxylate", correct:false, why:"The circled atom is a sulfur with three oxygens, not a carbon; slide 7 names -SO3H."},
+  {t:"Nonionic; ester", correct:false, why:"The esters are the two uncircled carbonyl groups; the circled sulfonate carries the charge (slide 7)."},
+  {t:"Anionic; sulfonate", correct:true, why:"Slide 7: docusate Na is a -SO3H anionic surfactant."}],
  teach:"Slide 7: the -SO3H group makes docusate Na an anionic surfactant.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 7"},
 
@@ -272,7 +273,8 @@ QUESTIONS.push(
 
 {id:"FKB-025", skill:"pk", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-benzo-cyp",
  tags:["foundation", "recall", "pk"], source:"slide",
- stem:"Which enzymes convert benzocaine to its hydroxylamine metabolite?",
+ img:"sk3b-benzo",
+ stem:"Which enzymes convert the local anesthetic 1 to metabolite 2?",
  options:[
   {t:"Esterase enzymes", correct:false, why:"Slide 20 shows CYPs forming the hydroxylamine."},
   {t:"Catalase enzyme", correct:false, why:"Catalase acts on hydrogen peroxide (slide 8)."},
@@ -283,12 +285,13 @@ QUESTIONS.push(
 
 {id:"FKB-026", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-oral", sub:"rinse", concept:"fkb-chx-class",
  tags:["foundation", "recall", "class"], source:"both",
- stem:"Chlorhexidine gluconate is which type of salt?",
+ img:"sk3b-chx",
+ stem:"The mouth-rinse antiseptic drawn below is which type of salt?",
  options:[
-  {t:"A pyridinium salt", correct:false, why:"Cetylpyridinium chloride is the pyridinium salt (slide 21)."},
-  {t:"A biguanide salt", correct:true, why:"Slide 21: chlorhexidine gluconate is a biguanide salt, cationic at physiological pH; T@28058."},
-  {t:"A carbamate salt", correct:false, why:"Slide 21 gives biguanide."},
-  {t:"A sulfonate salt", correct:false, why:"A sulfonate is the anionic group of docusate (slide 7), not of chlorhexidine."}],
+  {t:"A pyridinium salt", correct:false, why:"The drawing has no pyridine ring; cetylpyridinium chloride is the pyridinium salt (slide 21)."},
+  {t:"A biguanide salt", correct:true, why:"This is chlorhexidine gluconate; slide 21: a biguanide salt, cationic at physiological pH; T@28058."},
+  {t:"A carbamate salt", correct:false, why:"The drawing has no carbonyl bonded to O and N; slide 21 gives biguanide."},
+  {t:"A sulfonate salt", correct:false, why:"A sulfonate is the anionic group of docusate (slide 7); the drawing has no sulfur."}],
  teach:"Slide 21: chlorhexidine gluconate is a biguanide salt, cationic at physiological pH; cetylpyridinium chloride is a cationic pyridinium salt (T@28058).",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 21; T@28058 11/18"},
 
@@ -316,34 +319,37 @@ QUESTIONS.push(
 
 {id:"FKB-029", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-imidazoline",
  tags:["foundation", "recall", "chem"], source:"slide",
- stem:"Which description fits an imidazoline?",
+ img:"sk3b-fg4",
+ stem:"Which of the functional groups drawn below is an imidazoline?",
  options:[
-  {t:"A five-membered ring with N-H and C=N nitrogens", correct:true, why:"Slide 27 draws the imidazoline ring: five members, N-H and C=N, two saturated carbons."},
-  {t:"A carbonyl carbon bonded to NH2 and O-CH3", correct:false, why:"That is a carbamate (slide 27)."},
-  {t:"A sulfur with two oxygens bonded to an N-H", correct:false, why:"That is a sulfonamide (slide 27)."},
-  {t:"Four fused rings: three six-membered, one five-membered", correct:false, why:"That is the steroid skeleton (slide 27)."}],
+  {t:"A", correct:false, why:"A is a sulfonamide: a sulfur with two oxygens bonded to a carbon and an N-H (slide 27)."},
+  {t:"B", correct:true, why:"Slide 27 draws the imidazoline ring: five members, N-H and C=N, two saturated carbons."},
+  {t:"C", correct:false, why:"C is a carbamate: a carbonyl carbon bonded to NH2 and O-CH3 (slide 27)."},
+  {t:"D", correct:false, why:"D is an ester: a carbonyl carbon bonded to CH3 and O-CH3 (slide 27)."}],
  teach:"Slide 27 shows the ophthalmic drug functional groups: imidazoline, sulfone, sulfonamide, aryloxypropanolamine, carbamate, ester, a prostanoic skeleton and a steroid skeleton.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 27"},
 
 {id:"FKB-030", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-sulfonamide",
  tags:["foundation", "recall", "chem"], source:"slide",
- stem:"Which description fits a sulfonamide?",
+ img:"sk3b-fg4",
+ stem:"Which of the functional groups drawn below is a sulfonamide?",
  options:[
-  {t:"A five-membered ring with two nitrogens", correct:false, why:"That is the imidazoline ring (slide 27)."},
-  {t:"A carbonyl carbon bonded to NH2 and O-CH3", correct:false, why:"That is a carbamate (slide 27)."},
-  {t:"A carbonyl carbon bonded to a carbon and an O-alkyl", correct:false, why:"That is an ester (slide 27)."},
-  {t:"A sulfur with two oxygens, a carbon and an N-H", correct:true, why:"Slide 27 draws the sulfonamide: S(=O)2 bonded to carbon and to N-H (the sulfone has carbon on both sides)."}],
+  {t:"A", correct:true, why:"Slide 27 draws the sulfonamide: S(=O)2 bonded to a carbon and to N-H (the sulfone has carbon on both sides)."},
+  {t:"B", correct:false, why:"B is the imidazoline ring (slide 27)."},
+  {t:"C", correct:false, why:"C is a carbamate (slide 27)."},
+  {t:"D", correct:false, why:"D is an ester (slide 27)."}],
  teach:"Slide 27: a sulfonamide is S(=O)2 bonded to a carbon and an N-H; the drawn sulfone has carbons on both sides of the sulfur.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 27"},
 
 {id:"FKB-031", skill:"chem", prof:'Sikazwe', tier:'new', topic:"oo-oph", sub:"fg", concept:"fkb-fg-carbamate",
  tags:["foundation", "recall", "chem"], source:"slide",
- stem:"Which description fits a carbamate?",
+ img:"sk3b-fg4",
+ stem:"Which of the functional groups drawn below is a carbamate?",
  options:[
-  {t:"A carbonyl carbon bonded to NH2 and O-CH3", correct:true, why:"Slide 27 draws the carbamate as H2N-C(=O)-O-CH3."},
-  {t:"A carbonyl carbon bonded to CH3 and O-CH3", correct:false, why:"That is an ester (slide 27)."},
-  {t:"A sulfur with two oxygens bonded to a carbon and an N-H", correct:false, why:"That is a sulfonamide (slide 27)."},
-  {t:"A benzene ring joined by O to a propanolamine chain", correct:false, why:"That is the aryloxypropanolamine (slide 27)."}],
+  {t:"A", correct:false, why:"A is a sulfonamide (slide 27)."},
+  {t:"B", correct:false, why:"B is the imidazoline ring (slide 27)."},
+  {t:"C", correct:true, why:"Slide 27 draws the carbamate as H2N-C(=O)-O-CH3."},
+  {t:"D", correct:false, why:"D has CH3 in place of NH2 on the carbonyl: an ester (slide 27)."}],
  teach:"Slide 27: a carbamate is H2N-C(=O)-O-CH3; the ester drawn beside it has CH3 in place of NH2.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 27"},
 
@@ -437,12 +443,13 @@ QUESTIONS.push(
 
 {id:"FKB-040", skill:"class", prof:'Sikazwe', tier:'new', topic:"oo-a2", sub:"class", concept:"fkb-brimo-class",
  tags:["foundation", "recall", "class"], source:"slide",
- stem:"Brimonidine tartrate belongs to which chemical class?",
+ img:"sk3b-brim",
+ stem:"The glaucoma drug drawn below belongs to which chemical class?",
  options:[
-  {t:"Aryloxypropanolamine", correct:false, why:"Aryloxypropanolamines are the beta antagonists such as timolol (slide 33)."},
-  {t:"Sulfonamide class", correct:false, why:"Sulfonamides are the carbonic anhydrase inhibitors (slides 36–38)."},
-  {t:"Imidazoline class", correct:true, why:"Slide 31 lists brimonidine with clonidine and apraclonidine as imidazolines."},
-  {t:"Carbamate class", correct:false, why:"Carbamates are among the cholinergics (slide 40)."}],
+  {t:"Aryloxypropanolamine", correct:false, why:"The drawing has no O-propanolamine chain; aryloxypropanolamines are the beta antagonists such as timolol (slide 33)."},
+  {t:"Sulfonamide class", correct:false, why:"The drawing has no sulfur; sulfonamides are the carbonic anhydrase inhibitors (slides 36–38)."},
+  {t:"Imidazoline class", correct:true, why:"This is brimonidine; slide 31 lists it with clonidine and apraclonidine as imidazolines."},
+  {t:"Carbamate class", correct:false, why:"The drawing has no carbonyl; carbamates are among the cholinergics (slide 40)."}],
  teach:"Slide 31: clonidine, apraclonidine and brimonidine are imidazoline alpha 2 receptor agonists that lower aqueous humor production and raise outflow.",
  cite:"Lectures 11–12 (Sikazwe_OOO_mc.pdf) slide 31"}
 );

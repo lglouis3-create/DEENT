@@ -153,13 +153,13 @@ mk('KA2-016','ka-g2','sar','chem',['hard','reasoning'],'ka-h-sar-fused',
  'Slide 21: the aryl groups can be free (diphenhydramine type) or fused (tricyclics such as loratadine).', 'slides 14, 18, 21'),
 
 // ---------- mast cell stabilizers and dual agents ----------
-mk('KA2-017','ka-mast','chro','pk',['hard','reasoning'],'ka-h-chromone-local',
- 'Cromolyn is a bis-chromone with two sodium carboxylate groups. What follows from its ionization?', [
+Object.assign(mk('KA2-017','ka-mast','chro','pk',['hard','reasoning'],'ka-h-chromone-local',
+ 'Cromolyn sodium is drawn. What follows from the ionization of its groups?', [
  ['Poor absorption, so it acts locally','Slide 22: poorly absorbed (ionization); locally acting.'],
  ['Good absorption, so it acts systemically','Ionization gives poor, not good, absorption; cromolyn therefore acts locally rather than systemically (slide 22).'],
  ['Fast CYP metabolism, so it has a short effect','CYP metabolism is not the consequence named; ionization makes cromolyn poorly absorbed, so it acts locally (slide 22).'],
  ['Entry into the CNS, so it is sedating','Not stated on slide 22; sedation belongs to first-generation antihistamines (slide 8).']],
- 'Slide 22: cromolyn (bis-chromone, CLogP -7) and nedocromil (fused chromone, CLogP -6) are poorly absorbed because of ionization and are locally acting.', 'slides 8, 22'),
+ 'Slide 22: cromolyn (bis-chromone, CLogP -7) and nedocromil (fused chromone, CLogP -6) are poorly absorbed because of ionization and are locally acting.', 'slides 8, 22'), {img:'sk4a-cromolyn'}),
 
 mk('KA2-018','ka-mast','chro','chem',['hard','numbers'],'ka-h-chromone-clogp',
  'Which CLogP values belong to cromolyn sodium and nedocromil sodium?', [
@@ -177,21 +177,21 @@ mk('KA2-019','ka-mast','dual','mech',['hard','two-facts'],'ka-h-azel-vs-croml',
  ['Azelastine is poorly absorbed; cromolyn is dual acting','The roles are reversed: azelastine is the dual acting agent, and cromolyn is the degranulation inhibitor that is poorly absorbed (slides 22-23).']],
  'Slide 23: dual acting agents are antihistamine plus mast cell stabilizer, in eye drop formulations; slide 22: the chromones only inhibit mast cell degranulation.', 'slides 22, 23'),
 
-mk('KA2-020','ka-mast','dual','chem',['hard','reasoning'],'ka-h-alcaft-aldehyde',
- 'Which dual acting agent has an aldehyde on its ring system?', [
- ['Alcaftadine','Slide 23: alcaftadine is drawn with a CHO group on the imidazole ring.'],
- ['Azelastine','Azelastine is drawn with a chlorobenzyl group and a ring N-methyl, but no aldehyde; alcaftadine carries the CHO on its imidazole ring (slide 23).'],
- ['Ketotifen','Ketotifen is drawn with a ketone and a thiophene, not an aldehyde; the aldehyde (CHO) belongs to alcaftadine (slide 23).'],
- ['Bepotastine','Bepotastine is drawn with a carboxylic acid, one of the ionizable groups of the dual acting agents, not an aldehyde; alcaftadine has the CHO (slide 23).']],
- 'Slide 23: alcaftadine carries an aldehyde (CHO); olopatadine and bepotastine carry carboxylic acids.', 'slide 23'),
+Object.assign(mk('KA2-020','ka-mast','dual','chem',['hard','reasoning'],'ka-h-alcaft-aldehyde',
+ 'Four dual acting agents (antihistamine plus mast cell stabilizer) are drawn as 1 to 4. Which one is alcaftadine, and which group identifies it?', [
+ ['2, an aldehyde','Slide 23: alcaftadine carries a CHO (aldehyde) on its imidazole ring; structure 2 is the only one with an aldehyde.'],
+ ['1, a ketone','Structure 1 has a ketone and a thiophene: that is ketotifen. Alcaftadine is 2, with the aldehyde (slide 23).'],
+ ['3, a chlorobenzyl group','Structure 3 has a chlorobenzyl group and an N-methyl azepane ring: that is azelastine. Alcaftadine is 2, with the aldehyde (slide 23).'],
+ ['4, a carboxylic acid','Structure 4 has a carboxylic acid, a pyridine and a chlorophenyl: that is bepotastine. Alcaftadine is 2, with the aldehyde (slide 23).']],
+ 'Slide 23: alcaftadine carries an aldehyde (CHO); olopatadine and bepotastine carry carboxylic acids.', 'slide 23'), {img:'sk4a-dual-a'}),
 
-mk('KA2-021','ka-mast','dual','chem',['hard','reasoning'],'ka-h-epinast-nh2',
- 'Which dual acting agent has an NH2 group on its ring system?', [
- ['Epinastine','Slide 23: epinastine is drawn with NH2 on the ring.'],
- ['Alcaftadine','Alcaftadine carries an aldehyde (CHO), not an NH2; epinastine is the dual acting agent drawn with NH2 on its ring (slide 23).'],
- ['Azelastine','Azelastine has a ring N-methyl but no NH2; the NH2 belongs to epinastine (slide 23).'],
- ['Olopatadine','Olopatadine carries a dimethylamino group and a carboxylic acid, not an NH2; epinastine has the NH2 (slide 23).']],
- 'Slide 23: epinastine has the NH2; the SAR says multi-cyclic with ionizable -CO2H and amines.', 'slide 23'),
+Object.assign(mk('KA2-021','ka-mast','dual','chem',['hard','reasoning'],'ka-h-epinast-nh2',
+ 'Four dual acting agents (antihistamine plus mast cell stabilizer) are drawn as A to D. Which one is epinastine, and which group identifies it?', [
+ ['B, an amino group (NH2)','Slide 23: epinastine is drawn with an NH2 on its ring system; B is the only structure with an NH2 on its ring system.'],
+ ['C, an aldehyde','Structure C has the aldehyde (CHO): that is alcaftadine. Epinastine is B, with the NH2 (slide 23).'],
+ ['A, a carboxylic acid','Structure A has a dimethylamino group and a carboxylic acid: that is olopatadine. Epinastine is B, with the NH2 (slide 23).'],
+ ['D, a chlorobenzyl group','Structure D has the chlorobenzyl group and the N-methyl azepane ring: that is azelastine. Epinastine is B, with the NH2 (slide 23).']],
+ 'Slide 23: epinastine has the NH2; the SAR says multi-cyclic with ionizable -CO2H and amines.', 'slide 23'), {img:'sk4a-dual-b'}),
 
 // ---------- cough ----------
 mk('KA2-022','ka-cough','benz','class',['hard','reverse'],'ka-h-reverse-benzonatate',
@@ -226,13 +226,13 @@ mk('KA2-025','ka-cough','benz','pk',['hard','numbers'],'ka-h-benz-half',
  ['12 hours','12 hours is too long; benzonatate\'s half-life is 3 hours (slide 28).']],
  'Slide 28: benzonatate T1/2 = 3 h; onset 15 to 20 minutes.', 'slide 28'),
 
-mk('KA2-026','ka-cough','opi','chem',['hard','reasoning'],'ka-h-opioid-ether',
- 'Which ring substituent do codeine, hydrocodone and dextromethorphan all carry?', [
+Object.assign(mk('KA2-026','ka-cough','opi','chem',['hard','reasoning'],'ka-h-opioid-ether',
+ 'Codeine, hydrocodone and dextromethorphan are drawn, in no set order. Which ring substituent do all three carry?', [
  ['A methyl ether on the ring','Slide 26: H3C-O on the ring in all three.'],
  ['A phenol OH on the ring','The phenol OH is morphine\'s group; codeine, hydrocodone and dextromethorphan carry a methyl ether in its place (slide 26).'],
  ['A ketone in the ring system','Only hydrocodone has the ketone; what all three share is the methyl ether on the ring (slide 26).'],
  ['A carboxylic acid on the ring','No carboxylic acid is drawn on any of them; the shared ring substituent is the methyl ether (H3C-O) (slide 26).']],
- 'Slide 26: each antitussive carries a red H3C-O on the aromatic ring where morphine has HO; hydrocodone alone has the ketone.', 'slide 26'),
+ 'Slide 26: each antitussive carries a red H3C-O on the aromatic ring where morphine has HO; hydrocodone alone has the ketone.', 'slide 26'), {img:'sk4a-opioids3'}),
 
 mk('KA2-027','ka-cough','adme','chem',['hard','reasoning'],'ka-h-2d6-inhibit',
  'A patient takes codeine with a drug that blocks 2D6. Which metabolite would form less?', [
@@ -324,29 +324,29 @@ mk('KA2-038','ka-decon','scope','class',['hard','two-facts'],'ka-h-cf-groups',
  ['Antitussives and mucolytics','Antitussives and mucolytics are cough and sore throat drugs; decongestants and antivirals treat colds and flu (slide 25).']],
  'Slide 25: cough/sore throat: antitussives, mucolytics, expectorants, demulcents, local anesthetics. Colds/flu: decongestants and antivirals.', 'slides 25, 33'),
 
-mk('KA2-039','ka-decon','route','class',['hard','two-facts'],'ka-h-nasal-nonaromatic',
- 'Which decongestant is given intranasally and has a saturated six-membered ring?', [
- ['Propylhexedrine','Slide 34: an intranasal agent with a cyclohexane ring.'],
- ['Levmetamfetamine','Levmetamfetamine is also intranasal, but it has a benzene ring; propylhexedrine is the intranasal agent with a saturated cyclohexane ring (slide 34).'],
- ['Phenylephrine','Phenylephrine has a benzene ring carrying an OH; propylhexedrine has the saturated six-membered ring (slide 34).'],
- ['Pseudoephedrine','Pseudoephedrine has a benzene ring; propylhexedrine is the one with a saturated cyclohexane ring (slide 34).']],
- 'Slide 34: propylhexedrine is the cyclohexane analog among the decongestants and is given intranasally; "to be correct, it should be intranasal" (T@2192 12/01).', 'slide 34'),
+Object.assign(mk('KA2-039','ka-decon','route','class',['hard','two-facts'],'ka-h-nasal-nonaromatic',
+ 'Four decongestants are drawn as A to D. Which one is propylhexedrine, and how is it given?', [
+ ['C, intranasally','Slide 34: propylhexedrine is the one with a saturated cyclohexane ring in place of the benzene ring, structure C, and it is an intranasal agent: "to be correct, it should be intranasal" (T@2192 12/01).'],
+ ['A, intranasally','A is given intranasally, but it is levmetamfetamine, whose ring is a benzene ring. Propylhexedrine is C, the saturated ring (slide 34).'],
+ ['C, orally','C is propylhexedrine, but it is an intranasal agent, not an oral one (slide 34; T@2192 12/01).'],
+ ['D, orally and intranasally','D is pseudoephedrine, the decongestant used orally and intranasally; propylhexedrine is C, given intranasally (slide 34; T@8237 12/01).']],
+ 'Slide 34: propylhexedrine is the cyclohexane analog among the decongestants and is given intranasally; "to be correct, it should be intranasal" (T@2192 12/01).', 'slide 34'), {img:'sk4a-decon4b'}),
 
-mk('KA2-040','ka-decon','route','chem',['hard','reasoning'],'ka-h-pse-vs-phe',
- 'Which structural difference separates pseudoephedrine from phenylephrine?', [
- ['Pseudoephedrine has a CH3 next to the nitrogen and no ring OH','Slide 34: pseudoephedrine has the CH3 and no ring OH; phenylephrine has a ring OH and no CH3.'],
- ['Pseudoephedrine has a ring OH and no CH3 next to the nitrogen','A ring OH with no CH3 next to the nitrogen describes phenylephrine, not pseudoephedrine (slide 34).'],
- ['Pseudoephedrine has a saturated ring in place of the benzene','Only propylhexedrine has a saturated ring; pseudoephedrine has a benzene ring, a CH3 next to the nitrogen and no ring OH (slide 34).'],
- ['Pseudoephedrine lacks the side-chain OH that phenylephrine has','Pseudoephedrine does have the side-chain OH; what it lacks is the ring OH, and what it adds is the CH3 next to the nitrogen (slide 34).']],
- 'Slide 34: phenylephrine has a ring OH, a side-chain OH and no CH3; pseudoephedrine has a side-chain OH and the CH3, with no ring OH.', 'slide 34'),
+Object.assign(mk('KA2-040','ka-decon','route','chem',['hard','reasoning'],'ka-h-pse-vs-phe',
+ 'Pseudoephedrine and phenylephrine are drawn as X and Y. Which is pseudoephedrine, and which feature identifies it?', [
+ ['Y, a methyl on the carbon next to the nitrogen and no phenol','Slide 34: pseudoephedrine (Y) has the alpha-methyl group and only the side-chain OH; phenylephrine (X) has a phenol and no alpha-methyl.'],
+ ['X, a phenol and no methyl on the carbon next to the nitrogen','A phenol with no alpha-methyl describes phenylephrine; X is phenylephrine, not pseudoephedrine (slide 34).'],
+ ['X, a methyl on the carbon next to the nitrogen and no phenol','X has a phenol and no alpha-methyl, so X is phenylephrine; the structure with the alpha-methyl and no phenol is Y (slide 34).'],
+ ['Y, a side-chain OH that X lacks','Y is pseudoephedrine, but X has a side-chain OH too; what sets Y apart is the alpha-methyl group and the missing phenol (slide 34).']],
+ 'Slide 34: phenylephrine has a ring OH, a side-chain OH and no CH3; pseudoephedrine has a side-chain OH and the CH3, with no ring OH.', 'slide 34'), {img:'sk4a-phe-pse'}),
 
-mk('KA2-041','ka-decon','mao','pk',['hard','reasoning'],'ka-h-pse-ch3-mao',
- 'Which structural feature explains the slow MAO metabolism of pseudoephedrine at nitrogen?', [
- ['The CH3 next to the nitrogen','Slide 36: CH3 increases DOA by increasing resistance to MAO metabolism; slide 35: slow MAO metabolism at N.'],
- ['The OH on the side chain','The side-chain OH increases activity, with the R-isomers more potent; MAO resistance comes from the CH3 next to the nitrogen (slide 36).'],
- ['The benzene ring','The benzene ring is part of the phenethylamine that gives alpha receptor activity; the CH3 next to the nitrogen is what resists MAO (slide 36).'],
- ['The two-carbon spacer','The two-carbon spacer is optimal for activity; resistance to MAO comes from the CH3 (slide 36).']],
- 'Slides 35 and 36: pseudoephedrine has good oral bioavailability and slow MAO metabolism at N; the CH3 raises resistance to MAO and so duration of action.', 'slides 35, 36'),
+Object.assign(mk('KA2-041','ka-decon','mao','pk',['hard','reasoning'],'ka-h-pse-ch3-mao',
+ 'Pseudoephedrine is drawn. What does the circled group do?', [
+ ['Slows MAO metabolism at the nitrogen, lengthening duration of action','Slide 36: CH3 increases DOA by increasing resistance to MAO metabolism; slide 35: slow MAO metabolism at N.'],
+ ['Raises potency through the R configuration at its carbon','Potency and the R-isomers are tied to the side-chain OH, not to the circled methyl; the methyl resists MAO (slide 36).'],
+ ['Gives the alpha receptor activity of the scaffold','Alpha receptor activity comes from the phenethylamine scaffold (ring, two-carbon spacer, amine); the circled methyl resists MAO (slide 36).'],
+ ['Prepares the molecule for phase 2 conjugation','The phenol OH of phenylephrine prepares it for phase 2 (12/01 T@9960); the circled methyl resists MAO at the nitrogen (slide 36).']],
+ 'Slides 35 and 36: pseudoephedrine has good oral bioavailability and slow MAO metabolism at N; the CH3 raises resistance to MAO and so duration of action.', 'slides 35, 36'), {img:'sk4a-pse-ch3'}),
 
 mk('KA2-042','ka-decon','sar','chem',['hard','reasoning'],'ka-h-r-isomer',
  'Two isomers of an OH-bearing phenethylamine decongestant differ only at the OH carbon. Which is more potent?', [

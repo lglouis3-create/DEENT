@@ -1,0 +1,369 @@
+{
+ "sk3b-cai4": {
+  "names": [
+   "Brinzolamide",
+   "Acetazolamide",
+   "Dorzolamide",
+   "Methazolamide"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk3b-cai4-clogp": {
+  "names": [
+   "Methazolamide",
+   "Dorzolamide",
+   "Brinzolamide",
+   "Acetazolamide"
+  ],
+  "labels": [
+   "W (ClogP 0.13)",
+   "X (ClogP 2)",
+   "Y (ClogP 7)",
+   "Z (ClogP -0.3)"
+  ],
+  "cols": 2
+ },
+ "sk3b-dorz": {
+  "names": [
+   "Dorzolamide"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk3b-dorz-c": {
+  "names": [
+   "Dorzolamide"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[NX3H2]S(=O)=O"
+   ]
+  ]
+ },
+ "sk3b-dorz-met": {
+  "names": [
+   "Dorzolamide",
+   "N-Desethyl dorzolamide"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk3b-sulf-pair": {
+  "names": [
+   "Dorzolamide",
+   "Omidenepag isopropyl"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk3b-carbachol-c": {
+  "names": [
+   "Carbachol"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "[NH2]C(=O)O"
+   ]
+  ]
+ },
+ "sk3b-chol4": {
+  "names": [
+   "Acetylcholine",
+   "Echothiophate",
+   "Pilocarpine",
+   "Carbachol"
+  ],
+  "labels": [
+   "P",
+   "Q",
+   "R",
+   "S"
+  ],
+  "cols": 2
+ },
+ "sk3b-chol4b": {
+  "names": [
+   "Carbachol",
+   "Pilocarpine",
+   "Acetylcholine",
+   "Echothiophate"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk3b-lat-acid": {
+  "names": [
+   "Latanoprost (Xalatan)",
+   "Latanoprost acid"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk3b-pg4": {
+  "names": [
+   "Latanoprost (Xalatan)",
+   "Tafluprost",
+   "Bimatoprost",
+   "Travoprost"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk3b-pg5": {
+  "names": [
+   "Bimatoprost",
+   "Travoprost",
+   "Latanoprost (Xalatan)",
+   "Tafluprost",
+   "Latanoprostene bunod"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "cols": 3,
+  "cell": [
+   520,
+   400
+  ]
+ },
+ "sk3b-lbn": {
+  "names": [
+   "Latanoprostene bunod"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk3b-omdi": {
+  "names": [
+   "Omidenepag isopropyl"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk3b-omdi-met": {
+  "names": [
+   "Omidenepag isopropyl",
+   "Omidenepag (OMD)"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk3b-net": {
+  "names": [
+   "Netarsudil (Rhopressa)"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk3b-net-met": {
+  "names": [
+   "Netarsudil (Rhopressa)",
+   "Netarsudil-M1"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk3b-met4": {
+  "names": [
+   "Omidenepag (OMD)",
+   "Netarsudil-M1",
+   "Latanoprost acid",
+   "N-Desethyl dorzolamide"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk3b-ester4": {
+  "names": [
+   "Bimatoprost",
+   "Netarsudil (Rhopressa)",
+   "Latanoprost (Xalatan)",
+   "Omidenepag isopropyl"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "cols": 2
+ },
+ "sk3b-sulf4": {
+  "names": [
+   "Netarsudil (Rhopressa)",
+   "Dorzolamide",
+   "Omidenepag isopropyl",
+   "Brinzolamide"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ },
+ "sk3b-a2": {
+  "names": [
+   "Clonidine",
+   "Apraclonidine",
+   "Brimonidine"
+  ],
+  "labels": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ "sk3b-brim": {
+  "names": [
+   "Brimonidine"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk3b-brim-c": {
+  "names": [
+   "Brimonidine"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "C1=NCCN1"
+   ]
+  ]
+ },
+ "sk3b-imz": {
+  "names": [
+   "Imidazoline"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk3b-prostane": {
+  "names": [
+   "Prostane skeleton"
+  ],
+  "labels": [
+   ""
+  ]
+ },
+ "sk3b-bb4": {
+  "names": [
+   "Labetalol",
+   "Carteolol",
+   "Arylethanolamine",
+   "Aryl imidazoline core, X = CH2"
+  ],
+  "labels": [
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "cols": 2
+ },
+ "sk3b-docusate-c": {
+  "names": [
+   "Docusate sodium"
+  ],
+  "labels": [
+   ""
+  ],
+  "circle": [
+   [
+    0,
+    "S(=O)(=O)[O-]"
+   ]
+  ]
+ },
+ "sk3b-benzo": {
+  "names": [
+   "Benzocaine",
+   "Benzocaine hydroxylamine (methemoglobinemia)"
+  ],
+  "labels": [
+   "1",
+   "2"
+  ]
+ },
+ "sk3b-chx": {
+  "names": [
+   "Chlorhexidine gluconate"
+  ],
+  "labels": [
+   ""
+  ],
+  "cell": [
+   900,
+   460
+  ]
+ },
+ "sk3b-fg4": {
+  "names": [
+   "Sulfonamide",
+   "Imidazoline",
+   "Carbamate",
+   "Ester"
+  ],
+  "labels": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "cols": 2
+ }
+}

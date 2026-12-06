@@ -32,14 +32,14 @@ mk('SKR-001','ka-h1','g2act','mech','ka-h-2gen-why-peripheral',
  'Slide 15: second generation agents are less CNS acting and more peripherally active, so less sedating and less anticholinergic; some are active metabolites of first generation drugs. His two reasons, with "some, not all": some are efflux transporter substrates at the blood-brain barrier, and some ionize at physiological pH (' + R + ', P03 06:02 to 08:18).',
  'slide 15; ' + R + ', P03 06:51'),
 
-mk('SKR-002','ka-g1','pip','chem','ka-h-piperazine-noxide-fmo',
- 'Cyclizine is metabolized to an N-oxide at its methylated piperazine nitrogen. Which enzyme forms the N-oxide?', 1, [
+Object.assign(mk('SKR-002','ka-g1','pip','chem','ka-h-piperazine-noxide-fmo',
+ 'Cyclizine is drawn. It is metabolized to an N-oxide at the circled nitrogen. Which enzyme forms the N-oxide?', 1, [
  ['Flavin monooxygenase (FMO)','Slide 12 draws cyclizine going to the N-oxide; he named flavin monooxygenase (FMO), with CYPs contributing, for that product (' + R + ', P03 00:31 to 00:44).'],
  ['Monoamine oxidase (MAO)','MAO acts at the nitrogen of the decongestants (slide 35); the cyclizine N-oxide comes from FMO (' + R + ', P03 00:38).'],
  ['Alcohol dehydrogenase (ADH)','ADH oxidizes an alcohol, as in hydroxyzine to cetirizine (slide 19); cyclizine has no alcohol, and its N-oxide comes from FMO (' + R + ', P03 00:38).'],
  ['Esterase','Cyclizine has no ester to hydrolyze; esterases act on benzocaine (slide 31). The N-oxide is formed by FMO (' + R + ', P03 00:38).']],
  'Slide 12: cyclizine (ClogP 2.5) gives two products, the N-demethylated piperazine and the N-oxide. He said CYPs do the N-dealkylation and N-demethylation, and FMO (with CYPs) gives the N-oxide (' + R + ', P03 00:06 to 01:01).',
- 'slide 12; ' + R + ', P03 00:31'),
+ 'slide 12; ' + R + ', P03 00:31'), {img:'sk4a-cyclizine-n'}),
 
 mk('SKR-003','ka-g1','pro','chem','ka-h-propylamine-glycine',
  'Pheniramine is oxidized to a carboxylic acid. Which phase 2 reaction then conjugates that acid?', 3, [
@@ -68,14 +68,14 @@ mk('SKR-005','ka-g2','tri','pk','ka-h-loratadine-overdose',
  'Slide 18: loratadine (ClogP 3.9) is converted by 3A4/2D6 to desloratadine (Clarinex, long DOA active metabolite), then to 3-OH-desloratadine (active) and the O-glucuronide (major metabolite). He named the first step decarboethoxylation, said it happens in first-pass metabolism, and that the benefit comes mainly from the metabolite (' + R + ', P03 13:04 to 15:24).',
  'slide 18; ' + R + ', P03 16:01'),
 
-mk('SKR-006','ka-g2','pipz','chem','ka-h-cetirizine-adh-aldh',
- 'Which enzymes oxidize the alcohol of hydroxyzine to the carboxylic acid of cetirizine?', 1, [
+Object.assign(mk('SKR-006','ka-g2','pipz','chem','ka-h-cetirizine-adh-aldh',
+ 'Hydroxyzine (1) is oxidized to cetirizine (2). Which enzymes carry out the oxidation drawn?', 1, [
  ['Alcohol dehydrogenase, then aldehyde dehydrogenase','Slide 19: the terminal alcohol of hydroxyzine becomes the carboxylic acid of cetirizine; he named ADH, then ALDH (' + R + ', P03 18:01).'],
  ['Monoamine oxidase, then aldehyde dehydrogenase','MAO acts at nitrogen (slide 35); the hydroxyzine step starts at an alcohol, which ADH oxidizes before ALDH (' + R + ', P03 18:01).'],
  ['CYP2D6, then a glucuronosyltransferase','2D6 and UGTs act on codeine (slide 27); hydroxyzine\'s alcohol goes to the acid by ADH, then ALDH (' + R + ', P03 18:01).'],
  ['An esterase, then N-acetyltransferase','Those enzymes act on benzocaine (slide 31); hydroxyzine has no ester, and its alcohol is oxidized by ADH, then ALDH (' + R + ', P03 18:01).']],
  'Slide 19: hydroxyzine (antihistamine and anxiolytic) is oxidized at its terminal alcohol to cetirizine (Zyrtec, active metabolite); levocetirizine (Xyzal) is the active isomer. He named ADH, then ALDH, and said cetirizine is racemic (' + R + ', P03 18:01 to 18:10).',
- 'slide 19; ' + R + ', P03 18:01'),
+ 'slide 19; ' + R + ', P03 18:01'), {img:'sk4a-hydroxyz-cetir'}),
 
 mk('SKR-007','ka-g2','pipz','pk','ka-h-levocetirizine-dissociation',
  'Why is levocetirizine longer acting than racemic cetirizine?', 3, [
@@ -86,14 +86,14 @@ mk('SKR-007','ka-g2','pipz','pk','ka-h-levocetirizine-dissociation',
  'Slide 19: levocetirizine (Xyzal) is the active isomer of cetirizine. He said the racemate is cheaper because separating isomers takes extra work, and that the single isomer is longer acting because it dissociates slowly from H1 receptors (' + R + ', P03 19:14 to P04 00:57).',
  'slide 19; ' + R + ', P04 00:25'),
 
-mk('SKR-008','ka-g2','pipz','pk','ka-h-cetirizine-amphoteric',
- 'Cetirizine carries both an amine and a carboxylic acid. What does this do to its distribution?', 0, [
+Object.assign(mk('SKR-008','ka-g2','pipz','pk','ka-h-cetirizine-amphoteric',
+ 'Cetirizine is drawn. What do its ionizable groups do to its distribution?', 0, [
  ['It is charged at physiological pH, so it stays out of the brain','Slide 19 draws the piperazine amines and the carboxylic acid; he said these make an amphoteric species, with a plus and a minus charge, that does not cross into the brain (' + R + ', P03 19:51 to P04 00:17).'],
  ['It is un-ionized at physiological pH, so it enters the brain','Reversed: the amine and the acid are both charged at physiological pH, which keeps it out of the brain (' + R + ', P04 00:06 to 00:17).'],
  ['It is stored in fat, so its half-life is long','Fat storage was not described; the two charges keep it out of the brain (' + R + ', P04 00:11).'],
  ['It is bound to albumin, so it is not filtered','Albumin binding was not described; the two charges at physiological pH keep it out of the brain (' + R + ', P04 00:11).']],
  'Slide 19: cetirizine and levocetirizine keep the piperazine amines and gain a carboxylic acid. Under physiological conditions they are amphoteric (zwitterionic), so they do not cross into the brain (' + R + ', P03 19:51 to P04 00:17). Slide 15 gives ionization as one reason second generation agents act less in the CNS.',
- 'slide 19; ' + R + ', P03 19:51'),
+ 'slide 19; ' + R + ', P03 19:51'), {img:'sk4a-cetirizine'}),
 
 mk('SKR-009','ka-cough','adme','pk','ka-h-codeine-2d6-polymorphism',
  'Why is codeine a concern for a nursing mother who is a rapid CYP2D6 metabolizer?', 2, [
@@ -122,14 +122,14 @@ mk('SKR-011','ka-cough','benz','adverse','ka-h-benzonatate-overdose',
  'Slide 28: benzonatate is a very lipophilic ester. He called the capsules candy-like to a child, said to store them high and safe, and said an overdose is neurotoxic and can rapidly become cardiotoxic because the molecule gets into the brain and other tissues easily (' + R + ', P04 16:29 to 17:34).',
  'slide 28; ' + R + ', P04 17:03'),
 
-mk('SKR-012','ka-cough','chlo','adverse','ka-h-chlophedianol-anticholinergic',
- 'Chlophedianol resembles the first generation propylamine antihistamines. Which added effects does that predict?', 0, [
+Object.assign(mk('SKR-012','ka-cough','chlo','adverse','ka-h-chlophedianol-anticholinergic',
+ 'Chlophedianol (1) and the first generation propylamine pheniramine (2) are drawn. Which added effects does the resemblance of 1 to 2 predict?', 0, [
  ['Anticholinergic effects and some sedation','Slide 29 lists weak antihistamine properties and draws the propylamine chain; he said it resembles the old antihistamines, so anticholinergic effects and sedating properties are expected (' + R + ', P04 18:47 to 19:57).'],
  ['QT prolongation and arrhythmias','QT prolongation was the terfenadine problem (slide 17); the resemblance to first generation antihistamines predicts anticholinergic effects and sedation (' + R + ', P04 19:39).'],
  ['Methemoglobinemia and cyanosis','Methemoglobinemia is tied to benzocaine\'s hydroxylamine metabolite (slide 31); chlophedianol\'s resemblance predicts anticholinergic effects and sedation (' + R + ', P04 19:39).'],
  ['Respiratory depression and dependence','Those are opioid effects (slide 27); chlophedianol is a non-opioid antitussive (slide 29), and its resemblance predicts anticholinergic effects and sedation.']],
  'Slide 29: chlophedianol (Carbaphen) has 1/3 of codeine\'s activity, weak antihistamine and local anesthetic properties, and a slow onset with prolonged antitussive activity; the drawing highlights its propylamine chain. He said it resembles the first generation propylamines, so anticholinergic and sedating effects would be expected (' + R + ', P04 18:47 to 19:57).',
- 'slide 29; ' + R + ', P04 19:39')
+ 'slide 29; ' + R + ', P04 19:39'), {img:'sk4a-chloph-pher'})
 
 );
 })();

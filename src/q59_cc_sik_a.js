@@ -74,13 +74,13 @@ mk('KA1-005','ka-hist','bios','chem','chem','ka-f-hdc',
  ['Catechol-O-methyltransferase','COMT does not make histamine; L-histidine decarboxylase (HDC) converts L-histidine to histamine (slide 5).']],
  'Slide 5 draws L-histidine losing its CO2H group to give histamine, catalyzed by HDC.', 'slide 5'),
 
-mk('KA1-006','ka-hist','bios','chem','chem','ka-f-hdc-group',
- 'Which functional group does L-histidine lose when it becomes histamine?', [
+Object.assign(mk('KA1-006','ka-hist','bios','chem','chem','ka-f-hdc-group',
+ 'Histidine decarboxylase converts the structure shown into histamine by removing the circled group. How is the circled group classified?', [
  ['Carboxylic acid','Slide 5: the CO2H, shown in red on L-histidine, is absent from histamine.'],
  ['Amino group','The NH2 stays: histamine keeps the amine (slide 5).'],
  ['Imidazole ring','The imidazole ring stays in histamine (slide 5).'],
  ['Hydroxyl group','L-histidine has no hydroxyl group to lose (slide 5).']],
- 'Slide 5: the red CO2H of L-histidine is the part lost by HDC; the imidazole ring and the amine remain in histamine.', 'slide 5'),
+ 'Slide 5: the red CO2H of L-histidine is the part lost by HDC; the imidazole ring and the amine remain in histamine.', 'slide 5'), {img:'sk4a-histidine'}),
 
 mk('KA1-007','ka-hist','bios','patho','fact','ka-f-mastcells',
  'Which cell type stores histamine?', [
@@ -196,13 +196,13 @@ mk('KA1-020','ka-h1','g2list','chem','metabolism','ka-f-cetir-parent',
  'Slide 16: cetirizine is the active metabolite of hydroxyzine, a first-generation piperazine (slide 12).', 'slides 12, 16, 19'),
 
 // ---------- ka-g1: first-generation classes (slides 10-14) ----------
-mk('KA1-021','ka-g1','eth','class','class','ka-f-diphen-class',
- 'Diphenhydramine belongs to which chemical class?', [
+Object.assign(mk('KA1-021','ka-g1','eth','class','class','ka-f-diphen-class',
+ 'The first-generation antihistamine drawn belongs to which chemical class?', [
  ['Ethanolamine','Slide 10: diphenhydramine is listed under ethanolamines (ethanolamine ethers).'],
  ['Ethylenediamine','The ethylenediamines are tripelennamine, pyrilamine and antazoline, less potent with fewer side effects; diphenhydramine is an ethanolamine ether (slides 10-11).'],
  ['Piperazine','The piperazines are cyclizine, chlorcyclizine, meclizine and hydroxyzine, with slow onset and long duration; diphenhydramine is an ethanolamine (slides 10 and 12).'],
  ['Propylamine','The propylamines are pheniramine, brompheniramine, chlorpheniramine and related drugs; diphenhydramine is an ethanolamine ether (slides 10 and 13).']],
- 'Slide 10: ethanolamines (ethanolamine ethers) are diphenhydramine, dimenhydrinate, doxylamine, carbinoxamine and clemastine.', 'slide 10'),
+ 'Slide 10: ethanolamines (ethanolamine ethers) are diphenhydramine, dimenhydrinate, doxylamine, carbinoxamine and clemastine.', 'slide 10'), {img:'sk4a-g1-diphen'}),
 
 mk('KA1-022','ka-g1','eth','class','class','ka-f-doxyl-class',
  'Doxylamine belongs to which chemical class?', [
@@ -212,13 +212,13 @@ mk('KA1-022','ka-g1','eth','class','class','ka-f-doxyl-class',
  ['Piperazine','The piperazines are cyclizine, chlorcyclizine, meclizine and hydroxyzine; doxylamine succinate is an ethanolamine (slides 10 and 12).']],
  'Slide 10: doxylamine is an ethanolamine, like diphenhydramine.', 'slide 10'),
 
-mk('KA1-023','ka-g1','edi','class','class','ka-f-tripel-class',
- 'Tripelennamine belongs to which chemical class?', [
+Object.assign(mk('KA1-023','ka-g1','edi','class','class','ka-f-tripel-class',
+ 'The first-generation antihistamine drawn belongs to which chemical class?', [
  ['Ethylenediamine','Slide 11: tripelennamine, pyrilamine and antazoline are the ethylenediamines.'],
  ['Ethanolamine','The ethanolamines are diphenhydramine, dimenhydrinate, doxylamine, carbinoxamine and clemastine; tripelennamine is an ethylenediamine (slides 10-11).'],
  ['Propylamine','The propylamines are the pheniramine family and triprolidine; tripelennamine is an ethylenediamine, like pyrilamine and antazoline (slides 11 and 13).'],
  ['Tricyclic','The tricyclics include promethazine and cyproheptadine; tripelennamine is an ethylenediamine (slides 11 and 14).']],
- 'Slide 11: ethylenediamines are tripelennamine, pyrilamine and antazoline.', 'slide 11'),
+ 'Slide 11: ethylenediamines are tripelennamine, pyrilamine and antazoline.', 'slide 11'), {img:'sk4a-g1-tripel'}),
 
 mk('KA1-024','ka-g1','edi','class','fact','ka-f-edi-potency',
  'Which description fits the first-generation ethylenediamines?', [
@@ -228,13 +228,13 @@ mk('KA1-024','ka-g1','edi','class','fact','ka-f-edi-potency',
  ['Active metabolites of second-generation drugs','Active metabolites run the other way: some second generation drugs are active metabolites of first generation ones, such as cetirizine from hydroxyzine (slides 15-16).']],
  'Slide 11: ethylenediamines are less potent and cause fewer side effects.', 'slides 11, 12'),
 
-mk('KA1-025','ka-g1','pip','class','class','ka-f-hydroxyz-class',
- 'Hydroxyzine belongs to which chemical class?', [
+Object.assign(mk('KA1-025','ka-g1','pip','class','class','ka-f-hydroxyz-class',
+ 'The first-generation antihistamine drawn belongs to which chemical class?', [
  ['Piperazine','Slide 12 lists cyclizine, chlorcyclizine, meclizine and hydroxyzine as piperazines.'],
  ['Ethylenediamine','The ethylenediamines are tripelennamine, pyrilamine and antazoline; hydroxyzine is a piperazine, and cetirizine is its active metabolite (slides 11-12 and 19).'],
  ['Ethanolamine','The ethanolamines are diphenhydramine and related ethers; hydroxyzine is a piperazine, with slow onset and long duration (slides 10 and 12).'],
  ['Tricyclic','The tricyclics include promethazine and cyproheptadine; hydroxyzine is a first generation piperazine (slides 12 and 14).']],
- 'Slide 12: piperazines are cyclizine, chlorcyclizine, meclizine and hydroxyzine.', 'slide 12'),
+ 'Slide 12: piperazines are cyclizine, chlorcyclizine, meclizine and hydroxyzine.', 'slide 12'), {img:'sk4a-g1-hydroxyz'}),
 
 mk('KA1-026','ka-g1','pip','class','fact','ka-f-pip-onset',
  'Which onset and duration are given for the first-generation piperazines?', [
@@ -260,13 +260,13 @@ mk('KA1-028','ka-g1','pro','class','class','ka-f-triprol-class',
  ['Piperazine','The piperazines are cyclizine, chlorcyclizine, meclizine and hydroxyzine; triprolidine is a propylamine (slides 12-13).']],
  'Slide 13: triprolidine is a propylamine.', 'slide 13'),
 
-mk('KA1-029','ka-g1','tri','class','class','ka-f-prometh-class',
- 'Promethazine belongs to which chemical class?', [
+Object.assign(mk('KA1-029','ka-g1','tri','class','class','ka-f-prometh-class',
+ 'The first-generation antihistamine drawn belongs to which chemical class?', [
  ['Tricyclic','Slide 14 lists azatadine, cyproheptadine, phenindamine, olopatadine and promethazine as tricyclics.'],
  ['Propylamine','The propylamines are the pheniramine family and triprolidine; promethazine is a first generation tricyclic (slides 13-14).'],
  ['Ethanolamine','The ethanolamines are diphenhydramine and related ethers; promethazine is a tricyclic, like cyproheptadine (slides 10 and 14).'],
  ['Piperazine','The piperazines are cyclizine, chlorcyclizine, meclizine and hydroxyzine; promethazine is a tricyclic (slides 12 and 14).']],
- 'Slide 14: tricyclic first-generation agents include promethazine and cyproheptadine.', 'slide 14'),
+ 'Slide 14: tricyclic first-generation agents include promethazine and cyproheptadine.', 'slide 14'), {img:'sk4a-g1-prometh'}),
 
 mk('KA1-030','ka-g1','tri','class','class','ka-f-cyprohep-class',
  'Cyproheptadine belongs to which chemical class?', [
@@ -309,13 +309,13 @@ mk('KA1-034','ka-g2','multi','class','class','ka-f-levocab-class',
  ['Piperazine','The second generation piperazines are cetirizine and levocetirizine; levocabastine is a multicyclic (slides 19-20).']],
  'Slide 20: multicyclic second-generation agents are acrivastine, levocabastine and emedastine.', 'slide 20'),
 
-mk('KA1-035','ka-g2','sar','chem','chem','ka-f-sar-n',
- 'In the general structure of the H1 antihistamines, which kind of nitrogen is at the end?', [
+Object.assign(mk('KA1-035','ka-g2','sar','chem','chem','ka-f-sar-n',
+ 'In the first-generation antihistamine drawn, how is the circled nitrogen classified?', [
  ['Tertiary amine','Slide 21 SAR: terminal 3° N.'],
  ['Primary amine','A primary amine is not the terminal group; the H1 antihistamine SAR ends in a tertiary nitrogen carrying small to bulkier R groups (slide 21).'],
  ['Quaternary ammonium','A quaternary ammonium is not the terminal group; the SAR calls for a terminal tertiary amine nitrogen (slide 21).'],
  ['Amide nitrogen','An amide nitrogen is not part of the SAR; the H1 antihistamines end in a basic tertiary amine (slide 21).']],
- 'Slide 21 SAR for first and second generation: terminal tertiary N; Ar-groups free or fused; alkyl or alkene linker (branched or cyclic); small to bulkier R-groups on N.', 'slide 21'),
+ 'Slide 21 SAR for first and second generation: terminal tertiary N; Ar-groups free or fused; alkyl or alkene linker (branched or cyclic); small to bulkier R-groups on N. The drawing is pheniramine, a propylamine (slide 13), whose dimethylamino nitrogen is the terminal tertiary amine.', 'slides 13, 21'), {img:'sk4a-pher-n'}),
 
 mk('KA1-036','ka-g2','sar','chem','chem','ka-f-sar-linker',
  'What kind of linker joins the diaryl CH to the nitrogen in the H1 antihistamine SAR?', [
@@ -334,13 +334,13 @@ mk('KA1-037','ka-mast','chro','class','class','ka-f-chromone',
  ['Ethanolamines','Ethanolamines are first generation antihistamines such as diphenhydramine; cromolyn and nedocromil are chromone mast cell degranulation inhibitors (slides 10 and 22).']],
  'Slide 22: the mast cell degranulation inhibitors are the chromones, cromolyn and nedocromil.', 'slide 22'),
 
-mk('KA1-038','ka-mast','chro','chem','chem','ka-f-nedo-fused',
- 'Which structural description fits nedocromil?', [
- ['Fused chromone','Slide 22: nedocromil, fused chromone.'],
- ['Bis-chromone','Bis-chromone describes cromolyn; nedocromil is a fused chromone (slide 22).'],
- ['Chromone with an ester','An ester is not the feature given; nedocromil is described as a fused chromone, poorly absorbed because it ionizes (slide 22).'],
- ['Chromone with an amide','An amide is not the feature given; nedocromil is a fused chromone (slide 22).']],
- 'Slide 22: cromolyn is a bis-chromone; nedocromil is a fused chromone.', 'slide 22'),
+Object.assign(mk('KA1-038','ka-mast','chro','chem','chem','ka-f-nedo-fused',
+ 'Cromolyn and nedocromil are drawn as A and B. Which is nedocromil, and how is its ring system described?', [
+ ['B, a fused chromone','Slide 22: nedocromil is the fused chromone. B is one fused ring system; A is two separate chromone units joined by an O-CH2-CH(OH)-CH2-O chain.'],
+ ['A, a bis-chromone','Bis-chromone is the right term for A, but A is cromolyn: two chromone units joined by a chain. Nedocromil is B, the fused chromone (slide 22).'],
+ ['A, a fused chromone','A is cromolyn, and its two chromone units are separate, joined by a chain, so it is a bis-chromone, not a fused one; nedocromil is B (slide 22).'],
+ ['B, a bis-chromone','B is nedocromil, but its rings form one fused system, not two chromones joined by a chain; bis-chromone describes cromolyn, A (slide 22).']],
+ 'Slide 22: cromolyn is a bis-chromone; nedocromil is a fused chromone.', 'slide 22'), {img:'sk4a-chromones'}),
 
 mk('KA1-039','ka-mast','chro','pk','fact','ka-f-chromone-abs',
  'Why are cromolyn and nedocromil poorly absorbed?', [
@@ -391,21 +391,21 @@ mk('KA1-044','ka-cough','opi','class','class','ka-f-opioid-antitus',
  ['Lidocaine','Lidocaine is an amide local anesthetic applied to the throat, not an antitussive; dextromethorphan is an opioid antitussive (slides 26 and 30).']],
  'Slide 26 shows morphine with the opioid antitussives codeine, hydrocodone and dextromethorphan.', 'slides 26, 28, 29, 30'),
 
-mk('KA1-045','ka-cough','opi','chem','chem','ka-f-codeine-ether',
- 'Where morphine has a phenol OH, codeine has which functional group?', [
+Object.assign(mk('KA1-045','ka-cough','opi','chem','chem','ka-f-codeine-ether',
+ 'Codeine is drawn. Where morphine has a phenol OH, codeine has the circled group. How is the circled group classified?', [
  ['Methyl ether','Slide 26 and 27: codeine carries H3C-O on the aromatic ring where morphine has HO.'],
  ['Methyl ester','An ester would need a carbonyl, and none is drawn; codeine carries H3C-O on the aromatic ring, a methyl ether, where morphine has a phenol OH (slides 26-27).'],
  ['Carboxylic acid','Neither morphine nor codeine has a carboxylic acid on slide 26.'],
  ['Free hydroxyl','That is morphine; codeine has the methylated oxygen (slide 26).']],
- 'Slide 26: codeine, hydrocodone and dextromethorphan each show a red H3C-O group on the aromatic ring; morphine has HO there.', 'slides 26, 27'),
+ 'Slide 26: codeine, hydrocodone and dextromethorphan each show a red H3C-O group on the aromatic ring; morphine has HO there.', 'slides 26, 27'), {img:'sk4a-codeine-ome'}),
 
-mk('KA1-046','ka-cough','opi','chem','chem','ka-f-hydrocodone-ketone',
- 'Which opioid antitussive contains a ketone group?', [
- ['Hydrocodone','Slide 26: hydrocodone shows the pink C=O.'],
- ['Codeine','Codeine carries an OH where hydrocodone has the ketone; codeine\'s other change from morphine is the methyl ether on the ring (slide 26).'],
- ['Chlophedianol','Chlophedianol is a non-opioid antitussive drawn with a tertiary alcohol and no ketone; hydrocodone is the opioid with the C=O (slides 26 and 29).'],
- ['Morphine','Morphine carries OH groups, a phenol and an alcohol, not a ketone; hydrocodone has the ketone (slide 26).']],
- 'Slide 26: codeine has an alcohol (OH), hydrocodone a ketone (pink C=O) at the same position.', 'slide 26'),
+Object.assign(mk('KA1-046','ka-cough','opi','chem','chem','ka-f-hydrocodone-ketone',
+ 'Four opioids are drawn as 1 to 4. Which one is hydrocodone, and which group identifies it?', [
+ ['2, a ketone','Slide 26: hydrocodone carries a ketone (C=O) where codeine has an OH; structure 2 is the only one with a C=O, beside the methyl ether on the ring.'],
+ ['4, a secondary alcohol','Structure 4 has the methyl ether on the ring and an OH on the ring system: that is codeine. Hydrocodone has a ketone in place of that OH, structure 2 (slide 26).'],
+ ['3, a phenol','Structure 3 has a phenol OH on the aromatic ring: that is morphine. Hydrocodone carries a methyl ether there and a ketone, structure 2 (slide 26).'],
+ ['1, a methyl ether','Structure 1 has the methyl ether but no oxygen bridge and no ketone: that is dextromethorphan. Hydrocodone is structure 2, with the ketone (slide 26).']],
+ 'Slide 26: codeine has an alcohol (OH), hydrocodone a ketone (pink C=O) at the same position.', 'slide 26'), {img:'sk4a-opioids4'}),
 
 mk('KA1-047','ka-cough','adme','chem','metabolism','ka-f-2d6',
  'Which enzyme converts codeine to morphine?', [
@@ -423,21 +423,21 @@ mk('KA1-048','ka-cough','adme','chem','metabolism','ka-f-odemethyl',
  ['O-sulfation','That makes the sulfate conjugate on the other arrow of slide 27.']],
  'Slide 27: codeine metabolism includes O- and N-demethylations, O-glucuronidation and O-sulfation; the 2D6 arrow to morphine is an O-demethylation.', 'slide 27'),
 
-mk('KA1-050','ka-cough','benz','chem','chem','ka-f-benz-paba',
- 'Benzonatate is a derivative of which acid?', [
+Object.assign(mk('KA1-050','ka-cough','benz','chem','chem','ka-f-benz-paba',
+ 'Benzonatate is drawn. It is a derivative of which acid?', [
  ['p-Aminobenzoic acid','Slide 28: a p-aminobenzoic acid (PABA) derivative.'],
  ['Salicylic acid','Salicylic acid is the parent of the salicylate NSAIDs such as aspirin; benzonatate is a p-aminobenzoic acid (PABA) derivative (slides 28 and 57).'],
  ['Nicotinic acid','Nicotinic acid is not the parent; benzonatate is a very lipophilic ester derived from p-aminobenzoic acid (slide 28).'],
  ['Phenylacetic acid','Phenylacetic acid is not the parent; benzonatate derives from p-aminobenzoic acid (PABA) (slide 28).']],
- 'Slide 28: benzonatate is a PABA derivative and a very lipophilic ester with peripheral antitussive effects.', 'slide 28'),
+ 'Slide 28: benzonatate is a PABA derivative and a very lipophilic ester with peripheral antitussive effects.', 'slide 28'), {img:'sk4a-benzonatate'}),
 
-mk('KA1-051','ka-cough','benz','class','class','ka-f-benz-ester',
- 'Which description fits the chemistry of benzonatate?', [
+Object.assign(mk('KA1-051','ka-cough','benz','class','class','ka-f-benz-ester',
+ 'Benzonatate is drawn. Which description fits its chemistry?', [
  ['A very lipophilic ester','Slide 28: a very lipophilic ester.'],
  ['A very lipophilic amide','Benzonatate is an ester, not an amide; amide local anesthetics such as lidocaine are a different group (slides 28 and 30).'],
  ['A very hydrophilic ester','Benzonatate is very lipophilic, not hydrophilic; it is a lipophilic ester (slide 28).'],
  ['A basic tertiary amine salt','A basic tertiary amine salt is not how benzonatate is described; it is a very lipophilic ester derived from PABA (slide 28).']],
- 'Slide 28: benzonatate is a very lipophilic ester, a PABA derivative with a polyether chain, acting peripherally.', 'slides 28, 30'),
+ 'Slide 28: benzonatate is a very lipophilic ester, a PABA derivative with a polyether chain, acting peripherally.', 'slides 28, 30'), {img:'sk4a-benzonatate'}),
 
 mk('KA1-052','ka-cough','chlo','mech','fact','ka-f-chlo-third',
  'Chlophedianol has about what fraction of codeine\'s antitussive activity?', [
@@ -464,21 +464,21 @@ mk('KA1-054','ka-la','sar','pk','fact','ka-f-la-topical',
  ['They are destroyed in the stomach','Stomach breakdown is not the reason; topical application to the throat puts the drug where it acts (slide 30).']],
  'Slide 30: local anesthetics applied topically to the throat have no absorption or distribution problem.', 'slide 30'),
 
-mk('KA1-056','ka-la','sar','chem','chem','ka-f-benzocaine-ester',
- 'Which functional group class does benzocaine contain?', [
+Object.assign(mk('KA1-056','ka-la','sar','chem','chem','ka-f-benzocaine-ester',
+ 'Benzocaine is drawn. How is the circled group classified?', [
  ['An ester','Slide 30: benzocaine shows the ester (red) between the ring and the ethyl group.'],
  ['An amide','An amide is the linking group in lidocaine; benzocaine has an ester between its ring and ethyl group (slide 30).'],
  ['A ketone','No ketone links benzocaine\'s parts; its linking group is an ester, which esterases hydrolyze (slides 30-31).'],
  ['A sulfonamide','No sulfur is drawn in benzocaine on slide 30.']],
- 'Slide 30: benzocaine is an ester; lidocaine is an amide; phenol (Cepastat) is a phenol.', 'slide 30'),
+ 'Slide 30: benzocaine is an ester; lidocaine is an amide; phenol (Cepastat) is a phenol.', 'slide 30'), {img:'sk4a-benzocaine-ester'}),
 
-mk('KA1-057','ka-la','sar','chem','chem','ka-f-lidocaine-amide',
- 'Which functional group class does lidocaine contain?', [
+Object.assign(mk('KA1-057','ka-la','sar','chem','chem','ka-f-lidocaine-amide',
+ 'Lidocaine is drawn. How is the circled group classified?', [
  ['An amide','Slide 30: lidocaine shows the amide (red) next to the dimethylphenyl ring.'],
  ['An ester','An ester is the linking group in benzocaine; lidocaine has an amide next to its dimethylphenyl ring (slide 30).'],
  ['A phenol','A phenol is the structure of Cepastat; lidocaine is an amide local anesthetic (slide 30).'],
  ['A ketone','No ketone is drawn in lidocaine; its linking group is an amide (slide 30).']],
- 'Slide 30: lidocaine is an amide local anesthetic.', 'slide 30'),
+ 'Slide 30: lidocaine is an amide local anesthetic.', 'slide 30'), {img:'sk4a-lidocaine-amide'}),
 
 mk('KA1-058','ka-la','tox','adverse','adverse','ka-f-methb',
  'Benzocaine\'s hydroxylamine metabolite is linked to which toxicity?', [
@@ -513,13 +513,13 @@ mk('KA1-061','ka-decon','scope','class','fact','ka-f-vaccines',
  ['Local anesthetics','Local anesthetics were covered with the sore throat (slide 30).']],
  'Slide 33: cold and flu drugs are decongestants and antivirals (anti-influenza agents); antiviral vaccines are not covered.', 'slides 30, 33'),
 
-mk('KA1-062','ka-decon','route','pk','metabolism','ka-f-phe-mao',
- 'Which of these decongestants lacks the alpha-methyl group and so is vulnerable to MAO?', [
- ['Phenylephrine','Slide 34 draws phenylephrine with no alpha-methyl group; 12/01 T@9960: unprotected, vulnerable to MAO, and its OH prepares it for phase 2 metabolism.'],
- ['Pseudoephedrine','Pseudoephedrine carries the alpha-methyl group, which sterically hinders MAO at the nitrogen, so it is slowly metabolized; phenylephrine lacks it (slides 34-35; 12/01 T@6187).'],
- ['Levmetamfetamine','Levmetamfetamine carries the alpha-methyl group, which makes it a non-MAO substrate; phenylephrine has no such protection (slide 34; 12/01 T@6187).'],
- ['Propylhexedrine','Propylhexedrine carries the alpha-methyl group and so resists MAO; phenylephrine lacks it and is vulnerable (slide 34; 12/01 T@6187).']],
- 'Slide 34: levmetamfetamine, propylhexedrine and pseudoephedrine carry the alpha-methyl group, which blocks MAO by steric hindrance; phenylephrine does not, so it is vulnerable to MAO and, with its OH, to phase 2 metabolism (12/01 T@6187, T@9960).', 'slides 34, 35; T@6187, T@9960 12/01'),
+Object.assign(mk('KA1-062','ka-decon','route','pk','metabolism','ka-f-phe-mao',
+ 'Four decongestants are drawn as 1 to 4. Which one is vulnerable to MAO metabolism?', [
+ ['Structure 4','Structure 4 is phenylephrine: the carbon next to the nitrogen carries no methyl group, so nothing hinders MAO. 12/01 T@9960: unprotected, vulnerable to MAO, and its ring OH prepares it for phase 2 metabolism (slide 34).'],
+ ['Structure 1','Structure 1 is pseudoephedrine: the methyl group on the carbon next to the nitrogen sterically hinders MAO, so it is slowly metabolized (slides 34-35; 12/01 T@6187).'],
+ ['Structure 3','Structure 3 is levmetamfetamine: it carries the alpha-methyl group, which makes it a non-MAO substrate (slide 34; 12/01 T@6187).'],
+ ['Structure 2','Structure 2 is propylhexedrine: it carries the alpha-methyl group and so resists MAO (slide 34; 12/01 T@6187).']],
+ 'Slide 34: levmetamfetamine, propylhexedrine and pseudoephedrine carry the alpha-methyl group, which blocks MAO by steric hindrance; phenylephrine does not, so it is vulnerable to MAO and, with its OH, to phase 2 metabolism (12/01 T@6187, T@9960).', 'slides 34, 35; T@6187, T@9960 12/01'), {img:'sk4a-decon4a'}),
 
 mk('KA1-063','ka-decon','route','class','class','ka-f-oral-decon',
  'Which decongestant is now used both orally and intranasally?', [
@@ -529,13 +529,13 @@ mk('KA1-063','ka-decon','route','class','class','ka-f-oral-decon',
  ['Benzonatate','A non-opioid antitussive (slide 28), not a decongestant.']],
  'Pseudoephedrine is the one decongestant used orally as well as intranasally: it resists MAO metabolism, so its oral bioavailability is good (slide 35; 12/01 T@8237).', 'slides 28, 34, 35; T@8237 12/01'),
 
-mk('KA1-065','ka-decon','route','chem','chem','ka-f-phenyleph-oh',
- 'Which decongestant carries an OH on its aromatic ring?', [
- ['Phenylephrine','Slide 34: phenylephrine HCl has the ring OH (phenol).'],
- ['Pseudoephedrine','Pseudoephedrine\'s OH is on the side chain, not the ring; phenylephrine carries a phenol OH on its aromatic ring (slide 34).'],
- ['Levmetamfetamine','Levmetamfetamine has no OH on its ring; phenylephrine is the one with the ring OH (phenol) (slide 34).'],
- ['Propylhexedrine','Propylhexedrine has no OH and no benzene ring at all; phenylephrine has the aromatic OH (slide 34).']],
- 'Slide 34: phenylephrine has an OH on the aromatic ring (and one on the side chain); pseudoephedrine only the side-chain OH (12/01 T@9960: the OH prepares phenylephrine for phase 2).', 'slide 34'),
+Object.assign(mk('KA1-065','ka-decon','route','chem','chem','ka-f-phenyleph-oh',
+ 'Phenylephrine is drawn. How is the circled group classified?', [
+ ['Phenol','Slide 34: the OH on phenylephrine\'s aromatic ring is a phenol; 12/01 T@9960: this OH prepares it for phase 2 metabolism.'],
+ ['Secondary alcohol','The secondary alcohol is the other OH, on the side chain; the circled OH sits on the aromatic ring, so it is a phenol (slide 34).'],
+ ['Carboxylic acid','A carboxylic acid needs a C=O on the same carbon, and none is drawn there; the circled OH sits on the aromatic ring, a phenol (slide 34).'],
+ ['Ether','An ether has an oxygen between two carbons; the circled oxygen carries an H and sits on the aromatic ring, a phenol (slide 34).']],
+ 'Slide 34: phenylephrine has an OH on the aromatic ring (and one on the side chain); pseudoephedrine only the side-chain OH (12/01 T@9960: the OH prepares phenylephrine for phase 2).', 'slide 34'), {img:'sk4a-phe-phenol'}),
 
 mk('KA1-066','ka-decon','mao','pk','metabolism','ka-f-pse-mao',
  'Pseudoephedrine is slowly metabolized by which enzyme, and at which atom?', [

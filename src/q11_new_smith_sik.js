@@ -556,22 +556,22 @@ QUESTIONS.push(
  cite:XQ_S4+' slide 31; T@10000–10850'},
 
 {id:'KX-012', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s4-sys', sub:'apr', concept:'x-apr-isoindoline-only',
- tags:['exam-style'], source:'both', dupOf:'SX-002',
- stem:'Crisaborole is a benzoxaborole. Apremilast acts on the same target, PDE4, but belongs to which chemical class?',
+ tags:['exam-style','structure'], source:'both', dupOf:'SX-002', img:'sk1-apre',
+ stem:'Crisaborole is a benzoxaborole. The oral PDE4 inhibitor drawn below acts on the same target. To which chemical class does it belong?',
  options:[
   {t:'A pteridine', correct:false, why:'A real chemical class in these lectures, but the pteridine is methotrexate (slide 30).'},
   {t:'A furanocoumarin', correct:false, why:'A real chemical class in these lectures, but the furanocoumarin is 8-methoxypsoralen (Lecture 3, slide 18).'},
-  {t:'An isoindoline', correct:true, why:'Slide 34: apremilast is "An Isoindoline"; the two share a target but not a chemical class (T@13698–13800; 11/03 T 732–733).'},
+  {t:'An isoindoline', correct:true, why:'The drawing is apremilast: a benzene ring fused to a five-membered ring holding the nitrogen. Slide 34: apremilast is "An Isoindoline"; the two share a target but not a chemical class (T@13698–13800; 11/03 T 732–733).'},
   {t:'A secosteroid', correct:false, why:'A real chemical class in these lectures, but the secosteroids are calcitriol and calcipotriene (slide 27).'}],
  teach:'Same target, different chemistry: apremilast (oral, an isoindoline, CYP3A4 metabolism) and crisaborole (topical, boron-containing, non-CYP metabolism) both inhibit PDE4 and raise cAMP (slides 7, 34).',
  cite:XQ_S4+' slides 7, 18, 27, 30, 34; T@13600–14100; 11/03 T 708–719, 732–733'},
 
 /* ---- Retinoids, antiandrogens (pp. 29, 49–53) ---------------------------- */
 {id:'KX-013', skill:'chem', prof:'Sikazwe', tier:'new', topic:'s4-ret', sub:'g3', concept:'x-taz-ester-why',
- tags:['exam-style'], source:'both', dupOf:'S4-081',
- stem:'Tazarotene and adapalene are both 3rd-generation retinoids. Why does only tazarotene need carboxylesterases?',
+ tags:['exam-style','structure'], source:'both', dupOf:'S4-081', img:'sk1-tazada',
+ stem:'Structures A and B are both 3rd-generation retinoids. Why does only structure B need carboxylesterases?',
  options:[
-  {t:'It has fewer aromatic rings', correct:false, why:'The generations are defined by aromatic rings, but both are poly-aromatic 3rd-generation retinoids (slide 51; T@30000–30100).'},
+  {t:'It has fewer aromatic rings', correct:false, why:'A is adapalene, B tazarotene. The generations are defined by aromatic rings, but both are poly-aromatic 3rd-generation retinoids (slide 51; T@30000–30100).'},
   {t:'It is a 13-cis isomer', correct:false, why:'Geometric isomerism is a retinoid feature, but 13-cis describes isotretinoin (slide 49; T@28000–28470).'},
   {t:'It carries an alkyne (acetylenic) link', correct:false, why:'True of tazarotene, "an acetylenic retinoid" (slide 29; T@6800), but the alkyne is not what CE enzymes act on; they hydrolyze the ester.'},
   {t:'It is an ester prodrug', correct:true, why:'"it\'s also what? And Esther. Pro-drug ... it needs ester hydrolysis by. CE enzymes" (T@6800–7125); adapalene and trifarotene are "Directly active because they have this exposed carboxylic acid" (T@30000–30300; slide 51).'}],
