@@ -8,6 +8,10 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-06 (Dr. Lam's Exam 4 practice questions)
+- Dr. Lam's Exam 4 practice questions: her spring allergy case as she worked it, plus 18 harder ones built on her set.
+- Her practice questions already in the drill are starred as hers.
+
 ## 2026-12-06 (Sikazwe structures)
 
 - Dr. Sikazwe's structure questions now show the molecules unlabelled, as his exam questions do.
