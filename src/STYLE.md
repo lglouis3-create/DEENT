@@ -333,3 +333,4 @@ Source: Louis's upload `Exam_3_Wrong_Answers_Under_30_MB.pdf` (15 photos of the 
 
 ## Dr. Sikazwe: structures are drawn (Louis, 2026-12-06)
 His exam questions show the molecules and ask the student to read them. A Sikazwe item about a structure shows an unlabelled panel (`tools/sik_panels.py`, Atlas core structures only); the stem does not describe the drawing or name a drawn drug the student is asked to identify. Groups are named as functional groups, not bonds.
+Louis, 2026-12-06: attaching figures, and anything else that brings an item closer to his exam difficulty, is allowed; no item is kept in words only to avoid a figure.
