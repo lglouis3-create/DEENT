@@ -10,6 +10,7 @@ Every update adds its bullets here in the same commit that makes the change.
 
 ## 2026-12-05 (Exam 4 recordings)
 - Guides, Tell apart and Reference: pick an exam, then a professor; each professor has one colour across the site.
+- Tabs open faster: Guides comes back at once after the first visit; Exam sim and Start open in about half the time.
 - Antihistamine and cough recordings: this year's slide beside the video, with his words and an arrow to each part.
 - Dr. Sikazwe's Exam 4 slides as recordings: on his Exam 4 topic pages and in Guides, with buttons to jump to a slide.
 
