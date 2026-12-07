@@ -83,8 +83,8 @@
 .nq-toggle{font:inherit;font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;border:1px solid var(--accent,#2f5fa8);color:var(--accent,#2f5fa8);background:transparent;cursor:pointer}
 .nq-toggle[aria-pressed="true"]{background:var(--accent,#2f5fa8);color:#fff}
 .nq-score{font-size:12.5px;color:var(--text-dim)}
-.g2-stats.nq-live .g2-stat-v{filter:blur(6px);user-select:none;transition:filter .12s}
-.g2-stats.nq-live .g2-stat.nq-shown .g2-stat-v{filter:none}
+.g2-stats.nq-live .nq-cell .g2-stat-v{filter:blur(6px);user-select:none;transition:filter .12s}
+.g2-stats.nq-live .nq-cell.nq-shown .g2-stat-v{filter:none}
 .g2-stats.nq-live .nq-cell{cursor:pointer}
 .g2-stats.nq-live .nq-cell.nq-y{box-shadow:inset 3px 0 0 var(--ok,#1b7f4b)}
 .g2-stats.nq-live .nq-cell.nq-n{box-shadow:inset 3px 0 0 var(--bad,#b3261e)}
