@@ -8,6 +8,9 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-07 (Acetaminophen diagram)
+- The Acetaminophen page has a step-through diagram: normal dose, overdose to NAPQI, glutathione, adducts, ROS and NAC.
+
 ## 2026-12-07 (What to review next)
 - Weak spots lists topics to review as folders: how many right and missed, the facts to review, each question.
 - Each question is one line marked ✗ missed or ? unsure; open it for your answer next to the right one.

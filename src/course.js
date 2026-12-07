@@ -381,6 +381,7 @@ const COURSE = {
           'diagrams_ey.js',
           'diagrams_lg.js',
           'diagrams_oo.js',
+          'diagrams_skb.js',
           'diagrams_ey_fa.js',
           'diagrams_ey_fa2.js',
           // "Watch aqueous humor flow": a living, realistic cross-section of the front of the eye, first in the Eye group (adds to DIA, DIA_NAMES, DIAGRAMS; animates itself on the page)
