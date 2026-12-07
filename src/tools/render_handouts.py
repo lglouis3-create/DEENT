@@ -54,6 +54,9 @@ FIX = {
     ('hlg', 4, 2): [19], ('hlg', 8, 1): [45, 46, 68],
     ('hlr', 5, 5): [30], ('hlr', 6, 3): [32], ('hlr', 6, 5): [33], ('hlr', 14, 2): [81],
     ('hlt', 9, 1): [39, 41, 42],
+    # Louis, 2026-12-07, checked against the handout pages and slides
+    ('hlcf', 10, 1): [34], ('hlt', 5, 2): [26], ('hlg', 14, 2): [86],
+    ('hlr', 11, 4): [56], ('hlr', 11, 5): [57],
 }
 DIRS = [os.environ.get('HANDOUT_DIR', ''), os.path.join(HERE, 'decks'), '/home/user/DEENT/src/decks']
 WIDTH, QUALITY = 1100, 72
