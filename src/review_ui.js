@@ -32,8 +32,11 @@
   const inExam = q => { try { return EXAM.pools.some(p => p.test(q)); } catch (e) { return true; } };
   const flat = t => teachText(t).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
   const firstSentence = t => {
-    const f = flat(t); const m = f.match(/^.*?[.!?](\s|$)/);
-    const r = (m ? m[0] : f).trim();
+    const f = flat(t);
+    // the first sentence end that is not an abbreviation such as "e.g." or "vs."
+    const re = /[.!?](\s|$)/g; let m, end = f.length;
+    while ((m = re.exec(f))) { if (!/\b(e\.g|i\.e|vs|approx|Dr|etc)$/i.test(f.slice(0, m.index))) { end = m.index + 1; break; } }
+    const r = f.slice(0, end).trim();
     return r.length > 220 ? r.slice(0, 217) + '…' : r;
   };
   const clip = (s, n) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
@@ -146,6 +149,7 @@
     const a = hs.find(x => /^What to review next$/.test(x.textContent.trim()));
     if (!a) return;
     const b = hs.find(x => /^What to do next$/.test(x.textContent.trim()));
+    if (!b) return;                         // the core's next section is missing: leave its block as it is
     // remove the core block: the heading up to (not including) the next section's heading
     let n = a; const kill = [];
     while (n && n !== b) { kill.push(n); n = n.nextSibling; }
