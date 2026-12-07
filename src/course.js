@@ -508,6 +508,8 @@ const COURSE = {
           'topic_list_ui.js', 'topicbar_ui.js',
           // Topic hub (course-level, 2026-11-25): one page to study one topic (Learn, Check yourself, Challenge); data first, then the page; after topicbar_ui.js
           'hub_data.js', 'handout_map.js', 'hub_data_ex4.js', 'read_ex4.js', 'coretext_ui.js', 'video_data.js', 'video_notes.js', 'video_ui.js', 'handout_data.js', 'handout_ui.js', 'hub_ui.js',
+          // "Quiz these numbers": turns any guide stat table into a quick recall drill (Louis, 2026-12-07)
+          'numquiz_ui.js',
           'gloss_ui.js',   // glossary.js entries marked cs:true (RARE) are glossed in their own case only (wraps the core's glossify)
           // "See it on the structure": annotated structure figures in the explanations of
           // Dr. Sikazwe's structure/SAR questions, shown after an answer (course-level, Louis

@@ -8,6 +8,9 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-07 (Quiz the dose numbers)
+- Guide dose tables have a "Quiz these numbers" button: it hides the values to recall, then reveal and self-mark.
+
 ## 2026-12-07 (Acetaminophen diagram)
 - The Acetaminophen page has a step-through diagram: normal dose, overdose to NAPQI, glutathione, adducts, ROS and NAC.
 
