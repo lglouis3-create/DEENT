@@ -8,6 +8,9 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-07 (Dr. Lam's handouts)
+- Five of her handout sections now open the right slide (decongestants, water-clogged ear, glaucoma, cold sores).
+
 ## 2026-12-06 (Dr. Lam's pages)
 - Dr. Lam's topic pages open with her handout pages, each section outlined by objective step and linked to its slides.
 - In the slide viewer, her slides show "Handout p. N" to jump back to the matching section of her handout.
