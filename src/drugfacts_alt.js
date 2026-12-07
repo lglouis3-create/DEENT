@@ -98,8 +98,7 @@ const DRUGFACTS_EYE = (() => {
     counsel: 'Counseling', dose: 'Dose and schedule', pk: 'PK and interactions', chem: 'Chemistry and structure', brand: 'Brand name', rx: 'Rx/OTC'};
   const MAP = {
     // FKB
-    'FKB-040': ['ey-brimonidine:chem'],
-    // FKC
+        // FKC
     'FKC-006': ['ey-acetazolamide:chem', 'ey-methazolamide:chem'], 'FKC-007': ['ey-dorzolamide:chem', 'ey-brinzolamide:chem'],
     'FKC-008': ['ey-acetazolamide:chem'], 'FKC-012': ['ey-echothiophate:mech'], 'FKC-013': ['ey-carbachol:target', 'ey-pilocarpine:target'],
     'FKC-019': ['ey-netarsudil:mech'],
@@ -166,26 +165,17 @@ const DRUGFACTS_EYE = (() => {
     'FE-041': ['ey-cyclosporine:class'], 'FE-042': ['ey-loteprednol:class'], 'FE-043': ['ey-lifitegrast:ae'], 'FE-044': ['ey-lifitegrast:counsel'],
     'FE-045': ['ey-varenicline:use'],
     // OP
-    'OP-001': ['ey-levobunolol:chem'], 'OP-011': ['ey-timolol:chem'], 'OP-012': ['ey-brimonidine:chem'], 'OP-013': ['ey-brimonidine:chem'],
-    'OP-014': ['ey-timolol:chem'], 'OP-018': ['ey-timolol:mech', 'ey-brimonidine:mech'], 'OP-026': ['ey-brimonidine:chem'],
-    'OP-028': ['ey-apraclonidine:chem'], 'OP-030': ['ey-apraclonidine:chem'], 'OP-031': ['ey-brimonidine:chem'],
-    'OP-032': ['ey-brimonidine:chem', 'ey-apraclonidine:chem'], 'OP-034': ['ey-brimonidine:chem'], 'OP-043': ['ey-betaxolol:chem'],
-    'OP-045': ['ey-betaxolol:chem'], 'OP-046': ['ey-timolol:chem', 'ey-carteolol:chem'], 'OP-047': ['ey-levobunolol:chem'],
+    'OP-011': ['ey-timolol:chem'], 'OP-012': ['ey-brimonidine:chem'], 'OP-013': ['ey-brimonidine:chem'],
+    'OP-018': ['ey-timolol:mech', 'ey-brimonidine:mech'], 'OP-026': ['ey-brimonidine:chem'],
+    'OP-028': ['ey-apraclonidine:chem'], 'OP-031': ['ey-brimonidine:chem'],
+    'OP-032': ['ey-brimonidine:chem', 'ey-apraclonidine:chem'], 'OP-034': ['ey-brimonidine:chem'],     'OP-046': ['ey-timolol:chem', 'ey-carteolol:chem'], 'OP-047': ['ey-levobunolol:chem'],
     'OP-048': ['ey-carteolol:chem'],
     // OC
-    'OC-008': ['ey-brinzolamide:chem'], 'OC-009': ['ey-acetazolamide:chem'], 'OC-010': ['ey-dorzolamide:pk', 'ey-brinzolamide:pk'],
-    'OC-011': ['ey-dorzolamide:chem', 'ey-brinzolamide:chem'], 'OC-012': ['ey-dorzolamide:class'], 'OC-016': ['ey-carbachol:chem'],
-    'OC-017': ['ey-carbachol:class'], 'OC-018': ['ey-carbachol:mech'], 'OC-022': ['ey-pilocarpine:class'], 'OC-029': ['ey-echothiophate:class'],
-    'OC-032': ['ey-latanoprost:target'], 'OC-033': ['ey-latanoprost:pk'], 'OC-034': ['ey-latanoprost:chem'], 'OC-036': ['ey-bimatoprost:chem'],
-    'OC-037': ['ey-travoprost:chem'], 'OC-038': ['ey-latanoprost:chem', 'ey-netarsudil:chem'], 'OC-039': ['ey-tafluprost:chem'],
-    'OC-041': ['ey-lbunod:chem'],
-    'OC-042': ['ey-bimatoprost:chem', 'ey-latanoprost:chem', 'ey-lbunod:chem', 'ey-travoprost:chem', 'ey-tafluprost:chem'],
-    'OC-046': ['ey-netarsudil:chem'], 'OC-047': ['ey-netarsudil:chem'], 'OC-048': ['ey-netarsudil:mech'], 'OC-049': ['ey-netarsudil:chem'],
-    'OC-050': ['ey-latanoprost:chem', 'ey-netarsudil:chem'], 'OC-051': ['ey-dorzolamide:chem', 'ey-brinzolamide:chem'],
-    'OC-052': ['ey-brimonidine:chem', 'ey-apraclonidine:chem'],
-    // OB
+    'OC-010': ['ey-dorzolamide:pk', 'ey-brinzolamide:pk'],
+    'OC-012': ['ey-dorzolamide:class'],     'OC-018': ['ey-carbachol:mech'], 'OC-022': ['ey-pilocarpine:class'],     'OC-032': ['ey-latanoprost:target'], 'OC-033': ['ey-latanoprost:pk'],     'OC-037': ['ey-travoprost:chem'], 'OC-038': ['ey-latanoprost:chem', 'ey-netarsudil:chem'],             'OC-047': ['ey-netarsudil:chem'], 'OC-049': ['ey-netarsudil:chem'],
+            // OB
     'OB-006': ['ey-acetazolamide:pk', 'ey-methazolamide:pk', 'ey-dorzolamide:pk', 'ey-brinzolamide:pk'],
-    'OB-007': ['ey-dorzolamide:chem', 'ey-brinzolamide:chem'], 'OB-008': ['ey-dorzolamide:chem'], 'OB-012': ['ey-echothiophate:mech'],
+    'OB-008': ['ey-dorzolamide:chem'], 'OB-012': ['ey-echothiophate:mech'],
     'OB-013': ['ey-echothiophate:target'], 'OB-021': ['ey-netarsudil:chem'],
     // OP2
     'OP2-008': ['ey-dorzolamide:chem'], 'OP2-009': ['ey-dorzolamide:chem'], 'OP2-010': ['ey-brinzolamide:chem'],
@@ -324,10 +314,9 @@ const DRUGFACTS_FCCA = (() => {
     // KA1
     'KA1-018': ['fc-fexofenadine:chem'], 'KA1-019': ['fc-loratadine:chem', 'fc-desloratadine:chem'],
     'KA1-020': ['fc-cetirizine:chem', 'fc-hydroxyzine-hcl:chem', 'fc-hydroxyzine-pam:chem'],
-    'KA1-025': ['fc-hydroxyzine-hcl:chem', 'fc-hydroxyzine-pam:chem'], 'KA1-027': ['fc-chlorpheniramine:chem'], 'KA1-029': ['fc-promethazine:chem'],
-    'KA1-030': ['fc-cyproheptadine:chem'], 'KA1-031': ['fc-fexofenadine:chem'], 'KA1-032': ['fc-loratadine:chem'], 'KA1-033': ['fc-cetirizine:chem'],
+    'KA1-027': ['fc-chlorpheniramine:chem'],     'KA1-030': ['fc-cyproheptadine:chem'], 'KA1-031': ['fc-fexofenadine:chem'], 'KA1-032': ['fc-loratadine:chem'], 'KA1-033': ['fc-cetirizine:chem'],
     'KA1-044': ['fc-dxm:class'], 'KA1-046': ['fc-hyd-cpm:chem'], 'KA1-050': ['fc-benzonatate:chem'], 'KA1-051': ['fc-benzonatate:class'],
-    'KA1-056': ['fc-benzocaine:chem'], 'KA1-062': ['fc-phenylephrine:pk'], 'KA1-063': ['fc-pseudoephedrine:class'],
+    'KA1-056': ['fc-benzocaine:chem'], 'KA1-063': ['fc-pseudoephedrine:class'],
     'KA1-065': ['fc-phenylephrine:chem'], 'KA1-066': ['fc-pseudoephedrine:pk'], 'KA1-067': ['fc-pseudoephedrine:pk'],
     // KA2
     'KA2-004': ['fc-cromolyn:class'], 'KA2-007': ['fc-hydroxyzine-hcl:chem', 'fc-hydroxyzine-pam:chem'], 'KA2-009': ['fc-cetirizine:class'],
@@ -337,14 +326,11 @@ const DRUGFACTS_FCCA = (() => {
     'KA2-031': ['fc-dyclonine:chem'], 'KA2-032': ['fc-phenol:chem'], 'KA2-040': ['fc-pseudoephedrine:chem'], 'KA2-041': ['fc-pseudoephedrine:pk'],
     'KA2-044': ['fc-pseudoephedrine:pk'],
     // KB1
-    'KB1-043': ['fc-apap:class'], 'KB1-044': ['fc-apap:mech'], 'KB1-045': ['fc-apap:counsel'], 'KB1-046': ['fc-apap:pk'],
-    'KB1-047': ['fc-apap:chem'], 'KB1-049': ['fc-apap:pk'], 'KB1-052': ['fc-nac:use'], 'KB1-069': ['fc-ibuprofen:class'],
-    'KB1-070': ['fc-ibuprofen:chem'], 'KB1-071': ['fc-ibuprofen:pk'], 'KB1-072': ['fc-ibuprofen:pk'], 'KB1-073': ['fc-ibuprofen:pk'],
+    'KB1-044': ['fc-apap:mech'], 'KB1-045': ['fc-apap:counsel'], 'KB1-046': ['fc-apap:pk'],
+    'KB1-047': ['fc-apap:chem'], 'KB1-049': ['fc-apap:pk'],     'KB1-070': ['fc-ibuprofen:chem'], 'KB1-071': ['fc-ibuprofen:pk'], 'KB1-072': ['fc-ibuprofen:pk'], 'KB1-073': ['fc-ibuprofen:pk'],
     // KB2
-    'KB2-015': ['fc-apap:chem'], 'KB2-023': ['fc-apap:ae'], 'KB2-024': ['fc-apap:pk'], 'KB2-025': ['fc-apap:pk'], 'KB2-026': ['fc-apap:use'],
-    'KB2-027': ['fc-apap:mech'], 'KB2-028': ['fc-apap:ae'], 'KB2-037': ['fc-ibuprofen:pk'], 'KB2-041': ['fc-ibuprofen:pk'],
-    'KB2-043': ['fc-ibuprofen:pk'], 'KB2-044': ['fc-ibuprofen:pk'], 'KB2-047': ['fc-ibuprofen:pk'], 'KB2-052': ['fc-ibuprofen:use'],
-    // LA1
+    'KB2-023': ['fc-apap:ae'], 'KB2-024': ['fc-apap:pk'], 'KB2-025': ['fc-apap:pk'],     'KB2-028': ['fc-apap:ae'], 'KB2-037': ['fc-ibuprofen:pk'], 'KB2-041': ['fc-ibuprofen:pk'],
+    'KB2-047': ['fc-ibuprofen:pk'],     // LA1
     'LA1-020': ['fc-triamcinolone:brand'], 'LA1-021': ['fc-budesonide:use'], 'LA1-025': ['fc-levocetirizine:brand'],
     'LA1-026': ['fc-desloratadine:rx'], 'LA1-027': ['fc-fexofenadine:dose'], 'LA1-031': ['fc-azelastine:ae'], 'LA1-032': ['fc-dymista:brand'],
     'LA1-034': ['fc-pseudoephedrine:pk'], 'LA1-035': ['fc-pseudoephedrine:counsel'], 'LA1-039': ['fc-montelukast:ae'],
@@ -376,7 +362,7 @@ const DRUGFACTS_FCCA = (() => {
     'LC2-054': ['fc-apap:counsel', 'fc-ibuprofen:counsel'], 'LC2-056': ['fc-ibuprofen:dose'], 'LC2-057': ['fc-apap:dose'],
     'LC2-058': ['fc-apap:use'],
     // KT
-    'KT-005': ['fc-phenylephrine:chem'], 'KT-008': ['fc-pseudoephedrine:chem'], 'KT-023': ['fc-apap:mech'], 'KT-025': ['fc-apap:ae'],
+    'KT-008': ['fc-pseudoephedrine:chem'], 'KT-023': ['fc-apap:mech'], 'KT-025': ['fc-apap:ae'],
     'KT-026': ['fc-nac:mech'], 'KT-037': ['fc-ibuprofen:pk'], 'KT-038': ['fc-ibuprofen:pk'],
     // LT
     'LT-012': ['fc-budesonide:use'], 'LT-013': ['fc-loratadine:class', 'fc-desloratadine:class', 'fc-fexofenadine:class'],
