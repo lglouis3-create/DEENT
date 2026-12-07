@@ -20,7 +20,7 @@
     'ka-hist': {guide: ['gobj-ska-1']}, 'ka-h1': {guide: ['gobj-ska-2']}, 'ka-g1': {guide: ['gobj-ska-3']}, 'ka-g2': {guide: ['gobj-ska-4']},
     'ka-mast': {guide: ['gobj-ska-5']}, 'ka-cough': {guide: ['gobj-ska-6']}, 'ka-la': {guide: ['gobj-ska-7']}, 'ka-decon': {guide: ['gobj-ska-8']},
     'kb-ada': {guide: ['gobj-skb-1']}, 'kb-nai': {guide: ['gobj-skb-2']}, 'kb-xof': {guide: ['gobj-skb-3']}, 'kb-pg': {guide: ['gobj-skb-4']},
-    'kb-apap': {guide: ['gobj-skb-5']}, 'kb-nsaid': {guide: ['gobj-skb-6']}, 'kb-sal': {guide: ['gobj-skb-7']}, 'kb-aaa': {guide: ['gobj-skb-8']}
+    'kb-apap': {guide: ['gobj-skb-5'], fig: ['kb-apap-napqi']}, 'kb-nsaid': {guide: ['gobj-skb-6']}, 'kb-sal': {guide: ['gobj-skb-7']}, 'kb-aaa': {guide: ['gobj-skb-8']}
   });
 })();
 

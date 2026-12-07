@@ -326,8 +326,8 @@ const fresh = async browser => {
     await L.quizOn(page, [mc[0]]); await answerAs(page, 'knew'); await next(page);
     await go(page, 'gaps');
     g = await text(page, '#v-gaps');
-    check(/no weak concepts right now/i.test(g) && !!(await page.$('#v-gaps [data-go="topics"]')),
-      'Weak spots with nothing weak: "no weak concepts right now", with a next step', g.slice(0, 300));
+    check(/no weak topics right now/i.test(g) && !!(await page.$('#v-gaps [data-go="topics"]')),
+      'Weak spots with nothing weak: "no weak topics right now", with a next step', g.slice(0, 300));
     // a miss on a question with no reading section
     const noLink = await page.evaluate(() => {
       const q = QUESTIONS.find(q => !q.type && !isMulti(q) && !linksFor(q).length);
@@ -338,9 +338,12 @@ const fresh = async browser => {
     await L.quizOn(page, [noLink]); await answerAs(page, 'wrong'); await next(page);
     await go(page, 'gaps');
     g = await text(page, '#v-gaps');
-    check(/weak concepts to review/i.test(g), 'Weak spots with a miss: "weak concepts to review"', g.slice(0, 300));
-    check(!/Read the section/.test(g) && /explanation/i.test(g),
-      'a card with no reading section points to the question\'s own explanation, not a missing section', g.slice(0, 500));
+    // the review list (review_ui.js) groups a miss into a topic folder with its own drill button
+    check(/what to review next/i.test(g) && !!(await page.$('#v-gaps .rv-wrap details.rv-t')),
+      'Weak spots with a miss: the review list shows a topic folder for it', g.slice(0, 300));
+    // a question with no reading section shows no "Read:" chip (its explanation is on the question line), and is still drillable
+    check(!(await page.$('#v-gaps .rv-wrap [data-jump]')) && !!(await page.$('#v-gaps .rv-wrap [data-area]')),
+      'a card with no reading section has no broken Read link and is still drillable', g.slice(0, 500));
     await ctx.close();
   }
 
