@@ -537,6 +537,8 @@ const COURSE = {
           'search_ui.js',
           // Start screen on Topics (professors, their topics, next thing to review) and the shorter tab strip with a More menu
           'start_ui.js',
+          // Weak spots "What to review next" as topic folders (Louis, 2026-12-07); wraps renderGaps
+          'review_ui.js',
           // professor colours (prof_ui.js) on every label that names one professor: Start, Topics, answers, slide viewer, search, Atlas, video boxes
           'prof_marks_ui.js',
           // faster tabs: Guides, Tell apart and Reference keep their drawing when shown again with nothing changed; tables boxed in two passes
