@@ -11,6 +11,7 @@ Every update adds its bullets here in the same commit that makes the change.
 ## 2026-12-07 (What to review next)
 - Weak spots lists topics to review as folders: how many right and missed, the facts to review, each question.
 - Each question is one line marked ✗ missed or ? unsure; open it for your answer next to the right one.
+- A Weakest now card, Group by topic, professor or exam, subtopic chips, and counts of questions not tried.
 
 ## 2026-12-07 (Exam 4 antihistamine classes)
 - Nine questions on the classes of antihistamines Dr. Sikazwe lists that no question asked about yet.
