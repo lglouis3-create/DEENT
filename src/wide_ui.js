@@ -50,6 +50,12 @@ nav#nav.xpinned{box-shadow:0 2px 8px rgba(0,0,0,.18)}
 nav#nav.xhid{transform:translateY(-100%);box-shadow:none}
 .atbar{top:var(--nav-h,44px);transition:top .22s ease}
 body.xnavhid .atbar{top:0}
+/* ---- phone: keep the header on one row (the title shares the row with the Search/profile/Switch controls, truncating if it must) ---- */
+@media (max-width:640px){
+  header{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+  header h1{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  header .who{flex:0 0 auto}
+}
 /* ---- wide screens ---- */
 @media (min-width:1024px){
   main{max-width:1680px;padding-left:clamp(14px,2.4vw,44px);padding-right:clamp(14px,2.4vw,44px)}
