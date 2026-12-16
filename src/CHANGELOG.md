@@ -8,6 +8,9 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-16 (Phone header)
+- On a phone the header stays on one row — the title shares the row with the Search, profile and Switch buttons.
+
 ## 2026-12-07 (Quiz the dose numbers)
 - Guide dose tables have a "Quiz these numbers" button: it hides the values to recall, then reveal and self-mark.
 
