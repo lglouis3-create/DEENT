@@ -46,6 +46,24 @@ const MORE = {dz: 'Diseases', atlas: 'Atlas', diagrams: 'Diagrams', tell: 'Tell 
     const ex0 = await page.evaluate(() => ({chips: [...document.querySelectorAll('#startflow [data-sf-exam]')].map(b => b.dataset.sfExam + ':' + b.getAttribute('aria-pressed')),
       want: [...new Set(TOPICS.filter(t => !t.optional && QUESTIONS.some(q => q.topic === t.id)).map(t => (TOPIC_DECKS.find(d => d.id === t.deck) || {}).exam).filter(n => n != null))].sort((a, b) => b - a)}));
     L.check(ex0.chips.length === ex0.want.length + 1 && ex0.want.every((n, i) => ex0.chips[i] === n + ':' + (n === s0.act ? 'true' : 'false')) && ex0.chips[ex0.chips.length - 1] === '0:false', tag('a "Study for" chip per exam and one for all exams, the active exam pressed'), ex0);
+
+    /* ---- the exam info box (topics_ui.js) follows the "Study for" chip (Louis, 2026-12-18) ---- */
+    const boxFirst = async () => page.evaluate(() => { const p = document.getElementById('examFacts'); if (!p) return ''; const r = [...p.querySelectorAll('.xrow')][0]; return r ? ((r.querySelector('.xk') || {}).textContent + '|' + (r.querySelector('.xv') || {}).textContent) : ''; });
+    const b0 = await boxFirst();
+    L.check(new RegExp('Exam ' + s0.act + '\\b').test(b0), tag('the exam info box starts on the active exam'), b0);
+    const altExam = ex0.want.find(n => n !== s0.act);
+    if (altExam != null) {
+      await page.click(`#startflow [data-sf-exam="${altExam}"]`); await page.waitForTimeout(40);
+      const b1 = await boxFirst();
+      L.check(new RegExp('Exam ' + altExam + '\\b').test(b1) && !new RegExp('Exam ' + s0.act + '\\b').test(b1), tag('picking another exam in "Study for" updates the exam info box'), {altExam, b1});
+    }
+    await page.click('#startflow [data-sf-exam="0"]'); await page.waitForTimeout(40);
+    const ball = await boxFirst();
+    L.check(/All exams/i.test(ball), tag('"All exams" shows an all-exams info box'), ball);
+    await page.click(`#startflow [data-sf-exam="${s0.act}"]`); await page.waitForTimeout(40);
+    const bback = await boxFirst();
+    L.check(new RegExp('Exam ' + s0.act + '\\b').test(bback), tag('picking the active exam again restores its info box'), bback);
+
     await page.click('#startflow [data-sf-exam="0"]');
     const allP = await page.evaluate(() => [...document.querySelectorAll('#startflow .sf-prof')].map(b => b.dataset.sfProf));
     L.check(allP.length === s0.profsWith.length, tag('"All exams" lists every professor, those of the earlier exams included'), {allP, profsWith: s0.profsWith});

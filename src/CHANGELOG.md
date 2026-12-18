@@ -8,6 +8,10 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-18 (Start page tidy-ups)
+- The exam info box now follows the exam you pick in "Study for", instead of always showing the active exam.
+- Pick a professor in the Start cards — the duplicate Professor filter row lower on the Topics screen is gone.
+
 ## 2026-12-16 (Phone header)
 - On a phone the header stays on one row — the title shares the row with the Search, profile and Switch buttons.
 

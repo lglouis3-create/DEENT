@@ -362,7 +362,10 @@
   document.addEventListener('click', ev => {
     const t = ev.target && ev.target.closest ? ev.target.closest('#startflow') : null; if (!t) return;
     const eb = ev.target.closest('[data-sf-exam]');
-    if (eb) { EXN = +eb.dataset.sfExam; paint(); const k = document.querySelector(`#startflow [data-sf-exam="${eb.dataset.sfExam}"]`); if (k && k.focus) k.focus({preventScroll: true}); return; }
+    if (eb) { EXN = +eb.dataset.sfExam; paint();
+      // let the exam info box (topics_ui.js) re-render for the exam just chosen
+      try { document.dispatchEvent(new CustomEvent('deent:studyexam', {detail: {exam: curExam()}})); } catch (e) {}
+      const k = document.querySelector(`#startflow [data-sf-exam="${eb.dataset.sfExam}"]`); if (k && k.focus) k.focus({preventScroll: true}); return; }
     const pb = ev.target.closest('[data-sf-prof]');
     if (pb) { SEL = SEL === pb.dataset.sfProf ? null : pb.dataset.sfProf; paint(); const l = document.getElementById('sflist');
       const keep = document.querySelector(`#startflow [data-sf-prof="${CSS_ESC(SEL || pb.dataset.sfProf)}"]`); if (keep && keep.focus) keep.focus({preventScroll: true});
@@ -514,6 +517,7 @@
     }));
     if (more.nextSibling !== menu && menu.parentNode === nav) nav.appendChild(menu);
   }
-  window.START_UI = {open, close, repaint: paint, select: p => { SEL = p; paint(); }};
+  // studyExam: the exam chosen in "Study for" (a number, or null for all exams) so the exam info box (topics_ui.js) can follow it
+  window.START_UI = {open, close, repaint: paint, select: p => { SEL = p; paint(); }, studyExam: curExam};
   if (document.getElementById('v-topics') && document.getElementById('v-topics').innerHTML) { try { paint(); } catch (e) {} }
 })();

@@ -540,6 +540,8 @@ const COURSE = {
           'search_ui.js',
           // Start screen on Topics (professors, their topics, next thing to review) and the shorter tab strip with a More menu
           'start_ui.js',
+          // hide the core's duplicate Professor filter row on Topics; the Start cards are the one place (Louis, 2026-12-18)
+          'proffilter_ui.js',
           // Weak spots "What to review next" as topic folders (Louis, 2026-12-07); wraps renderGaps
           'review_ui.js',
           // professor colours (prof_ui.js) on every label that names one professor: Start, Topics, answers, slide viewer, search, Atlas, video boxes
