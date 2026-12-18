@@ -357,7 +357,9 @@ const fresh = async browser => {
     check(/no questions/i.test(ct), 'that chip says it has no questions', ct);
     const tagNone = await page.$$eval('#v-topics .chip.none[data-f="tag"]', bs => bs.map(b => b.textContent.replace(/\s+/g, ' ').trim()));
     check(tagNone.every(t => /\(none with the other filters\)/.test(t)), 'a chip with nothing under the other filters says so in its text', tagNone);
-    if(chip) await chip.click();
+    // DEENT hides the topic-list Professor filter row (proffilter_ui.js): the chip is still in the DOM but not visible,
+    // so set the filter directly instead of clicking the hidden chip. The empty-filter UX below is unchanged.
+    await page.evaluate(() => { FILTER.prof = 'Nobody Yet'; renderTopics(); });
     const starts = await page.$$eval(CORE_STARTS, bs => bs.filter(b => /^(Start|Review)$/.test(b.textContent.trim()) && !b.disabled).length);
     check(starts === 0, 'with no questions selected, no Start is offered', `${starts} Start buttons`);
     const t = await text(page, '#v-topics');

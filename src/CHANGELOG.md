@@ -8,6 +8,9 @@ characters.
 
 Every update adds its bullets here in the same commit that makes the change.
 
+## 2026-12-18 (One place to pick a professor)
+- Pick a professor in the Start cards — the duplicate Professor filter row lower on the Topics screen is gone.
+
 ## 2026-12-16 (Phone header)
 - On a phone the header stays on one row — the title shares the row with the Search, profile and Switch buttons.
 
